@@ -1,0 +1,193 @@
+import React, {createContext, useCallback, useContext, useEffect, useState} from 'react';
+import {CatalogueFilters, PageId} from '../types/library';
+import {EMPTY_FILTERS} from '../utils/libraryEngine';
+
+export interface RouteState {
+  page: PageId;
+  bookId?: string;
+  cataloguePreset?: Partial<CatalogueFilters>;
+}
+
+interface RouterContextValue {
+  route: RouteState;
+  navigate: (page: PageId, options?: {bookId?: string; cataloguePreset?: Partial<CatalogueFilters>}) => void;
+  openBook: (bookId: string) => void;
+  openCatalogueWith: (preset: Partial<CatalogueFilters>) => void;
+  hrefFor: (page: PageId, bookId?: string) => string;
+}
+
+const RouterContext = createContext<RouterContextValue | null>(null);
+
+function parseInitialRoute(): RouteState {
+  const hash = window.location.hash.replace(/^#\/?/, '');
+
+  if (hash) {
+    const [pathPart, queryPart] = hash.split('?');
+    const segments = pathPart.split('/').filter(Boolean);
+    const params = new URLSearchParams(queryPart ?? '');
+
+    if (segments[0] === 'catalogue') {
+      return {
+        page: 'catalogue',
+        cataloguePreset: parseFiltersFromParams(params),
+      };
+    }
+    if (segments[0] === 'livre') {
+      return {
+        page: 'livre',
+        bookId: segments[1] ? decodeURIComponent(segments[1]) : params.get('id') ?? undefined,
+      };
+    }
+    if (segments[0] === 'nouveautes') return {page: 'nouveautes'};
+    if (segments[0] === 'a-propos') return {page: 'a-propos'};
+    if (segments[0] === 'admin') return {page: 'admin'};
+    return {page: 'accueil'};
+  }
+
+  // Fallback to HTML entry page attribute or pathname (supports direct catalogue.html / livre.html?id=...)
+  const rootEl = document.getElementById('root');
+  const dataPage = rootEl?.dataset.page as PageId | undefined;
+  const pathname = window.location.pathname.toLowerCase();
+  const searchParams = new URLSearchParams(window.location.search);
+
+  if (pathname.endsWith('catalogue.html') || dataPage === 'catalogue') {
+    return {
+      page: 'catalogue',
+      cataloguePreset: parseFiltersFromParams(searchParams),
+    };
+  }
+  if (pathname.endsWith('livre.html') || dataPage === 'livre') {
+    return {
+      page: 'livre',
+      bookId: searchParams.get('id') ?? undefined,
+    };
+  }
+  if (pathname.endsWith('nouveautes.html') || dataPage === 'nouveautes') {
+    return {page: 'nouveautes'};
+  }
+  if (pathname.endsWith('a-propos.html') || dataPage === 'a-propos') {
+    return {page: 'a-propos'};
+  }
+  if (pathname.endsWith('admin.html') || dataPage === 'admin') {
+    return {page: 'admin'};
+  }
+  return {page: 'accueil'};
+}
+
+function parseFiltersFromParams(params: URLSearchParams): Partial<CatalogueFilters> {
+  const preset: Partial<CatalogueFilters> = {};
+  const q = params.get('q');
+  const genre = params.get('genre');
+  const trope = params.get('trope');
+  const univers = params.get('univers');
+  const ambiance = params.get('ambiance');
+  const tag = params.get('tag');
+
+  if (q) preset.recherche = q;
+  if (genre) preset.genre = genre;
+  if (trope) preset.tropes = [trope];
+  if (univers) preset.univers = [univers];
+  if (ambiance) preset.ambiances = [ambiance];
+  if (tag) preset.tags = [tag];
+  return preset;
+}
+
+function buildHash(page: PageId, options?: {bookId?: string; cataloguePreset?: Partial<CatalogueFilters>}): string {
+  if (page === 'accueil') return '#/';
+  if (page === 'livre' && options?.bookId) {
+    return `#/livre/${encodeURIComponent(options.bookId)}`;
+  }
+  if (page === 'catalogue') {
+    const params = new URLSearchParams();
+    const p = options?.cataloguePreset;
+    if (p?.recherche) params.set('q', p.recherche);
+    if (p?.genre) params.set('genre', p.genre);
+    if (p?.tropes?.[0]) params.set('trope', p.tropes[0]);
+    if (p?.univers?.[0]) params.set('univers', p.univers[0]);
+    if (p?.ambiances?.[0]) params.set('ambiance', p.ambiances[0]);
+    if (p?.tags?.[0]) params.set('tag', p.tags[0]);
+    const qs = params.toString();
+    return qs ? `#/catalogue?${qs}` : '#/catalogue';
+  }
+  return `#/${page}`;
+}
+
+export function RouterProvider({children}: {children: React.ReactNode}) {
+  const [route, setRoute] = useState<RouteState>(() => parseInitialRoute());
+
+  useEffect(() => {
+    const onHashChange = () => {
+      setRoute(parseInitialRoute());
+      window.scrollTo({top: 0, behavior: 'instant' as ScrollBehavior});
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
+  useEffect(() => {
+    const titles: Record<PageId, string> = {
+      accueil: 'La Bibliothèque de Garance — Catalogue littéraire fantasy',
+      catalogue: 'Catalogue — La Bibliothèque de Garance',
+      livre: 'Fiche livre — La Bibliothèque de Garance',
+      nouveautes: 'Nouveautés — La Bibliothèque de Garance',
+      'a-propos': 'À propos — La Bibliothèque de Garance',
+      admin: 'Administration — La Bibliothèque de Garance',
+    };
+    document.title = titles[route.page];
+  }, [route.page]);
+
+  const navigate = useCallback(
+    (
+      page: PageId,
+      options?: {bookId?: string; cataloguePreset?: Partial<CatalogueFilters>},
+    ) => {
+      const nextHash = buildHash(page, options);
+      if (window.location.hash !== nextHash) {
+        window.location.hash = nextHash;
+      }
+      setRoute({
+        page,
+        bookId: options?.bookId,
+        cataloguePreset: options?.cataloguePreset
+          ? {...EMPTY_FILTERS, ...options.cataloguePreset}
+          : undefined,
+      });
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    },
+    [],
+  );
+
+  const openBook = useCallback(
+    (bookId: string) => {
+      navigate('livre', {bookId});
+    },
+    [navigate],
+  );
+
+  const openCatalogueWith = useCallback(
+    (preset: Partial<CatalogueFilters>) => {
+      navigate('catalogue', {cataloguePreset: preset});
+    },
+    [navigate],
+  );
+
+  const hrefFor = useCallback((page: PageId, bookId?: string): string => {
+    return buildHash(page, {bookId});
+  }, []);
+
+  return (
+    <RouterContext.Provider
+      value={{route, navigate, openBook, openCatalogueWith, hrefFor}}
+    >
+      {children}
+    </RouterContext.Provider>
+  );
+}
+
+export function useRouter(): RouterContextValue {
+  const ctx = useContext(RouterContext);
+  if (!ctx) {
+    throw new Error('useRouter must be used within RouterProvider');
+  }
+  return ctx;
+}

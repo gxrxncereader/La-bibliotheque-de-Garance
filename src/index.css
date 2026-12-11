@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-abyss: #061E15;
+  --color-forest-deep: #08291D;
+  --color-forest-main: #123D2A;
+  --color-forest-velvet: #0E3424;
+  --color-emerald-heart: #176B48;
+  --color-forest-leaf: #39764D;
+  --color-gold-antique: #C29A45;
+  --color-gold-light: #D9B96C;
+  --color-gold-burnished: #9D7930;
+  --color-ivory: #F7F1E3;
+  --color-parchment: #E9DFC9;
+  --color-parchment-soft: #F3ECDC;
+
+  --font-display: "Cinzel", Georgia, "Times New Roman", serif;
+  --font-serif: "Lora", Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    background-color: #08291D;
+    color: #F7F1E3;
+    font-family: "Lora", Georgia, serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: #08291D;
+    background-image:
+      radial-gradient(ellipse 85% 55% at 50% 0%, rgba(23, 107, 72, 0.28) 0%, rgba(8, 41, 29, 0) 68%),
+      radial-gradient(ellipse 60% 45% at 85% 100%, rgba(18, 61, 42, 0.45) 0%, rgba(8, 41, 29, 0) 70%);
+    color: #F7F1E3;
+    letter-spacing: 0.01em;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Cinzel", Georgia, serif;
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #D9B96C;
+  }
+}
+
+/* Custom subtle engraved textures & utilities */
+.forest-velvet-surface {
+  background-color: #123D2A;
+  background-image:
+    radial-gradient(circle at 20% 0%, rgba(23, 107, 72, 0.34), transparent 58%),
+    linear-gradient(180deg, rgba(8, 41, 29, 0.22) 0%, rgba(8, 41, 29, 0.55) 100%);
+}
+
+.forest-chamber-surface {
+  background-color: #0A2E20;
+  background-image:
+    radial-gradient(ellipse 70% 60% at 50% 10%, rgba(23, 107, 72, 0.26), transparent 72%);
+}
+
+.vellum-folio-surface {
+  background-color: #F2EBDC;
+  background-image:
+    radial-gradient(ellipse 90% 80% at 50% 0%, rgba(255, 252, 245, 0.85), rgba(233, 223, 201, 0.55) 100%);
+  color: #08291D;
+}
+
+.gold-hairline {
+  border-color: rgba(194, 154, 69, 0.32);
+}
+
+.gold-hairline-strong {
+  border-color: rgba(217, 185, 108, 0.55);
+}
+
+/* Illuminated manuscript double-frame border */
+.folio-frame {
+  position: relative;
+  border: 1px solid rgba(194, 154, 69, 0.42);
+  box-shadow:
+    inset 0 0 0 5px rgba(8, 41, 29, 0.55),
+    inset 0 0 0 6px rgba(194, 154, 69, 0.2);
+}
+
+.book-spine-shadow {
+  box-shadow:
+    inset 12px 0 18px -10px rgba(0, 0, 0, 0.65),
+    inset 2px 0 2px rgba(255, 255, 255, 0.14),
+    0 14px 28px -12px rgba(3, 14, 10, 0.78);
+}
+
+/* Custom scrollbar in deep forest & antique gold */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #061E15;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #176B48;
+  border: 2px solid #061E15;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C29A45;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

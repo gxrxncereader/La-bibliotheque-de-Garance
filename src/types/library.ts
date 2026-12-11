@@ -1,0 +1,89 @@
+export type BindingMotif =
+  | 'dragon'
+  | 'cle'
+  | 'couronne'
+  | 'astrolabe'
+  | 'lanterne'
+  | 'grimoire'
+  | 'epee'
+  | 'fleur';
+
+export interface InfosComplementaires {
+  serie?: string;
+  tome?: string;
+  pages?: number | string;
+  anneeParution?: string;
+  langue?: string;
+  format?: string;
+  publicCible?: string;
+  avertissements?: string;
+  notePersonnelle?: string;
+  isbn?: string;
+}
+
+export interface Livre {
+  id: string;
+  titre: string;
+  auteur: string;
+  couverture: string;
+  resume: string;
+  editeur: string;
+  dateAjout: string;
+  genrePrincipal: string;
+  tags: string[];
+  tropes: string[];
+  univers: string[];
+  ambiances: string[];
+  infosComplementaires: InfosComplementaires;
+  selection?: boolean;
+  exemple?: boolean;
+  motifReliure?: BindingMotif;
+}
+
+export interface TaxonomiePersonnalisee {
+  genres: string[];
+  tropes: string[];
+  univers: string[];
+  ambiances: string[];
+  tags: string[];
+}
+
+export interface ContenuAPropos {
+  sousTitre: string;
+  portraitUrl: string;
+  portraitLegende: string;
+  histoireProjet: string;
+  quiSuisJe: string;
+  universDePredilection: string;
+  noteDeGarance: string;
+  instagramHandle: string;
+  instagramUrl: string;
+}
+
+export interface BibliothequeData {
+  version: string;
+  misAJourLe: string;
+  taxonomie: TaxonomiePersonnalisee;
+  aPropos: ContenuAPropos;
+  livres: Livre[];
+}
+
+export interface CatalogueFilters {
+  recherche: string;
+  genre: string;
+  tropes: string[];
+  univers: string[];
+  ambiances: string[];
+  tags: string[];
+  tri: 'recent' | 'ancien' | 'titre' | 'auteur';
+}
+
+export type TaxonomyKey = 'genres' | 'tropes' | 'univers' | 'ambiances' | 'tags';
+
+export type PageId =
+  | 'accueil'
+  | 'catalogue'
+  | 'livre'
+  | 'nouveautes'
+  | 'a-propos'
+  | 'admin';

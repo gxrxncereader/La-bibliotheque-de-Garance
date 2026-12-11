@@ -1,0 +1,6 @@
+{
+  "name": "La Bibliothèque de Garance",
+  "description": "Catalogue littéraire personnel de fantasy, romantasy et dark fantasy permettant d'explorer les livres par genres, tropes, univers et ambiances.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

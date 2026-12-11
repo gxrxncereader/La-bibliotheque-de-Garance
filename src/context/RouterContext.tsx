@@ -79,14 +79,12 @@ function parseFiltersFromParams(params: URLSearchParams): Partial<CatalogueFilte
   const q = params.get('q');
   const genre = params.get('genre');
   const trope = params.get('trope');
-  const univers = params.get('univers');
   const ambiance = params.get('ambiance');
   const tag = params.get('tag');
 
   if (q) preset.recherche = q;
   if (genre) preset.genre = genre;
   if (trope) preset.tropes = [trope];
-  if (univers) preset.univers = [univers];
   if (ambiance) preset.ambiances = [ambiance];
   if (tag) preset.tags = [tag];
   return preset;
@@ -103,7 +101,6 @@ function buildHash(page: PageId, options?: {bookId?: string; cataloguePreset?: P
     if (p?.recherche) params.set('q', p.recherche);
     if (p?.genre) params.set('genre', p.genre);
     if (p?.tropes?.[0]) params.set('trope', p.tropes[0]);
-    if (p?.univers?.[0]) params.set('univers', p.univers[0]);
     if (p?.ambiances?.[0]) params.set('ambiance', p.ambiances[0]);
     if (p?.tags?.[0]) params.set('tag', p.tags[0]);
     const qs = params.toString();

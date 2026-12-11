@@ -1,6 +1,6 @@
 {
-  "version": "1.0",
-  "misAJourLe": "2026-12-10",
+  "version": "1.1",
+  "misAJourLe": "2026-12-11",
   "taxonomie": {
     "genres": [
       "Romantasy",
@@ -22,22 +22,20 @@
       "Pacte ancien",
       "Héroïne moralement grise"
     ],
-    "univers": [
-      "Forêt enchantée",
-      "Royaume médiéval",
-      "Citadelle hivernale",
-      "Cité gothique",
-      "Bibliothèque infinie",
-      "Archipel brumeux",
-      "Cour féerique"
-    ],
     "ambiances": [
-      "Sombre & envoûtant",
-      "Poétique & brumeux",
-      "Épique & chevaleresque",
-      "Gothique & mystérieux",
-      "Mélancolique & crépusculaire",
-      "Chaleureux & merveilleux"
+      "Hivernale & Enneigée",
+      "Automnale",
+      "Estivale",
+      "Printanière & Botanique",
+      "Cozy",
+      "Gothique & Mystérieuse",
+      "Dark Academia",
+      "Sombre",
+      "Féerique & Onirique",
+      "Épique",
+      "Maritime",
+      "Orientale",
+      "Asiatique"
     ],
     "tags": [
       "Dragons",
@@ -56,7 +54,7 @@
     "sousTitre": "Un cabinet de lectures fantastiques, pensé comme un herbier de mondes imaginaires.",
     "portraitUrl": "",
     "portraitLegende": "Emplacement prévu pour votre portrait (modifiable dans l'interface d'administration).",
-    "histoireProjet": "[Zone à personnaliser] Racontez ici comment est née La Bibliothèque de Garance : l'envie de rassembler vos lectures fantasy au même endroit, de les classer selon les tropes, les ambiances et les univers qui vous font vibrer, et d'aider d'autres lecteurs à trouver leur prochain coup de cœur.",
+    "histoireProjet": "[Zone à personnaliser] Racontez ici comment est née La Bibliothèque de Garance : l'envie de rassembler vos lectures fantasy au même endroit, de les classer selon les genres, les tropes et les ambiances qui vous font vibrer, et d'aider d'autres lecteurs à trouver leur prochain coup de cœur.",
     "quiSuisJe": "[Zone à personnaliser] Présentez-vous librement avec vos propres mots : votre rapport à la lecture, vos habitudes de lectrice, ce qui vous attire dans les romans fantasy, romantasy ou dark fantasy, ou encore les rituels qui accompagnent vos lectures.",
     "universDePredilection": "[Zone à personnaliser] Décrivez les atmosphères, les sous-genres ou les types d'histoires que l'on croisera le plus souvent sur ces rayonnages — forêts anciennes, cours royales tourmentées, grimoires oubliés ou épopées médiévales.",
     "noteDeGarance": "[Zone à personnaliser] Ajoutez ici un petit mot d'accueil, une citation qui vous ressemble ou la manière dont vous souhaitez échanger avec les visiteurs de votre bibliothèque.",
@@ -75,8 +73,7 @@
       "genrePrincipal": "Romantasy",
       "tags": ["Malédiction", "Botanique magique", "Saga", "Intrigues politiques"],
       "tropes": ["Enemies to Lovers", "Royauté maudite", "Slow Burn", "Pacte ancien"],
-      "univers": ["Forêt enchantée", "Cour féerique"],
-      "ambiances": ["Sombre & envoûtant", "Poétique & brumeux"],
+      "ambiances": ["Féerique & Onirique", "Sombre"],
       "infosComplementaires": {
         "serie": "Les Chroniques des Épines",
         "tome": "Tome 1",
@@ -103,8 +100,7 @@
       "genrePrincipal": "Fantasy Gothique",
       "tags": ["Grimoires", "Alchimie", "Secrets de famille", "One-shot"],
       "tropes": ["Magie interdite", "Found Family", "Académie secrète"],
-      "univers": ["Bibliothèque infinie", "Cité gothique"],
-      "ambiances": ["Gothique & mystérieux", "Poétique & brumeux"],
+      "ambiances": ["Gothique & Mystérieuse", "Dark Academia"],
       "infosComplementaires": {
         "serie": "Roman indépendant",
         "tome": "One-shot",
@@ -131,8 +127,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": ["Dragons", "Chevalerie", "Intrigues politiques", "Saga"],
       "tropes": ["Cour royale & complots", "Prophétie oubliée", "Found Family"],
-      "univers": ["Royaume médiéval", "Citadelle hivernale"],
-      "ambiances": ["Épique & chevaleresque", "Sombre & envoûtant"],
+      "ambiances": ["Épique", "Hivernale & Enneigée"],
       "infosComplementaires": {
         "serie": "Le Cycle des Cendres",
         "tome": "Tome 1",
@@ -159,8 +154,7 @@
       "genrePrincipal": "Fantasy Botanique",
       "tags": ["Botanique magique", "Alchimie", "One-shot"],
       "tropes": ["Slow Burn", "Magie interdite", "Pacte ancien"],
-      "univers": ["Forêt enchantée", "Royaume médiéval"],
-      "ambiances": ["Poétique & brumeux", "Chaleureux & merveilleux"],
+      "ambiances": ["Printanière & Botanique", "Automnale", "Cozy"],
       "infosComplementaires": {
         "serie": "Roman indépendant",
         "tome": "One-shot",
@@ -187,8 +181,7 @@
       "genrePrincipal": "Dark Fantasy",
       "tags": ["Grimoires", "Malédiction", "Secrets de famille", "Saga"],
       "tropes": ["Héroïne moralement grise", "Magie interdite", "Cour royale & complots", "Pacte ancien"],
-      "univers": ["Cité gothique", "Citadelle hivernale"],
-      "ambiances": ["Sombre & envoûtant", "Gothique & mystérieux"],
+      "ambiances": ["Sombre", "Gothique & Mystérieuse"],
       "infosComplementaires": {
         "serie": "Les Clés d'Obsidienne",
         "tome": "Tome 1",
@@ -215,8 +208,7 @@
       "genrePrincipal": "Romantasy",
       "tags": ["Alchimie", "Malédiction", "Saga"],
       "tropes": ["Enemies to Lovers", "Slow Burn", "Prophétie oubliée"],
-      "univers": ["Archipel brumeux", "Forêt enchantée"],
-      "ambiances": ["Poétique & brumeux", "Mélancolique & crépusculaire"],
+      "ambiances": ["Maritime", "Féerique & Onirique"],
       "infosComplementaires": {
         "serie": "La Duologie des Brumes",
         "tome": "Tome 1",
@@ -243,8 +235,7 @@
       "genrePrincipal": "Fantasy Médiévale",
       "tags": ["Chevalerie", "Intrigues politiques", "Saga"],
       "tropes": ["Found Family", "Prophétie oubliée", "Cour royale & complots"],
-      "univers": ["Royaume médiéval", "Forêt enchantée"],
-      "ambiances": ["Épique & chevaleresque", "Mélancolique & crépusculaire"],
+      "ambiances": ["Épique", "Automnale"],
       "infosComplementaires": {
         "serie": "Les Royaumes de Mousse",
         "tome": "Tome 1",
@@ -271,8 +262,7 @@
       "genrePrincipal": "Romantasy",
       "tags": ["Grimoires", "Secrets de famille", "Saga"],
       "tropes": ["Académie secrète", "Enemies to Lovers", "Royauté maudite", "Slow Burn"],
-      "univers": ["Citadelle hivernale", "Cour féerique", "Bibliothèque infinie"],
-      "ambiances": ["Gothique & mystérieux", "Sombre & envoûtant"],
+      "ambiances": ["Hivernale & Enneigée", "Dark Academia"],
       "infosComplementaires": {
         "serie": "Les Étoiles Scellées",
         "tome": "Tome 1",
@@ -299,8 +289,7 @@
       "genrePrincipal": "Dark Fantasy",
       "tags": ["Grimoires", "Malédiction", "One-shot"],
       "tropes": ["Héroïne moralement grise", "Magie interdite", "Secrets de famille"],
-      "univers": ["Cité gothique", "Bibliothèque infinie"],
-      "ambiances": ["Gothique & mystérieux", "Mélancolique & crépusculaire"],
+      "ambiances": ["Gothique & Mystérieuse", "Sombre", "Dark Academia"],
       "infosComplementaires": {
         "serie": "Roman indépendant",
         "tome": "One-shot",
@@ -327,8 +316,7 @@
       "genrePrincipal": "Fantasy Botanique",
       "tags": ["Botanique magique", "Intrigues politiques", "One-shot"],
       "tropes": ["Cour royale & complots", "Slow Burn", "Found Family"],
-      "univers": ["Forêt enchantée", "Cour féerique"],
-      "ambiances": ["Chaleureux & merveilleux", "Poétique & brumeux"],
+      "ambiances": ["Printanière & Botanique", "Cozy", "Féerique & Onirique"],
       "infosComplementaires": {
         "serie": "Roman indépendant",
         "tome": "One-shot",

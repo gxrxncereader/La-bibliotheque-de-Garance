@@ -14,7 +14,7 @@ import {
   validateImportedJson,
 } from '../utils/libraryEngine';
 
-const DRAFT_STORAGE_KEY = 'bibliotheque_garance_draft_v1';
+const DRAFT_STORAGE_KEY = 'bibliotheque_garance_draft_v2';
 
 interface LibraryContextValue {
   data: BibliothequeData;

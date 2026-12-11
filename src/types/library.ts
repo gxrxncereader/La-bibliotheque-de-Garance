@@ -32,7 +32,6 @@ export interface Livre {
   genrePrincipal: string;
   tags: string[];
   tropes: string[];
-  univers: string[];
   ambiances: string[];
   infosComplementaires: InfosComplementaires;
   selection?: boolean;
@@ -43,7 +42,6 @@ export interface Livre {
 export interface TaxonomiePersonnalisee {
   genres: string[];
   tropes: string[];
-  univers: string[];
   ambiances: string[];
   tags: string[];
 }
@@ -72,13 +70,12 @@ export interface CatalogueFilters {
   recherche: string;
   genre: string;
   tropes: string[];
-  univers: string[];
   ambiances: string[];
   tags: string[];
   tri: 'recent' | 'ancien' | 'titre' | 'auteur';
 }
 
-export type TaxonomyKey = 'genres' | 'tropes' | 'univers' | 'ambiances' | 'tags';
+export type TaxonomyKey = 'genres' | 'tropes' | 'ambiances' | 'tags';
 
 export type PageId =
   | 'accueil'

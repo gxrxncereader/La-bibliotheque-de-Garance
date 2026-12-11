@@ -42,22 +42,22 @@ export function NewArrivalsPage() {
   }, [chronologicalBooks]);
 
   return (
-    <div className="min-h-screen">
-      {/* Header Band */}
-      <section className="border-b border-[#C29A45]/25 bg-gradient-to-b from-[#061E15] to-[#0D3424] py-12 sm:py-16">
+    <div className="min-h-screen bg-[#F8F5EE] text-[#141A24]">
+      {/* Midnight Blue Header Band */}
+      <section className="midnight-header-surface border-b border-[#C8A252]/35 py-12 sm:py-16 text-[#F8F5EE]">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 text-center">
-          <p className="font-serif text-xs tracking-[0.22em] text-[#D9B96C]">
+          <p className="font-serif text-xs italic tracking-[0.16em] text-[#DFC07A]">
             Registre chronologique
           </p>
-          <h1 className="mt-2 font-display text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#F7F1E3]">
-            Nouveautés de la bibliothèque
+          <h1 className="mt-2 font-display text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#F8F5EE]">
+            Nouveautés <span className="italic font-normal text-[#DFC07A]">de la bibliothèque</span>
           </h1>
-          <p className="mx-auto mt-3 max-w-2xl font-serif text-sm sm:text-base text-[#E9DFC9]/80">
+          <p className="mx-auto mt-3 max-w-2xl font-serif text-sm sm:text-base text-[#EAE3D2]/85">
             Retrouvez les derniers ouvrages ajoutés au catalogue, classés du plus récent
             au plus ancien.
           </p>
 
-          <DragonCrestDivider className="mt-7" />
+          <DragonCrestDivider tone="gold" className="mt-7" />
 
           {/* Functional Genre Filter Bar */}
           <div
@@ -71,8 +71,8 @@ export function NewArrivalsPage() {
               aria-pressed={selectedGenre === ''}
               className={`min-h-[40px] border px-4 py-1.5 font-serif text-xs sm:text-sm transition-colors cursor-pointer whitespace-nowrap ${
                 selectedGenre === ''
-                  ? 'border-[#D9B96C] bg-[#C29A45] text-[#061E15] font-medium'
-                  : 'border-[#C29A45]/35 bg-[#08291D]/80 text-[#E9DFC9] hover:border-[#D9B96C]'
+                  ? 'border-[#DFC07A] bg-[#C8A252] text-[#0D1626] font-semibold'
+                  : 'border-[#C8A252]/40 bg-[#152238]/85 text-[#EAE3D2] hover:border-[#DFC07A]'
               }`}
             >
               Tous les genres ({data.livres.length})
@@ -89,8 +89,8 @@ export function NewArrivalsPage() {
                   aria-pressed={isActive}
                   className={`min-h-[40px] border px-4 py-1.5 font-serif text-xs sm:text-sm transition-colors cursor-pointer whitespace-nowrap ${
                     isActive
-                      ? 'border-[#D9B96C] bg-[#176B48] text-[#F7F1E3]'
-                      : 'border-[#C29A45]/35 bg-[#08291D]/80 text-[#E9DFC9] hover:border-[#D9B96C]'
+                      ? 'border-[#DFC07A] bg-[#4E1D2B] text-[#F8F5EE]'
+                      : 'border-[#C8A252]/40 bg-[#152238]/85 text-[#EAE3D2] hover:border-[#DFC07A]'
                   }`}
                 >
                   {genre}
@@ -101,14 +101,14 @@ export function NewArrivalsPage() {
         </div>
       </section>
 
-      {/* Chronological Ledger */}
+      {/* Chronological Ledger on Light Parchment */}
       <section className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         {groupedByMonth.length === 0 ? (
-          <div className="folio-frame bg-[#0A2E20] px-6 py-14 text-center">
-            <h2 className="font-display text-xl font-medium text-[#F7F1E3]">
+          <div className="folio-frame-light bg-[#FAF7F0] px-6 py-14 text-center">
+            <h2 className="font-display text-2xl font-semibold text-[#141A24]">
               Aucun ouvrage dans cette sélection
             </h2>
-            <p className="mt-2 font-serif text-sm text-[#E9DFC9]/75">
+            <p className="mt-2 font-serif text-sm text-[#4A5362]">
               Ajoutez vos lectures depuis l’interface d’Administration ou affichez tous
               les genres.
             </p>
@@ -117,13 +117,13 @@ export function NewArrivalsPage() {
           <div className="space-y-16">
             {groupedByMonth.map((group, index) => (
               <div key={group.monthLabel}>
-                {index > 0 && <KeyAndVinesDivider className="mb-12 opacity-70" />}
+                {index > 0 && <KeyAndVinesDivider tone="ink" className="mb-12 opacity-75" />}
 
-                <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#C29A45]/30 pb-3">
-                  <h2 className="font-display text-xl sm:text-2xl font-semibold text-[#F7F1E3]">
+                <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#DFD6C3] pb-3">
+                  <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#141A24]">
                     {group.monthLabel}
                   </h2>
-                  <p className="font-serif text-xs text-[#D9B96C] tabular-nums">
+                  <p className="font-serif text-xs text-[#4E1D2B] tabular-nums">
                     {group.livres.length}{' '}
                     {group.livres.length > 1 ? 'entrées' : 'entrée'}
                   </p>

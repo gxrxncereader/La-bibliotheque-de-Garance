@@ -101,11 +101,10 @@ function MultiSelectField({
 
   return (
     <div className="space-y-2.5">
-      <label className="block font-display text-xs tracking-wider text-[#D9B96C]">
+      <label className="block font-display text-sm font-semibold text-[#141A24]">
         {label}
       </label>
 
-      {/* Selected active values */}
       {values.length > 0 && (
         <div className="flex flex-wrap gap-1.5">
           {values.map((val) => (
@@ -113,7 +112,7 @@ function MultiSelectField({
               key={val}
               type="button"
               onClick={() => toggleItem(val)}
-              className="inline-flex items-center gap-1 border border-[#D9B96C] bg-[#176B48] px-2.5 py-1 font-serif text-xs text-[#F7F1E3] hover:bg-[#123D2A] cursor-pointer"
+              className="inline-flex items-center gap-1 border border-[#1B3B2B] bg-[#1B3B2B] px-2.5 py-1 font-serif text-xs text-[#F8F5EE] hover:bg-[#4E1D2B] hover:border-[#4E1D2B] cursor-pointer"
             >
               <span>{val}</span>
               <X className="h-3 w-3" aria-hidden="true" />
@@ -122,7 +121,6 @@ function MultiSelectField({
         </div>
       )}
 
-      {/* Input to add new value */}
       <div className="flex gap-2">
         <input
           type="text"
@@ -135,19 +133,18 @@ function MultiSelectField({
             }
           }}
           placeholder={placeholder}
-          className="h-10 flex-1 border border-[#C29A45]/40 bg-[#061E15] px-3 font-serif text-sm text-[#F7F1E3] placeholder:text-[#E9DFC9]/45 focus:border-[#D9B96C] focus:outline-none"
+          className="h-10 flex-1 border border-[#DFD6C3] bg-white px-3 font-serif text-sm text-[#141A24] placeholder:text-[#4A5362]/60 focus:border-[#C8A252] focus:outline-none"
         />
         <button
           type="button"
           onClick={() => addItem(draft)}
-          className="inline-flex h-10 items-center gap-1 border border-[#C29A45]/60 bg-[#123D2A] px-3 font-serif text-xs text-[#F7F1E3] hover:bg-[#176B48] cursor-pointer whitespace-nowrap"
+          className="inline-flex h-10 items-center gap-1 border border-[#152238] bg-[#152238] px-3 font-serif text-xs text-[#F8F5EE] hover:bg-[#1B3B2B] cursor-pointer whitespace-nowrap"
         >
           <Plus className="h-3.5 w-3.5" />
           <span>Ajouter</span>
         </button>
       </div>
 
-      {/* Existing suggestions */}
       {suggestions.length > 0 && (
         <div className="flex flex-wrap gap-1.5 pt-1">
           {suggestions.map((item) => {
@@ -160,7 +157,7 @@ function MultiSelectField({
                 key={item}
                 type="button"
                 onClick={() => toggleItem(item)}
-                className="border border-[#C29A45]/25 bg-[#08291D] px-2 py-0.5 font-serif text-xs text-[#E9DFC9]/75 hover:border-[#D9B96C] hover:text-[#F7F1E3] cursor-pointer"
+                className="border border-[#DFD6C3] bg-[#F1ECE1] px-2 py-0.5 font-serif text-xs text-[#2B3340] hover:border-[#C8A252] hover:bg-white cursor-pointer"
               >
                 + {item}
               </button>
@@ -195,7 +192,6 @@ export function BookFormModal({
   );
   const [resume, setResume] = useState(initialBook?.resume ?? '');
   const [tropes, setTropes] = useState<string[]>(initialBook?.tropes ?? []);
-  const [univers, setUnivers] = useState<string[]>(initialBook?.univers ?? []);
   const [ambiances, setAmbiances] = useState<string[]>(initialBook?.ambiances ?? []);
   const [tags, setTags] = useState<string[]>(initialBook?.tags ?? []);
   const [selection, setSelection] = useState<boolean>(initialBook?.selection ?? false);
@@ -248,7 +244,6 @@ export function BookFormModal({
       motifReliure,
       resume: resume.trim(),
       tropes,
-      univers,
       ambiances,
       tags,
       selection,
@@ -274,22 +269,22 @@ export function BookFormModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-3 sm:p-6 backdrop-blur-xs"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[#0D1626]/75 p-3 sm:p-6 backdrop-blur-xs"
       role="dialog"
       aria-modal="true"
       aria-label={isEditing ? 'Modifier un livre' : 'Ajouter un livre'}
     >
-      <div className="relative flex max-h-[92vh] w-full max-w-4xl flex-col border border-[#C29A45]/60 bg-[#08291D] shadow-2xl">
+      <div className="relative flex max-h-[92vh] w-full max-w-4xl flex-col border border-[#C8A252]/65 bg-[#F8F5EE] text-[#141A24] shadow-2xl">
         {/* Modal Header */}
-        <div className="flex items-center justify-between border-b border-[#C29A45]/30 bg-[#061E15] px-6 py-4">
-          <h2 className="font-display text-lg sm:text-xl font-semibold text-[#F7F1E3]">
+        <div className="flex items-center justify-between border-b border-[#C8A252]/35 bg-[#0D1626] px-6 py-4 text-[#F8F5EE]">
+          <h2 className="font-display text-xl font-semibold">
             {isEditing ? 'Modifier la fiche du livre' : 'Ajouter un nouveau livre'}
           </h2>
           <button
             type="button"
             onClick={onClose}
             aria-label="Fermer la fenêtre"
-            className="inline-flex h-10 w-10 items-center justify-center border border-[#C29A45]/40 text-[#E9DFC9] hover:text-[#F7F1E3] cursor-pointer"
+            className="inline-flex h-10 w-10 items-center justify-center border border-[#C8A252]/40 text-[#EAE3D2] hover:text-[#F8F5EE] cursor-pointer"
           >
             <X className="h-5 w-5" />
           </button>
@@ -300,7 +295,7 @@ export function BookFormModal({
           {formError && (
             <div
               role="alert"
-              className="border border-[#D9B96C] bg-[#3B1D14] px-4 py-3 font-serif text-sm text-[#F7F1E3]"
+              className="border border-[#4E1D2B] bg-[#4E1D2B]/10 px-4 py-3 font-serif text-sm text-[#4E1D2B]"
             >
               {formError}
             </div>
@@ -310,7 +305,7 @@ export function BookFormModal({
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
             <div className="md:col-span-8 space-y-4">
               <div>
-                <label className="block font-display text-xs tracking-wider text-[#D9B96C]">
+                <label className="block font-display text-sm font-semibold text-[#141A24]">
                   Titre du livre *
                 </label>
                 <input
@@ -319,13 +314,13 @@ export function BookFormModal({
                   value={titre}
                   onChange={(e) => setTitre(e.target.value)}
                   placeholder="Ex. : La Couronne de Ronces"
-                  className="mt-1.5 h-11 w-full border border-[#C29A45]/45 bg-[#061E15] px-3.5 font-serif text-sm text-[#F7F1E3] focus:border-[#D9B96C] focus:outline-none"
+                  className="mt-1.5 h-11 w-full border border-[#DFD6C3] bg-white px-3.5 font-serif text-sm text-[#141A24] focus:border-[#C8A252] focus:outline-none"
                 />
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block font-display text-xs tracking-wider text-[#D9B96C]">
+                  <label className="block font-display text-sm font-semibold text-[#141A24]">
                     Auteur / Autrice *
                   </label>
                   <input
@@ -334,12 +329,12 @@ export function BookFormModal({
                     value={auteur}
                     onChange={(e) => setAuteur(e.target.value)}
                     placeholder="Nom complet"
-                    className="mt-1.5 h-11 w-full border border-[#C29A45]/45 bg-[#061E15] px-3.5 font-serif text-sm text-[#F7F1E3] focus:border-[#D9B96C] focus:outline-none"
+                    className="mt-1.5 h-11 w-full border border-[#DFD6C3] bg-white px-3.5 font-serif text-sm text-[#141A24] focus:border-[#C8A252] focus:outline-none"
                   />
                 </div>
 
                 <div>
-                  <label className="block font-display text-xs tracking-wider text-[#D9B96C]">
+                  <label className="block font-display text-sm font-semibold text-[#141A24]">
                     Maison d’édition
                   </label>
                   <input
@@ -347,14 +342,14 @@ export function BookFormModal({
                     value={editeur}
                     onChange={(e) => setEditeur(e.target.value)}
                     placeholder="Ex. : De Saxus, Bragelonne…"
-                    className="mt-1.5 h-11 w-full border border-[#C29A45]/45 bg-[#061E15] px-3.5 font-serif text-sm text-[#F7F1E3] focus:border-[#D9B96C] focus:outline-none"
+                    className="mt-1.5 h-11 w-full border border-[#DFD6C3] bg-white px-3.5 font-serif text-sm text-[#141A24] focus:border-[#C8A252] focus:outline-none"
                   />
                 </div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block font-display text-xs tracking-wider text-[#D9B96C]">
+                  <label className="block font-display text-sm font-semibold text-[#141A24]">
                     Genre principal
                   </label>
                   <input
@@ -363,7 +358,7 @@ export function BookFormModal({
                     value={genrePrincipal}
                     onChange={(e) => setGenrePrincipal(e.target.value)}
                     placeholder="Ex. : Romantasy, Dark Fantasy…"
-                    className="mt-1.5 h-11 w-full border border-[#C29A45]/45 bg-[#061E15] px-3.5 font-serif text-sm text-[#F7F1E3] focus:border-[#D9B96C] focus:outline-none"
+                    className="mt-1.5 h-11 w-full border border-[#DFD6C3] bg-white px-3.5 font-serif text-sm text-[#141A24] focus:border-[#C8A252] focus:outline-none"
                   />
                   <datalist id="genres-datalist">
                     {taxonomy.genres.map((g) => (
@@ -373,21 +368,21 @@ export function BookFormModal({
                 </div>
 
                 <div>
-                  <label className="block font-display text-xs tracking-wider text-[#D9B96C]">
+                  <label className="block font-display text-sm font-semibold text-[#141A24]">
                     Date d’ajout
                   </label>
                   <input
                     type="date"
                     value={dateAjout}
                     onChange={(e) => setDateAjout(e.target.value)}
-                    className="mt-1.5 h-11 w-full border border-[#C29A45]/45 bg-[#061E15] px-3.5 font-serif text-sm text-[#F7F1E3] focus:border-[#D9B96C] focus:outline-none"
+                    className="mt-1.5 h-11 w-full border border-[#DFD6C3] bg-white px-3.5 font-serif text-sm text-[#141A24] focus:border-[#C8A252] focus:outline-none"
                   />
                 </div>
               </div>
 
               {/* Cover URL + Upload */}
-              <div className="border border-[#C29A45]/30 bg-[#0A2E20] p-4 space-y-3">
-                <label className="block font-display text-xs tracking-wider text-[#D9B96C]">
+              <div className="border border-[#DFD6C3] bg-[#F1ECE1] p-4 space-y-3">
+                <label className="block font-display text-sm font-semibold text-[#141A24]">
                   Couverture du livre
                 </label>
                 <input
@@ -395,11 +390,11 @@ export function BookFormModal({
                   value={couverture}
                   onChange={(e) => setCouverture(e.target.value)}
                   placeholder="Chemin ./covers/mon-livre.jpg ou adresse URL de l’image"
-                  className="h-10 w-full border border-[#C29A45]/40 bg-[#061E15] px-3 font-serif text-xs text-[#F7F1E3] placeholder:text-[#E9DFC9]/45 focus:border-[#D9B96C] focus:outline-none"
+                  className="h-10 w-full border border-[#DFD6C3] bg-white px-3 font-serif text-xs text-[#141A24] placeholder:text-[#4A5362]/60 focus:border-[#C8A252] focus:outline-none"
                 />
                 <div className="flex flex-wrap items-center gap-3">
-                  <label className="inline-flex min-h-[40px] items-center gap-2 border border-[#C29A45]/60 bg-[#123D2A] px-3.5 py-2 font-serif text-xs text-[#F7F1E3] hover:bg-[#176B48] cursor-pointer">
-                    <Upload className="h-3.5 w-3.5 text-[#D9B96C]" />
+                  <label className="inline-flex min-h-[40px] items-center gap-2 border border-[#152238] bg-[#152238] px-3.5 py-2 font-serif text-xs text-[#F8F5EE] hover:bg-[#1B3B2B] cursor-pointer">
+                    <Upload className="h-3.5 w-3.5 text-[#DFC07A]" />
                     <span>Importer une image depuis l’ordinateur</span>
                     <input
                       type="file"
@@ -412,16 +407,16 @@ export function BookFormModal({
                     <button
                       type="button"
                       onClick={() => setCouverture('')}
-                      className="font-serif text-xs text-[#D9B96C] underline underline-offset-4 cursor-pointer"
+                      className="font-serif text-xs text-[#4E1D2B] underline underline-offset-4 cursor-pointer"
                     >
                       Retirer la couverture
                     </button>
                   )}
                 </div>
                 {uploadError && (
-                  <p className="font-serif text-xs text-amber-300">{uploadError}</p>
+                  <p className="font-serif text-xs text-[#4E1D2B]">{uploadError}</p>
                 )}
-                <p className="font-serif text-[11px] text-[#E9DFC9]/65">
+                <p className="font-serif text-[11px] text-[#4A5362]">
                   Astuce GitHub Pages : vous pouvez soit importer l’image ici (compressée
                   automatiquement), soit déposer vos couvertures dans{' '}
                   <code>public/covers/</code> et indiquer <code>./covers/nom.jpg</code>.
@@ -431,7 +426,7 @@ export function BookFormModal({
 
             {/* Live Cover Preview */}
             <div className="md:col-span-4 space-y-3">
-              <p className="font-display text-xs tracking-wider text-[#D9B96C]">
+              <p className="font-display text-sm font-semibold text-[#141A24]">
                 Aperçu de la couverture
               </p>
               <div className="mx-auto max-w-[200px]">
@@ -450,13 +445,13 @@ export function BookFormModal({
 
               {!couverture && (
                 <div>
-                  <label className="block font-serif text-xs text-[#E9DFC9]/75">
+                  <label className="block font-serif text-xs text-[#4A5362]">
                     Motif gravé si pas de couverture
                   </label>
                   <select
                     value={motifReliure}
                     onChange={(e) => setMotifReliure(e.target.value as BindingMotif)}
-                    className="mt-1 h-9 w-full border border-[#C29A45]/40 bg-[#061E15] px-2.5 font-serif text-xs text-[#F7F1E3]"
+                    className="mt-1 h-9 w-full border border-[#DFD6C3] bg-white px-2.5 font-serif text-xs text-[#141A24]"
                   >
                     {MOTIF_OPTIONS.map((m) => (
                       <option key={m.value} value={m.value}>
@@ -468,22 +463,22 @@ export function BookFormModal({
               )}
 
               <div className="space-y-2 pt-2">
-                <label className="flex items-center gap-2.5 font-serif text-xs text-[#F7F1E3] cursor-pointer">
+                <label className="flex items-center gap-2.5 font-serif text-xs text-[#141A24] cursor-pointer">
                   <input
                     type="checkbox"
                     checked={selection}
                     onChange={(e) => setSelection(e.target.checked)}
-                    className="h-4 w-4 accent-[#C29A45]"
+                    className="h-4 w-4 accent-[#4E1D2B]"
                   />
                   <span>Mettre en avant sur l’accueil</span>
                 </label>
 
-                <label className="flex items-center gap-2.5 font-serif text-xs text-[#E9DFC9]/80 cursor-pointer">
+                <label className="flex items-center gap-2.5 font-serif text-xs text-[#4A5362] cursor-pointer">
                   <input
                     type="checkbox"
                     checked={exemple}
                     onChange={(e) => setExemple(e.target.checked)}
-                    className="h-4 w-4 accent-[#C29A45]"
+                    className="h-4 w-4 accent-[#4E1D2B]"
                   />
                   <span>Marquer comme livre d’exemple</span>
                 </label>
@@ -493,7 +488,7 @@ export function BookFormModal({
 
           {/* Résumé */}
           <div>
-            <label className="block font-display text-xs tracking-wider text-[#D9B96C]">
+            <label className="block font-display text-sm font-semibold text-[#141A24]">
               Résumé
             </label>
             <textarea
@@ -501,12 +496,12 @@ export function BookFormModal({
               value={resume}
               onChange={(e) => setResume(e.target.value)}
               placeholder="Saisissez le résumé ou la quatrième de couverture du roman…"
-              className="mt-1.5 w-full border border-[#C29A45]/45 bg-[#061E15] p-3.5 font-serif text-sm leading-relaxed text-[#F7F1E3] focus:border-[#D9B96C] focus:outline-none"
+              className="mt-1.5 w-full border border-[#DFD6C3] bg-white p-3.5 font-serif text-sm leading-relaxed text-[#141A24] focus:border-[#C8A252] focus:outline-none"
             />
           </div>
 
           {/* Classification Multi-Selects */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 border-t border-[#C29A45]/25 pt-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 border-t border-[#DFD6C3] pt-6">
             <MultiSelectField
               label="Tropes"
               values={tropes}
@@ -515,36 +510,31 @@ export function BookFormModal({
               placeholder="Ajouter un trope (Entrée)"
             />
             <MultiSelectField
-              label="Univers"
-              values={univers}
-              suggestions={taxonomy.univers}
-              onChange={setUnivers}
-              placeholder="Ajouter un univers (Entrée)"
-            />
-            <MultiSelectField
               label="Ambiances"
               values={ambiances}
               suggestions={taxonomy.ambiances}
               onChange={setAmbiances}
               placeholder="Ajouter une ambiance (Entrée)"
             />
-            <MultiSelectField
-              label="Tags / Mots-clés"
-              values={tags}
-              suggestions={taxonomy.tags}
-              onChange={setTags}
-              placeholder="Ajouter un tag (Entrée)"
-            />
+            <div className="md:col-span-2">
+              <MultiSelectField
+                label="Tags / Mots-clés"
+                values={tags}
+                suggestions={taxonomy.tags}
+                onChange={setTags}
+                placeholder="Ajouter un tag (Entrée)"
+              />
+            </div>
           </div>
 
           {/* Informations complémentaires */}
-          <div className="border-t border-[#C29A45]/25 pt-6 space-y-4">
-            <h3 className="font-display text-sm font-semibold tracking-wider text-[#D9B96C]">
+          <div className="border-t border-[#DFD6C3] pt-6 space-y-4">
+            <h3 className="font-display text-base font-semibold text-[#141A24]">
               Informations complémentaires
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <div>
-                <label className="block font-serif text-xs text-[#E9DFC9]/75">
+                <label className="block font-serif text-xs text-[#4A5362]">
                   Série / Saga
                 </label>
                 <input
@@ -552,11 +542,11 @@ export function BookFormModal({
                   value={serie}
                   onChange={(e) => setSerie(e.target.value)}
                   placeholder="Ex. : Roman indépendant"
-                  className="mt-1 h-10 w-full border border-[#C29A45]/40 bg-[#061E15] px-3 font-serif text-sm text-[#F7F1E3]"
+                  className="mt-1 h-10 w-full border border-[#DFD6C3] bg-white px-3 font-serif text-sm text-[#141A24]"
                 />
               </div>
               <div>
-                <label className="block font-serif text-xs text-[#E9DFC9]/75">
+                <label className="block font-serif text-xs text-[#4A5362]">
                   Tome
                 </label>
                 <input
@@ -564,11 +554,11 @@ export function BookFormModal({
                   value={tome}
                   onChange={(e) => setTome(e.target.value)}
                   placeholder="Ex. : Tome 1, One-shot"
-                  className="mt-1 h-10 w-full border border-[#C29A45]/40 bg-[#061E15] px-3 font-serif text-sm text-[#F7F1E3]"
+                  className="mt-1 h-10 w-full border border-[#DFD6C3] bg-white px-3 font-serif text-sm text-[#141A24]"
                 />
               </div>
               <div>
-                <label className="block font-serif text-xs text-[#E9DFC9]/75">
+                <label className="block font-serif text-xs text-[#4A5362]">
                   Nombre de pages
                 </label>
                 <input
@@ -576,11 +566,11 @@ export function BookFormModal({
                   value={pages}
                   onChange={(e) => setPages(e.target.value)}
                   placeholder="Ex. : 520"
-                  className="mt-1 h-10 w-full border border-[#C29A45]/40 bg-[#061E15] px-3 font-serif text-sm text-[#F7F1E3]"
+                  className="mt-1 h-10 w-full border border-[#DFD6C3] bg-white px-3 font-serif text-sm text-[#141A24]"
                 />
               </div>
               <div>
-                <label className="block font-serif text-xs text-[#E9DFC9]/75">
+                <label className="block font-serif text-xs text-[#4A5362]">
                   Année de parution
                 </label>
                 <input
@@ -588,11 +578,11 @@ export function BookFormModal({
                   value={anneeParution}
                   onChange={(e) => setAnneeParution(e.target.value)}
                   placeholder="Ex. : 2025"
-                  className="mt-1 h-10 w-full border border-[#C29A45]/40 bg-[#061E15] px-3 font-serif text-sm text-[#F7F1E3]"
+                  className="mt-1 h-10 w-full border border-[#DFD6C3] bg-white px-3 font-serif text-sm text-[#141A24]"
                 />
               </div>
               <div>
-                <label className="block font-serif text-xs text-[#E9DFC9]/75">
+                <label className="block font-serif text-xs text-[#4A5362]">
                   Format
                 </label>
                 <input
@@ -600,11 +590,11 @@ export function BookFormModal({
                   value={format}
                   onChange={(e) => setFormat(e.target.value)}
                   placeholder="Ex. : Relié, Broché, Poche"
-                  className="mt-1 h-10 w-full border border-[#C29A45]/40 bg-[#061E15] px-3 font-serif text-sm text-[#F7F1E3]"
+                  className="mt-1 h-10 w-full border border-[#DFD6C3] bg-white px-3 font-serif text-sm text-[#141A24]"
                 />
               </div>
               <div>
-                <label className="block font-serif text-xs text-[#E9DFC9]/75">
+                <label className="block font-serif text-xs text-[#4A5362]">
                   Langue
                 </label>
                 <input
@@ -612,11 +602,11 @@ export function BookFormModal({
                   value={langue}
                   onChange={(e) => setLangue(e.target.value)}
                   placeholder="Français"
-                  className="mt-1 h-10 w-full border border-[#C29A45]/40 bg-[#061E15] px-3 font-serif text-sm text-[#F7F1E3]"
+                  className="mt-1 h-10 w-full border border-[#DFD6C3] bg-white px-3 font-serif text-sm text-[#141A24]"
                 />
               </div>
               <div>
-                <label className="block font-serif text-xs text-[#E9DFC9]/75">
+                <label className="block font-serif text-xs text-[#4A5362]">
                   Public cible
                 </label>
                 <input
@@ -624,11 +614,11 @@ export function BookFormModal({
                   value={publicCible}
                   onChange={(e) => setPublicCible(e.target.value)}
                   placeholder="Ex. : Adulte, Young Adult"
-                  className="mt-1 h-10 w-full border border-[#C29A45]/40 bg-[#061E15] px-3 font-serif text-sm text-[#F7F1E3]"
+                  className="mt-1 h-10 w-full border border-[#DFD6C3] bg-white px-3 font-serif text-sm text-[#141A24]"
                 />
               </div>
               <div className="sm:col-span-2">
-                <label className="block font-serif text-xs text-[#E9DFC9]/75">
+                <label className="block font-serif text-xs text-[#4A5362]">
                   ISBN (facultatif)
                 </label>
                 <input
@@ -636,14 +626,14 @@ export function BookFormModal({
                   value={isbn}
                   onChange={(e) => setIsbn(e.target.value)}
                   placeholder="978-..."
-                  className="mt-1 h-10 w-full border border-[#C29A45]/40 bg-[#061E15] px-3 font-serif text-sm text-[#F7F1E3]"
+                  className="mt-1 h-10 w-full border border-[#DFD6C3] bg-white px-3 font-serif text-sm text-[#141A24]"
                 />
               </div>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block font-serif text-xs text-[#E9DFC9]/75">
+                <label className="block font-serif text-xs text-[#4A5362]">
                   Note personnelle / Avis de lecture
                 </label>
                 <textarea
@@ -651,11 +641,11 @@ export function BookFormModal({
                   value={notePersonnelle}
                   onChange={(e) => setNotePersonnelle(e.target.value)}
                   placeholder="Votre impression personnelle sur ce roman…"
-                  className="mt-1 w-full border border-[#C29A45]/40 bg-[#061E15] p-3 font-serif text-sm text-[#F7F1E3]"
+                  className="mt-1 w-full border border-[#DFD6C3] bg-white p-3 font-serif text-sm text-[#141A24]"
                 />
               </div>
               <div>
-                <label className="block font-serif text-xs text-[#E9DFC9]/75">
+                <label className="block font-serif text-xs text-[#4A5362]">
                   Avertissements de contenu
                 </label>
                 <textarea
@@ -663,24 +653,24 @@ export function BookFormModal({
                   value={avertissements}
                   onChange={(e) => setAvertissements(e.target.value)}
                   placeholder="Thèmes sensibles éventuels…"
-                  className="mt-1 w-full border border-[#C29A45]/40 bg-[#061E15] p-3 font-serif text-sm text-[#F7F1E3]"
+                  className="mt-1 w-full border border-[#DFD6C3] bg-white p-3 font-serif text-sm text-[#141A24]"
                 />
               </div>
             </div>
           </div>
 
-          {/* Sticky Footer Actions */}
-          <div className="flex flex-wrap items-center justify-end gap-3 border-t border-[#C29A45]/30 pt-5">
+          {/* Footer Actions */}
+          <div className="flex flex-wrap items-center justify-end gap-3 border-t border-[#DFD6C3] pt-5">
             <button
               type="button"
               onClick={onClose}
-              className="min-h-[44px] border border-[#C29A45]/45 px-5 py-2 font-serif text-sm text-[#E9DFC9] hover:bg-[#123D2A] cursor-pointer"
+              className="min-h-[44px] border border-[#DFD6C3] bg-white px-5 py-2 font-serif text-sm text-[#141A24] hover:bg-[#F1ECE1] cursor-pointer"
             >
               Annuler
             </button>
             <button
               type="submit"
-              className="min-h-[44px] border border-[#D9B96C] bg-[#C29A45] px-6 py-2 font-display text-sm font-semibold tracking-wider text-[#061E15] hover:bg-[#D9B96C] cursor-pointer"
+              className="min-h-[44px] border border-[#0D1626] bg-[#0D1626] px-6 py-2 font-serif text-sm font-medium text-[#F8F5EE] hover:bg-[#1B3B2B] hover:border-[#1B3B2B] cursor-pointer"
             >
               {isEditing ? 'Enregistrer les modifications' : 'Ajouter à la bibliothèque'}
             </button>

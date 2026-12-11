@@ -6,11 +6,26 @@ import {
   TaxonomiePersonnalisee,
 } from '../types/library';
 
+export const DEFAULT_AMBIANCES: string[] = [
+  'Hivernale & Enneigée',
+  'Automnale',
+  'Estivale',
+  'Printanière & Botanique',
+  'Cozy',
+  'Gothique & Mystérieuse',
+  'Dark Academia',
+  'Sombre',
+  'Féerique & Onirique',
+  'Épique',
+  'Maritime',
+  'Orientale',
+  'Asiatique',
+];
+
 export const EMPTY_FILTERS: CatalogueFilters = {
   recherche: '',
   genre: '',
   tropes: [],
-  univers: [],
   ambiances: [],
   tags: [],
   tri: 'recent',
@@ -22,6 +37,10 @@ export function normalizeText(value: string): string {
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .trim();
+}
+
+export function formatPublicAuthor(auteur: string): string {
+  return auteur.replace(/\s*\(exemple\)\s*/gi, '').trim();
 }
 
 export function slugify(value: string): string {
@@ -54,9 +73,22 @@ function uniqueSorted(values: string[]): string[] {
   return Array.from(map.values()).sort((a, b) => a.localeCompare(b, 'fr', {sensitivity: 'base'}));
 }
 
+function uniquePreservingOrder(primary: string[], extras: string[]): string[] {
+  const map = new Map<string, string>();
+  for (const raw of [...primary, ...extras]) {
+    const cleaned = raw.trim();
+    if (!cleaned) continue;
+    const key = normalizeText(cleaned);
+    if (!map.has(key)) {
+      map.set(key, cleaned);
+    }
+  }
+  return Array.from(map.values());
+}
+
 /**
  * Generates all taxonomy lists automatically from the books,
- * merged with any custom categories added in Administration.
+ * merged with custom categories added in Administration.
  */
 export function buildTaxonomy(
   livres: Livre[],
@@ -71,14 +103,12 @@ export function buildTaxonomy(
       ...(custom?.tropes ?? []),
       ...livres.flatMap((l) => l.tropes),
     ]),
-    univers: uniqueSorted([
-      ...(custom?.univers ?? []),
-      ...livres.flatMap((l) => l.univers),
-    ]),
-    ambiances: uniqueSorted([
-      ...(custom?.ambiances ?? []),
-      ...livres.flatMap((l) => l.ambiances),
-    ]),
+    ambiances: uniquePreservingOrder(
+      custom?.ambiances && custom.ambiances.length > 0
+        ? custom.ambiances
+        : DEFAULT_AMBIANCES,
+      livres.flatMap((l) => l.ambiances),
+    ),
     tags: uniqueSorted([
       ...(custom?.tags ?? []),
       ...livres.flatMap((l) => l.tags),
@@ -99,7 +129,6 @@ export function matchesSearch(livre: Livre, recherche: string): boolean {
       livre.resume,
       ...livre.tags,
       ...livre.tropes,
-      ...livre.univers,
       ...livre.ambiances,
       livre.infosComplementaires?.serie ?? '',
     ].join(' '),
@@ -114,7 +143,7 @@ function hasAllValues(bookList: string[], required: string[]): boolean {
 }
 
 /**
- * Combinable AND filtering across search, genre, tropes, univers, ambiances, and tags.
+ * Combinable AND filtering across search, genre, tropes, ambiances, and tags.
  */
 export function filterBooks(livres: Livre[], filters: CatalogueFilters): Livre[] {
   const filtered = livres.filter((livre) => {
@@ -126,7 +155,6 @@ export function filterBooks(livres: Livre[], filters: CatalogueFilters): Livre[]
       return false;
     }
     if (!hasAllValues(livre.tropes, filters.tropes)) return false;
-    if (!hasAllValues(livre.univers, filters.univers)) return false;
     if (!hasAllValues(livre.ambiances, filters.ambiances)) return false;
     if (!hasAllValues(livre.tags, filters.tags)) return false;
     return true;
@@ -155,7 +183,7 @@ export function filterBooks(livres: Livre[], filters: CatalogueFilters): Livre[]
 export function countFacetOption(
   livres: Livre[],
   filters: CatalogueFilters,
-  facet: 'genre' | 'tropes' | 'univers' | 'ambiances' | 'tags',
+  facet: 'genre' | 'tropes' | 'ambiances' | 'tags',
   value: string,
 ): number {
   if (facet === 'genre') {
@@ -190,7 +218,6 @@ export function getSimilarBooks(
 ): BookRecommendation[] {
   const targetGenre = normalizeText(target.genrePrincipal);
   const targetTropes = new Set(target.tropes.map(normalizeText));
-  const targetUnivers = new Set(target.univers.map(normalizeText));
   const targetAmbiances = new Set(target.ambiances.map(normalizeText));
   const targetTags = new Set(target.tags.map(normalizeText));
 
@@ -213,16 +240,9 @@ export function getSimilarBooks(
       }
     }
 
-    for (const u of candidate.univers) {
-      if (targetUnivers.has(normalizeText(u))) {
-        score += 2;
-        if (raisons.length < 3) raisons.push(u);
-      }
-    }
-
     for (const a of candidate.ambiances) {
       if (targetAmbiances.has(normalizeText(a))) {
-        score += 2;
+        score += 2.2;
         if (raisons.length < 3) raisons.push(a);
       }
     }
@@ -279,7 +299,6 @@ const CSV_HEADERS = [
   'dateAjout',
   'genrePrincipal',
   'tropes',
-  'univers',
   'ambiances',
   'tags',
   'resume',
@@ -319,7 +338,6 @@ export function exportBooksToCsv(livres: Livre[]): string {
       livre.dateAjout,
       livre.genrePrincipal,
       livre.tropes.join(' | '),
-      livre.univers.join(' | '),
       livre.ambiances.join(' | '),
       livre.tags.join(' | '),
       livre.resume,
@@ -352,8 +370,7 @@ export function createCsvTemplate(): string {
     dateAjout: new Date().toISOString().slice(0, 10),
     genrePrincipal: 'Romantasy',
     tropes: ['Enemies to Lovers', 'Slow Burn'],
-    univers: ['Forêt enchantée'],
-    ambiances: ['Sombre & envoûtant'],
+    ambiances: ['Hivernale & Enneigée', 'Féerique & Onirique'],
     tags: ['Magie', 'Saga'],
     resume: 'Résumé du livre ici...',
     couverture: './covers/mon-premier-livre.jpg',
@@ -516,7 +533,6 @@ export function importBooksFromCsv(
       genrePrincipal:
         getCell(row, 'genreprincipal', 'genre') || 'Fantasy',
       tropes: splitMultiValue(getCell(row, 'tropes', 'trope')),
-      univers: splitMultiValue(getCell(row, 'univers', 'monde')),
       ambiances: splitMultiValue(getCell(row, 'ambiances', 'ambiance')),
       tags: splitMultiValue(getCell(row, 'tags', 'motscles')),
       resume: getCell(row, 'resume', 'synopsis', 'description') || '',
@@ -547,7 +563,6 @@ export function importBooksFromCsv(
 export function validateImportedJson(raw: unknown): BibliothequeData | null {
   if (!raw || typeof raw !== 'object') return null;
 
-  // Support importing either full BibliothequeData or a raw array of Livre
   if (Array.isArray(raw)) {
     const validBooks = raw.filter(
       (item): item is Livre =>
@@ -555,9 +570,9 @@ export function validateImportedJson(raw: unknown): BibliothequeData | null {
     );
     if (validBooks.length === 0) return null;
     return {
-      version: '1.0',
+      version: '1.1',
       misAJourLe: new Date().toISOString().slice(0, 10),
-      taxonomie: {genres: [], tropes: [], univers: [], ambiances: [], tags: []},
+      taxonomie: {genres: [], tropes: [], ambiances: DEFAULT_AMBIANCES, tags: []},
       aPropos: {
         sousTitre: '',
         portraitUrl: '',
@@ -577,7 +592,7 @@ export function validateImportedJson(raw: unknown): BibliothequeData | null {
   if (!Array.isArray(obj.livres)) return null;
 
   return {
-    version: typeof obj.version === 'string' ? obj.version : '1.0',
+    version: typeof obj.version === 'string' ? obj.version : '1.1',
     misAJourLe:
       typeof obj.misAJourLe === 'string'
         ? obj.misAJourLe
@@ -585,8 +600,10 @@ export function validateImportedJson(raw: unknown): BibliothequeData | null {
     taxonomie: {
       genres: Array.isArray(obj.taxonomie?.genres) ? obj.taxonomie.genres : [],
       tropes: Array.isArray(obj.taxonomie?.tropes) ? obj.taxonomie.tropes : [],
-      univers: Array.isArray(obj.taxonomie?.univers) ? obj.taxonomie.univers : [],
-      ambiances: Array.isArray(obj.taxonomie?.ambiances) ? obj.taxonomie.ambiances : [],
+      ambiances:
+        Array.isArray(obj.taxonomie?.ambiances) && obj.taxonomie.ambiances.length > 0
+          ? obj.taxonomie.ambiances
+          : DEFAULT_AMBIANCES,
       tags: Array.isArray(obj.taxonomie?.tags) ? obj.taxonomie.tags : [],
     },
     aPropos: {
@@ -623,7 +640,6 @@ function sanitizeBook(raw: Partial<Livre>, idx: number): Livre {
         : 'Fantasy',
     tags: Array.isArray(raw.tags) ? raw.tags.map((s) => String(s).trim()).filter(Boolean) : [],
     tropes: Array.isArray(raw.tropes) ? raw.tropes.map((s) => String(s).trim()).filter(Boolean) : [],
-    univers: Array.isArray(raw.univers) ? raw.univers.map((s) => String(s).trim()).filter(Boolean) : [],
     ambiances: Array.isArray(raw.ambiances) ? raw.ambiances.map((s) => String(s).trim()).filter(Boolean) : [],
     infosComplementaires:
       raw.infosComplementaires && typeof raw.infosComplementaires === 'object'

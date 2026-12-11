@@ -1,141 +1,180 @@
-import React, {useState} from 'react';
+import React, {useId, useState} from 'react';
 import {BindingMotif, Livre} from '../types/library';
+import {formatPublicAuthor, normalizeText} from '../utils/libraryEngine';
 
 interface BookCoverProps {
-  livre: Pick<Livre, 'titre' | 'auteur' | 'couverture' | 'genrePrincipal' | 'exemple' | 'motifReliure'>;
+  livre: Pick<
+    Livre,
+    'titre' | 'auteur' | 'couverture' | 'genrePrincipal' | 'exemple' | 'motifReliure'
+  >;
   size?: 'sm' | 'md' | 'lg';
   className?: string;
 }
 
-const BINDING_PALETTES: Record<
-  BindingMotif,
-  {bg: string; glow: string; border: string}
-> = {
-  couronne: {
-    bg: 'linear-gradient(155deg, #164C35 0%, #0D3323 55%, #072016 100%)',
-    glow: 'radial-gradient(circle at 50% 42%, rgba(217,185,108,0.18), transparent 64%)',
-    border: '#C29A45',
+interface BindingTheme {
+  bg: string;
+  glow: string;
+  foil: string;
+  foilSoft: string;
+  starry?: boolean;
+}
+
+const GENRE_BINDING_THEMES: Record<string, BindingTheme> = {
+  // Bordeaux cuir profond — Romantasy
+  burgundy: {
+    bg: 'linear-gradient(155deg, #642637 0%, #4E1D2B 52%, #2B0D16 100%)',
+    glow: 'radial-gradient(circle at 50% 40%, rgba(223,192,122,0.2), transparent 64%)',
+    foil: '#DFC07A',
+    foilSoft: 'rgba(200,162,82,0.48)',
   },
-  grimoire: {
-    bg: 'linear-gradient(155deg, #0F3B29 0%, #09261B 58%, #051811 100%)',
-    glow: 'radial-gradient(circle at 50% 42%, rgba(23,107,72,0.34), transparent 65%)',
-    border: '#D9B96C',
+  // Bleu nuit étoilé — High Fantasy & Fantasy Gothique
+  midnight: {
+    bg: 'linear-gradient(155deg, #1D3050 0%, #132138 54%, #091120 100%)',
+    glow: 'radial-gradient(circle at 50% 38%, rgba(200,162,82,0.22), transparent 64%)',
+    foil: '#DFC07A',
+    foilSoft: 'rgba(200,162,82,0.48)',
+    starry: true,
   },
-  dragon: {
-    bg: 'linear-gradient(155deg, #1B4E37 0%, #103223 58%, #071C13 100%)',
-    glow: 'radial-gradient(circle at 50% 40%, rgba(194,154,69,0.22), transparent 64%)',
-    border: '#C29A45',
+  // Vert émeraude sombre — Fantasy Botanique
+  emerald: {
+    bg: 'linear-gradient(155deg, #244F39 0%, #1B3B2B 54%, #0D2017 100%)',
+    glow: 'radial-gradient(circle at 50% 42%, rgba(223,192,122,0.18), transparent 64%)',
+    foil: '#DFC07A',
+    foilSoft: 'rgba(200,162,82,0.45)',
   },
-  fleur: {
-    bg: 'linear-gradient(155deg, #1D5E41 0%, #123D2A 56%, #082419 100%)',
-    glow: 'radial-gradient(circle at 50% 42%, rgba(57,118,77,0.34), transparent 65%)',
-    border: '#D9B96C',
+  // Prune profond — Dark Fantasy
+  plum: {
+    bg: 'linear-gradient(155deg, #3D224A 0%, #2B1636 54%, #170A1F 100%)',
+    glow: 'radial-gradient(circle at 50% 40%, rgba(223,192,122,0.2), transparent 64%)',
+    foil: '#DFC07A',
+    foilSoft: 'rgba(200,162,82,0.46)',
   },
-  cle: {
-    bg: 'linear-gradient(155deg, #123E2D 0%, #0A281C 58%, #051610 100%)',
-    glow: 'radial-gradient(circle at 50% 42%, rgba(194,154,69,0.2), transparent 64%)',
-    border: '#C29A45',
-  },
-  lanterne: {
-    bg: 'linear-gradient(155deg, #154B36 0%, #0C2F21 58%, #061D14 100%)',
-    glow: 'radial-gradient(circle at 50% 38%, rgba(217,185,108,0.24), transparent 62%)',
-    border: '#D9B96C',
-  },
-  epee: {
-    bg: 'linear-gradient(155deg, #174631 0%, #0D2D1F 56%, #061B12 100%)',
-    glow: 'radial-gradient(circle at 50% 42%, rgba(23,107,72,0.3), transparent 64%)',
-    border: '#C29A45',
-  },
-  astrolabe: {
-    bg: 'linear-gradient(155deg, #0E3D2B 0%, #08251A 56%, #04150F 100%)',
-    glow: 'radial-gradient(circle at 50% 40%, rgba(217,185,108,0.22), transparent 64%)',
-    border: '#D9B96C',
+  // Brun reliure cuir ancien — Fantasy Médiévale
+  leather: {
+    bg: 'linear-gradient(155deg, #563726 0%, #3E2619 54%, #22130B 100%)',
+    glow: 'radial-gradient(circle at 50% 40%, rgba(223,192,122,0.22), transparent 64%)',
+    foil: '#E3C685',
+    foilSoft: 'rgba(200,162,82,0.48)',
   },
 };
+
+const FALLBACK_THEME_KEYS = [
+  'midnight',
+  'burgundy',
+  'emerald',
+  'plum',
+  'leather',
+] as const;
+
+function pickBindingTheme(genre: string, titre: string): BindingTheme {
+  const g = normalizeText(genre);
+  if (g.includes('romantasy') || g.includes('romance')) {
+    return GENRE_BINDING_THEMES.burgundy;
+  }
+  if (g.includes('dark') || g.includes('sombre') || g.includes('horreur')) {
+    return GENRE_BINDING_THEMES.plum;
+  }
+  if (g.includes('high') || g.includes('epique') || g.includes('gothique') || g.includes('urbaine')) {
+    return GENRE_BINDING_THEMES.midnight;
+  }
+  if (g.includes('botanique') || g.includes('conte') || g.includes('foret') || g.includes('cozy')) {
+    return GENRE_BINDING_THEMES.emerald;
+  }
+  if (g.includes('medieval') || g.includes('historique') || g.includes('heroic')) {
+    return GENRE_BINDING_THEMES.leather;
+  }
+
+  // Deterministic variety across all 5 palettes for any other custom genre
+  const seed = (g + titre)
+    .split('')
+    .reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
+  const key = FALLBACK_THEME_KEYS[seed % FALLBACK_THEME_KEYS.length];
+  return GENRE_BINDING_THEMES[key];
+}
 
 function BindingEmblem({motif}: {motif: BindingMotif}) {
   switch (motif) {
     case 'dragon':
       return (
         <svg viewBox="0 0 96 96" fill="none" className="w-full h-full" aria-hidden="true">
-          <circle cx="48" cy="48" r="38" stroke="#C29A45" strokeWidth="0.9" strokeOpacity="0.6" />
-          <path d="M22 46C30 30 42 26 48 36C54 26 66 30 74 46C65 44 59 49 56 56C52 48 44 48 40 56C37 49 31 44 22 46Z" stroke="#D9B96C" strokeWidth="1.25" fill="#C29A45" fillOpacity="0.14" strokeLinejoin="round" />
-          <path d="M48 22V74M43 66L48 74L53 66" stroke="#D9B96C" strokeWidth="1.1" strokeLinecap="round" />
-          <circle cx="48" cy="40" r="3" fill="#D9B96C" />
+          <circle cx="48" cy="48" r="38" stroke="#C8A252" strokeWidth="0.9" strokeOpacity="0.65" />
+          <path d="M22 46C30 30 42 26 48 36C54 26 66 30 74 46C65 44 59 49 56 56C52 48 44 48 40 56C37 49 31 44 22 46Z" stroke="#DFC07A" strokeWidth="1.2" fill="#C8A252" fillOpacity="0.14" strokeLinejoin="round" />
+          <path d="M48 22V74M43 66L48 74L53 66" stroke="#DFC07A" strokeWidth="1.1" strokeLinecap="round" />
+          <circle cx="48" cy="40" r="3" fill="#DFC07A" />
         </svg>
       );
     case 'couronne':
       return (
         <svg viewBox="0 0 96 96" fill="none" className="w-full h-full" aria-hidden="true">
-          <circle cx="48" cy="48" r="38" stroke="#C29A45" strokeWidth="0.9" strokeOpacity="0.6" />
-          <path d="M25 56L20 34L35 43L48 25L61 43L76 34L71 56H25Z" stroke="#D9B96C" strokeWidth="1.3" fill="#C29A45" fillOpacity="0.15" strokeLinejoin="round" />
-          <path d="M24 62H72" stroke="#D9B96C" strokeWidth="1.1" />
-          <path d="M30 68C38 74 58 74 66 68" stroke="#C29A45" strokeWidth="0.9" />
-          <circle cx="48" cy="21" r="2.5" fill="#D9B96C" />
-          <path d="M48 41L52 47L48 53L44 47L48 41Z" fill="#D9B96C" fillOpacity="0.6" />
+          <circle cx="48" cy="48" r="38" stroke="#C8A252" strokeWidth="0.9" strokeOpacity="0.65" />
+          <path d="M25 56L20 34L35 43L48 25L61 43L76 34L71 56H25Z" stroke="#DFC07A" strokeWidth="1.25" fill="#C8A252" fillOpacity="0.16" strokeLinejoin="round" />
+          <path d="M24 62H72" stroke="#DFC07A" strokeWidth="1.1" />
+          <path d="M30 68C38 74 58 74 66 68" stroke="#C8A252" strokeWidth="0.9" />
+          <circle cx="48" cy="21" r="2.5" fill="#DFC07A" />
+          <path d="M48 41L52 47L48 53L44 47L48 41Z" fill="#DFC07A" fillOpacity="0.6" />
         </svg>
       );
     case 'cle':
       return (
         <svg viewBox="0 0 96 96" fill="none" className="w-full h-full" aria-hidden="true">
-          <circle cx="48" cy="48" r="38" stroke="#C29A45" strokeWidth="0.9" strokeOpacity="0.6" />
-          <circle cx="48" cy="30" r="11" stroke="#D9B96C" strokeWidth="1.35" fill="#C29A45" fillOpacity="0.12" />
-          <circle cx="48" cy="30" r="5" stroke="#D9B96C" strokeWidth="0.9" />
-          <path d="M48 41V74M43 46H53M48 60H58V65H53V71H59" stroke="#D9B96C" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
-          <path d="M34 30H27M69 30H62" stroke="#C29A45" strokeWidth="0.9" />
+          <circle cx="48" cy="48" r="38" stroke="#C8A252" strokeWidth="0.9" strokeOpacity="0.65" />
+          <circle cx="48" cy="30" r="11" stroke="#DFC07A" strokeWidth="1.3" fill="#C8A252" fillOpacity="0.14" />
+          <circle cx="48" cy="30" r="5" stroke="#DFC07A" strokeWidth="0.9" />
+          <path d="M48 41V74M43 46H53M48 60H58V65H53V71H59" stroke="#DFC07A" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M34 30H27M69 30H62" stroke="#C8A252" strokeWidth="0.9" />
         </svg>
       );
     case 'fleur':
       return (
         <svg viewBox="0 0 96 96" fill="none" className="w-full h-full" aria-hidden="true">
-          <circle cx="48" cy="48" r="38" stroke="#C29A45" strokeWidth="0.9" strokeOpacity="0.6" />
-          <path d="M48 22C54 32 54 42 48 48C42 42 42 32 48 22Z" stroke="#D9B96C" strokeWidth="1.2" fill="#C29A45" fillOpacity="0.14" />
-          <path d="M48 48C58 42 68 42 74 48C68 54 58 54 48 48Z" stroke="#D9B96C" strokeWidth="1.2" fill="#C29A45" fillOpacity="0.12" />
-          <path d="M48 48C38 42 28 42 22 48C28 54 38 54 48 48Z" stroke="#D9B96C" strokeWidth="1.2" fill="#C29A45" fillOpacity="0.12" />
-          <path d="M48 48C53 56 52 67 48 75C44 67 43 56 48 48Z" stroke="#D9B96C" strokeWidth="1.2" fill="#39764D" fillOpacity="0.3" />
-          <path d="M31 31C39 34 44 40 48 48M65 31C57 34 52 40 48 48" stroke="#C29A45" strokeWidth="0.9" />
-          <circle cx="48" cy="48" r="3.2" fill="#D9B96C" />
+          <circle cx="48" cy="48" r="38" stroke="#C8A252" strokeWidth="0.9" strokeOpacity="0.65" />
+          <path d="M48 22C54 32 54 42 48 48C42 42 42 32 48 22Z" stroke="#DFC07A" strokeWidth="1.2" fill="#C8A252" fillOpacity="0.15" />
+          <path d="M48 48C58 42 68 42 74 48C68 54 58 54 48 48Z" stroke="#DFC07A" strokeWidth="1.2" fill="#C8A252" fillOpacity="0.13" />
+          <path d="M48 48C38 42 28 42 22 48C28 54 38 54 48 48Z" stroke="#DFC07A" strokeWidth="1.2" fill="#C8A252" fillOpacity="0.13" />
+          <path d="M48 48C53 56 52 67 48 75C44 67 43 56 48 48Z" stroke="#DFC07A" strokeWidth="1.2" fill="#C8A252" fillOpacity="0.18" />
+          <path d="M31 31C39 34 44 40 48 48M65 31C57 34 52 40 48 48" stroke="#C8A252" strokeWidth="0.9" />
+          <circle cx="48" cy="48" r="3.2" fill="#DFC07A" />
         </svg>
       );
     case 'lanterne':
       return (
         <svg viewBox="0 0 96 96" fill="none" className="w-full h-full" aria-hidden="true">
-          <circle cx="48" cy="48" r="38" stroke="#C29A45" strokeWidth="0.9" strokeOpacity="0.6" />
-          <circle cx="48" cy="22" r="4" stroke="#D9B96C" strokeWidth="1.1" />
-          <path d="M37 33L48 26L59 33H37Z" stroke="#D9B96C" strokeWidth="1.2" fill="#C29A45" fillOpacity="0.16" />
-          <path d="M38 33L34 61H62L58 33M48 33V61M36 61L41 68H55L60 61" stroke="#D9B96C" strokeWidth="1.2" strokeLinejoin="round" />
-          <path d="M48 39L50.5 45.5L56 48L50.5 50.5L48 57L45.5 50.5L40 48L45.5 45.5L48 39Z" fill="#D9B96C" fillOpacity="0.85" />
+          <circle cx="48" cy="48" r="38" stroke="#C8A252" strokeWidth="0.9" strokeOpacity="0.65" />
+          <circle cx="48" cy="22" r="4" stroke="#DFC07A" strokeWidth="1.1" />
+          <path d="M37 33L48 26L59 33H37Z" stroke="#DFC07A" strokeWidth="1.2" fill="#C8A252" fillOpacity="0.16" />
+          <path d="M38 33L34 61H62L58 33M48 33V61M36 61L41 68H55L60 61" stroke="#DFC07A" strokeWidth="1.2" strokeLinejoin="round" />
+          <path d="M48 39L50.5 45.5L56 48L50.5 50.5L48 57L45.5 50.5L40 48L45.5 45.5L48 39Z" fill="#DFC07A" fillOpacity="0.88" />
         </svg>
       );
     case 'epee':
       return (
         <svg viewBox="0 0 96 96" fill="none" className="w-full h-full" aria-hidden="true">
-          <circle cx="48" cy="48" r="38" stroke="#C29A45" strokeWidth="0.9" strokeOpacity="0.6" />
-          <path d="M48 16L52 24V58H44V24L48 16Z" stroke="#D9B96C" strokeWidth="1.2" fill="#C29A45" fillOpacity="0.14" strokeLinejoin="round" />
-          <path d="M48 18V58M33 58H63M48 58V74M44 74H52" stroke="#D9B96C" strokeWidth="1.3" strokeLinecap="round" />
-          <path d="M34 38C26 42 26 52 35 55M62 38C70 42 70 52 61 55" stroke="#C29A45" strokeWidth="1" />
+          <circle cx="48" cy="48" r="38" stroke="#C8A252" strokeWidth="0.9" strokeOpacity="0.65" />
+          <path d="M48 16L52 24V58H44V24L48 16Z" stroke="#DFC07A" strokeWidth="1.2" fill="#C8A252" fillOpacity="0.15" strokeLinejoin="round" />
+          <path d="M48 18V58M33 58H63M48 58V74M44 74H52" stroke="#DFC07A" strokeWidth="1.25" strokeLinecap="round" />
+          <path d="M34 38C26 42 26 52 35 55M62 38C70 42 70 52 61 55" stroke="#C8A252" strokeWidth="1" />
         </svg>
       );
     case 'astrolabe':
       return (
         <svg viewBox="0 0 96 96" fill="none" className="w-full h-full" aria-hidden="true">
-          <circle cx="48" cy="48" r="36" stroke="#C29A45" strokeWidth="1" strokeOpacity="0.7" />
-          <circle cx="48" cy="48" r="24" stroke="#D9B96C" strokeWidth="1.1" />
-          <ellipse cx="48" cy="48" rx="33" ry="12" transform="rotate(-30 48 48)" stroke="#D9B96C" strokeWidth="0.95" />
-          <ellipse cx="48" cy="48" rx="33" ry="12" transform="rotate(30 48 48)" stroke="#D9B96C" strokeWidth="0.95" />
-          <path d="M48 12V84M12 48H84" stroke="#C29A45" strokeWidth="0.7" strokeOpacity="0.5" />
-          <circle cx="48" cy="48" r="4" fill="#D9B96C" />
+          <circle cx="48" cy="48" r="36" stroke="#C8A252" strokeWidth="1" strokeOpacity="0.72" />
+          <circle cx="48" cy="48" r="24" stroke="#DFC07A" strokeWidth="1.1" />
+          <ellipse cx="48" cy="48" rx="33" ry="12" transform="rotate(-30 48 48)" stroke="#DFC07A" strokeWidth="0.95" />
+          <ellipse cx="48" cy="48" rx="33" ry="12" transform="rotate(30 48 48)" stroke="#DFC07A" strokeWidth="0.95" />
+          <path d="M48 12V84M12 48H84" stroke="#C8A252" strokeWidth="0.7" strokeOpacity="0.5" />
+          <circle cx="48" cy="48" r="4" fill="#DFC07A" />
         </svg>
       );
     case 'grimoire':
     default:
       return (
         <svg viewBox="0 0 96 96" fill="none" className="w-full h-full" aria-hidden="true">
-          <circle cx="48" cy="48" r="38" stroke="#C29A45" strokeWidth="0.9" strokeOpacity="0.6" />
-          <path d="M48 36C39 32 29 32 21 36V64C29 60 39 60 48 64C57 60 67 60 75 64V36C67 32 57 32 48 36Z" stroke="#D9B96C" strokeWidth="1.25" fill="#C29A45" fillOpacity="0.14" strokeLinejoin="round" />
-          <path d="M48 36V64" stroke="#D9B96C" strokeWidth="1.1" />
-          <path d="M48 19L50.5 25L56 27.5L50.5 30L48 35L45.5 30L40 27.5L45.5 25L48 19Z" fill="#D9B96C" fillOpacity="0.8" />
-          <path d="M29 44H42M29 50H41M54 44H67M55 50H67" stroke="#C29A45" strokeWidth="0.85" strokeLinecap="round" />
+          <circle cx="48" cy="48" r="38" stroke="#C8A252" strokeWidth="0.9" strokeOpacity="0.65" />
+          <path d="M48 36C39 32 29 32 21 36V64C29 60 39 60 48 64C57 60 67 60 75 64V36C67 32 57 32 48 36Z" stroke="#DFC07A" strokeWidth="1.25" fill="#C8A252" fillOpacity="0.15" strokeLinejoin="round" />
+          <path d="M48 36V64" stroke="#DFC07A" strokeWidth="1.1" />
+          <path d="M48 19L50.5 25L56 27.5L50.5 30L48 35L45.5 30L40 27.5L45.5 25L48 19Z" fill="#DFC07A" fillOpacity="0.85" />
+          <path d="M29 44H42M29 50H41M54 44H67M55 50H67" stroke="#C8A252" strokeWidth="0.85" strokeLinecap="round" />
         </svg>
       );
   }
@@ -143,23 +182,25 @@ function BindingEmblem({motif}: {motif: BindingMotif}) {
 
 export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) {
   const [imageError, setImageError] = useState(false);
+  const grainId = useId();
   const hasRealCover = Boolean(livre.couverture && livre.couverture.trim()) && !imageError;
   const motif: BindingMotif = livre.motifReliure ?? 'grimoire';
-  const palette = BINDING_PALETTES[motif];
+  const theme = pickBindingTheme(livre.genrePrincipal, livre.titre);
+  const cleanAuthor = formatPublicAuthor(livre.auteur);
 
   const titleSize =
     size === 'lg'
-      ? 'text-lg sm:text-xl leading-snug'
+      ? 'text-xl sm:text-2xl leading-snug'
       : size === 'sm'
         ? 'text-xs leading-tight'
-        : 'text-sm sm:text-base leading-snug';
+        : 'text-base sm:text-[17px] leading-snug';
 
   const emblemSize =
-    size === 'lg' ? 'w-28 h-28' : size === 'sm' ? 'w-12 h-12' : 'w-20 h-20';
+    size === 'lg' ? 'w-26 h-26' : size === 'sm' ? 'w-11 h-11' : 'w-18 h-18';
 
   return (
     <div
-      className={`relative aspect-[2/3] w-full overflow-hidden rounded-[2px] border border-[#C29A45]/40 bg-[#08291D] book-spine-shadow ${className}`}
+      className={`relative aspect-[2/3] w-full overflow-hidden rounded-[2px] border border-[#C8A252]/40 bg-[#0D1626] book-spine-shadow ${className}`}
     >
       {hasRealCover ? (
         <>
@@ -170,7 +211,6 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
             onError={() => setImageError(true)}
             className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
           />
-          {/* Subtle spine crease lighting over real book covers */}
           <div
             className="pointer-events-none absolute inset-y-0 left-0 w-4 bg-gradient-to-r from-black/45 via-white/10 to-transparent"
             aria-hidden="true"
@@ -179,59 +219,93 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
       ) : (
         <div
           className="relative flex h-full w-full flex-col justify-between p-3.5 sm:p-4 text-center"
-          style={{background: palette.bg}}
+          style={{background: theme.bg}}
         >
-          {/* Radial gilded depth */}
+          {/* Subtle cloth / fine-paper grain SVG texture */}
+          <svg
+            className="pointer-events-none absolute inset-0 h-full w-full opacity-[0.14] mix-blend-overlay"
+            aria-hidden="true"
+          >
+            <filter id={grainId}>
+              <feTurbulence
+                type="fractalNoise"
+                baseFrequency="0.85"
+                numOctaves="3"
+                stitchTiles="stitch"
+              />
+            </filter>
+            <rect width="100%" height="100%" filter={`url(#${grainId})`} />
+          </svg>
+
+          {/* Subtle starry dots for midnight blue bindings */}
+          {theme.starry && (
+            <svg
+              viewBox="0 0 200 300"
+              className="pointer-events-none absolute inset-0 h-full w-full opacity-55"
+              fill="#DFC07A"
+              aria-hidden="true"
+            >
+              <circle cx="42" cy="48" r="1.2" />
+              <circle cx="158" cy="56" r="1.4" />
+              <circle cx="166" cy="92" r="0.9" />
+              <circle cx="36" cy="112" r="0.9" />
+              <circle cx="162" cy="224" r="1.2" />
+              <circle cx="44" cy="242" r="1.1" />
+              <circle cx="144" cy="254" r="0.8" />
+            </svg>
+          )}
+
+          {/* Warm brass radial vignette */}
           <div
             className="pointer-events-none absolute inset-0"
-            style={{background: palette.glow}}
-            aria-hidden="true"
-          />
-          {/* Raised spine crease */}
-          <div
-            className="pointer-events-none absolute inset-y-0 left-0 w-3.5 bg-gradient-to-r from-black/55 via-[#D9B96C]/15 to-transparent border-r border-[#C29A45]/20"
-            aria-hidden="true"
-          />
-          {/* Blind-tooled antique folio border */}
-          <div
-            className="pointer-events-none absolute inset-2.5 border border-[#C29A45]/45"
-            aria-hidden="true"
-          />
-          <div
-            className="pointer-events-none absolute inset-[14px] border border-[#C29A45]/20"
+            style={{background: theme.glow}}
             aria-hidden="true"
           />
 
-          {/* Top genre engraving line */}
+          {/* Book spine groove & raised bands */}
+          <div
+            className="pointer-events-none absolute inset-y-0 left-0 w-3.5 bg-gradient-to-r from-black/55 via-[#DFC07A]/16 to-transparent border-r border-[#C8A252]/22"
+            aria-hidden="true"
+          />
+
+          {/* Fine brass double-rule gilding */}
+          <div
+            className="pointer-events-none absolute inset-2.5 border"
+            style={{borderColor: theme.foilSoft}}
+            aria-hidden="true"
+          />
+          <div
+            className="pointer-events-none absolute inset-[14px] border border-[#C8A252]/20"
+            aria-hidden="true"
+          />
+
+          {/* Top genre foil stamp */}
           <div className="relative z-10 pl-2 pt-2">
-            <p className="font-serif text-[10px] tracking-[0.14em] text-[#D9B96C]/85 truncate">
+            <p className="font-serif text-[10px] italic tracking-[0.08em] text-[#DFC07A]/90 truncate">
               {livre.genrePrincipal}
             </p>
           </div>
 
-          {/* Center Engraved Emblem */}
+          {/* Center engraved emblem & Playfair Display title */}
           <div className="relative z-10 my-auto flex flex-col items-center justify-center pl-2">
             <div className={`${emblemSize} mb-2.5 opacity-95`}>
               <BindingEmblem motif={motif} />
             </div>
             <h4
-              className={`font-display font-medium text-[#F7F1E3] line-clamp-3 px-1.5 ${titleSize}`}
+              className={`font-display font-medium text-[#F8F5EE] line-clamp-3 px-1.5 ${titleSize}`}
             >
               {livre.titre}
             </h4>
             {size !== 'sm' && (
-              <p className="mt-1.5 font-serif text-[11px] italic text-[#E9DFC9]/75 line-clamp-1 px-1">
-                {livre.auteur.replace(/\s*\(Exemple\)\s*/i, '')}
+              <p className="mt-1.5 font-serif text-[11px] italic text-[#E9DFC9]/80 line-clamp-1 px-1">
+                {cleanAuthor}
               </p>
             )}
           </div>
 
-          {/* Bottom colophon line */}
-          <div className="relative z-10 pl-2 pb-1.5">
-            <div className="mx-auto mb-1.5 h-px w-10 bg-[#C29A45]/45" />
-            <p className="font-serif text-[10px] text-[#D9B96C]/75">
-              {livre.exemple ? 'Couverture à ajouter' : 'Reliure de la bibliothèque'}
-            </p>
+          {/* Bottom gilded colophon rule */}
+          <div className="relative z-10 pl-2 pb-2">
+            <div className="mx-auto h-px w-10 bg-[#C8A252]/55" />
           </div>
         </div>
       )}

@@ -37,7 +37,6 @@ type AdminTab = 'livres' | 'categories' | 'import-export' | 'a-propos';
 const TAXONOMY_META: {key: TaxonomyKey; label: string; singular: string}[] = [
   {key: 'genres', label: 'Genres principaux', singular: 'un genre'},
   {key: 'tropes', label: 'Tropes', singular: 'un trope'},
-  {key: 'univers', label: 'Univers', singular: 'un univers'},
   {key: 'ambiances', label: 'Ambiances', singular: 'une ambiance'},
   {key: 'tags', label: 'Tags', singular: 'un tag'},
 ];
@@ -68,26 +67,22 @@ export function AdminPage() {
   const [confirmDeleteSamples, setConfirmDeleteSamples] = useState(false);
   const [confirmResetDraft, setConfirmResetDraft] = useState(false);
 
-  // Feedback banner
   const [notice, setNotice] = useState<{type: 'success' | 'error'; message: string} | null>(
     null,
   );
 
-  // Taxonomy management state
   const [selectedTax, setSelectedTax] = useState<TaxonomyKey>('genres');
   const [newTaxValue, setNewTaxValue] = useState('');
   const [renamingItem, setRenamingItem] = useState<{oldVal: string; draft: string} | null>(
     null,
   );
 
-  // Import preview state
   const [importMode, setImportMode] = useState<'merge' | 'replace'>('merge');
   const [csvPreview, setCsvPreview] = useState<{
     livres: Livre[];
     errors: string[];
   } | null>(null);
 
-  // À propos local editable form
   const [aProposForm, setAProposForm] = useState<ContenuAPropos>(data.aPropos);
 
   const sampleBookCount = useMemo(
@@ -112,8 +107,6 @@ export function AdminPage() {
       b[category].some((item) => normalizeText(item) === norm),
     ).length;
   };
-
-  /* ---------------- JSON & CSV Handlers ---------------- */
 
   const handleExportJson = () => {
     const jsonString = JSON.stringify(data, null, 2);
@@ -228,21 +221,21 @@ export function AdminPage() {
   };
 
   return (
-    <div className="min-h-screen">
-      {/* Header Band */}
-      <section className="border-b border-[#C29A45]/25 bg-gradient-to-b from-[#061E15] to-[#0D3424] py-10 sm:py-14">
+    <div className="min-h-screen bg-[#F8F5EE] text-[#141A24]">
+      {/* Midnight Blue Admin Header */}
+      <section className="midnight-header-surface border-b border-[#C8A252]/35 pt-10 sm:pt-14 text-[#F8F5EE]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div>
-              <p className="font-serif text-xs tracking-[0.22em] text-[#D9B96C]">
+              <p className="font-serif text-xs italic tracking-[0.16em] text-[#DFC07A]">
                 Espace de gestion statique
               </p>
-              <h1 className="mt-2 font-display text-3xl sm:text-4xl font-semibold text-[#F7F1E3]">
-                Administration de la bibliothèque
+              <h1 className="mt-2 font-display text-3xl sm:text-4xl font-semibold text-[#F8F5EE]">
+                Administration <span className="italic font-normal text-[#DFC07A]">de la bibliothèque</span>
               </h1>
-              <p className="mt-2 max-w-2xl font-serif text-sm text-[#E9DFC9]/80">
+              <p className="mt-2 max-w-2xl font-serif text-sm text-[#EAE3D2]/85">
                 Ajoutez vos livres, gérez les catégories et exportez le fichier{' '}
-                <code className="text-[#D9B96C]">bibliotheque.json</code> pour mettre à
+                <code className="text-[#DFC07A]">bibliotheque.json</code> pour mettre à
                 jour votre site hébergé sur GitHub Pages.
               </p>
             </div>
@@ -251,7 +244,7 @@ export function AdminPage() {
               <button
                 type="button"
                 onClick={handleExportJson}
-                className="inline-flex min-h-[44px] items-center gap-2 border border-[#D9B96C] bg-[#C29A45] px-5 py-2.5 font-display text-xs font-semibold tracking-wider text-[#061E15] hover:bg-[#D9B96C] transition-colors cursor-pointer whitespace-nowrap"
+                className="inline-flex min-h-[44px] items-center gap-2 border border-[#DFC07A] bg-[#C8A252] px-5 py-2.5 font-serif text-sm font-semibold text-[#0D1626] hover:bg-[#DFC07A] transition-colors cursor-pointer whitespace-nowrap"
               >
                 <Download className="h-4 w-4" aria-hidden="true" />
                 <span>Exporter bibliotheque.json</span>
@@ -260,7 +253,7 @@ export function AdminPage() {
               <button
                 type="button"
                 onClick={() => setEditingBook(null)}
-                className="inline-flex min-h-[44px] items-center gap-2 border border-[#C29A45]/60 bg-[#176B48] px-5 py-2.5 font-serif text-sm font-medium text-[#F7F1E3] hover:bg-[#39764D] transition-colors cursor-pointer whitespace-nowrap"
+                className="inline-flex min-h-[44px] items-center gap-2 border border-[#C8A252]/55 bg-[#1B3B2B] px-5 py-2.5 font-serif text-sm font-medium text-[#F8F5EE] hover:bg-[#244D39] transition-colors cursor-pointer whitespace-nowrap"
               >
                 <Plus className="h-4 w-4" aria-hidden="true" />
                 <span>Ajouter un livre</span>
@@ -269,9 +262,9 @@ export function AdminPage() {
           </div>
 
           {/* Honest Static-Site / Local Draft Explanation Banner */}
-          <div className="mt-7 border border-[#C29A45]/40 bg-[#061E15]/85 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="font-serif text-xs sm:text-sm text-[#E9DFC9]/90 leading-relaxed">
-              <strong className="font-semibold text-[#D9B96C]">
+          <div className="mt-7 border border-[#C8A252]/40 bg-[#09101D]/80 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="font-serif text-xs sm:text-sm text-[#EAE3D2]/90 leading-relaxed">
+              <strong className="font-semibold text-[#DFC07A]">
                 Fonctionnement GitHub Pages (site statique) :
               </strong>{' '}
               {hasLocalDraft
@@ -283,7 +276,7 @@ export function AdminPage() {
               <button
                 type="button"
                 onClick={() => setConfirmResetDraft(true)}
-                className="inline-flex min-h-[38px] items-center gap-1.5 border border-[#C29A45]/45 px-3.5 py-1.5 font-serif text-xs text-[#D9B96C] hover:bg-[#123D2A] cursor-pointer whitespace-nowrap shrink-0"
+                className="inline-flex min-h-[38px] items-center gap-1.5 border border-[#C8A252]/45 px-3.5 py-1.5 font-serif text-xs text-[#DFC07A] hover:bg-[#152238] cursor-pointer whitespace-nowrap shrink-0"
               >
                 <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Annuler les brouillons</span>
@@ -293,7 +286,7 @@ export function AdminPage() {
 
           {/* Admin Section Tabs */}
           <div
-            className="mt-7 flex flex-wrap gap-2 border-b border-[#C29A45]/25 pb-px"
+            className="mt-7 flex flex-wrap gap-2"
             role="tablist"
             aria-label="Sections d’administration"
           >
@@ -316,8 +309,8 @@ export function AdminPage() {
                   }}
                   className={`min-h-[44px] px-5 py-2.5 font-serif text-sm transition-colors cursor-pointer whitespace-nowrap border-t border-x ${
                     active
-                      ? 'border-[#C29A45]/55 bg-[#08291D] text-[#D9B96C] -mb-px'
-                      : 'border-transparent bg-transparent text-[#E9DFC9]/75 hover:text-[#F7F1E3]'
+                      ? 'border-[#C8A252]/55 bg-[#F8F5EE] text-[#141A24] font-medium -mb-px'
+                      : 'border-transparent bg-transparent text-[#EAE3D2]/75 hover:text-[#F8F5EE]'
                   }`}
                 >
                   {tab.label}
@@ -328,15 +321,15 @@ export function AdminPage() {
         </div>
       </section>
 
-      {/* Main Admin Workspace */}
+      {/* Main Admin Workspace on Light Parchment */}
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
         {notice && (
           <div
             role="status"
             className={`mb-6 flex items-center justify-between gap-4 border px-4 py-3 font-serif text-sm ${
               notice.type === 'error'
-                ? 'border-amber-400/70 bg-[#3B1D14] text-[#F7F1E3]'
-                : 'border-[#D9B96C]/70 bg-[#176B48]/45 text-[#F7F1E3]'
+                ? 'border-[#4E1D2B] bg-[#4E1D2B]/10 text-[#4E1D2B]'
+                : 'border-[#1B3B2B] bg-[#1B3B2B]/10 text-[#1B3B2B]'
             }`}
           >
             <span>{notice.message}</span>
@@ -356,7 +349,7 @@ export function AdminPage() {
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="relative flex-1 max-w-md">
                 <Search
-                  className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-[#C29A45]"
+                  className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-[#9E7D38]"
                   aria-hidden="true"
                 />
                 <input
@@ -364,7 +357,7 @@ export function AdminPage() {
                   value={search}
                   onChange={(e) => setSearch(e.target.value)}
                   placeholder="Filtrer les livres par titre, auteur ou éditeur…"
-                  className="h-11 w-full border border-[#C29A45]/45 bg-[#061E15] pl-10 pr-3 font-serif text-sm text-[#F7F1E3] placeholder:text-[#E9DFC9]/45 focus:border-[#D9B96C] focus:outline-none"
+                  className="h-11 w-full border border-[#DFD6C3] bg-white pl-10 pr-3 font-serif text-sm text-[#141A24] placeholder:text-[#4A5362]/60 focus:border-[#C8A252] focus:outline-none"
                 />
               </div>
 
@@ -372,7 +365,7 @@ export function AdminPage() {
                 <button
                   type="button"
                   onClick={() => setConfirmDeleteSamples(true)}
-                  className="inline-flex min-h-[42px] items-center gap-2 border border-[#C29A45]/50 bg-[#0A2E20] px-4 py-2 font-serif text-xs sm:text-sm text-[#D9B96C] hover:bg-[#123D2A] cursor-pointer whitespace-nowrap"
+                  className="inline-flex min-h-[42px] items-center gap-2 border border-[#4E1D2B] bg-[#4E1D2B]/10 px-4 py-2 font-serif text-xs sm:text-sm text-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer whitespace-nowrap"
                 >
                   <Trash2 className="h-4 w-4" aria-hidden="true" />
                   <span>Supprimer les {sampleBookCount} livres d’exemple</span>
@@ -381,66 +374,65 @@ export function AdminPage() {
             </div>
 
             {visibleBooks.length === 0 ? (
-              <div className="folio-frame bg-[#0A2E20] p-12 text-center">
-                <p className="font-display text-lg text-[#F7F1E3]">
+              <div className="folio-frame-light bg-[#FAF7F0] p-12 text-center">
+                <p className="font-display text-xl font-semibold text-[#141A24]">
                   Aucun livre à afficher
                 </p>
-                <p className="mt-2 font-serif text-sm text-[#E9DFC9]/75">
+                <p className="mt-2 font-serif text-sm text-[#4A5362]">
                   Ajoutez votre premier roman ou importez un fichier CSV / JSON.
                 </p>
                 <button
                   type="button"
                   onClick={() => setEditingBook(null)}
-                  className="mt-5 inline-flex min-h-[44px] items-center gap-2 bg-[#C29A45] px-5 py-2.5 font-display text-xs font-semibold tracking-wider text-[#061E15] cursor-pointer"
+                  className="mt-5 inline-flex min-h-[44px] items-center gap-2 bg-[#0D1626] px-5 py-2.5 font-serif text-sm font-medium text-[#F8F5EE] cursor-pointer"
                 >
                   <Plus className="h-4 w-4" />
                   <span>Ajouter un livre</span>
                 </button>
               </div>
             ) : (
-              <div className="divide-y divide-[#C29A45]/20 border border-[#C29A45]/30 bg-[#0A2E20]/85">
+              <div className="divide-y divide-[#DFD6C3] border border-[#DFD6C3] bg-[#FCFBF7]">
                 {visibleBooks.map((livre) => (
                   <div
                     key={livre.id}
-                    className="flex flex-col sm:flex-row sm:items-center gap-4 p-4 sm:p-5 hover:bg-[#123D2A]/45 transition-colors"
+                    className="flex flex-col sm:flex-row sm:items-center gap-4 p-4 sm:p-5 hover:bg-[#F1ECE1]/65 transition-colors"
                   >
                     <div className="w-14 shrink-0">
                       <BookCover livre={livre} size="sm" />
                     </div>
 
                     <div className="min-w-0 flex-1">
-                      <div className="flex flex-wrap items-center gap-2 font-serif text-xs text-[#D9B96C]">
-                        <span>{livre.genrePrincipal}</span>
-                        <span aria-hidden="true">·</span>
-                        <span className="text-[#E9DFC9]/70">{livre.editeur}</span>
-                        <span aria-hidden="true">·</span>
-                        <span className="text-[#E9DFC9]/65 tabular-nums">
+                      <div className="flex flex-wrap items-center gap-2 font-serif text-xs text-[#4E1D2B]">
+                        <span className="font-medium">{livre.genrePrincipal}</span>
+                        <span aria-hidden="true" className="text-[#C8A252]">·</span>
+                        <span className="text-[#4A5362]">{livre.editeur}</span>
+                        <span aria-hidden="true" className="text-[#C8A252]">·</span>
+                        <span className="text-[#4A5362] tabular-nums">
                           {livre.dateAjout}
                         </span>
                         {livre.selection && (
                           <>
-                            <span aria-hidden="true">·</span>
-                            <span className="text-[#F7F1E3]">Sélection accueil</span>
+                            <span aria-hidden="true" className="text-[#C8A252]">·</span>
+                            <span className="text-[#1B3B2B] font-medium">Sélection accueil</span>
                           </>
                         )}
                         {livre.exemple && (
-                          <>
-                            <span aria-hidden="true">·</span>
-                            <span className="italic text-[#D9B96C]/85">Exemple</span>
-                          </>
+                          <span className="ml-1 border border-[#4E1D2B]/40 bg-[#4E1D2B]/10 px-2 py-0.5 text-[11px] font-medium text-[#4E1D2B]">
+                            Exemple
+                          </span>
                         )}
                       </div>
 
-                      <h2 className="mt-1 font-display text-base sm:text-lg font-medium text-[#F7F1E3] truncate">
+                      <h2 className="mt-1 font-display text-lg font-semibold text-[#141A24] truncate">
                         {livre.titre}
                       </h2>
-                      <p className="font-serif text-sm italic text-[#E9DFC9]/80">
+                      <p className="font-serif text-sm italic text-[#4A5362]">
                         {livre.auteur}
                       </p>
 
-                      {(livre.tropes.length > 0 || livre.univers.length > 0) && (
-                        <p className="mt-1.5 font-serif text-xs text-[#E9DFC9]/60 truncate">
-                          {[...livre.tropes, ...livre.univers].join(' · ')}
+                      {(livre.tropes.length > 0 || livre.ambiances.length > 0) && (
+                        <p className="mt-1.5 font-serif text-xs text-[#4A5362]/85 truncate">
+                          {[...livre.tropes, ...livre.ambiances].join(' · ')}
                         </p>
                       )}
                     </div>
@@ -449,7 +441,7 @@ export function AdminPage() {
                       <button
                         type="button"
                         onClick={() => openBook(livre.id)}
-                        className="inline-flex min-h-[40px] items-center gap-1.5 border border-[#C29A45]/35 bg-[#061E15] px-3 py-1.5 font-serif text-xs text-[#E9DFC9] hover:border-[#D9B96C] hover:text-[#F7F1E3] cursor-pointer"
+                        className="inline-flex min-h-[40px] items-center gap-1.5 border border-[#DFD6C3] bg-white px-3 py-1.5 font-serif text-xs text-[#141A24] hover:border-[#C8A252] cursor-pointer"
                       >
                         <Eye className="h-3.5 w-3.5" aria-hidden="true" />
                         <span>Voir</span>
@@ -458,7 +450,7 @@ export function AdminPage() {
                       <button
                         type="button"
                         onClick={() => setEditingBook(livre)}
-                        className="inline-flex min-h-[40px] items-center gap-1.5 border border-[#C29A45]/50 bg-[#123D2A] px-3 py-1.5 font-serif text-xs text-[#F7F1E3] hover:bg-[#176B48] cursor-pointer"
+                        className="inline-flex min-h-[40px] items-center gap-1.5 border border-[#1B3B2B] bg-[#1B3B2B] px-3 py-1.5 font-serif text-xs text-[#F8F5EE] hover:bg-[#244D39] cursor-pointer"
                       >
                         <Edit3 className="h-3.5 w-3.5" aria-hidden="true" />
                         <span>Modifier</span>
@@ -467,7 +459,7 @@ export function AdminPage() {
                       <button
                         type="button"
                         onClick={() => setConfirmDeleteBook(livre)}
-                        className="inline-flex min-h-[40px] items-center gap-1.5 border border-amber-300/35 bg-[#061E15] px-3 py-1.5 font-serif text-xs text-amber-200 hover:bg-[#3B1D14] cursor-pointer"
+                        className="inline-flex min-h-[40px] items-center gap-1.5 border border-[#4E1D2B]/45 bg-white px-3 py-1.5 font-serif text-xs text-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer"
                       >
                         <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
                         <span>Supprimer</span>
@@ -484,7 +476,7 @@ export function AdminPage() {
         {activeTab === 'categories' && (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
             <div className="lg:col-span-4 space-y-2">
-              <p className="font-serif text-xs text-[#E9DFC9]/75 mb-3">
+              <p className="font-serif text-xs text-[#4A5362] mb-3">
                 Les catégories et filtres du site se mettent à jour automatiquement.
                 Renommer une entrée la met à jour sur toutes les fiches concernées.
               </p>
@@ -500,12 +492,12 @@ export function AdminPage() {
                     }}
                     className={`flex w-full min-h-[44px] items-center justify-between border px-4 py-2.5 font-serif text-sm transition-colors cursor-pointer ${
                       active
-                        ? 'border-[#D9B96C] bg-[#176B48] text-[#F7F1E3]'
-                        : 'border-[#C29A45]/30 bg-[#0A2E20] text-[#E9DFC9] hover:border-[#C29A45]/60'
+                        ? 'border-[#0D1626] bg-[#0D1626] text-[#F8F5EE]'
+                        : 'border-[#DFD6C3] bg-[#FCFBF7] text-[#141A24] hover:border-[#C8A252]'
                     }`}
                   >
                     <span>{cat.label}</span>
-                    <span className="text-xs tabular-nums text-[#D9B96C]">
+                    <span className={`text-xs tabular-nums ${active ? 'text-[#DFC07A]' : 'text-[#7A6B4F]'}`}>
                       {taxonomy[cat.key].length}
                     </span>
                   </button>
@@ -513,8 +505,8 @@ export function AdminPage() {
               })}
             </div>
 
-            <div className="lg:col-span-8 folio-frame bg-[#0A2E20]/90 p-6">
-              <h2 className="font-display text-xl font-semibold text-[#F7F1E3]">
+            <div className="lg:col-span-8 folio-frame-light bg-[#FCFBF7] p-6">
+              <h2 className="font-display text-2xl font-semibold text-[#141A24]">
                 {TAXONOMY_META.find((c) => c.key === selectedTax)?.label}
               </h2>
 
@@ -533,18 +525,18 @@ export function AdminPage() {
                   value={newTaxValue}
                   onChange={(e) => setNewTaxValue(e.target.value)}
                   placeholder={`Ajouter ${TAXONOMY_META.find((c) => c.key === selectedTax)?.singular}…`}
-                  className="h-11 flex-1 border border-[#C29A45]/45 bg-[#061E15] px-3.5 font-serif text-sm text-[#F7F1E3] focus:border-[#D9B96C] focus:outline-none"
+                  className="h-11 flex-1 border border-[#DFD6C3] bg-white px-3.5 font-serif text-sm text-[#141A24] focus:border-[#C8A252] focus:outline-none"
                 />
                 <button
                   type="submit"
-                  className="inline-flex h-11 items-center justify-center gap-1.5 border border-[#D9B96C] bg-[#C29A45] px-5 font-display text-xs font-semibold tracking-wider text-[#061E15] hover:bg-[#D9B96C] cursor-pointer whitespace-nowrap"
+                  className="inline-flex h-11 items-center justify-center gap-1.5 border border-[#1B3B2B] bg-[#1B3B2B] px-5 font-serif text-sm font-medium text-[#F8F5EE] hover:bg-[#244D39] cursor-pointer whitespace-nowrap"
                 >
                   <Plus className="h-4 w-4" />
                   <span>Ajouter</span>
                 </button>
               </form>
 
-              <div className="mt-6 divide-y divide-[#C29A45]/20 border-t border-[#C29A45]/25">
+              <div className="mt-6 divide-y divide-[#DFD6C3] border-t border-[#DFD6C3]">
                 {taxonomy[selectedTax].map((item) => {
                   const usedCount = countUsage(selectedTax, item);
                   const isRenaming = renamingItem?.oldVal === item;
@@ -577,12 +569,12 @@ export function AdminPage() {
                                 draft: e.target.value,
                               })
                             }
-                            className="h-9 flex-1 border border-[#D9B96C] bg-[#061E15] px-3 font-serif text-sm text-[#F7F1E3]"
+                            className="h-9 flex-1 border border-[#C8A252] bg-white px-3 font-serif text-sm text-[#141A24]"
                             autoFocus
                           />
                           <button
                             type="submit"
-                            className="inline-flex h-9 items-center gap-1 bg-[#176B48] px-3 font-serif text-xs text-[#F7F1E3] cursor-pointer"
+                            className="inline-flex h-9 items-center gap-1 bg-[#1B3B2B] px-3 font-serif text-xs text-[#F8F5EE] cursor-pointer"
                           >
                             <Check className="h-3.5 w-3.5" />
                             <span>Valider</span>
@@ -590,7 +582,7 @@ export function AdminPage() {
                           <button
                             type="button"
                             onClick={() => setRenamingItem(null)}
-                            className="h-9 border border-[#C29A45]/40 px-3 font-serif text-xs text-[#E9DFC9] cursor-pointer"
+                            className="h-9 border border-[#DFD6C3] bg-white px-3 font-serif text-xs text-[#141A24] cursor-pointer"
                           >
                             Annuler
                           </button>
@@ -598,10 +590,10 @@ export function AdminPage() {
                       ) : (
                         <>
                           <div>
-                            <span className="font-serif text-sm text-[#F7F1E3]">
+                            <span className="font-serif text-sm text-[#141A24]">
                               {item}
                             </span>
-                            <span className="ml-2.5 font-serif text-xs text-[#C29A45]/80 tabular-nums">
+                            <span className="ml-2.5 font-serif text-xs text-[#7A6B4F] tabular-nums">
                               ({usedCount} {usedCount > 1 ? 'livres' : 'livre'})
                             </span>
                           </div>
@@ -611,7 +603,7 @@ export function AdminPage() {
                               onClick={() =>
                                 setRenamingItem({oldVal: item, draft: item})
                               }
-                              className="border border-[#C29A45]/35 px-3 py-1 font-serif text-xs text-[#E9DFC9] hover:border-[#D9B96C] hover:text-[#F7F1E3] cursor-pointer"
+                              className="border border-[#DFD6C3] bg-white px-3 py-1 font-serif text-xs text-[#141A24] hover:border-[#C8A252] cursor-pointer"
                             >
                               Renommer
                             </button>
@@ -621,7 +613,7 @@ export function AdminPage() {
                                 deleteTaxonomyItem(selectedTax, item);
                                 showNotice(`« ${item} » a été retiré.`);
                               }}
-                              className="border border-amber-300/30 px-3 py-1 font-serif text-xs text-amber-200 hover:bg-[#3B1D14] cursor-pointer"
+                              className="border border-[#4E1D2B]/40 bg-white px-3 py-1 font-serif text-xs text-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer"
                             >
                               Supprimer
                             </button>
@@ -639,24 +631,24 @@ export function AdminPage() {
         {/* TAB 3: IMPORT & EXPORT (JSON & CSV) */}
         {activeTab === 'import-export' && (
           <div className="space-y-8">
-            <div className="border border-[#C29A45]/35 bg-[#0A2E20] p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="border border-[#DFD6C3] bg-[#F1ECE1] p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
-                <h2 className="font-display text-sm font-semibold tracking-wider text-[#D9B96C]">
+                <h2 className="font-display text-base font-semibold text-[#141A24]">
                   Mode d’importation
                 </h2>
-                <p className="mt-1 font-serif text-xs text-[#E9DFC9]/80">
+                <p className="mt-1 font-serif text-xs text-[#4A5362]">
                   Choisissez si les fichiers importés (JSON ou CSV) doivent s’ajouter
                   aux livres existants ou remplacer tout le catalogue.
                 </p>
               </div>
-              <div className="flex border border-[#C29A45]/45 bg-[#061E15] p-1 shrink-0">
+              <div className="flex border border-[#DFD6C3] bg-white p-1 shrink-0">
                 <button
                   type="button"
                   onClick={() => setImportMode('merge')}
                   className={`px-3.5 py-2 font-serif text-xs cursor-pointer transition-colors whitespace-nowrap ${
                     importMode === 'merge'
-                      ? 'bg-[#176B48] text-[#F7F1E3]'
-                      : 'text-[#E9DFC9]/70 hover:text-[#F7F1E3]'
+                      ? 'bg-[#1B3B2B] text-[#F8F5EE]'
+                      : 'text-[#4A5362] hover:text-[#141A24]'
                   }`}
                 >
                   Ajouter / Fusionner
@@ -666,8 +658,8 @@ export function AdminPage() {
                   onClick={() => setImportMode('replace')}
                   className={`px-3.5 py-2 font-serif text-xs cursor-pointer transition-colors whitespace-nowrap ${
                     importMode === 'replace'
-                      ? 'bg-[#C29A45] text-[#061E15] font-medium'
-                      : 'text-[#E9DFC9]/70 hover:text-[#F7F1E3]'
+                      ? 'bg-[#4E1D2B] text-[#F8F5EE] font-medium'
+                      : 'text-[#4A5362] hover:text-[#141A24]'
                   }`}
                 >
                   Tout remplacer
@@ -677,16 +669,16 @@ export function AdminPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {/* JSON Card */}
-              <div className="folio-frame bg-[#123D2A]/80 p-6 sm:p-8 flex flex-col justify-between space-y-6">
+              <div className="folio-frame-light bg-[#FCFBF7] p-6 sm:p-8 flex flex-col justify-between space-y-6">
                 <div>
                   <div className="flex items-center gap-3">
-                    <FileText className="h-6 w-6 text-[#D9B96C]" aria-hidden="true" />
-                    <h2 className="font-display text-xl font-semibold text-[#F7F1E3]">
+                    <FileText className="h-6 w-6 text-[#4E1D2B]" aria-hidden="true" />
+                    <h2 className="font-display text-2xl font-semibold text-[#141A24]">
                       Fichier JSON (Base complète)
                     </h2>
                   </div>
-                  <p className="mt-3 font-serif text-sm leading-relaxed text-[#E9DFC9]/85">
-                    Le fichier <code className="text-[#D9B96C]">bibliotheque.json</code>{' '}
+                  <p className="mt-3 font-serif text-sm leading-relaxed text-[#4A5362]">
+                    Le fichier <code className="text-[#152238] font-medium">bibliotheque.json</code>{' '}
                     contient l’intégralité de vos livres, vos catégories, vos couvertures
                     et votre page À propos. C’est ce fichier qu’il faut déposer dans votre
                     dépôt GitHub Pages pour publier vos mises à jour.
@@ -697,14 +689,14 @@ export function AdminPage() {
                   <button
                     type="button"
                     onClick={handleExportJson}
-                    className="inline-flex min-h-[44px] items-center gap-2 border border-[#D9B96C] bg-[#C29A45] px-5 py-2.5 font-display text-xs font-semibold tracking-wider text-[#061E15] hover:bg-[#D9B96C] cursor-pointer"
+                    className="inline-flex min-h-[44px] items-center gap-2 border border-[#0D1626] bg-[#0D1626] px-5 py-2.5 font-serif text-sm font-medium text-[#F8F5EE] hover:bg-[#152238] cursor-pointer"
                   >
-                    <Download className="h-4 w-4" aria-hidden="true" />
+                    <Download className="h-4 w-4 text-[#DFC07A]" aria-hidden="true" />
                     <span>Exporter JSON</span>
                   </button>
 
-                  <label className="inline-flex min-h-[44px] items-center gap-2 border border-[#C29A45]/60 bg-[#08291D] px-5 py-2.5 font-serif text-sm text-[#F7F1E3] hover:bg-[#176B48] cursor-pointer">
-                    <Upload className="h-4 w-4 text-[#D9B96C]" aria-hidden="true" />
+                  <label className="inline-flex min-h-[44px] items-center gap-2 border border-[#DFD6C3] bg-white px-5 py-2.5 font-serif text-sm text-[#141A24] hover:border-[#C8A252] cursor-pointer">
+                    <Upload className="h-4 w-4 text-[#4E1D2B]" aria-hidden="true" />
                     <span>Importer un JSON</span>
                     <input
                       type="file"
@@ -717,21 +709,21 @@ export function AdminPage() {
               </div>
 
               {/* CSV Card */}
-              <div className="folio-frame bg-[#0A2E20]/90 p-6 sm:p-8 flex flex-col justify-between space-y-6">
+              <div className="folio-frame-light bg-[#FCFBF7] p-6 sm:p-8 flex flex-col justify-between space-y-6">
                 <div>
                   <div className="flex items-center gap-3">
                     <FileSpreadsheet
-                      className="h-6 w-6 text-[#D9B96C]"
+                      className="h-6 w-6 text-[#1B3B2B]"
                       aria-hidden="true"
                     />
-                    <h2 className="font-display text-xl font-semibold text-[#F7F1E3]">
-                      Fichier CSV (Tableur Excel / Sheets)
+                    <h2 className="font-display text-2xl font-semibold text-[#141A24]">
+                      Fichier CSV (Excel / Sheets)
                     </h2>
                   </div>
-                  <p className="mt-3 font-serif text-sm leading-relaxed text-[#E9DFC9]/85">
+                  <p className="mt-3 font-serif text-sm leading-relaxed text-[#4A5362]">
                     Idéal pour préparer une liste de dizaines de livres dans Excel,
-                    Numbers ou Google Sheets. Séparez plusieurs tropes, univers, ambiances
-                    ou tags par le symbole <code className="text-[#D9B96C]">|</code>.
+                    Numbers ou Google Sheets. Séparez plusieurs tropes, ambiances ou tags
+                    par le symbole <code className="text-[#152238] font-medium">|</code>.
                   </p>
                 </div>
 
@@ -739,14 +731,14 @@ export function AdminPage() {
                   <button
                     type="button"
                     onClick={handleExportCsv}
-                    className="inline-flex min-h-[44px] items-center gap-2 border border-[#C29A45]/60 bg-[#176B48] px-5 py-2.5 font-serif text-sm text-[#F7F1E3] hover:bg-[#39764D] cursor-pointer"
+                    className="inline-flex min-h-[44px] items-center gap-2 border border-[#1B3B2B] bg-[#1B3B2B] px-5 py-2.5 font-serif text-sm text-[#F8F5EE] hover:bg-[#244D39] cursor-pointer"
                   >
                     <Download className="h-4 w-4" aria-hidden="true" />
                     <span>Exporter CSV</span>
                   </button>
 
-                  <label className="inline-flex min-h-[44px] items-center gap-2 border border-[#C29A45]/60 bg-[#08291D] px-5 py-2.5 font-serif text-sm text-[#F7F1E3] hover:bg-[#123D2A] cursor-pointer">
-                    <Upload className="h-4 w-4 text-[#D9B96C]" aria-hidden="true" />
+                  <label className="inline-flex min-h-[44px] items-center gap-2 border border-[#DFD6C3] bg-white px-5 py-2.5 font-serif text-sm text-[#141A24] hover:border-[#C8A252] cursor-pointer">
+                    <Upload className="h-4 w-4 text-[#1B3B2B]" aria-hidden="true" />
                     <span>Importer un CSV</span>
                     <input
                       type="file"
@@ -759,7 +751,7 @@ export function AdminPage() {
                   <button
                     type="button"
                     onClick={handleDownloadCsvTemplate}
-                    className="inline-flex min-h-[44px] items-center gap-1.5 border-b border-[#C29A45]/50 px-2 font-serif text-xs text-[#D9B96C] hover:text-[#F7F1E3] cursor-pointer"
+                    className="inline-flex min-h-[44px] items-center gap-1.5 border-b border-[#C8A252] px-2 font-serif text-xs text-[#152238] hover:text-[#4E1D2B] cursor-pointer"
                   >
                     Télécharger un modèle CSV
                   </button>
@@ -769,16 +761,16 @@ export function AdminPage() {
 
             {/* CSV Import Preview */}
             {csvPreview && (
-              <div className="border border-[#D9B96C]/60 bg-[#061E15] p-6 space-y-4">
+              <div className="border border-[#C8A252] bg-[#FCFBF7] p-6 space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-4">
-                  <h3 className="font-display text-lg font-semibold text-[#F7F1E3]">
+                  <h3 className="font-display text-xl font-semibold text-[#141A24]">
                     Aperçu de l’import CSV ({csvPreview.livres.length} livre(s) détecté(s))
                   </h3>
                   <div className="flex gap-2">
                     <button
                       type="button"
                       onClick={() => setCsvPreview(null)}
-                      className="border border-[#C29A45]/45 px-4 py-2 font-serif text-xs text-[#E9DFC9] cursor-pointer"
+                      className="border border-[#DFD6C3] bg-white px-4 py-2 font-serif text-xs text-[#141A24] cursor-pointer"
                     >
                       Annuler
                     </button>
@@ -786,7 +778,7 @@ export function AdminPage() {
                       type="button"
                       disabled={csvPreview.livres.length === 0}
                       onClick={handleConfirmCsvImport}
-                      className="bg-[#C29A45] px-5 py-2 font-display text-xs font-semibold tracking-wider text-[#061E15] disabled:opacity-40 cursor-pointer"
+                      className="bg-[#0D1626] px-5 py-2 font-serif text-xs font-medium text-[#F8F5EE] disabled:opacity-40 cursor-pointer"
                     >
                       Confirmer l’import ({importMode === 'merge' ? 'Fusionner' : 'Remplacer'})
                     </button>
@@ -794,7 +786,7 @@ export function AdminPage() {
                 </div>
 
                 {csvPreview.errors.length > 0 && (
-                  <ul className="space-y-1 border border-amber-400/40 bg-[#3B1D14]/60 p-3 font-serif text-xs text-amber-200">
+                  <ul className="space-y-1 border border-[#4E1D2B]/40 bg-[#4E1D2B]/10 p-3 font-serif text-xs text-[#4E1D2B]">
                     {csvPreview.errors.map((err, i) => (
                       <li key={i}>{err}</li>
                     ))}
@@ -802,14 +794,14 @@ export function AdminPage() {
                 )}
 
                 {csvPreview.livres.length > 0 && (
-                  <div className="max-h-60 overflow-y-auto divide-y divide-[#C29A45]/15 border-t border-[#C29A45]/25">
+                  <div className="max-h-60 overflow-y-auto divide-y divide-[#DFD6C3] border-t border-[#DFD6C3]">
                     {csvPreview.livres.map((book) => (
                       <div key={book.id} className="py-2.5 flex justify-between gap-4 text-xs">
                         <div>
-                          <span className="font-medium text-[#F7F1E3]">{book.titre}</span>{' '}
-                          <span className="italic text-[#E9DFC9]/75">— {book.auteur}</span>
+                          <span className="font-medium text-[#141A24]">{book.titre}</span>{' '}
+                          <span className="italic text-[#4A5362]">— {book.auteur}</span>
                         </div>
-                        <span className="text-[#D9B96C]">{book.genrePrincipal}</span>
+                        <span className="text-[#4E1D2B]">{book.genrePrincipal}</span>
                       </div>
                     ))}
                   </div>
@@ -829,23 +821,23 @@ export function AdminPage() {
                 'Page À propos enregistrée dans votre brouillon local. Pensez à exporter bibliotheque.json pour publier.',
               );
             }}
-            className="folio-frame bg-[#0A2E20]/90 p-6 sm:p-8 space-y-6 max-w-4xl"
+            className="folio-frame-light bg-[#FCFBF7] p-6 sm:p-8 space-y-6 max-w-4xl"
           >
             <div>
-              <h2 className="font-display text-xl font-semibold text-[#F7F1E3]">
+              <h2 className="font-display text-2xl font-semibold text-[#141A24]">
                 Personnaliser la page À propos
               </h2>
-              <p className="mt-1 font-serif text-sm text-[#E9DFC9]/80">
+              <p className="mt-1 font-serif text-sm text-[#4A5362]">
                 Rédigez librement votre présentation et ajoutez votre portrait quand
                 vous le souhaiterez.
               </p>
             </div>
 
-            <KeyAndVinesDivider className="opacity-65" />
+            <KeyAndVinesDivider tone="ink" className="opacity-70" />
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block font-display text-xs tracking-wider text-[#D9B96C]">
+                <label className="block font-display text-sm font-semibold text-[#141A24]">
                   Sous-titre de la page
                 </label>
                 <input
@@ -854,12 +846,12 @@ export function AdminPage() {
                   onChange={(e) =>
                     setAProposForm((p) => ({...p, sousTitre: e.target.value}))
                   }
-                  className="mt-1.5 h-11 w-full border border-[#C29A45]/45 bg-[#061E15] px-3.5 font-serif text-sm text-[#F7F1E3]"
+                  className="mt-1.5 h-11 w-full border border-[#DFD6C3] bg-white px-3.5 font-serif text-sm text-[#141A24]"
                 />
               </div>
 
               <div>
-                <label className="block font-display text-xs tracking-wider text-[#D9B96C]">
+                <label className="block font-display text-sm font-semibold text-[#141A24]">
                   Compte Instagram
                 </label>
                 <input
@@ -868,14 +860,14 @@ export function AdminPage() {
                   onChange={(e) =>
                     setAProposForm((p) => ({...p, instagramHandle: e.target.value}))
                   }
-                  className="mt-1.5 h-11 w-full border border-[#C29A45]/45 bg-[#061E15] px-3.5 font-serif text-sm text-[#F7F1E3]"
+                  className="mt-1.5 h-11 w-full border border-[#DFD6C3] bg-white px-3.5 font-serif text-sm text-[#141A24]"
                 />
               </div>
             </div>
 
             {/* Portrait slot */}
-            <div className="border border-[#C29A45]/30 bg-[#061E15]/60 p-4 space-y-3">
-              <label className="block font-display text-xs tracking-wider text-[#D9B96C]">
+            <div className="border border-[#DFD6C3] bg-[#F1ECE1] p-4 space-y-3">
+              <label className="block font-display text-sm font-semibold text-[#141A24]">
                 Portrait de la créatrice (facultatif)
               </label>
               <input
@@ -885,11 +877,11 @@ export function AdminPage() {
                   setAProposForm((p) => ({...p, portraitUrl: e.target.value}))
                 }
                 placeholder="Chemin ./portrait.jpg ou lien vers votre photo"
-                className="h-10 w-full border border-[#C29A45]/40 bg-[#061E15] px-3 font-serif text-xs text-[#F7F1E3]"
+                className="h-10 w-full border border-[#DFD6C3] bg-white px-3 font-serif text-xs text-[#141A24]"
               />
               <div className="flex flex-wrap items-center gap-3">
-                <label className="inline-flex min-h-[40px] items-center gap-2 border border-[#C29A45]/55 bg-[#123D2A] px-4 py-2 font-serif text-xs text-[#F7F1E3] hover:bg-[#176B48] cursor-pointer">
-                  <Upload className="h-3.5 w-3.5 text-[#D9B96C]" />
+                <label className="inline-flex min-h-[40px] items-center gap-2 border border-[#152238] bg-[#152238] px-4 py-2 font-serif text-xs text-[#F8F5EE] hover:bg-[#1B3B2B] cursor-pointer">
+                  <Upload className="h-3.5 w-3.5 text-[#DFC07A]" />
                   <span>Importer un portrait</span>
                   <input
                     type="file"
@@ -902,7 +894,7 @@ export function AdminPage() {
                   <button
                     type="button"
                     onClick={() => setAProposForm((p) => ({...p, portraitUrl: ''}))}
-                    className="font-serif text-xs text-[#D9B96C] underline underline-offset-4 cursor-pointer"
+                    className="font-serif text-xs text-[#4E1D2B] underline underline-offset-4 cursor-pointer"
                   >
                     Retirer le portrait
                   </button>
@@ -911,7 +903,7 @@ export function AdminPage() {
             </div>
 
             <div>
-              <label className="block font-display text-xs tracking-wider text-[#D9B96C]">
+              <label className="block font-display text-sm font-semibold text-[#141A24]">
                 L’histoire du projet
               </label>
               <textarea
@@ -920,12 +912,12 @@ export function AdminPage() {
                 onChange={(e) =>
                   setAProposForm((p) => ({...p, histoireProjet: e.target.value}))
                 }
-                className="mt-1.5 w-full border border-[#C29A45]/45 bg-[#061E15] p-3.5 font-serif text-sm leading-relaxed text-[#F7F1E3]"
+                className="mt-1.5 w-full border border-[#DFD6C3] bg-white p-3.5 font-serif text-sm leading-relaxed text-[#141A24]"
               />
             </div>
 
             <div>
-              <label className="block font-display text-xs tracking-wider text-[#D9B96C]">
+              <label className="block font-display text-sm font-semibold text-[#141A24]">
                 À propos de la créatrice
               </label>
               <textarea
@@ -934,13 +926,13 @@ export function AdminPage() {
                 onChange={(e) =>
                   setAProposForm((p) => ({...p, quiSuisJe: e.target.value}))
                 }
-                className="mt-1.5 w-full border border-[#C29A45]/45 bg-[#061E15] p-3.5 font-serif text-sm leading-relaxed text-[#F7F1E3]"
+                className="mt-1.5 w-full border border-[#DFD6C3] bg-white p-3.5 font-serif text-sm leading-relaxed text-[#141A24]"
               />
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block font-display text-xs tracking-wider text-[#D9B96C]">
+                <label className="block font-display text-sm font-semibold text-[#141A24]">
                   Univers de prédilection
                 </label>
                 <textarea
@@ -952,12 +944,12 @@ export function AdminPage() {
                       universDePredilection: e.target.value,
                     }))
                   }
-                  className="mt-1.5 w-full border border-[#C29A45]/45 bg-[#061E15] p-3 font-serif text-sm text-[#F7F1E3]"
+                  className="mt-1.5 w-full border border-[#DFD6C3] bg-white p-3 font-serif text-sm text-[#141A24]"
                 />
               </div>
 
               <div>
-                <label className="block font-display text-xs tracking-wider text-[#D9B96C]">
+                <label className="block font-display text-sm font-semibold text-[#141A24]">
                   Le mot de la créatrice
                 </label>
                 <textarea
@@ -966,7 +958,7 @@ export function AdminPage() {
                   onChange={(e) =>
                     setAProposForm((p) => ({...p, noteDeGarance: e.target.value}))
                   }
-                  className="mt-1.5 w-full border border-[#C29A45]/45 bg-[#061E15] p-3 font-serif text-sm text-[#F7F1E3]"
+                  className="mt-1.5 w-full border border-[#DFD6C3] bg-white p-3 font-serif text-sm text-[#141A24]"
                 />
               </div>
             </div>
@@ -974,7 +966,7 @@ export function AdminPage() {
             <div className="pt-2">
               <button
                 type="submit"
-                className="min-h-[44px] border border-[#D9B96C] bg-[#C29A45] px-6 py-2.5 font-display text-xs font-semibold tracking-wider text-[#061E15] hover:bg-[#D9B96C] cursor-pointer"
+                className="min-h-[44px] border border-[#0D1626] bg-[#0D1626] px-6 py-2.5 font-serif text-sm font-medium text-[#F8F5EE] hover:bg-[#1B3B2B] hover:border-[#1B3B2B] cursor-pointer"
               >
                 Enregistrer la page À propos
               </button>
@@ -1005,24 +997,24 @@ export function AdminPage() {
       {/* Confirmation Modal: Delete Single Book */}
       {confirmDeleteBook && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#0D1626]/75 p-4"
           role="dialog"
           aria-modal="true"
         >
-          <div className="w-full max-w-md border border-[#C29A45]/60 bg-[#08291D] p-6 space-y-4">
-            <h3 className="font-display text-lg font-semibold text-[#F7F1E3]">
+          <div className="w-full max-w-md border border-[#C8A252]/65 bg-[#F8F5EE] text-[#141A24] p-6 space-y-4">
+            <h3 className="font-display text-xl font-semibold">
               Supprimer ce livre ?
             </h3>
-            <p className="font-serif text-sm text-[#E9DFC9]/85">
+            <p className="font-serif text-sm text-[#4A5362]">
               Voulez-vous vraiment retirer{' '}
-              <strong className="text-[#F7F1E3]">« {confirmDeleteBook.titre} »</strong>{' '}
+              <strong className="text-[#141A24]">« {confirmDeleteBook.titre} »</strong>{' '}
               de votre catalogue local ?
             </p>
             <div className="flex justify-end gap-3 pt-2">
               <button
                 type="button"
                 onClick={() => setConfirmDeleteBook(null)}
-                className="min-h-[40px] border border-[#C29A45]/45 px-4 py-2 font-serif text-xs text-[#E9DFC9] cursor-pointer"
+                className="min-h-[40px] border border-[#DFD6C3] bg-white px-4 py-2 font-serif text-xs text-[#141A24] cursor-pointer"
               >
                 Annuler
               </button>
@@ -1033,7 +1025,7 @@ export function AdminPage() {
                   showNotice(`« ${confirmDeleteBook.titre} » a été supprimé.`);
                   setConfirmDeleteBook(null);
                 }}
-                className="min-h-[40px] bg-[#7A2E1D] border border-amber-300/40 px-4 py-2 font-serif text-xs font-medium text-[#F7F1E3] cursor-pointer"
+                className="min-h-[40px] bg-[#4E1D2B] px-4 py-2 font-serif text-xs font-medium text-[#F8F5EE] cursor-pointer"
               >
                 Supprimer définitivement
               </button>
@@ -1045,15 +1037,15 @@ export function AdminPage() {
       {/* Confirmation Modal: Delete All Sample Books */}
       {confirmDeleteSamples && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#0D1626]/75 p-4"
           role="dialog"
           aria-modal="true"
         >
-          <div className="w-full max-w-md border border-[#C29A45]/60 bg-[#08291D] p-6 space-y-4">
-            <h3 className="font-display text-lg font-semibold text-[#F7F1E3]">
+          <div className="w-full max-w-md border border-[#C8A252]/65 bg-[#F8F5EE] text-[#141A24] p-6 space-y-4">
+            <h3 className="font-display text-xl font-semibold">
               Supprimer tous les livres d’exemple ?
             </h3>
-            <p className="font-serif text-sm text-[#E9DFC9]/85">
+            <p className="font-serif text-sm text-[#4A5362]">
               Cette action retirera les {sampleBookCount} livres fictifs d’exemple afin
               de laisser place uniquement à vos véritables lectures.
             </p>
@@ -1061,7 +1053,7 @@ export function AdminPage() {
               <button
                 type="button"
                 onClick={() => setConfirmDeleteSamples(false)}
-                className="min-h-[40px] border border-[#C29A45]/45 px-4 py-2 font-serif text-xs text-[#E9DFC9] cursor-pointer"
+                className="min-h-[40px] border border-[#DFD6C3] bg-white px-4 py-2 font-serif text-xs text-[#141A24] cursor-pointer"
               >
                 Annuler
               </button>
@@ -1072,7 +1064,7 @@ export function AdminPage() {
                   showNotice(`${removed} livre(s) d’exemple supprimés.`);
                   setConfirmDeleteSamples(false);
                 }}
-                className="min-h-[40px] bg-[#7A2E1D] border border-amber-300/40 px-4 py-2 font-serif text-xs font-medium text-[#F7F1E3] cursor-pointer"
+                className="min-h-[40px] bg-[#4E1D2B] px-4 py-2 font-serif text-xs font-medium text-[#F8F5EE] cursor-pointer"
               >
                 Supprimer les exemples
               </button>
@@ -1084,15 +1076,15 @@ export function AdminPage() {
       {/* Confirmation Modal: Reset Local Draft */}
       {confirmResetDraft && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#0D1626]/75 p-4"
           role="dialog"
           aria-modal="true"
         >
-          <div className="w-full max-w-md border border-[#C29A45]/60 bg-[#08291D] p-6 space-y-4">
-            <h3 className="font-display text-lg font-semibold text-[#F7F1E3]">
+          <div className="w-full max-w-md border border-[#C8A252]/65 bg-[#F8F5EE] text-[#141A24] p-6 space-y-4">
+            <h3 className="font-display text-xl font-semibold">
               Annuler les brouillons locaux ?
             </h3>
-            <p className="font-serif text-sm text-[#E9DFC9]/85">
+            <p className="font-serif text-sm text-[#4A5362]">
               Toutes les modifications non exportées enregistrées dans ce navigateur
               seront effacées et remplacées par le fichier publié{' '}
               <code>bibliotheque.json</code>.
@@ -1101,7 +1093,7 @@ export function AdminPage() {
               <button
                 type="button"
                 onClick={() => setConfirmResetDraft(false)}
-                className="min-h-[40px] border border-[#C29A45]/45 px-4 py-2 font-serif text-xs text-[#E9DFC9] cursor-pointer"
+                className="min-h-[40px] border border-[#DFD6C3] bg-white px-4 py-2 font-serif text-xs text-[#141A24] cursor-pointer"
               >
                 Annuler
               </button>
@@ -1112,7 +1104,7 @@ export function AdminPage() {
                   setConfirmResetDraft(false);
                   showNotice('Les brouillons locaux ont été réinitialisés.');
                 }}
-                className="min-h-[40px] bg-[#C29A45] px-4 py-2 font-display text-xs font-semibold text-[#061E15] cursor-pointer"
+                className="min-h-[40px] bg-[#0D1626] px-4 py-2 font-serif text-xs font-medium text-[#F8F5EE] cursor-pointer"
               >
                 Réinitialiser
               </button>

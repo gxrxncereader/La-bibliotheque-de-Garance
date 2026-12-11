@@ -3,16 +3,16 @@ import React from 'react';
 interface IlluminatedDropCapProps {
   text: string;
   className?: string;
-  variant?: 'dark' | 'vellum';
+  variant?: 'midnight' | 'burgundy' | 'forest';
 }
 
 /**
- * Authentic medieval illuminated drop cap (lettrine) with fine botanical filigree box.
+ * Illuminated publishing-house drop cap (lettrine) in Playfair Display.
  */
 export function IlluminatedDropCap({
   text,
   className = '',
-  variant = 'dark',
+  variant = 'midnight',
 }: IlluminatedDropCapProps) {
   const trimmed = text.trim();
   if (!trimmed) return null;
@@ -20,16 +20,17 @@ export function IlluminatedDropCap({
   const firstChar = trimmed.charAt(0).toUpperCase();
   const rest = trimmed.slice(1);
 
-  const isVellum = variant === 'vellum';
+  const boxStyle =
+    variant === 'burgundy'
+      ? 'border-[#C8A252]/70 bg-[#4E1D2B] text-[#F8F5EE]'
+      : variant === 'forest'
+        ? 'border-[#C8A252]/70 bg-[#1B3B2B] text-[#F8F5EE]'
+        : 'border-[#C8A252]/70 bg-[#0D1626] text-[#DFC07A]';
 
   return (
-    <p className={`leading-[1.82] ${className}`}>
+    <p className={`leading-[1.85] ${className}`}>
       <span
-        className={`relative float-left mr-3.5 mt-1 mb-1 flex h-14 w-14 select-none items-center justify-center border font-display text-3xl font-semibold ${
-          isVellum
-            ? 'border-[#123D2A]/60 bg-[#123D2A] text-[#D9B96C]'
-            : 'border-[#C29A45]/70 bg-[#061E15] text-[#D9B96C]'
-        }`}
+        className={`relative float-left mr-3.5 mt-1.5 mb-1 flex h-14 w-14 select-none items-center justify-center border font-display text-[2rem] font-semibold italic ${boxStyle}`}
         aria-hidden="true"
       >
         <svg
@@ -42,15 +43,14 @@ export function IlluminatedDropCap({
             y="3.5"
             width="49"
             height="49"
-            stroke="#C29A45"
-            strokeOpacity="0.45"
+            stroke="#C8A252"
+            strokeOpacity="0.5"
             strokeWidth="0.75"
           />
-          {/* Subtle botanical filigree inside drop cap */}
           <path
             d="M6 16C12 14 14 12 16 6M50 16C44 14 42 12 40 6M6 40C12 42 14 44 16 50M50 40C44 42 42 44 40 50"
-            stroke="#C29A45"
-            strokeOpacity="0.48"
+            stroke="#C8A252"
+            strokeOpacity="0.55"
             strokeWidth="0.85"
           />
         </svg>

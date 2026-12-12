@@ -8906,7 +8906,8 @@
       ],
       "ambiances": [
         "Estivale",
-        "Épique"
+        "Épique",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [],
@@ -8944,7 +8945,8 @@
       ],
       "ambiances": [
         "Estivale",
-        "Épique"
+        "Épique",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [],
@@ -8981,7 +8983,8 @@
       ],
       "ambiances": [
         "Estivale",
-        "Épique"
+        "Épique",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [],
@@ -9016,7 +9019,8 @@
       ],
       "ambiances": [
         "Estivale",
-        "Cozy"
+        "Cozy",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [],
@@ -9971,7 +9975,8 @@
       "ambiances": [
         "Gothique",
         "Botanique",
-        "Printanière"
+        "Printanière",
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -10010,7 +10015,8 @@
       ],
       "ambiances": [
         "Gothique",
-        "Botanique"
+        "Botanique",
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -10049,7 +10055,8 @@
       ],
       "ambiances": [
         "Gothique",
-        "Épique"
+        "Épique",
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -10088,7 +10095,8 @@
       ],
       "ambiances": [
         "Gothique",
-        "Épique"
+        "Épique",
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -10129,7 +10137,9 @@
         "Hivernale",
         "Épique"
       ],
-      "geographie": [],
+      "geographie": [
+        "Europe de l'Est & Slave"
+      ],
       "creatures": [
         "Vampires",
         "Sorcières & Mages"
@@ -10680,7 +10690,9 @@
         "Féerique",
         "Automnale"
       ],
-      "geographie": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
       "creatures": [
         "Sorcières & Mages",
         "Dragons"
@@ -10720,7 +10732,9 @@
         "Féerique",
         "Automnale"
       ],
-      "geographie": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
       "creatures": [
         "Sorcières & Mages",
         "Dragons"
@@ -10760,7 +10774,9 @@
         "Féerique",
         "Automnale"
       ],
-      "geographie": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
       "creatures": [
         "Sorcières & Mages",
         "Dragons"

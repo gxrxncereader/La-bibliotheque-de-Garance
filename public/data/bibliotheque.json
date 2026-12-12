@@ -1,5 +1,5 @@
 {
-  "version": "2.3",
+  "version": "2.4",
   "misAJourLe": "2026-12-11",
   "taxonomie": {
     "genres": [
@@ -17917,7 +17917,7 @@
     },
     {
       "id": "les-secrets-du-givre-et-de-la-neige-tome-1",
-      "titre": "Les secrets du givre et de la neige, tome 1",
+      "titre": "Les secrets du givre et de la neige, tome 1 : La Cour de l'Hiver",
       "auteur": "Krista Street",
       "couverture": "",
       "resume": "Premier tome de la saga de romantasy hivernale Les Secrets du givre et de la neige de Krista Street, publié aux Éditions Bookmark.",
@@ -17955,7 +17955,7 @@
     },
     {
       "id": "les-secrets-du-givre-et-de-la-neige-tome-2",
-      "titre": "Les secrets du givre et de la neige, tome 2",
+      "titre": "Les secrets du givre et de la neige, tome 2 : Les Épines du Givre",
       "auteur": "Krista Street",
       "couverture": "",
       "resume": "Deuxième tome de la saga de romantasy hivernale Les Secrets du givre et de la neige de Krista Street, publié aux Éditions Bookmark.",
@@ -17993,7 +17993,7 @@
     },
     {
       "id": "les-secrets-du-givre-et-de-la-neige-tome-3",
-      "titre": "Les secrets du givre et de la neige, tome 3",
+      "titre": "Les secrets du givre et de la neige, tome 3 : Les Ailes de Neige",
       "auteur": "Krista Street",
       "couverture": "",
       "resume": "Troisième tome de la saga de romantasy hivernale Les Secrets du givre et de la neige de Krista Street, publié aux Éditions Bookmark.",
@@ -18182,7 +18182,7 @@
     },
     {
       "id": "dragon-noir-tome-1",
-      "titre": "Dragon Noir, tome 1",
+      "titre": "Dragon Noir, tome 1 : Cœur de flammes",
       "auteur": "Ariane L. Aodael",
       "couverture": "",
       "resume": "Premier tome de la trilogie de fantasy Dragon Noir d'Ariane L. Aodael, publié aux Éditions Bookmark.",
@@ -18220,7 +18220,7 @@
     },
     {
       "id": "dragon-noir-tome-2",
-      "titre": "Dragon Noir, tome 2",
+      "titre": "Dragon Noir, tome 2 : Un vent de révolte",
       "auteur": "Ariane L. Aodael",
       "couverture": "",
       "resume": "Deuxième tome de la trilogie de fantasy Dragon Noir d'Ariane L. Aodael, publié aux Éditions Bookmark.",
@@ -19109,6 +19109,1204 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
+    },
+    {
+      "id": "les-iles-du-temps",
+      "titre": "Les Îles du temps",
+      "auteur": "Kelley Armstrong",
+      "couverture": "",
+      "resume": "Premier tome de la série de fantasy historique et gothique Les Chroniques de Thorne Manor de Kelley Armstrong, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Second Chance"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Hivernale"
+      ],
+      "creatures": [
+        "Fantômes & Esprits"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Chroniques de Thorne Manor",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "un-coup-du-sort-kelley-armstrong",
+      "titre": "Un coup du sort",
+      "auteur": "Kelley Armstrong",
+      "couverture": "",
+      "resume": "Deuxième tome de la série de fantasy historique et gothique Les Chroniques de Thorne Manor de Kelley Armstrong, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forced Proximity",
+        "Enemies to Lovers",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Hivernale"
+      ],
+      "creatures": [
+        "Fantômes & Esprits"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Chroniques de Thorne Manor",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "le-cours-du-temps",
+      "titre": "Le Cours du temps",
+      "auteur": "Kelley Armstrong",
+      "couverture": "",
+      "resume": "Troisième tome de la série de fantasy historique et gothique Les Chroniques de Thorne Manor de Kelley Armstrong, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Hivernale"
+      ],
+      "creatures": [
+        "Fantômes & Esprits"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Chroniques de Thorne Manor",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "les-ruines-du-chateau",
+      "titre": "Les Ruines du château",
+      "auteur": "Kelley Armstrong",
+      "couverture": "",
+      "resume": "Quatrième tome de la série de fantasy historique et gothique Les Chroniques de Thorne Manor de Kelley Armstrong, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forced Proximity",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Hivernale"
+      ],
+      "creatures": [
+        "Fantômes & Esprits"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Chroniques de Thorne Manor",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "au-secours-de-larwen",
+      "titre": "Au secours de l'Arwen",
+      "auteur": "Ariane L. Aodael",
+      "couverture": "",
+      "resume": "Roman de fantasy hivernale et maritime d'Ariane L. Aodael publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Maritime",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "pacte-de-sang",
+      "titre": "Pacte de sang",
+      "auteur": "Raye Wagner et Kelly St. Clare",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de dark romantasy Darkest Drae de Raye Wagner et Kelly St. Clare, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Darkest Drae",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "dangereuse-alliance",
+      "titre": "Dangereuse alliance",
+      "auteur": "Raye Wagner et Kelly St. Clare",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de dark romantasy Darkest Drae de Raye Wagner et Kelly St. Clare, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Darkest Drae",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "la-couronne-noire",
+      "titre": "La Couronne noire",
+      "auteur": "Raye Wagner et Kelly St. Clare",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie de dark romantasy Darkest Drae de Raye Wagner et Kelly St. Clare, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Soulmates",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Darkest Drae",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-enfants-de-leclipse-tome-1-taches-de-lune",
+      "titre": "Les Enfants de l'Éclipse, tome 1 : Taches de lune",
+      "auteur": "Marie M. Keller",
+      "couverture": "",
+      "resume": "Premier tome de la saga de fantasy Les Enfants de l'Éclipse de Marie M. Keller, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Enfants de l'Éclipse",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "les-enfants-de-leclipse-tome-2-chemins-de-ruines",
+      "titre": "Les Enfants de l'Éclipse, tome 2 : Chemins de ruines",
+      "auteur": "Marie M. Keller",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de fantasy Les Enfants de l'Éclipse de Marie M. Keller, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Enfants de l'Éclipse",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "les-enfants-de-leclipse-tome-3-valses-de-foudres",
+      "titre": "Les Enfants de l'Éclipse, tome 3 : Valses de foudres",
+      "auteur": "Marie M. Keller",
+      "couverture": "",
+      "resume": "Troisième tome de la saga de fantasy Les Enfants de l'Éclipse de Marie M. Keller, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Enfants de l'Éclipse",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-enfants-de-leclipse-tome-4-rivieres-de-feu",
+      "titre": "Les Enfants de l'Éclipse, tome 4 : Rivières de feu",
+      "auteur": "Marie M. Keller",
+      "couverture": "",
+      "resume": "Quatrième tome de la saga de fantasy Les Enfants de l'Éclipse de Marie M. Keller, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Enfants de l'Éclipse",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-confrerie-magique-tome-1-le-rituel-dhecate",
+      "titre": "La Confrérie magique, tome 1 : Le Rituel d'Hécate",
+      "auteur": "Eden Woodland",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie d'urban fantasy La Confrérie magique d'Eden Woodland, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Dark Academia",
+        "Gothique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Démons & Anges"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Confrérie magique",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "la-confrerie-magique-tome-2-entre-feu-et-glace",
+      "titre": "La Confrérie magique, tome 2 : Entre feu et glace",
+      "auteur": "Eden Woodland",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie d'urban fantasy La Confrérie magique d'Eden Woodland, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Dark Academia",
+        "Gothique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Démons & Anges"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Confrérie magique",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "la-confrerie-magique-tome-3-la-bataille-finale",
+      "titre": "La Confrérie magique, tome 3 : La Bataille finale",
+      "auteur": "Eden Woodland",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie d'urban fantasy La Confrérie magique d'Eden Woodland, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Dark Academia",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Démons & Anges"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Confrérie magique",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-fille-le-dragon-et-le-chaos",
+      "titre": "La Fille, le dragon et le chaos",
+      "auteur": "Eden Woodland",
+      "couverture": "",
+      "resume": "Roman de fantasy d'Eden Woodland publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "edwin-jones-tome-1-conflit-dinterets",
+      "titre": "Edwin Jones, tome 1 : Conflit d'intérêts",
+      "auteur": "Aurore Kopec",
+      "couverture": "",
+      "resume": "Premier tome de la série d'urban fantasy Edwin Jones d'Aurore Kopec, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Vampires",
+        "Démons & Anges"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Edwin Jones",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "edwin-jones-tome-2-petits-complots-et-magie-noire",
+      "titre": "Edwin Jones, tome 2 : Petits complots et magie noire",
+      "auteur": "Aurore Kopec",
+      "couverture": "",
+      "resume": "Deuxième tome de la série d'urban fantasy Edwin Jones d'Aurore Kopec, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Vampires",
+        "Démons & Anges"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Edwin Jones",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "edwin-jones-tome-3-la-porte-cachee",
+      "titre": "Edwin Jones, tome 3 : La Porte cachée",
+      "auteur": "Aurore Kopec",
+      "couverture": "",
+      "resume": "Troisième tome de la série d'urban fantasy Edwin Jones d'Aurore Kopec, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Vampires",
+        "Démons & Anges"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Edwin Jones",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "la-grande-menagerie-de-paris",
+      "titre": "La Grande Ménagerie de Paris",
+      "auteur": "Aurore Kopec",
+      "couverture": "",
+      "resume": "Roman de fantasy urbaine d'Aurore Kopec publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Automnale",
+        "Cozy"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "exil-a-la-nuit-eternelle",
+      "titre": "Exil à la nuit éternelle",
+      "auteur": "Séléna Morrigane",
+      "couverture": "",
+      "resume": "Roman de dark romantasy de Séléna Morrigane publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Hivernale"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Vampires",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "le-prince-et-linsoumis",
+      "titre": "Le Prince et l'insoumis",
+      "auteur": "Séléna Morrigane",
+      "couverture": "",
+      "resume": "Roman de romantasy de Séléna Morrigane publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "cafe-and-dragon",
+      "titre": "Café & Dragon",
+      "auteur": "Dana Blue",
+      "couverture": "",
+      "resume": "Roman de cozy fantasy de Dana Blue publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Small Town",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Humoristique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Dragons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "capture-par-le-roi-des-fees",
+      "titre": "Capturé par le roi des fées",
+      "auteur": "Dana Blue",
+      "couverture": "",
+      "resume": "Roman de romantasy féerique de Dana Blue publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "ombre-rouge-sur-darnar",
+      "titre": "Ombre rouge sur Darnar",
+      "auteur": "Camille de Rougemont",
+      "couverture": "",
+      "resume": "Roman de fantasy médiévale et sombre de Camille de Rougemont publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-cavaliere-de-lombre",
+      "titre": "La Cavalière de l'ombre",
+      "auteur": "Émilie Delma",
+      "couverture": "",
+      "resume": "Roman de fantasy médiévale d'Émilie Delma publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-legende-de-shen-li-tome-1",
+      "titre": "La Légende de Shen Li, tome 1",
+      "auteur": "Jiu Lu Fei Xiang",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de fantasy xianxia La Légende de Shen Li de Jiu Lu Fei Xiang, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Forbidden Love",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Féerique",
+        "Humoristique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Démons & Anges",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Légende de Shen Li",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "la-legende-de-shen-li-tome-2",
+      "titre": "La Légende de Shen Li, tome 2",
+      "auteur": "Jiu Lu Fei Xiang",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie de fantasy xianxia La Légende de Shen Li de Jiu Lu Fei Xiang, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Forbidden Love",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Féerique",
+        "Humoristique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Démons & Anges",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Légende de Shen Li",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-vents-imperieux",
+      "titre": "Les Vents impérieux",
+      "auteur": "Jacquelyn Benson",
+      "couverture": "",
+      "resume": "Quatrième et dernier tome de la saga de fantasy historique Le Lys de feu de Jacquelyn Benson, publié aux éditions Rivka.",
+      "editeur": "Rivka",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Le Lys de feu",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "le-chaos-du-coeur",
+      "titre": "Le Chaos du cœur",
+      "auteur": "Jacquelyn Benson",
+      "couverture": "",
+      "resume": "Troisième tome de la saga de fantasy historique Le Lys de feu de Jacquelyn Benson, publié aux éditions Rivka.",
+      "editeur": "Rivka",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Le Lys de feu",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "la-houle-eclatante",
+      "titre": "La Houle éclatante",
+      "auteur": "Jacquelyn Benson",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de fantasy historique Le Lys de feu de Jacquelyn Benson, publié aux éditions Rivka.",
+      "editeur": "Rivka",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Le Lys de feu",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "la-prophetesse",
+      "titre": "La Prophétesse",
+      "auteur": "Jacquelyn Benson",
+      "couverture": "",
+      "resume": "Premier tome de la saga de fantasy historique Le Lys de feu de Jacquelyn Benson, publié aux éditions Rivka.",
+      "editeur": "Rivka",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Le Lys de feu",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
     }
   ]
 }

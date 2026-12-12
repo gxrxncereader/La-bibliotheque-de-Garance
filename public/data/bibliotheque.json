@@ -1,5 +1,5 @@
 {
-  "version": "2.2",
+  "version": "2.3",
   "misAJourLe": "2026-12-11",
   "taxonomie": {
     "genres": [
@@ -17306,6 +17306,1809 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
+    },
+    {
+      "id": "gladiator-goddess",
+      "titre": "Gladiator, Goddess",
+      "auteur": "Morgan H. Owen",
+      "couverture": "",
+      "resume": "Roman de romantasy d'inspiration mythologique de Morgan H. Owen publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "the-killing-rules-tome-1",
+      "titre": "The Killing Rules, tome 1",
+      "auteur": "Bree Despain",
+      "couverture": "",
+      "resume": "Premier tome de la série de dark fantasy The Killing Rules de Bree Despain, publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "The Killing Rules",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult / Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "the-house-of-shadows-tome-1-daughter-of-darkness",
+      "titre": "The House of Shadows, tome 1 : Daughter of Darkness",
+      "auteur": "Katherine Corr et Elizabeth Corr",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de fantasy The House of Shadows de Katherine Corr et Elizabeth Corr, publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "The House of Shadows",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "the-house-of-shadows-tome-2-queen-of-gods",
+      "titre": "The House of Shadows, tome 2 : Queen of Gods",
+      "auteur": "Katherine Corr et Elizabeth Corr",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie de fantasy The House of Shadows de Katherine Corr et Elizabeth Corr, publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "The House of Shadows",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-garcons-perdus-tome-1-la-memoire-des-cendres",
+      "titre": "Les Garçons perdus, tome 1 : La Mémoire des cendres",
+      "auteur": "C. M. Stern",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de dark fantasy Les Garçons perdus de C. M. Stern, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forced Proximity",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Féerique",
+        "Maritime"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Garçons perdus",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "les-garcons-perdus-tome-2-le-royaume-des-ombres",
+      "titre": "Les Garçons perdus, tome 2 : Le Royaume des ombres",
+      "auteur": "C. M. Stern",
+      "couverture": "",
+      "resume": "Deuxième tome de la duologie de dark fantasy Les Garçons perdus de C. M. Stern, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forced Proximity",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Féerique",
+        "Maritime"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Garçons perdus",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-royaume-des-faes-tome-1-le-coeur-du-prince-corbeau",
+      "titre": "Le Royaume des Faés, tome 1 : Le Cœur du prince corbeau",
+      "auteur": "Tessonja Odette",
+      "couverture": "",
+      "resume": "Premier tome de la série de romantasy féerique Le Royaume des Faés de Tessonja Odette, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Métamorphes"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Le Royaume des Faés",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "le-royaume-des-faes-tome-2-le-destin-du-roi-loup",
+      "titre": "Le Royaume des Faés, tome 2 : Le Destin du roi loup",
+      "auteur": "Tessonja Odette",
+      "couverture": "",
+      "resume": "Deuxième tome de la série de romantasy féerique Le Royaume des Faés de Tessonja Odette, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Enemies to Lovers",
+        "Arranged Marriage",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Le Royaume des Faés",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "fire-and-frost-tome-1-lalliance",
+      "titre": "Fire & Frost, tome 1 : L'Alliance",
+      "auteur": "Elly Blake",
+      "couverture": "",
+      "resume": "Premier tome de la série de fantasy Fire & Frost d'Elly Blake, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Fire & Frost",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "fire-and-frost-tome-2-le-brasier",
+      "titre": "Fire & Frost, tome 2 : Le Brasier",
+      "auteur": "Elly Blake",
+      "couverture": "",
+      "resume": "Deuxième tome de la série de fantasy Fire & Frost d'Elly Blake, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Estivale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Fire & Frost",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "savage-lands-tome-1",
+      "titre": "Savage Lands, tome 1 : Savage Lands",
+      "auteur": "Stacey Marie Brown",
+      "couverture": "",
+      "resume": "Premier tome de la saga de dark urban fantasy Savage Lands de Stacey Marie Brown, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Vampires",
+        "Métamorphes"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Savage Lands",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "savage-lands-tome-2-wild-lands",
+      "titre": "Savage Lands, tome 2 : Wild Lands",
+      "auteur": "Stacey Marie Brown",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de dark urban fantasy Savage Lands de Stacey Marie Brown, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Vampires",
+        "Métamorphes"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Savage Lands",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "la-cour-des-corbeaux-tome-1-le-serment-des-ailes-noires",
+      "titre": "La Cour des corbeaux, tome 1 : Le Serment des ailes noires",
+      "auteur": "Liv Zander",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de dark romantasy La Cour des corbeaux de Liv Zander, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Reverse Harem",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Hivernale",
+        "Automnale"
+      ],
+      "creatures": [
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "La Cour des corbeaux",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "la-cour-des-corbeaux-tome-2-lenvol-du-corbeau-blanc",
+      "titre": "La Cour des corbeaux, tome 2 : L'Envol du corbeau blanc",
+      "auteur": "Liv Zander",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie de dark romantasy La Cour des corbeaux de Liv Zander, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Reverse Harem",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Hivernale",
+        "Automnale"
+      ],
+      "creatures": [
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "La Cour des corbeaux",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-veilleurs-du-savoir-tome-1",
+      "titre": "Les Veilleurs du savoir, tome 1",
+      "auteur": "Romane Clessie",
+      "couverture": "",
+      "resume": "Premier tome de la série de fantasy Les Veilleurs du savoir de Romane Clessie, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Veilleurs du savoir",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "les-veilleurs-du-savoir-tome-2-astrafuria",
+      "titre": "Les Veilleurs du savoir, tome 2 : Astrafuria",
+      "auteur": "Romane Clessie",
+      "couverture": "",
+      "resume": "Deuxième tome de la série de fantasy Les Veilleurs du savoir de Romane Clessie, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Veilleurs du savoir",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "les-secrets-du-givre-et-de-la-neige-tome-1",
+      "titre": "Les secrets du givre et de la neige, tome 1",
+      "auteur": "Krista Street",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy hivernale Les Secrets du givre et de la neige de Krista Street, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Secrets du givre et de la neige",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-secrets-du-givre-et-de-la-neige-tome-2",
+      "titre": "Les secrets du givre et de la neige, tome 2",
+      "auteur": "Krista Street",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de romantasy hivernale Les Secrets du givre et de la neige de Krista Street, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Secrets du givre et de la neige",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "les-secrets-du-givre-et-de-la-neige-tome-3",
+      "titre": "Les secrets du givre et de la neige, tome 3",
+      "auteur": "Krista Street",
+      "couverture": "",
+      "resume": "Troisième tome de la saga de romantasy hivernale Les Secrets du givre et de la neige de Krista Street, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Secrets du givre et de la neige",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "les-chroniques-de-ren-tome-1",
+      "titre": "Les Chroniques de Ren, tome 1",
+      "auteur": "Faith Kean",
+      "couverture": "",
+      "resume": "Premier tome de la série de fantasy urbaine Les Chroniques de Ren de Faith Kean, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Chroniques de Ren",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-chroniques-de-ren-tome-2",
+      "titre": "Les Chroniques de Ren, tome 2",
+      "auteur": "Faith Kean",
+      "couverture": "",
+      "resume": "Deuxième tome de la série de fantasy urbaine Les Chroniques de Ren de Faith Kean, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Chroniques de Ren",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "les-chroniques-de-ren-tome-3-guerrier",
+      "titre": "Les Chroniques de Ren, tome 3 : Guerrier",
+      "auteur": "Faith Kean",
+      "couverture": "",
+      "resume": "Troisième tome de la série de fantasy urbaine Les Chroniques de Ren de Faith Kean, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Chroniques de Ren",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-couronnes-elementaires-tome-1-princesse-du-feu",
+      "titre": "Les Couronnes élémentaires, tome 1 : Princesse du feu",
+      "auteur": "Eden James",
+      "couverture": "",
+      "resume": "Premier tome de la série de romantasy Les Couronnes élémentaires d'Eden James, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Couronnes élémentaires",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "dragon-noir-tome-1",
+      "titre": "Dragon Noir, tome 1",
+      "auteur": "Ariane L. Aodael",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de fantasy Dragon Noir d'Ariane L. Aodael, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Enemies to Lovers",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Dragons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Dragon Noir",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "dragon-noir-tome-2",
+      "titre": "Dragon Noir, tome 2",
+      "auteur": "Ariane L. Aodael",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de fantasy Dragon Noir d'Ariane L. Aodael, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Dragons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Dragon Noir",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "dragon-noir-tome-3-a-feu-et-a-sang",
+      "titre": "Dragon Noir, tome 3 : À feu et à sang",
+      "auteur": "Ariane L. Aodael",
+      "couverture": "",
+      "resume": "Troisième tome de la trilogie de fantasy Dragon Noir d'Ariane L. Aodael, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Dragons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Dragon Noir",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "la-guerre-des-ombres-tome-1",
+      "titre": "La Guerre des ombres, tome 1",
+      "auteur": "Isabelle Lozach",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de fantasy La Guerre des ombres d'Isabelle Lozach, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "Dark Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Guerre des ombres",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-guerre-des-ombres-tome-2",
+      "titre": "La Guerre des ombres, tome 2",
+      "auteur": "Isabelle Lozach",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de fantasy La Guerre des ombres d'Isabelle Lozach, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "Dark Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Guerre des ombres",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "la-guerre-des-ombres-tome-3-le-requiem-des-serreciel",
+      "titre": "La Guerre des ombres, tome 3 : Le Requiem des Serreciel",
+      "auteur": "Isabelle Lozach",
+      "couverture": "",
+      "resume": "Troisième tome de la trilogie de fantasy La Guerre des ombres d'Isabelle Lozach, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "Dark Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Guerre des ombres",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-chant-de-la-reine-corbeau",
+      "titre": "Le Chant de la reine corbeau",
+      "auteur": "Isabelle Lozach",
+      "couverture": "",
+      "resume": "Roman de fantasy d'Isabelle Lozach publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-complainte-du-roi-poete",
+      "titre": "La Complainte du Roi Poète",
+      "auteur": "Isabelle Lozach",
+      "couverture": "",
+      "resume": "Roman de fantasy d'Isabelle Lozach publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "le-royaume-du-nord-tome-1",
+      "titre": "Le Royaume du Nord, tome 1",
+      "auteur": "Virginie Decamps",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de romantasy médiévale Le Royaume du Nord de Virginie Decamps, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Le Royaume du Nord",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-royaume-du-nord-tome-2",
+      "titre": "Le Royaume du Nord, tome 2",
+      "auteur": "Virginie Decamps",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de romantasy médiévale Le Royaume du Nord de Virginie Decamps, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Slow Burn",
+        "Forced Proximity",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Le Royaume du Nord",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "le-royaume-du-nord-tome-3",
+      "titre": "Le Royaume du Nord, tome 3",
+      "auteur": "Virginie Decamps",
+      "couverture": "",
+      "resume": "Troisième tome de la trilogie de romantasy médiévale Le Royaume du Nord de Virginie Decamps, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Le Royaume du Nord",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-pavillon-des-chimeres",
+      "titre": "Le Pavillon des chimères",
+      "auteur": "Rohan Lockhart",
+      "couverture": "",
+      "resume": "Roman de dark fantasy gothique de Rohan Lockhart publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "les-loups-du-millenaire-tome-1",
+      "titre": "Les Loups du Millénaire, tome 1",
+      "auteur": "Sapir A. Englard",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy urbaine Les Loups du Millénaire de Sapir A. Englard, publié chez Hugo Roman.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Forced Proximity",
+        "Enemies to Lovers",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Loups du Millénaire",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "les-loups-du-millenaire-tome-2",
+      "titre": "Les Loups du Millénaire, tome 2",
+      "auteur": "Sapir A. Englard",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de romantasy urbaine Les Loups du Millénaire de Sapir A. Englard, publié chez Hugo Roman.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Forced Proximity",
+        "Enemies to Lovers",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Loups du Millénaire",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-loups-du-millenaire-tome-3",
+      "titre": "Les Loups du Millénaire, tome 3",
+      "auteur": "Sapir A. Englard",
+      "couverture": "",
+      "resume": "Troisième tome de la saga de romantasy urbaine Les Loups du Millénaire de Sapir A. Englard, publié chez Hugo Roman.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Forced Proximity",
+        "Forbidden Love",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Loups du Millénaire",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "les-loups-du-millenaire-tome-4",
+      "titre": "Les Loups du Millénaire, tome 4",
+      "auteur": "Sapir A. Englard",
+      "couverture": "",
+      "resume": "Quatrième tome de la saga de romantasy urbaine Les Loups du Millénaire de Sapir A. Englard, publié chez Hugo Roman.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Forced Proximity",
+        "Second Chance",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Loups du Millénaire",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "les-loups-du-millenaire-tome-5",
+      "titre": "Les Loups du Millénaire, tome 5",
+      "auteur": "Sapir A. Englard",
+      "couverture": "",
+      "resume": "Cinquième tome de la saga de romantasy urbaine Les Loups du Millénaire de Sapir A. Englard, publié chez Hugo Roman.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Forced Proximity",
+        "Forbidden Love",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Loups du Millénaire",
+        "tome": "Tome 5",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "les-loups-du-millenaire-tome-6",
+      "titre": "Les Loups du Millénaire, tome 6",
+      "auteur": "Sapir A. Englard",
+      "couverture": "",
+      "resume": "Sixième tome de la saga de romantasy urbaine Les Loups du Millénaire de Sapir A. Englard, publié chez Hugo Roman.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Second Chance",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Loups du Millénaire",
+        "tome": "Tome 6",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-loups-du-millenaire-tome-7",
+      "titre": "Les Loups du Millénaire, tome 7",
+      "auteur": "Sapir A. Englard",
+      "couverture": "",
+      "resume": "Septième tome de la saga de romantasy urbaine Les Loups du Millénaire de Sapir A. Englard, publié chez Hugo Roman.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Loups du Millénaire",
+        "tome": "Tome 7",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-couronne-pourpre",
+      "titre": "La Couronne pourpre",
+      "auteur": "Karina Halle",
+      "couverture": "",
+      "resume": "Roman de dark romantasy vampirique de Karina Halle publié chez Hugo Roman.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forbidden Love",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Hivernale"
+      ],
+      "creatures": [
+        "Vampires"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-sceptre-de-smertya",
+      "titre": "Le Sceptre de Smertya",
+      "auteur": "Maëla Pietri",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de fantasy de Maëla Pietri, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Hivernale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "lepee-dadoubement",
+      "titre": "L'Épée d'adoubement",
+      "auteur": "Maëla Pietri",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de fantasy de Maëla Pietri, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Hivernale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-couronne-depines",
+      "titre": "La Couronne d'épines",
+      "auteur": "Maëla Pietri",
+      "couverture": "",
+      "resume": "Troisième tome de la trilogie de fantasy de Maëla Pietri, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Hivernale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "un-duel-avec-le-seigneur-vampire",
+      "titre": "Un duel avec le seigneur vampire",
+      "auteur": "Elise Kova",
+      "couverture": "",
+      "resume": "Troisième tome de la série de romantasy Mariés à la magie d'Elise Kova, publié aux éditions Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Arranged Marriage",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Vampires",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Mariés à la magie",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "un-chant-avec-le-duc-des-mers",
+      "titre": "Un chant avec le duc des mers",
+      "auteur": "Elise Kova",
+      "couverture": "",
+      "resume": "Quatrième tome de la série de romantasy Mariés à la magie d'Elise Kova, publié aux éditions Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Arranged Marriage",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Féerique"
+      ],
+      "creatures": [
+        "Sirènes & Tritons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Mariés à la magie",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
     }
   ]
 }

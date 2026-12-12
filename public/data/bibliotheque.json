@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "misAJourLe": "2026-12-11",
   "taxonomie": {
     "genres": [
@@ -15313,6 +15313,1999 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
+    },
+    {
+      "id": "les-liens-du-destin-tome-3-blood-bonds",
+      "titre": "Les Liens du destin, tome 3 : Blood Bonds",
+      "auteur": "J. Bree",
+      "couverture": "",
+      "resume": "Troisième tome de la saga de romantasy urbaine Les Liens du destin de J. Bree, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Reverse Harem",
+        "Enemies to Lovers",
+        "Soulmates",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Liens du destin",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "les-liens-du-destin-tome-4-forced-bonds",
+      "titre": "Les Liens du destin, tome 4 : Forced Bonds",
+      "auteur": "J. Bree",
+      "couverture": "",
+      "resume": "Quatrième tome de la saga de romantasy urbaine Les Liens du destin de J. Bree, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Reverse Harem",
+        "Soulmates",
+        "Forced Proximity",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Liens du destin",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-liens-du-destin-tome-5-tragic-bonds",
+      "titre": "Les Liens du destin, tome 5 : Tragic Bonds",
+      "auteur": "J. Bree",
+      "couverture": "",
+      "resume": "Cinquième tome de la saga de romantasy urbaine Les Liens du destin de J. Bree, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Reverse Harem",
+        "Soulmates",
+        "Forced Proximity",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Liens du destin",
+        "tome": "Tome 5",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "les-liens-du-destin-tome-6-unbroken-bonds",
+      "titre": "Les Liens du destin, tome 6 : Unbroken Bonds",
+      "auteur": "J. Bree",
+      "couverture": "",
+      "resume": "Sixième et dernier tome de la saga de romantasy urbaine Les Liens du destin de J. Bree, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Reverse Harem",
+        "Soulmates",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Liens du destin",
+        "tome": "Tome 6",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "moon-and-shadows-tome-1-sur-la-peau-des-sorcieres",
+      "titre": "Moon and Shadows, tome 1 : Sur la peau des sorcières",
+      "auteur": "Miranda Lyn",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de romantasy sombre Moon and Shadows de Miranda Lyn, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Féerique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Vampires"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Moon and Shadows",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "moon-and-shadows-tome-2-le-lien-des-sorcieres",
+      "titre": "Moon and Shadows, tome 2 : Le Lien des sorcières",
+      "auteur": "Miranda Lyn",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de romantasy sombre Moon and Shadows de Miranda Lyn, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Féerique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Vampires"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Moon and Shadows",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "moon-and-shadows-tome-3-la-malediction-des-sorcieres",
+      "titre": "Moon and Shadows, tome 3 : La Malédiction des sorcières",
+      "auteur": "Miranda Lyn",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie de romantasy sombre Moon and Shadows de Miranda Lyn, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Vampires"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Moon and Shadows",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "fallen-crows-tome-1-les-heritiers",
+      "titre": "Fallen Crows, tome 1 : Les Héritiers",
+      "auteur": "Émilie Chevallier",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de dark fantasy Fallen Crows d'Émilie Chevallier, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "Urban Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Dark Academia",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Fallen Crows",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "fallen-crows-tome-2-le-legs-du-corbeau",
+      "titre": "Fallen Crows, tome 2 : Le Legs du Corbeau",
+      "auteur": "Émilie Chevallier",
+      "couverture": "",
+      "resume": "Deuxième tome de la duologie de dark fantasy Fallen Crows d'Émilie Chevallier, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "Urban Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Dark Academia",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Fallen Crows",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "les-contes-cruels-tome-1-my-dark-beast",
+      "titre": "Les Contes cruels, tome 1 : My Dark Beast",
+      "auteur": "Olivia Wildenstein",
+      "couverture": "",
+      "resume": "Premier tome de la série de romantasy Les Contes cruels d'Olivia Wildenstein, réécriture sombre de conte publiée aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Féerique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Contes cruels",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "le-tisseur-du-roi-tome-1",
+      "titre": "Le Tisseur du roi, tome 1",
+      "auteur": "Lydia Brasington",
+      "couverture": "",
+      "resume": "Premier tome de la série de romantasy Le Tisseur du roi de Lydia Brasington, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Le Tisseur du roi",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-tisseur-du-roi-tome-2-lenfant-de-lether",
+      "titre": "Le Tisseur du roi, tome 2 : L'Enfant de l'éther",
+      "auteur": "Lydia Brasington",
+      "couverture": "",
+      "resume": "Deuxième tome de la série de romantasy Le Tisseur du roi de Lydia Brasington, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forbidden Love",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Le Tisseur du roi",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "le-chemin-des-cieux-tome-1-la-ou-brule-lazur",
+      "titre": "Le Chemin des cieux, tome 1 : Là où brûle l'azur",
+      "auteur": "E.J. Mellow",
+      "couverture": "",
+      "resume": "Premier tome de la série de romantasy Le Chemin des cieux d'E.J. Mellow, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Estivale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Le Chemin des cieux",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "les-sorts-de-la-vie-et-de-la-mort-tome-1-modern-divination",
+      "titre": "Les Sorts de la vie et de la mort, tome 1 : Modern Divination",
+      "auteur": "Isabel Agajanian",
+      "couverture": "",
+      "resume": "Premier tome de la série d'urban fantasy Les Sorts de la vie et de la mort d'Isabel Agajanian, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Grumpy / Sunshine"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Automnale",
+        "Cozy"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Sorts de la vie et de la mort",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "confidences-de-creatures-mal-lunees-tome-1",
+      "titre": "Confidences de créatures mal lunées, tome 1 : Le Cottage au potager ensorcelé",
+      "auteur": "Jessie Sylva",
+      "couverture": "",
+      "resume": "Premier tome de la série de cozy fantasy Confidences de créatures mal lunées de Jessie Sylva, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Small Town",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Botanique",
+        "Printanière",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Confidences de créatures mal lunées",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "la-main-de-la-bete",
+      "titre": "La Main de la Bête",
+      "auteur": "Michelle Wong",
+      "couverture": "",
+      "resume": "Roman de dark romantasy de Michelle Wong publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-tour-des-immortels",
+      "titre": "La Tour des Immortels",
+      "auteur": "Orlane Gray",
+      "couverture": "",
+      "resume": "Roman de fantasy d'Orlane Gray publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Féerique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "la-cite-des-femmes",
+      "titre": "La Cité des femmes",
+      "auteur": "Orlane Gray",
+      "couverture": "",
+      "resume": "Roman de fantasy d'Orlane Gray publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale",
+        "Féerique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "bloodguard",
+      "titre": "Bloodguard",
+      "auteur": "Cecy Robson",
+      "couverture": "",
+      "resume": "Roman de romantasy épique de Cecy Robson publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Grumpy / Sunshine"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Monstres"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "ce-qui-hante-les-murs",
+      "titre": "Ce qui hante les murs",
+      "auteur": "Hollie Nelson",
+      "couverture": "",
+      "resume": "Roman de dark fantasy gothique de Hollie Nelson publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Morally Grey",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Fantômes & Esprits",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "le-grand-maitre-de-la-cultivation-demoniaque-tome-1",
+      "titre": "Le Grand Maître de la Cultivation Démoniaque, tome 1",
+      "auteur": "Mo Xiang Tong Xiu",
+      "couverture": "",
+      "resume": "Premier tome de la saga de fantasy xianxia Le Grand Maître de la Cultivation Démoniaque de Mo Xiang Tong Xiu, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Second Chance",
+        "Soulmates",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Gothique",
+        "Épique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Le Grand Maître de la Cultivation Démoniaque",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "le-grand-maitre-de-la-cultivation-demoniaque-tome-2",
+      "titre": "Le Grand Maître de la Cultivation Démoniaque, tome 2",
+      "auteur": "Mo Xiang Tong Xiu",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de fantasy xianxia Le Grand Maître de la Cultivation Démoniaque de Mo Xiang Tong Xiu, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Second Chance",
+        "Soulmates",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Gothique",
+        "Épique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Le Grand Maître de la Cultivation Démoniaque",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "le-grand-maitre-de-la-cultivation-demoniaque-tome-3",
+      "titre": "Le Grand Maître de la Cultivation Démoniaque, tome 3",
+      "auteur": "Mo Xiang Tong Xiu",
+      "couverture": "",
+      "resume": "Troisième tome de la saga de fantasy xianxia Le Grand Maître de la Cultivation Démoniaque de Mo Xiang Tong Xiu, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Second Chance",
+        "Soulmates",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Gothique",
+        "Épique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Le Grand Maître de la Cultivation Démoniaque",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "le-grand-maitre-de-la-cultivation-demoniaque-tome-4",
+      "titre": "Le Grand Maître de la Cultivation Démoniaque, tome 4",
+      "auteur": "Mo Xiang Tong Xiu",
+      "couverture": "",
+      "resume": "Quatrième tome de la saga de fantasy xianxia Le Grand Maître de la Cultivation Démoniaque de Mo Xiang Tong Xiu, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Second Chance",
+        "Soulmates",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Gothique",
+        "Épique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Le Grand Maître de la Cultivation Démoniaque",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "le-grand-maitre-de-la-cultivation-demoniaque-tome-5",
+      "titre": "Le Grand Maître de la Cultivation Démoniaque, tome 5",
+      "auteur": "Mo Xiang Tong Xiu",
+      "couverture": "",
+      "resume": "Cinquième et dernier tome de la saga de fantasy xianxia Le Grand Maître de la Cultivation Démoniaque de Mo Xiang Tong Xiu, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Second Chance",
+        "Soulmates",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Gothique",
+        "Épique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Le Grand Maître de la Cultivation Démoniaque",
+        "tome": "Tome 5",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "la-benediction-des-cieux-tome-1",
+      "titre": "La Bénédiction des Cieux, tome 1",
+      "auteur": "Mo Xiang Tong Xiu",
+      "couverture": "",
+      "resume": "Premier tome de la saga de fantasy xianxia La Bénédiction des Cieux de Mo Xiang Tong Xiu, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Soulmates",
+        "Second Chance",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Féerique",
+        "Épique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Fantômes & Esprits",
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Bénédiction des Cieux",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "la-benediction-des-cieux-tome-2",
+      "titre": "La Bénédiction des Cieux, tome 2",
+      "auteur": "Mo Xiang Tong Xiu",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de fantasy xianxia La Bénédiction des Cieux de Mo Xiang Tong Xiu, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Soulmates",
+        "Second Chance",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Féerique",
+        "Épique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Fantômes & Esprits",
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Bénédiction des Cieux",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "la-benediction-des-cieux-tome-3",
+      "titre": "La Bénédiction des Cieux, tome 3",
+      "auteur": "Mo Xiang Tong Xiu",
+      "couverture": "",
+      "resume": "Troisième tome de la saga de fantasy xianxia La Bénédiction des Cieux de Mo Xiang Tong Xiu, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Soulmates",
+        "Second Chance",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Féerique",
+        "Épique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Fantômes & Esprits",
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Bénédiction des Cieux",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "la-benediction-des-cieux-tome-4",
+      "titre": "La Bénédiction des Cieux, tome 4",
+      "auteur": "Mo Xiang Tong Xiu",
+      "couverture": "",
+      "resume": "Quatrième tome de la saga de fantasy xianxia La Bénédiction des Cieux de Mo Xiang Tong Xiu, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Soulmates",
+        "Second Chance",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Féerique",
+        "Épique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Fantômes & Esprits",
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Bénédiction des Cieux",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-benediction-des-cieux-tome-5",
+      "titre": "La Bénédiction des Cieux, tome 5",
+      "auteur": "Mo Xiang Tong Xiu",
+      "couverture": "",
+      "resume": "Cinquième tome de la saga de fantasy xianxia La Bénédiction des Cieux de Mo Xiang Tong Xiu, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Soulmates",
+        "Second Chance",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Féerique",
+        "Épique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Fantômes & Esprits",
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Bénédiction des Cieux",
+        "tome": "Tome 5",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-vengeance-ecarlate",
+      "titre": "La Vengeance écarlate",
+      "auteur": "Keliane Ravencroft",
+      "couverture": "",
+      "resume": "Premier tome de la saga de fantasy maritime de Keliane Ravencroft, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique",
+        "Estivale"
+      ],
+      "creatures": [
+        "Sirènes & Tritons",
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "le-chant-du-kraken",
+      "titre": "Le Chant du Kraken",
+      "auteur": "Keliane Ravencroft",
+      "couverture": "",
+      "resume": "Roman de fantasy maritime de Keliane Ravencroft publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique",
+        "Estivale"
+      ],
+      "creatures": [
+        "Sirènes & Tritons",
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-lamentations-de-la-sirene",
+      "titre": "Les Lamentations de la Sirène",
+      "auteur": "Keliane Ravencroft",
+      "couverture": "",
+      "resume": "Roman de fantasy maritime de Keliane Ravencroft publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique",
+        "Estivale"
+      ],
+      "creatures": [
+        "Sirènes & Tritons",
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "la-conque-dallegeance",
+      "titre": "La Conque d'Allégeance",
+      "auteur": "Keliane Ravencroft",
+      "couverture": "",
+      "resume": "Roman de fantasy maritime de Keliane Ravencroft publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique",
+        "Estivale"
+      ],
+      "creatures": [
+        "Sirènes & Tritons",
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-serment-empoisonne",
+      "titre": "Le serment empoisonné",
+      "auteur": "Hailey Turner",
+      "couverture": "",
+      "resume": "Première partie du premier tome de la saga d'epic fantasy de Hailey Turner, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "The Infernal War Saga",
+        "tome": "Tome 1 - Partie 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "le-serment-empoisonne-partie-2",
+      "titre": "Le serment empoisonné – Partie 2",
+      "auteur": "Hailey Turner",
+      "couverture": "",
+      "resume": "Seconde partie du premier tome de la saga d'epic fantasy de Hailey Turner, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "The Infernal War Saga",
+        "tome": "Tome 1 - Partie 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "la-chute-du-palais-imperial-partie-1",
+      "titre": "La Chute du palais impérial – Partie 1",
+      "auteur": "Hailey Turner",
+      "couverture": "",
+      "resume": "Première partie du deuxième tome de la saga d'epic fantasy de Hailey Turner, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "The Infernal War Saga",
+        "tome": "Tome 2 - Partie 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-chute-du-palais-imperial-partie-2",
+      "titre": "La Chute du palais impérial – Partie 2",
+      "auteur": "Hailey Turner",
+      "couverture": "",
+      "resume": "Seconde partie du deuxième tome de la saga d'epic fantasy de Hailey Turner, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "The Infernal War Saga",
+        "tome": "Tome 2 - Partie 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-lumieres-de-loutremonde",
+      "titre": "Les Lumières de l'Outremonde",
+      "auteur": "Hailey Turner",
+      "couverture": "",
+      "resume": "Suite de la saga d'epic fantasy de Hailey Turner, publiée aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "The Infernal War Saga",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "lombre-de-la-couronne",
+      "titre": "L'Ombre de la couronne",
+      "auteur": "Abigail Owen",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de romantasy d'Abigail Owen, publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Dominions",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-trone-vole",
+      "titre": "Le Trône volé",
+      "auteur": "Abigail Owen",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de romantasy d'Abigail Owen, publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Dominions",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-regne-des-tenebres",
+      "titre": "Le Règne des ténèbres",
+      "auteur": "Abigail Owen",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie de romantasy d'Abigail Owen, publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Found Family",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Dominions",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-fille-du-roi-pirate",
+      "titre": "La Fille du roi pirate",
+      "auteur": "Tricia Levenseller",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de fantasy maritime de Tricia Levenseller, publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Estivale",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Sirènes & Tritons"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Fille du roi pirate",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "la-vengeance-de-la-reine-pirate",
+      "titre": "La Vengeance de la reine pirate",
+      "auteur": "Tricia Levenseller",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie de fantasy maritime La Fille du roi pirate de Tricia Levenseller, publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Estivale",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Sirènes & Tritons"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Fille du roi pirate",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-forge-des-secrets",
+      "titre": "La Forge des secrets",
+      "auteur": "Tricia Levenseller",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de fantasy La Forge des secrets de Tricia Levenseller, publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Grumpy / Sunshine",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Forge des secrets",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "le-marteau-de-pouvoir",
+      "titre": "Le Marteau de pouvoir",
+      "auteur": "Tricia Levenseller",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie de fantasy La Forge des secrets de Tricia Levenseller, publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Grumpy / Sunshine",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Forge des secrets",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-trones-trahis",
+      "titre": "Les Trônes trahis",
+      "auteur": "Nesrine Ammari",
+      "couverture": "",
+      "resume": "Roman de romantasy de Nesrine Ammari publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-chant-de-la-tempete-tome-1",
+      "titre": "Le Chant de la tempête, tome 1",
+      "auteur": "Nesrine Ammari",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de romantasy maritime de Nesrine Ammari, publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique"
+      ],
+      "creatures": [
+        "Sirènes & Tritons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Le Chant de la tempête",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "lappel-des-abysses-tome-2",
+      "titre": "L'Appel des abysses, tome 2",
+      "auteur": "Nesrine Ammari",
+      "couverture": "",
+      "resume": "Deuxième tome de la duologie de romantasy maritime de Nesrine Ammari, publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique"
+      ],
+      "creatures": [
+        "Sirènes & Tritons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Le Chant de la tempête",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "never-ever-after",
+      "titre": "Never Ever After",
+      "auteur": "Sue-Lynn Tan",
+      "couverture": "",
+      "resume": "Roman de fantasy d'inspiration asiatique et réécriture de conte de Sue-Lynn Tan, publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "la-fille-de-la-deesse-de-la-lune",
+      "titre": "La Fille de la déesse de la lune",
+      "auteur": "Sue-Lynn Tan",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de fantasy mythologique chinoise Le Royaume céleste de Sue-Lynn Tan, publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forbidden Love",
+        "Friends to Lovers",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Dragons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Le Royaume céleste",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "le-royaume-celeste",
+      "titre": "Le Royaume céleste",
+      "auteur": "Sue-Lynn Tan",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie de fantasy mythologique chinoise Le Royaume céleste de Sue-Lynn Tan, publié chez Hugo Stardust.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forbidden Love",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Dragons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Le Royaume céleste",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
     }
   ]
 }

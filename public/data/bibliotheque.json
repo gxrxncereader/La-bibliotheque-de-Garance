@@ -1,5 +1,5 @@
 {
-  "version": "1.3",
+  "version": "1.4",
   "misAJourLe": "2026-12-11",
   "taxonomie": {
     "genres": [
@@ -34,8 +34,10 @@
       "Hivernale",
       "Automnale",
       "Estivale",
-      "Printanière & Botanique",
+      "Printanière",
+      "Botanique",
       "Cozy",
+      "Humoristique",
       "Gothique",
       "Dark Academia",
       "Féerique",
@@ -239,7 +241,7 @@
       ],
       "ambiances": [
         "Féerique",
-        "Printanière & Botanique",
+        "Printanière",
         "Épique"
       ],
       "infosComplementaires": {
@@ -482,7 +484,7 @@
       ],
       "ambiances": [
         "Féerique",
-        "Printanière & Botanique",
+        "Botanique",
         "Gothique",
         "Épique"
       ],
@@ -526,8 +528,9 @@
       ],
       "ambiances": [
         "Cozy",
-        "Automnale",
-        "Printanière & Botanique"
+        "Humoristique",
+        "Botanique",
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "Glimmer Falls",
@@ -567,7 +570,7 @@
       ],
       "ambiances": [
         "Épique",
-        "Printanière & Botanique",
+        "Printanière",
         "Automnale"
       ],
       "infosComplementaires": {
@@ -725,6 +728,7 @@
       ],
       "ambiances": [
         "Cozy",
+        "Humoristique",
         "Estivale"
       ],
       "infosComplementaires": {
@@ -1198,7 +1202,7 @@
       "ambiances": [
         "Asie de l'Est",
         "Féerique",
-        "Printanière & Botanique",
+        "Printanière",
         "Épique"
       ],
       "infosComplementaires": {
@@ -1746,7 +1750,7 @@
       ],
       "ambiances": [
         "Féerique",
-        "Printanière & Botanique",
+        "Botanique",
         "Automnale",
         "Gothique"
       ],
@@ -1946,9 +1950,9 @@
       ],
       "ambiances": [
         "Cozy",
-        "Printanière & Botanique",
+        "Botanique",
         "Maritime",
-        "Estivale"
+        "Humoristique"
       ],
       "infosComplementaires": {
         "serie": "Roman indépendant",
@@ -2271,7 +2275,8 @@
       ],
       "ambiances": [
         "Féerique",
-        "Printanière & Botanique",
+        "Botanique",
+        "Printanière",
         "Hivernale"
       ],
       "infosComplementaires": {
@@ -2369,6 +2374,2273 @@
         "Dieux & Créatures mythiques"
       ],
       "spicy": 1
+    },
+    {
+      "id": "le-pendu",
+      "titre": "Le Pendu",
+      "auteur": "K. D. Edwards",
+      "couverture": "",
+      "resume": "Maintenant que Rune Saint John a retrouvé sa place au sein de Nouvelle-Atlantide, il tente de reconstruire sa maison tout en protégeant ceux qu'il considère comme sa famille. Mais la paix reste illusoire lorsque le Pendu, l'un des plus puissants et redoutables seigneurs des Arcanes, exige son aide pour une mission périlleuse qui met en danger la vie de son compagnon Brand. Entre menaces politiques, loyautés indéfectibles et humour incisif, Rune devra puiser dans toutes ses ressources arcaniques pour survivre.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-10-15",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Tarot",
+        "Romance MM"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey",
+        "Friends to Lovers"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique",
+        "Gothique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Arcanes du Tarot",
+        "tome": "Tome 2 (Série en cours)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "le-trone-de-sablier",
+      "titre": "Le Trône de Sablier",
+      "auteur": "K. D. Edwards",
+      "couverture": "",
+      "resume": "Alors que Rune Saint John prépare son accession officielle et veille sur sa nouvelle famille à la Cour du Soleil, les tensions entre les grandes maisons arcaniques de Nouvelle-Atlantide atteignent leur paroxysme. Un affrontement autour du mystérieux Trône de Sablier menace de faire ressurgir les pires fantômes de son passé tout en ébranlant l'équilibre entier de l'île. Porté par une magie spectaculaire, des réparties mordantes et des liens d'une profonde tendresse, ce troisième tome marque un tournant décisif.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-10-14",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Tarot",
+        "Romance MM"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Slow Burn",
+        "Second Chance"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique",
+        "Gothique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Arcanes du Tarot",
+        "tome": "Tome 3 (Série en cours)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "arborescentes",
+      "titre": "Arborescentes",
+      "auteur": "Frédéric Dupuy",
+      "couverture": "",
+      "resume": "Dans un univers fascinant façonné par des forêts colossales où le végétal dicte sa loi aux civilisations humaines, les destins s'entrelacent à l'ombre de canopées millénaires. Face aux bouleversements qui menacent l'équilibre entre les peuples et la nature vivante, des personnages aux convictions opposées doivent apprendre à décrypter la mémoire ancienne des arbres. Une fresque sensorielle et poétique où la botanique devient le cœur battant d'une grande aventure fantasy.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-10-13",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Botanique",
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Roman indépendant",
+        "tome": "One-shot",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "l-etroit-chemin-entre-les-souhaits",
+      "titre": "L'Étroit Chemin entre les souhaits",
+      "auteur": "Patrick Rothfuss",
+      "couverture": "",
+      "resume": "À Newarre, Bast — le charmant et redoutable apprenti faé de l'aubergiste Kote — passe ses journées à troquer des secrets, des faveurs et de petits enchantements avec les habitants du village. Fidèle aux lois anciennes de l'échange qui régissent le peuple de Féerie, il jongle entre malice, générosité et imprudence au fil d'une journée pas tout à fait comme les autres. Ce conte délicat et lumineux invite à retrouver toute la musicalité et la magie de la Chronique du Tueur de Roi.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-10-12",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Cozy Fantasy",
+        "Faës",
+        "Magie"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Small Town",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Automnale",
+        "Cozy",
+        "Botanique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Chronique du Tueur de Roi",
+        "tome": "Roman compagnon (One-shot)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "une-maree-d-acier-noir",
+      "titre": "Une marée d'acier noir",
+      "auteur": "Anthony Ryan",
+      "couverture": "",
+      "resume": "Après un siècle de paix fragile, un empire militaire guidé par un prophète fanatique prépare une invasion sans précédent au-delà des mers. Pour enrayer cette marée d'acier, un jeune scribe idéaliste, une guerrière redoutée et un espion aux méthodes impitoyables se retrouvent projetés au cœur d'un conflit titanesque. Anthony Ryan signe le premier tome magistral d'une grande saga d'epic fantasy mêlant batailles navales, intrigues politiques et magie ancienne.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-10-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Épique",
+        "Maritime",
+        "Hivernale"
+      ],
+      "creatures": [
+        "Dragons",
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "L'Âge de la Colère",
+        "tome": "Tome 1 (Trilogie en cours)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "le-prince-du-desert",
+      "titre": "Le Prince du Désert",
+      "auteur": "Peter V. Brett",
+      "couverture": "",
+      "resume": "Quinze ans après la grande bataille qui a repoussé les démons, une nouvelle génération d'héritiers grandit dans l'ombre des légendes qui ont sauvé l'humanité. Olive Paper et Darin Bales refusent le destin tout tracé par leurs parents célèbres, jusqu'au jour où les signes d'un retour démoniaque les forcent à quitter leurs certitudes. Entre sables brûlants, runes protectrices et héritages écrasants, ce nouveau cycle ouvre une épopée aussi sombre qu'haletante.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-10-10",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Démons"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Monde arabe & Perse",
+        "Estivale"
+      ],
+      "creatures": [
+        "Démons & Anges",
+        "Monstres"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Le Cycle du Crépuscule",
+        "tome": "Tome 1 (Trilogie)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "the-foxglove-king",
+      "titre": "The Foxglove King",
+      "auteur": "Hannah Whitten",
+      "couverture": "",
+      "resume": "Lore survit dans les bas-fonds de Dellaire en vendant des poisons tout en cachant un pouvoir interdit : la Mortem, la magie des morts. Capturée par les prêtres-guerriers du roi August après une opération qui tourne mal, elle se voit offrir un marché pour échapper à l'exécution : enquêter sur une série de meurtres mystérieux liés à une secte occulte. Prise entre un moine tourmenté et un prince héritier au charme vénéneux, Lore découvre que la cour royale cache des secrets plus mortels que n'importe quel poison.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-10-09",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "Magie",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Forced Proximity",
+        "Forbidden Love",
+        "Slow Burn",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Botanique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Cour de Nightshade",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "the-hemlock-queen",
+      "titre": "The Hemlock Queen",
+      "auteur": "Hannah Whitten",
+      "couverture": "",
+      "resume": "Après la chute dramatique du roi August et l'éveil d'une magie ancienne au cœur de Dellaire, Lore se retrouve malgré elle au centre des luttes pour le trône. Tandis que le nouveau souverain tente de consolider son règne fragile et que des forces divines menacent de consumer le royaume, elle doit maîtriser ses propres pouvoirs nécromantiques avant qu'ils ne la détruisent. Entre passions tourmentées, plantes vénéneuses et complots religieux, la reine de ciguë entre dans l'arène.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-10-08",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "Magie",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Forbidden Love",
+        "Slow Burn",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Botanique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Cour de Nightshade",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "the-nightshade-god",
+      "titre": "The Nightshade God",
+      "auteur": "Hannah Whitten",
+      "couverture": "",
+      "resume": "Dans ce dernier volet incandescent de la trilogie Nightshade, le voile entre le monde des vivants et celui des dieux déchus menace de se déchirer définitivement. Contrainte de faire face aux conséquences de ses alliances et de ses sentiments déchirés entre Bastian et Gabriel, Lore engage un ultime combat pour sauver Dellaire de l'anéantissement. Une conclusion gothique, fleurie de poisons et vibrante de sacrifices.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-10-07",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "Magie",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Forbidden Love",
+        "Found Family",
+        "Second Chance"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Botanique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Cour de Nightshade",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "for-the-throne",
+      "titre": "For the Throne",
+      "auteur": "Hannah Whitten",
+      "couverture": "",
+      "resume": "Suite directe de For the Wolf, ce second tome plonge au cœur des terres d'ombre où Red et le Loup tentent d'empêcher les anciens rois d'être libérés, tandis que Neve, la sœur jumelle de Red, lutte pour survivre dans une prison de brume et de cendres. Pour sauver sa sœur et protéger le royaume de la corruption de la forêt, chacune devra affronter ses propres ténèbres et des alliances aussi troublantes qu'inattendues. Une réécriture sombre et envoûtante des contes forestiers.",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-10-06",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "Contes",
+        "Magie"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Botanique",
+        "Féerique"
+      ],
+      "creatures": [
+        "Monstres",
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Wilderwood",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "the-last-binding-tome-3-a-power-unbound",
+      "titre": "The Last Binding, tome 3 : A Power Unbound",
+      "auteur": "Freya Marske",
+      "couverture": "",
+      "resume": "Dans l'Angleterre édouardienne secrètement tissée de magie, Jack Alston, le cynique Lord Hawthorn, pensait tourner le dos aux intrigues occultes après un drame personnel. Mais lorsqu'une conspiration menace de s'emparer du Dernier Contrat, il est contraint de collaborer avec Alan Ross, un journaliste aussi audacieux que séduisant qui ne lui laisse aucun répit. Entre manoirs enchantés, mystères ésotériques et passion dévorante, ce tome final conclut brillamment la trilogie.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-10-05",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Romance MM",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Dark Academia"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "The Last Binding",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "les-heritiers-d-ungardia-tome-1-l-ascension-d-une-heritiere",
+      "titre": "Les Héritiers d'Ungardia, tome 1 : L'Ascension d'une héritière",
+      "auteur": "Chloe C. Peñaranda",
+      "couverture": "",
+      "resume": "Dans un royaume déchiré par des guerres anciennes entre les cours faës et les mortels, Astrid est une jeune femme privée de souvenirs qui tente de survivre au jour le jour. Lorsque sa route croise celle d'un guerrier mystérieux et dangereux lié aux plus hautes sphères du pouvoir, elle découvre que son sang renferme un secret capable de bouleverser l'équilibre d'Ungardia. Ce premier tome ouvre une vaste saga de romantasy portée par la magie, les révélations et une tension brûlante.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-10-04",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Faës",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity",
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique",
+        "Gothique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Héritiers d'Ungardia",
+        "tome": "Tome 1 (Saga en 6 tomes)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-heritiers-d-ungardia-tome-2-la-puissance-d-une-reine",
+      "titre": "Les Héritiers d'Ungardia, tome 2 : La Puissance d'une reine",
+      "auteur": "Chloe C. Peñaranda",
+      "couverture": "",
+      "resume": "Tandis que les révélations sur ses origines redessinent son destin, Astrid doit apprendre à maîtriser sa magie naissante et à s'imposer face à des cours rivales qui convoitent sa chute. Les alliances politiques se révèlent plus fragiles que jamais et la confiance devient une arme à double tranchant. Entre épreuves de pouvoir et sentiments interdits, la jeune héritière forge peu à peu sa véritable stature de reine.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-10-03",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Faës",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forbidden Love",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique",
+        "Gothique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Héritiers d'Ungardia",
+        "tome": "Tome 2 (Saga en 6 tomes)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-heritiers-d-ungardia-tome-3-le-trone-de-cendres",
+      "titre": "Les Héritiers d'Ungardia, tome 3 : Le Trône de cendres",
+      "auteur": "Chloe C. Peñaranda",
+      "couverture": "",
+      "resume": "Alors que l'ombre d'un conflit généralisé s'étend sur Ungardia, Astrid et ses alliés affrontent des trahisons qui menacent d'anéantir tout ce qu'ils ont bâti. Au cœur des ruines et des secrets enfouis, chacun doit choisir jusqu'où aller pour défendre la couronne et ceux qu'il aime. Un troisième volet haletant où la magie se fait plus sombre et les enjeux toujours plus élevés.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-10-02",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Faës",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique",
+        "Hivernale"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Héritiers d'Ungardia",
+        "tome": "Tome 3 (Saga en 6 tomes)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-heritiers-d-ungardia-tome-4-la-guerre-des-trois-cours",
+      "titre": "Les Héritiers d'Ungardia, tome 4 : La Guerre des trois cours",
+      "auteur": "Chloe C. Peñaranda",
+      "couverture": "",
+      "resume": "Les trois cours d'Ungardia basculent ouvertement dans la guerre, entraînant royaumes, alliances et cœurs dans une tempête sans merci. Séparés par les lignes ennemies et poursuivis par de redoutables adversaires, Astrid et ses compagnons luttent pour unir les forces dispersées avant qu'il ne soit trop tard. Stratégies militaires, sacrifices et passions passionnées rythment ce quatrième tome explosif.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-10-01",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Faës",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Found Family",
+        "Forbidden Love",
+        "Second Chance"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique",
+        "Gothique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Héritiers d'Ungardia",
+        "tome": "Tome 4 (Saga en 6 tomes)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-heritiers-d-ungardia-tome-5-l-epee-de-braise",
+      "titre": "Les Héritiers d'Ungardia, tome 5 : L'Épée de braise",
+      "auteur": "Chloe C. Peñaranda",
+      "couverture": "",
+      "resume": "À l'approche du dénouement, les anciens serments et les prophéties oubliées ressurgissent pour réclamer leur dû sur les terres ravagées d'Ungardia. Tandis que la quête d'une arme légendaire cristallise tous les espoirs de victoire, les liens qui unissent les héros sont mis à leur plus dure épreuve. Un avant-dernier tome intense où chaque décision prépare l'affrontement ultime.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-30",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Faës",
+        "Magie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Forbidden Love",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Héritiers d'Ungardia",
+        "tome": "Tome 5 (Saga en 6 tomes)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-heritiers-d-ungardia-tome-6-la-flamme-du-phenix",
+      "titre": "Les Héritiers d'Ungardia, tome 6 : La Flamme du phénix",
+      "auteur": "Chloe C. Peñaranda",
+      "couverture": "",
+      "resume": "Ce sixième et dernier tome scelle le destin des Héritiers d'Ungardia dans une bataille finale où magie, flammes et loyauté décideront de l'avenir des trois cours. Après tant d'épreuves, de pertes et de révélations, Astrid doit embrasser toute l'étendue de sa puissance pour renaître des cendres et offrir une paix durable à son peuple. Une conclusion épique et émouvante qui clôt la grande fresque.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-29",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Faës",
+        "Magie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Soulmates",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique",
+        "Gothique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Héritiers d'Ungardia",
+        "tome": "Tome 6 (Saga terminée)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "l-ultime-brasier-tome-1-le-dernier-combat",
+      "titre": "L'Ultime Brasier, tome 1 : Le Dernier Combat",
+      "auteur": "Saara El-Arifi",
+      "couverture": "",
+      "resume": "Dans l'Empire wardien, la couleur du sang détermine la place de chacun : les Rouges règnent sans partage, les Bleus servent, et les Clairs sont réduits en esclavage. Sylah, élevée pour devenir la championne d'une rébellion brisée, noie ses regrets dans une drogue dangereuse jusqu'au jour où les épreuves impériales lui offrent une ultime chance de renverser le régime. Porté par un univers inspiré des mythologies africaines et arabes, ce premier tome éblouit par sa richesse politique et émotionnelle.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-28",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Intrigues politiques",
+        "Magie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Afrique de l'Ouest",
+        "Afrique du Nord",
+        "Monde arabe & Perse",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "L'Ultime Brasier",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "l-ultime-brasier-tome-2-l-echo-des-tambours",
+      "titre": "L'Ultime Brasier, tome 2 : L'Écho des tambours",
+      "auteur": "Saara El-Arifi",
+      "couverture": "",
+      "resume": "À la suite du soulèvement qui a ébranlé l'Empire, Sylah, Anoor et Hassa découvrent que la vérité sur les origines du sang et des anciens royaumes s'étend bien au-delà de leurs frontières. Tandis que la menace d'une guerre impitoyable se rapproche au rythme des tambours, les trois femmes doivent affronter des vérités bouleversantes sur leur propre passé et sur le prix de la liberté. Une suite puissante qui élargit brillamment le monde de la trilogie.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-27",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Intrigues politiques",
+        "Magie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Forbidden Love",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Afrique de l'Ouest",
+        "Monde arabe & Perse",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "L'Ultime Brasier",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "l-ultime-brasier-tome-3-l-enfant-du-feu",
+      "titre": "L'Ultime Brasier, tome 3 : L'Enfant du feu",
+      "auteur": "Saara El-Arifi",
+      "couverture": "",
+      "resume": "Dans ce dernier tome magistral, les empires s'affrontent et les anciens mensonges s'effondrent sous le poids de la révolution. Sylah, Anoor et Hassa doivent unir leurs forces dispersées pour briser définitivement les chaînes du sang et décider du monde qu'elles souhaitent bâtir sur les braises de l'ancien ordre. Une conclusion intense, engagée et inoubliable.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-26",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Intrigues politiques",
+        "Magie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Forbidden Love",
+        "Second Chance"
+      ],
+      "ambiances": [
+        "Afrique de l'Ouest",
+        "Monde arabe & Perse",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "L'Ultime Brasier",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-oiselles-de-nuit-tome-1-les-oiselles-de-nuit",
+      "titre": "Les Oiselles de Nuit, tome 1 : Les Oiselles de Nuit",
+      "auteur": "Kate J. Armstrong",
+      "couverture": "",
+      "resume": "Dans la vibrante cité de Simta, où la magie est officiellement proscrite, trois jeunes femmes dotées du don rare de transmettre leur pouvoir par un simple baiser vivent dans le plus grand secret. Connues sous le nom d'Oiselles de Nuit, Matilde, Æsa et Sayer naviguent entre salons dorés et ruelles dangereuses jusqu'à ce qu'un meurtre et un complot politique menacent de les démasquer. Un roman ensorcelant mêlant sororité, glamour des années folles et secrets mortels.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-25",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Magie",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Found Family",
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Estivale",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Oiselles de Nuit",
+        "tome": "Tome 1 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "les-oiselles-de-nuit-tome-2-les-oiselles-sauvages",
+      "titre": "Les Oiselles de Nuit, tome 2 : Les Oiselles sauvages",
+      "auteur": "Kate J. Armstrong",
+      "couverture": "",
+      "resume": "Après les bouleversements qui ont fait voler en éclats le secret des Oiselles de Nuit, la cité de Simta s'embrase entre partisans de la magie et chasseurs impitoyables. Contraintes de fuir ou de résister dans l'ombre, les jeunes femmes découvrent l'existence d'autres dons cachés et décident de reprendre la maîtrise de leur propre destin. Une conclusion vibrante qui célèbre la liberté, le courage et les liens indéfectibles.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-24",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Magie",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Found Family",
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Oiselles de Nuit",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "les-sept-saints-sans-visage-tome-1-les-sept-saints-sans-visage",
+      "titre": "Les Sept Saints sans visage, tome 1 : Les Sept Saints sans visage",
+      "auteur": "M. K. Lobb",
+      "couverture": "",
+      "resume": "Dans la cité d'Ombria, inspirée de l'Italie gothique, les Disciples bénis par les saints règnent d'une main de fer sur les simples mortels. Roz, jeune rebelle marquée par le deuil, mène une double vie tandis que Damian, son ancien amour devenu capitaine de la garde, enquête sur une série de meurtres rituels visant les favoris de l'Église. Contraints de collaborer malgré leurs blessures et leurs camps opposés, ils plongent dans les secrets les plus sombres de la foi et du pouvoir.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-23",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "Intrigues politiques",
+        "Magie"
+      ],
+      "tropes": [
+        "Second Chance",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Dark Academia"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Sept Saints sans visage",
+        "tome": "Tome 1 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "les-sept-saints-sans-visage-tome-2-les-disciples-de-chaos",
+      "titre": "Les Sept Saints sans visage, tome 2 : Les Disciples de Chaos",
+      "auteur": "M. K. Lobb",
+      "couverture": "",
+      "resume": "Alors que la cité d'Ombria vacille au bord de la révolution et que le masque des puissants tombe enfin, Roz et Damian doivent affronter les conséquences sanglantes de leurs révélations. Entre révolte populaire, trahisons religieuses et magie déchaînée, leurs convictions comme leurs sentiments sont mis à rude épreuve. Ce second tome clôt la duologie dans une atmosphère gothique tendue jusqu'à la dernière page.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-22",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "Intrigues politiques",
+        "Magie"
+      ],
+      "tropes": [
+        "Second Chance",
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Sept Saints sans visage",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "un-passe-englouti-tome-1-un-passe-englouti",
+      "titre": "Un passé englouti, tome 1 : Un passé englouti",
+      "auteur": "Ava Reid",
+      "couverture": "",
+      "resume": "Étudiante en architecture hantée depuis l'enfance par des visions de créatures féeriques, Effy Sayre trouve refuge dans Angharad, le célèbre roman de son auteur fétiche Emrys Myrddin. Lorsqu'elle est choisie pour restaurer le manoir délabré de l'écrivain, juché sur une falaise battue par les flots, elle se heurte à Preston Héloury, un jeune universitaire déterminé à prouver que Myrddin était un imposteur. Entre rivalité académique, brumes marines et folklore inquiétant, les deux étudiants découvrent que les contes cachent parfois une sombre vérité.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-21",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "Contes",
+        "Faës"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Grumpy / Sunshine",
+        "Réécriture de conte"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Gothique",
+        "Maritime",
+        "Automnale"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Un passé englouti",
+        "tome": "Tome 1 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "un-passe-englouti-tome-2-un-songe-illusoire",
+      "titre": "Un passé englouti, tome 2 : Un songe illusoire",
+      "auteur": "Ava Reid",
+      "couverture": "",
+      "resume": "De retour dans les couloirs rigides de l'université après les révélations de Hiraeth Manor, Effy et Preston tentent de faire reconnaître la vérité tout en affrontant les manœuvres d'une institution prête à tout pour préserver ses mythes. Alors que la frontière entre rêve, folklore et réalité continue de se brouiller, Effy se voit entraînée dans un nouveau mystère où les voix du passé refusent de se taire. Une suite atmosphérique, poétique et profondément envoûtante.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-20",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "Faës",
+        "Magie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Morally Grey",
+        "Forced Proximity",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Gothique",
+        "Maritime",
+        "Hivernale"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Un passé englouti",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "de-the-et-de-sang-tome-1-un-the-avant-la-tempete",
+      "titre": "De thé et de sang, tome 1 : Un thé avant la tempête",
+      "auteur": "Hafsah Faizal",
+      "couverture": "",
+      "resume": "Dans les rues brumeuses de White Roaring, Arthie Casimir dirige le Spindrift, un prestigieux salon de thé le jour qui se transforme la nuit en maison de sang clandestine fréquentée par les vampires les plus influents de la ville. Lorsque son établissement et son empire secret sont menacés, la jeune criminelle n'a d'autre choix que de monter un casse audacieux au cœur même de la société vampirique. Accompagnée d'une bande de hors-la-loi aussi brillants que dangereux, Arthie joue son va-tout dans un récit gothique délicieusement sombre.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-19",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Found Family",
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Vampires"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "De thé et de sang",
+        "tome": "Tome 1 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "de-the-et-de-sang-tome-2-un-nuage-de-sang",
+      "titre": "De thé et de sang, tome 2 : Un nuage de sang",
+      "auteur": "Hafsah Faizal",
+      "couverture": "",
+      "resume": "Suite directe d'Un thé avant la tempête : après les trahisons qui ont frappé le Spindrift, Arthie et son équipage doivent affronter une guerre ouverte dans l'ombre de l'empire et des clans vampiriques. Déterminée à protéger les siens et à faire payer les responsables de la chute de sa patrie, l'héroïne orchestre une riposte aussi impitoyable qu'ingénieuse. Un final palpitant mêlant vengeance, secrets de sang et loyautés indéfectibles.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-18",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Found Family",
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Second Chance"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Vampires"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "De thé et de sang",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-chroniques-de-castellane-tome-1-le-pare-lame",
+      "titre": "Les Chroniques de Castellane, tome 1 : Le Pare-Lame",
+      "auteur": "Cassandra Clare",
+      "couverture": "",
+      "resume": "Dans la somptueuse cité-État de Castellane, Kel, orphelin arraché à son enfance, a été élevé pour devenir le Pare-Lame : le sosie officiel du prince héritier Conor, destiné à prendre sa place face aux assassins. Dans un autre quartier de la ville, Lin Caster, jeune médecin issue d'un peuple marginalisé, rêve d'accéder à la magie ancienne pour sauver son amie malade. Lorsque leurs chemins se croisent à la faveur d'une conspiration visant la couronne, ils découvrent les dessous impitoyables d'une cité où chaque sourire cache une dague.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-17",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Intrigues politiques",
+        "Magie"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique",
+        "Maritime",
+        "Estivale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Chroniques de Castellane",
+        "tome": "Tome 1 (Série en cours)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-chroniques-de-castellane-tome-2-le-roi-chiffonnier",
+      "titre": "Les Chroniques de Castellane, tome 2 : Le Roi Chiffonnier",
+      "auteur": "Cassandra Clare",
+      "couverture": "",
+      "resume": "Après l'attentat qui a manqué de renverser la maison royale de Castellane, Kel doit continuer de protéger le prince Conor tout en naviguant entre ses sentiments interdits et ses alliances dangereuses avec le mystérieux Roi Chiffonnier, maître de la pègre. De son côté, Lin s'enfonce dans les secrets interdits de la magie alors que les tensions politiques menacent d'embraser toute la cité. Une suite ample, somptueuse et foisonnante d'intrigues.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-16",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Intrigues politiques",
+        "Magie"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique",
+        "Maritime"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Chroniques de Castellane",
+        "tome": "Tome 2 (Série en cours)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-dieux-dechus-tome-1-godkiller",
+      "titre": "Les Dieux déchus, tome 1 : Godkiller",
+      "auteur": "Hannah Kaner",
+      "couverture": "",
+      "resume": "Dans le royaume de Middren, où les dieux ont été bannis après une guerre sanglante, Kissen gagne sa vie comme tueuse de divinités illégales — un métier qui sied parfaitement à sa soif de vengeance. Sa route solitaire bascule lorsqu'elle accepte de conduire jusqu'à la cité en ruines de Blenraden une jeune noble nommée Inara, inexplicablement liée à un petit dieu des mensonges blancs, accompagnée d'un chevalier en quête de rédemption. Une aventure d'epic fantasy haletante, chaleureuse et redoutablement maîtrisée.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-15",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Forced Proximity",
+        "Morally Grey",
+        "Grumpy / Sunshine",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Dieux déchus",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-dieux-dechus-tome-2-sunbringer",
+      "titre": "Les Dieux déchus, tome 2 : Sunbringer",
+      "auteur": "Hannah Kaner",
+      "couverture": "",
+      "resume": "Après le cataclysme de Blenraden qui a réveillé d'anciennes divinités de feu, Middren se trouve au bord d'une nouvelle guerre de religion. Séparés par les événements, Inara, Skediceth, Elogast et Kissen doivent chacun affronter leurs propres démons et des ennemis toujours plus puissants afin d'empêcher un roi possédé de réduire le royaume en cendres. Une suite nerveuse et généreuse en révélations.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-14",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Dieux déchus",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "les-dieux-dechus-tome-3-faithbreaker",
+      "titre": "Les Dieux déchus, tome 3 : Faithbreaker",
+      "auteur": "Hannah Kaner",
+      "couverture": "",
+      "resume": "Dans ce dernier tome épique de la trilogie des Dieux déchus, les armées humaines et divines convergent vers un affrontement décisif pour l'avenir de Middren. Alors que le dieu du feu étend son emprise, Kissen, Inara, Skediceth et Elogast se retrouvent pour livrer leur bataille ultime au nom de la liberté et de ceux qu'ils ont choisi d'aimer. Un final vibrant qui conclut brillamment cette saga moderne.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-13",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Slow Burn",
+        "Second Chance"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Dieux déchus",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "ce-royaume-tisse-tome-1-un-royaume-tisse",
+      "titre": "Ce royaume tissé, tome 1 : Un royaume tissé",
+      "auteur": "Tahereh Mafi",
+      "couverture": "",
+      "resume": "Aux yeux du monde, Alizeh n'est qu'une humble servante voilée dans un royaume où les Djinns sont persécutés — nul ne soupçonne qu'elle est l'héritière oubliée de leur trône ancien. Son chemin croise celui du prince héritier Kamran, intrigué par cette jeune femme dont l'intelligence et la grâce défient les prophéties annonçant la mort du roi. Inspiré de la mythologie persane, ce premier tome somptueux tisse une romance interdite d'une élégance rare.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-12",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Slow Burn",
+        "Enemies to Lovers",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Monde arabe & Perse",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Ce royaume tissé",
+        "tome": "Tome 1 (Série en cours)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "ce-royaume-tisse-tome-2-ces-liens-que-nous-avons-tisses",
+      "titre": "Ce royaume tissé, tome 2 : Ces liens que nous avons tissés",
+      "auteur": "Tahereh Mafi",
+      "couverture": "",
+      "resume": "Enlevée au cœur d'un royaume rival par le redoutable et flamboyant roi Cyrus de Tulan, Alizeh découvre qu'un pacte diabolique lie son destin à celui de son ravisseur. Pendant ce temps, Kamran, bouleversé par la trahison et la perte, rassemble ses forces pour reconquérir son trône et retrouver celle qu'il refuse d'oublier. Entre passion magnétique, intrigues diplomatiques et magie des djinns, la tension atteint des sommets.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Monde arabe & Perse",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Ce royaume tissé",
+        "tome": "Tome 2 (Série en cours)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "ce-royaume-tisse-tome-3-ces-gloires-entrelacees",
+      "titre": "Ce royaume tissé, tome 3 : Ces gloires entrelacées",
+      "auteur": "Tahereh Mafi",
+      "couverture": "",
+      "resume": "Désormais liée par des enjeux politiques et magiques toujours plus périlleux au sein du palais de Tulan, Alizeh doit percer les secrets du contrat qui enchaîne Cyrus tout en décidant quelle souveraine elle souhaite devenir. Alors que Kamran approche avec son armée et que les forces anciennes s'agitent dans l'ombre, les sentiments et les couronnes entrent en collision. Un troisième tome somptueux et riche en rebondissements.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-10",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey",
+        "Arranged Marriage"
+      ],
+      "ambiances": [
+        "Monde arabe & Perse",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Ce royaume tissé",
+        "tome": "Tome 3 (Série en cours)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "chasse-nocturne",
+      "titre": "Chasse nocturne",
+      "auteur": "Alexandra Christo",
+      "couverture": "",
+      "resume": "Atia est une Nefas, une créature qui se nourrit des pires peurs des humains, mais sa vie bascule lorsqu'elle conclut un pacte dangereux pour sauver son propre peuple. Pourchassée par Silas, un ange guerrier chargé d'éradiquer les monstres, elle se retrouve contrainte de faire équipe avec son ennemi juré face à une menace encore plus terrible qui rôde dans la nuit. Entre chasse mortelle, réparties cinglantes et attirance interdite, ce one-shot gothique tient en haleine jusqu'au bout.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-09",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "Démons"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn",
+        "Monster Romance"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Hivernale"
+      ],
+      "creatures": [
+        "Monstres",
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Roman indépendant",
+        "tome": "One-shot",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-princes-des-peches-tome-1-le-trone-des-dechus",
+      "titre": "Les Princes des péchés, tome 1 : Le Trône des déchus",
+      "auteur": "Kerri Maniscalco",
+      "couverture": "",
+      "resume": "Prince de l'Envie, le redoutable souverain démoniaque voit son royaume menacé par une mystérieuse missive qui le lance dans un jeu d'énigmes mortel à travers le monde mortel et les cours démoniaques. Pour déchiffrer les indices, il s'associe malgré lui à Camilla Antonius, une artiste brillante et déterminée prête à tout pour sauver sa famille de la ruine. Entre bals masqués, malédictions sensuelles et joutes verbales enflammées, la tentation devient leur plus grand péril.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-08",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Démons",
+        "Faës"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Forbidden Love",
+        "Monster Romance"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Féerique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Démons & Anges",
+        "Faes & Fées"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Princes des péchés",
+        "tome": "Tome 1 (Série en cours)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-princes-des-peches-tome-2-le-trone-des-secrets",
+      "titre": "Les Princes des péchés, tome 2 : Le Trône des secrets",
+      "auteur": "Kerri Maniscalco",
+      "couverture": "",
+      "resume": "Le Prince de la Gourmandise, maître des excès et des secrets interdits, se trouve entraîné dans une enquête meurtrière qui secoue l'aristocratie surnaturelle. À ses côtés, Adriana Saint Luc, une jeune femme au tempérament indomptable bien décidée à découvrir la vérité sur un mystère familial, refuse de céder à son charme ravageur. Entre manoirs gothiques, complots vampiriques et passion torride, chaque secret révélé attise la flamme.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-07",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Démons",
+        "Vampires"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn",
+        "Monster Romance"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Hivernale"
+      ],
+      "creatures": [
+        "Démons & Anges",
+        "Vampires"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Princes des péchés",
+        "tome": "Tome 2 (Série en cours)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "une-lumiere-sans-pitie",
+      "titre": "Une lumière sans pitié",
+      "auteur": "Sophie Clark",
+      "couverture": "",
+      "resume": "Dans une Europe alternative ravagée par une guerre séculaire contre les démons, Selene est élevée au sein d'un ordre sacré pour devenir une exorciste redoutable, chargée de traquer les forces des ténèbres. Mais lorsqu'elle est envoyée en mission secrète au cœur d'une académie prestigieuse, sa route croise celle d'un jeune soldat au passé trouble dont les secrets ébranlent tout ce qu'on lui a appris à croire. Entre fanatisme, magie interdite et attirance dangereuse, la lumière se révèle parfois plus cruelle que l'ombre.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-06",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "Démons",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Forbidden Love",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Dark Academia",
+        "Épique"
+      ],
+      "creatures": [
+        "Démons & Anges",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Une lumière sans pitié",
+        "tome": "Tome 1 (Série)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "un-destin-forge-dans-le-feu-les-liens-d-erisocia",
+      "titre": "Un destin forgé dans le feu : Les Liens d'Erisocia",
+      "auteur": "Hazel McBride",
+      "couverture": "",
+      "resume": "Dans un royaume forgé par le feu et les serments anciens où la magie et les dragons façonnent le destin des lignées, une jeune femme au caractère farouche se voit imposer une union politique destinée à sceller une paix fragile. Confrontée à un époux aussi redoutable qu'énigmatique et aux intrigues d'une cour glaciale, elle refuse de n'être qu'un pion sur l'échiquier royal. Entre complots, pouvoirs ardents et passion naissante, le feu pourrait tout consumer ou tout unir.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-05",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dragons",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Hivernale",
+        "Gothique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Liens d'Erisocia",
+        "tome": "Tome 1 (Série)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "la-revanche-d-une-princesse",
+      "titre": "La Revanche d'une princesse",
+      "auteur": "Stephanie Burgis",
+      "couverture": "",
+      "resume": "Dans le royaume enchanteur d'Angland où les femmes gouvernent la politique et les hommes pratiquent la magie, une princesse pleine d'esprit refuse catégoriquement de se plier aux plans matrimoniaux qui lui sont imposés. Bien décidée à déjouer les intrigues de cour avec ruse, humour et quelques sortilèges inattendus, elle croise la route d'un adversaire aussi brillant qu'exaspérant. Une comédie fantasy pétillante, chaleureuse et irrésistiblement romantique.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-04",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "Romantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Arranged Marriage"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Humoristique",
+        "Printanière",
+        "Féerique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Roman indépendant",
+        "tome": "One-shot",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "parmi-les-fleurs-embrasees",
+      "titre": "Parmi les fleurs embrasées",
+      "auteur": "S.A. Chakraborty",
+      "couverture": "",
+      "resume": "Porté par un souffle épique et des paysages baignés de soleil, ce récit plonge dans un royaume de jardins flamboyants, de secrets anciens et de luttes de pouvoir où la magie s'éveille au cœur des braises. Confrontés à des choix décisifs entre loyauté, mémoire et survie, des personnages nuancés traversent une fresque riche en mythologie et en intrigues politiques. Un voyage dépaysant et envoûtant à la croisée du merveilleux et du drame.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-03",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Mythologie",
+        "Magie"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Found Family",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Monde arabe & Perse",
+        "Botanique",
+        "Épique",
+        "Estivale"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Roman indépendant",
+        "tome": "One-shot",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "feroce-deference",
+      "titre": "Féroce Déférence",
+      "auteur": "Rebecca Ross",
+      "couverture": "",
+      "resume": "Bien avant les événements de Divines Rivalités, Matilda est la plus jeune des divinités du clan d'Enva, née messagère des rêves et déchirée par la solitude au milieu des dieux. Un soir, elle répond à l'appel d'un jeune mortel nommé Vincent, nouant avec lui une correspondance secrète qui traverse les années tandis que la guerre entre les dieux gronde à l'horizon. Un roman lyrique, bouleversant et lumineux sur l'amour qui ose défier l'éternité.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-02",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Slow Burn",
+        "Friends to Lovers",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Printanière",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Univers Divines Rivalités",
+        "tome": "Préquel (One-shot)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "ce-coeur-empoisonne",
+      "titre": "Ce Cœur empoisonné",
+      "auteur": "Kalynn Bayron",
+      "couverture": "",
+      "resume": "Depuis son enfance à Brooklyn, Briseis possède un don extraordinaire : d'un simple effleurement, elle fait éclore les plantes et reste immunisée contre les poisons les plus mortels. Lorsqu'elle hérite soudainement d'un domaine isolé dans le nord de l'État de New York ayant appartenu à sa famille biologique, elle y découvre un jardin secret rempli des végétaux les plus toxiques au monde. Mais des inconnus inquiétants convoitent l'héritage caché dans cette serre, et Briseis doit percer le mystère mythologique de sa lignée.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-09-01",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie",
+        "Magie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Small Town",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Botanique",
+        "Gothique",
+        "Estivale"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Ce Cœur empoisonné",
+        "tome": "Tome 1 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "ce-funeste-destin",
+      "titre": "Ce Funeste destin",
+      "auteur": "Kalynn Bayron",
+      "couverture": "",
+      "resume": "Pour sauver sa mère frappée par une malédiction mortelle, Briseis doit retrouver le dernier fragment d'un artefact mythique lié à la légende de Médée avant ses ennemis. Accompagnée de ses proches et de Marie, la jeune femme qui fait battre son cœur, elle s'engage dans une course contre la montre où la magie botanique et les secrets des dieux anciens s'entremêlent. Un second volet riche en tension, en mystères végétaux et en courage.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-08-31",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie",
+        "Magie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Botanique",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Ce Cœur empoisonné",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "cendrillon-est-morte",
+      "titre": "Cendrillon est morte",
+      "auteur": "Kalynn Bayron",
+      "couverture": "",
+      "resume": "Deux cents ans après la mort de Cendrillon, toutes les jeunes filles du royaume de Lille sont contraintes d'assister au bal annuel où les hommes les choisissent comme épouses, sous peine de disparaître à jamais. Sophia refuse ce destin et rêve plutôt de fuir avec son amie d'enfance Erin ; la nuit du bal, elle s'échappe et trouve refuge auprès de Constance, la dernière descendante de l'une des belles-sœurs de Cendrillon. Ensemble, elles décident de renverser le roi et de révéler le mensonge qui fonde le conte.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-08-30",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Contes"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Forbidden Love",
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Gothique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Roman indépendant",
+        "tome": "One-shot",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "l-encyclopedie-feerique-d-emily-wilde",
+      "titre": "L'Encyclopédie féerique d'Emily Wilde",
+      "auteur": "Heather Fawcett",
+      "couverture": "",
+      "resume": "Professeure à Cambridge et plus grande spécialiste mondiale des fées, Emily Wilde est bien plus à l'aise au milieu de ses livres qu'en compagnie d'autres humains. Pour achever sa grande encyclopédie, elle s'installe dans le village glacial et isolé de Hrafnsvik afin d'étudier une espèce rare de Peuple Caché. Son calme vole en éclats lorsque Wendell Bambleby, son collègue rival aussi charmeur qu'irritant — et étonnamment mystérieux —, débarque à l'improviste pour l'aider. Un journal de terrain délicieusement spirituel, cozy et féerique.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-08-29",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "Romantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Féerique",
+        "Cozy",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Emily Wilde",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "l-atlas-enchante-d-emily-wilde",
+      "titre": "L'Atlas enchanté d'Emily Wilde",
+      "auteur": "Heather Fawcett",
+      "couverture": "",
+      "resume": "Forte du succès de son encyclopédie, Emily Wilde se lance dans un projet encore plus ambitieux : cartographier les royaumes de Féerie, ce qui la conduit jusqu'aux Alpes autrichiennes aux côtés de l'irrésistible Wendell Bambleby. Mais tandis qu'elle cherche la porte qui mène au royaume perdu de Wendell, des assassins féeriques et d'anciennes malédictions se mettent sur leur piste. Humour savant, tendresse et merveilleux rythment cette deuxième expédition inoubliable.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-08-28",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "Romantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Friends to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Cozy",
+        "Humoristique",
+        "Dark Academia"
+      ],
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Emily Wilde",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "celui-qui-devait-mourir",
+      "titre": "Celui qui devait mourir",
+      "auteur": "Camilla Raines",
+      "couverture": "",
+      "resume": "Dans un monde régi par des rituels sombres et des pactes de sang impitoyables, un destin implacable unit deux adversaires que tout condamne à s'affronter. Pris dans un engrenage de secrets familiaux, de magie interdite et de manipulations, chacun doit démêler le vrai du faux pour échapper à la sentence qui pèse sur sa vie. Un premier tome gothique et haletant porté par une tension psychologique et romantique constante.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-08-27",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Dark Academia"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Celui qui devait mourir",
+        "tome": "Tome 1 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "celui-qui-voulait-vivre",
+      "titre": "Celui qui voulait vivre",
+      "auteur": "Camilla Raines",
+      "couverture": "",
+      "resume": "Après les révélations bouleversantes du premier volet, la lutte pour la survie prend une tournure encore plus sombre alors que les anciennes prophéties s'accomplissent. Déchirés entre loyauté, vengeance et un attachement qui défie toutes les règles, les protagonistes doivent unir leurs forces pour briser le cycle mortel qui les enchaîne. Une conclusion vibrante et pleine d'émotion.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-08-26",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forbidden Love",
+        "Second Chance",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique",
+        "Hivernale"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Celui qui devait mourir",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "all-of-us-villains-tome-1",
+      "titre": "All of Us Villains, tome 1",
+      "auteur": "Amanda Foody et C.L. Herman",
+      "couverture": "",
+      "resume": "À chaque génération, les sept familles fondatrices de la ville isolée d'Ilvernath désignent un jeune champion pour participer à un tournoi mortel dont le vainqueur obtient le contrôle exclusif d'une source de haute magie. Mais cette année, la parution d'un livre révélant leur secret au monde entier plonge la ville sous les projecteurs et bouleverse les règles du jeu. Alliances précaires, trahisons calculées et personnages moralement gris font de ce tournoi un récit addictif et redoutablement sombre.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-08-25",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forced Proximity",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Dark Academia"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "All of Us Villains",
+        "tome": "Tome 1 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "all-of-us-villains-tome-2-all-of-our-demise",
+      "titre": "All of Us Villains, tome 2 : All of Our Demise",
+      "auteur": "Amanda Foody et C.L. Herman",
+      "couverture": "",
+      "resume": "Alors que la malédiction d'Ilvernath s'intensifie et que le tournoi touche à sa phase la plus impitoyable, les champions survivants découvrent qu'une seule issue pourrait mettre fin à des siècles de bains de sang. Pour briser la malédiction, d'anciens ennemis doivent envisager l'impensable : se faire confiance au milieu des complots de leurs propres familles. Un final tendu, cruel et brillamment orchestré.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-08-24",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "All of Us Villains",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "l-empire-des-femmes-tome-1",
+      "titre": "L'Empire des femmes, tome 1",
+      "auteur": "Cassandre Lambert",
+      "couverture": "",
+      "resume": "Dans le royaume de Kaldée, les femmes détiennent l'ensemble des pouvoirs politiques, militaires et économiques tandis que les hommes sont cantonnés aux rôles domestiques. Élevée dans ce système matriarcal rigide, une jeune héroïne prometteuse voit ses certitudes vaciller lorsqu'elle découvre les failles et les injustices qui soutiennent l'Empire. Entre intrigues de cour, amitié, éveil critique et sentiments défendus, ce premier tome renverse brillamment les codes classiques.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-08-23",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale"
+      ],
+      "creatures": [],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "L'Empire des femmes",
+        "tome": "Tome 1 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "l-empire-des-femmes-tome-2",
+      "titre": "L'Empire des femmes, tome 2",
+      "auteur": "Cassandre Lambert",
+      "couverture": "",
+      "resume": "À la suite des bouleversements qui ont fissuré l'ordre établi de Kaldée, la révolte gronde et menace de plonger le royaume dans une guerre civile. Contraints de choisir leur camp et d'inventer un équilibre plus juste, les héros affrontent les manœuvres impitoyables des puissants tout en luttant pour protéger ceux qu'ils aiment. Une conclusion engagée, émouvante et pleine de rebondissements.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-08-22",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "L'Empire des femmes",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "atalante-tome-1",
+      "titre": "Atalante, tome 1",
+      "auteur": "Cassandre Lambert",
+      "couverture": "",
+      "resume": "Abandonnée à la naissance sur une montagne parce qu'elle était une fille, Atalante est recueillie par les forêts sauvages et élevée sous la protection d'Artémis pour devenir une chasseresse indomptable. Bien décidée à prouver que sa valeur dépasse celle de tous les héros de Grèce, elle défie les dieux, les monstres et les lois des hommes qui voudraient la soumettre. Une réécriture féministe, vibrante et lumineuse du célèbre mythe grec.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-08-21",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Mythologie",
+        "Contes"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Slow Burn",
+        "Enemies to Lovers",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique",
+        "Botanique",
+        "Estivale"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Atalante",
+        "tome": "Tome 1 (Série)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "persona-tome-1",
+      "titre": "Persona, tome 1",
+      "auteur": "Ielenna",
+      "couverture": "",
+      "resume": "Dans un univers sombre où les apparences sont trompeuses et où chacun dissimule sa véritable nature derrière un masque, une jeune héroïne se retrouve prise au piège d'un jeu de pouvoir qui la dépasse. Confrontée à des pouvoirs mystérieux, des alliances incertaines et un adversaire aussi fascinant que dangereux, elle doit percer les secrets enfouis derrière les façades avant de se perdre elle-même. Un premier tome captivant mêlant mystère, tension psychologique et magie obscure.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-08-20",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Dark Academia",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Persona",
+        "tome": "Tome 1 (Série)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
     }
   ]
 }

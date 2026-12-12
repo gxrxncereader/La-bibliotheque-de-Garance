@@ -14,7 +14,7 @@ import {
   validateImportedJson,
 } from '../utils/libraryEngine';
 
-const DRAFT_STORAGE_KEY = 'bibliotheque_garance_draft_v4';
+const DRAFT_STORAGE_KEY = 'bibliotheque_garance_draft_v5';
 const LOCKED_TAXONOMIES: ReadonlySet<TaxonomyKey> = new Set([
   'genres',
   'tropes',

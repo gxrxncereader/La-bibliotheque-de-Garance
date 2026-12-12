@@ -1,6 +1,10 @@
 import React, {useEffect, useId, useRef, useState} from 'react';
 import {BindingMotif, Livre} from '../types/library';
-import {fetchAutoBookCover, getCachedCoverUrl} from '../utils/coverLookup';
+import {
+  fetchAutoBookCover,
+  getCachedCoverUrl,
+  removeCoverCacheEntry,
+} from '../utils/coverLookup';
 import {formatPublicAuthor, normalizeText} from '../utils/libraryEngine';
 
 interface BookCoverProps {
@@ -207,7 +211,7 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
     }
 
     const cached = getCachedCoverUrl(livre.titre, cleanAuthor);
-    if (cached.hit) {
+    if (cached.hit && cached.url) {
       setAutoCoverUrl(cached.url);
       return;
     }
@@ -262,6 +266,18 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
     };
   }, [explicitCover, livre.titre, cleanAuthor, size]);
 
+  const handleImageFailure = () => {
+    // If an upgraded Google Books zoom=2 fails, step back to zoom=1 once before fallback
+    if (!explicitCover && autoCoverUrl && /[?&]zoom=2\b/i.test(autoCoverUrl)) {
+      setAutoCoverUrl(autoCoverUrl.replace(/([?&])zoom=2\b/i, '$1zoom=1'));
+      return;
+    }
+    if (!explicitCover) {
+      removeCoverCacheEntry(livre.titre, cleanAuthor);
+    }
+    setImageError(true);
+  };
+
   const hasRealCover = Boolean(effectiveCoverUrl) && !imageError;
   const motif: BindingMotif = livre.motifReliure ?? 'grimoire';
   const theme = pickBindingTheme(livre.genrePrincipal, livre.titre);
@@ -288,7 +304,13 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
             alt={`Couverture de ${livre.titre}`}
             loading={size === 'lg' ? 'eager' : 'lazy'}
             referrerPolicy="no-referrer"
-            onError={() => setImageError(true)}
+            onLoad={(e) => {
+              // Guard against 1x1 blank placeholder pixels returned by cover APIs
+              if (e.currentTarget.naturalWidth < 20 || e.currentTarget.naturalHeight < 20) {
+                handleImageFailure();
+              }
+            }}
+            onError={handleImageFailure}
             className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
           />
           <div

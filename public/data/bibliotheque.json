@@ -1,5 +1,5 @@
 {
-  "version": "2.11",
+  "version": "3.0",
   "misAJourLe": "2026-12-11",
   "taxonomie": {
     "genres": [
@@ -18952,14 +18952,14 @@
         "Épique"
       ],
       "creatures": [
-        "Sorcières & Mages",
-        "Dieux & Créatures mythiques"
+        "Sorcières & Mages"
       ],
       "spicy": 2,
       "infosComplementaires": {
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "serie": "Les Royaumes de Zelmya"
       },
       "selection": false,
       "exemple": false,
@@ -18989,14 +18989,14 @@
         "Épique"
       ],
       "creatures": [
-        "Sorcières & Mages",
-        "Dieux & Créatures mythiques"
+        "Sorcières & Mages"
       ],
       "spicy": 2,
       "infosComplementaires": {
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "serie": "Les Royaumes de Zelmya"
       },
       "selection": false,
       "exemple": false,
@@ -19105,7 +19105,7 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
-        "serie": "Les Chroniques de Thorne Manor",
+        "serie": "Le Manoir Thorne",
         "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Adulte"
@@ -19142,7 +19142,7 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
-        "serie": "Les Chroniques de Thorne Manor",
+        "serie": "Le Manoir Thorne",
         "tome": "Tome 2",
         "langue": "Français",
         "publicCible": "Adulte"
@@ -19179,7 +19179,7 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
-        "serie": "Les Chroniques de Thorne Manor",
+        "serie": "Le Manoir Thorne",
         "tome": "Tome 3",
         "langue": "Français",
         "publicCible": "Adulte"
@@ -19215,7 +19215,7 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
-        "serie": "Les Chroniques de Thorne Manor",
+        "serie": "Le Manoir Thorne",
         "tome": "Tome 4",
         "langue": "Français",
         "publicCible": "Adulte"
@@ -19691,7 +19691,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy"
+        "Romantasy",
+        "Romance MM"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -19700,8 +19701,7 @@
       ],
       "ambiances": [
         "Humoristique",
-        "Automnale",
-        "Gothique"
+        "Automnale"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -19729,7 +19729,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy"
+        "Romantasy",
+        "Romance MM"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -19738,8 +19739,7 @@
       ],
       "ambiances": [
         "Humoristique",
-        "Automnale",
-        "Gothique"
+        "Automnale"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -19767,7 +19767,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy"
+        "Romantasy",
+        "Romance MM"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -19776,8 +19777,7 @@
       ],
       "ambiances": [
         "Humoristique",
-        "Automnale",
-        "Gothique"
+        "Automnale"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -20133,7 +20133,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Urban Fantasy"
       ],
       "tropes": [
         "Slow Burn",
@@ -20147,7 +20148,8 @@
         "Épique"
       ],
       "creatures": [
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
       ],
       "spicy": 1,
       "infosComplementaires": {
@@ -20171,7 +20173,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Urban Fantasy"
       ],
       "tropes": [
         "Slow Burn",
@@ -20185,7 +20188,8 @@
         "Épique"
       ],
       "creatures": [
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
       ],
       "spicy": 1,
       "infosComplementaires": {
@@ -20209,7 +20213,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Urban Fantasy"
       ],
       "tropes": [
         "Slow Burn",
@@ -20224,7 +20229,8 @@
         "Épique"
       ],
       "creatures": [
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
       ],
       "spicy": 1,
       "infosComplementaires": {
@@ -20248,7 +20254,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Urban Fantasy"
       ],
       "tropes": [
         "Slow Burn",
@@ -20262,7 +20269,8 @@
         "Épique"
       ],
       "creatures": [
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
       ],
       "spicy": 1,
       "infosComplementaires": {
@@ -20577,7 +20585,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Young Adult / Adulte"
@@ -20603,8 +20611,9 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Automnale",
+        "Dark Academia",
         "Gothique",
+        "Automnale",
         "Épique"
       ],
       "creatures": [
@@ -20638,17 +20647,20 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Maritime",
+        "Dark Academia",
+        "Gothique",
+        "Automnale",
         "Épique"
       ],
       "creatures": [
-        "Sirènes & Tritons",
         "Sorcières & Mages"
       ],
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "serie": "La Brume sous les Tours",
+        "tome": "Tome 2"
       },
       "selection": false,
       "exemple": false,
@@ -21479,9 +21491,7 @@
         "Estivale",
         "Épique"
       ],
-      "creatures": [
-        "Sorcières & Mages"
-      ],
+      "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
@@ -21657,7 +21667,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Young Adult"
@@ -21721,13 +21731,13 @@
       "ambiances": [
         "Cozy",
         "Botanique",
+        "Hivernale",
         "Printanière",
         "Féerique",
         "Humoristique"
       ],
       "creatures": [
-        "Sorcières & Mages",
-        "Faes & Fées"
+        "Sorcières & Mages"
       ],
       "spicy": 1,
       "infosComplementaires": {
@@ -21838,7 +21848,7 @@
       "ambiances": [
         "Automnale",
         "Épique",
-        "Humoristique"
+        "Gothique"
       ],
       "creatures": [
         "Sorcières & Mages"
@@ -21846,7 +21856,9 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "serie": "Une marée de sang",
+        "tome": "Tome 1"
       },
       "selection": false,
       "exemple": false,
@@ -21940,8 +21952,8 @@
       ],
       "ambiances": [
         "Féerique",
-        "Maritime",
-        "Automnale"
+        "Automnale",
+        "Épique"
       ],
       "creatures": [
         "Sorcières & Mages"

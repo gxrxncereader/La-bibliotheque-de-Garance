@@ -313,6 +313,7 @@ export function BookFormModal({
     setIsLookingUpCover(true);
     try {
       const found = await fetchAutoBookCover(titre.trim(), auteur.trim(), {
+        editeur: editeur.trim(),
         force: true,
       });
       if (found) {
@@ -572,6 +573,7 @@ export function BookFormModal({
                   livre={{
                     titre: titre || 'Titre du livre',
                     auteur: auteur || 'Auteur',
+                    editeur: editeur.trim(),
                     couverture,
                     genrePrincipal: genrePrincipal || 'Fantasy',
                     exemple,

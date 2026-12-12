@@ -9,9 +9,12 @@ import {
 
 export {cleanBookTitleForSearch, extractAuthorLastName};
 
-const COVER_CACHE_KEY = 'bibliotheque_garance_cover_cache_v1';
-const MAX_CONCURRENT_REQUESTS = 3;
-const STAGGER_DELAY_MS = 250;
+export const COVER_CACHE_KEY = 'bibliotheque_garance_cover_cache_v1';
+export const COVER_CACHE_CLEARED_EVENT = 'bibliotheque:cover-cache-cleared';
+
+const MAX_CONCURRENT_REQUESTS = 2;
+const STAGGER_DELAY_MS = 300;
+const RATE_LIMIT_BACKOFF_MS = 1500;
 
 type CoverCacheMap = Record<string, string>;
 
@@ -20,6 +23,7 @@ const inFlight = new Map<string, Promise<string | null>>();
 
 let activeRequests = 0;
 let lastDispatchTime = 0;
+let backoffUntil = 0;
 let queueTimer: ReturnType<typeof setTimeout> | null = null;
 const waitQueue: Array<() => void> = [];
 
@@ -29,14 +33,14 @@ function pumpQueue(): void {
   }
 
   const now = Date.now();
-  const elapsed = now - lastDispatchTime;
+  const nextAllowedTime = Math.max(lastDispatchTime + STAGGER_DELAY_MS, backoffUntil);
 
-  if (elapsed < STAGGER_DELAY_MS) {
+  if (now < nextAllowedTime) {
     if (!queueTimer) {
       queueTimer = setTimeout(() => {
         queueTimer = null;
         pumpQueue();
-      }, STAGGER_DELAY_MS - elapsed);
+      }, nextAllowedTime - now);
     }
     return;
   }
@@ -62,6 +66,10 @@ function acquireSlot(): Promise<void> {
 function releaseSlot(): void {
   activeRequests = Math.max(0, activeRequests - 1);
   pumpQueue();
+}
+
+function noteRateLimited(): void {
+  backoffUntil = Math.max(backoffUntil, Date.now() + RATE_LIMIT_BACKOFF_MS);
 }
 
 function isValidCoverUrl(value: unknown): value is string {
@@ -149,6 +157,7 @@ export function saveCoverCacheEntry(
   auteur: string,
   url: string | null,
 ): void {
+  // Never cache failed or empty lookups
   if (!isValidCoverUrl(url)) return;
   const cache = loadCache();
   const key = buildCoverCacheKey(titre, auteur);
@@ -162,6 +171,25 @@ export function removeCoverCacheEntry(titre: string, auteur: string): void {
   if (key in cache) {
     delete cache[key];
     persistCache(cache);
+  }
+}
+
+/**
+ * Clears ONLY the book cover cache in localStorage (without touching library drafts
+ * or official summaries) and notifies mounted BookCover components to re-fetch cleanly.
+ */
+export function clearAllCoverCache(): void {
+  memoryCache = {};
+  inFlight.clear();
+  try {
+    if (typeof localStorage !== 'undefined') {
+      localStorage.removeItem(COVER_CACHE_KEY);
+    }
+  } catch {
+    // Ignore storage errors
+  }
+  if (typeof window !== 'undefined') {
+    window.dispatchEvent(new CustomEvent(COVER_CACHE_CLEARED_EVENT));
   }
 }
 
@@ -194,15 +222,24 @@ function extractBestGoogleCover(items: GoogleBooksItem[]): string | null {
   return null;
 }
 
-async function queryGoogleBooks(
-  query: string,
-  langRestrictFr: boolean,
-): Promise<GoogleBooksItem[]> {
-  const langParam = langRestrictFr ? '&langRestrict=fr' : '';
+function cleanPublisherForSearch(editeur?: string): string {
+  if (!editeur) return '';
+  const cleaned = editeur
+    .replace(/\b([eé]ditions?|ed\.?)\b/gi, '')
+    .trim();
+  if (!cleaned || /^non pr[eé]cis[eé]$/i.test(cleaned)) return '';
+  return cleaned;
+}
+
+async function queryGoogleBooks(query: string): Promise<GoogleBooksItem[]> {
   const url = `https://www.googleapis.com/books/v1/volumes?q=${encodeURIComponent(
     query,
-  )}${langParam}&maxResults=3`;
+  )}&maxResults=5`;
   const res = await fetch(url);
+  if (res.status === 429) {
+    noteRateLimited();
+    return [];
+  }
   if (!res.ok) return [];
   const json = await res.json();
   return Array.isArray(json?.items) ? (json.items as GoogleBooksItem[]) : [];
@@ -212,34 +249,43 @@ async function queryOpenLibrary(
   titreNettoye: string,
   nomAuteur: string,
 ): Promise<string | null> {
-  const url = `https://openlibrary.org/search.json?title=${encodeURIComponent(
-    titreNettoye,
-  )}&author=${encodeURIComponent(nomAuteur)}&limit=1`;
+  const params = new URLSearchParams({
+    title: titreNettoye,
+    limit: '3',
+  });
+  if (nomAuteur) {
+    params.set('author', nomAuteur);
+  }
+  const url = `https://openlibrary.org/search.json?${params.toString()}`;
   const res = await fetch(url);
   if (!res.ok) return null;
   const json = await res.json();
-  const doc = Array.isArray(json?.docs) ? json.docs[0] : null;
-  if (typeof doc?.cover_i === 'number' && doc.cover_i > 0) {
-    return `https://covers.openlibrary.org/b/id/${doc.cover_i}-L.jpg`;
+  const docs = Array.isArray(json?.docs) ? json.docs : [];
+  for (const doc of docs) {
+    if (typeof doc?.cover_i === 'number' && doc.cover_i > 0) {
+      return `https://covers.openlibrary.org/b/id/${doc.cover_i}-L.jpg`;
+    }
   }
   return null;
 }
 
 /**
- * Cascading cover + French official summary lookup:
- * 1. Google Books with &langRestrict=fr&maxResults=3 (extracts BOTH cover imageLinks
- *    AND official French description, caching both in localStorage).
- * 2. Google Books broader query (without langRestrict) if no French cover image was returned.
- * 3. Immediate Open Library fallback if Google Books returns no cover image.
- * Rate-limited to max 3 concurrent requests spaced by 250ms; only valid entries are cached.
+ * 3-step cascading multi-source cover search (before falling back to bespoke binding):
+ * 1. Google Books (cleaned title + author surname, maxResults=5, no langRestrict)
+ * 2. Open Library Search (cleaned title + author surname, limit=3 -> cover_i)
+ * 3. Google Books (cleaned title + publisher, maxResults=5) if author blocked match
+ *
+ * Strictly throttled via a global 2-concurrent / 300ms queue to avoid HTTP 429.
+ * Only valid image URLs are cached in localStorage.
  */
 export async function fetchAutoBookCover(
   titre: string,
   auteur: string,
-  options?: {force?: boolean},
+  options?: {editeur?: string; force?: boolean},
 ): Promise<string | null> {
   const titreNettoye = cleanBookTitleForSearch(titre);
   const nomAuteur = extractAuthorLastName(auteur);
+  const editeurNettoye = cleanPublisherForSearch(options?.editeur);
   if (!titreNettoye) return null;
 
   if (!options?.force) {
@@ -256,46 +302,55 @@ export async function fetchAutoBookCover(
     await acquireSlot();
     try {
       let found: string | null = null;
-      const flexibleQuery = nomAuteur
+      const step1Query = nomAuteur
         ? `${titreNettoye} ${nomAuteur}`
         : titreNettoye;
 
-      // 1. French Google Books first: retrieves official French cover AND caches official French summary
+      // Step 1: Google Books (title + author surname, maxResults=5, no langRestrict)
       try {
-        const frItems = await queryGoogleBooks(flexibleQuery, true);
-        if (frItems.length > 0) {
-          const officialDesc = extractBestGoogleDescription(
-            frItems,
-            titreNettoye,
-            nomAuteur,
-          );
-          if (officialDesc) {
-            saveOfficialSummaryCache(titre, auteur, officialDesc);
+        const items = await queryGoogleBooks(step1Query);
+        if (items.length > 0) {
+          // Opportunistically cache any French official description returned
+          const frenchItems = items.filter((it) => it?.volumeInfo?.language === 'fr');
+          if (frenchItems.length > 0) {
+            const officialDesc = extractBestGoogleDescription(
+              frenchItems,
+              titreNettoye,
+              nomAuteur,
+            );
+            if (officialDesc) {
+              saveOfficialSummaryCache(titre, auteur, officialDesc);
+            }
           }
-          found = extractBestGoogleCover(frItems);
+          found = extractBestGoogleCover(items);
         }
       } catch {
-        // Proceed to fallback
+        // Proceed to Step 2
       }
 
-      // 2. Broader Google Books query if French listing had no cover image
-      if (!found) {
-        try {
-          const anyItems = await queryGoogleBooks(flexibleQuery, false);
-          if (anyItems.length > 0) {
-            found = extractBestGoogleCover(anyItems);
-          }
-        } catch {
-          // Proceed immediately to Open Library fallback
-        }
-      }
-
-      // 3. Open Library fallback
+      // Step 2: Open Library Search (title + author surname, limit=3)
       if (!found) {
         try {
           found = await queryOpenLibrary(titreNettoye, nomAuteur);
         } catch {
-          // Network failure: do not cache failure so it can retry later
+          // Proceed to Step 3
+        }
+      }
+
+      // Step 3: Google Books (cleaned title + publisher, or cleaned title alone)
+      if (!found) {
+        const step3Query = editeurNettoye
+          ? `${titreNettoye} ${editeurNettoye}`
+          : titreNettoye;
+        if (step3Query !== step1Query) {
+          try {
+            const fallbackItems = await queryGoogleBooks(step3Query);
+            if (fallbackItems.length > 0) {
+              found = extractBestGoogleCover(fallbackItems);
+            }
+          } catch {
+            // Do not cache failure
+          }
         }
       }
 

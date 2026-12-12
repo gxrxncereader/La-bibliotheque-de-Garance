@@ -25,14 +25,15 @@ export function buildBookLookupKey(titre: string, auteur: string): string {
 
 /**
  * Cleans book titles before querying APIs:
- * - removes anything following a colon (":")
+ * - removes anything following a colon (":"), en-dash ("–"), or em-dash ("—")
  * - removes volume/book/year markers (e.g. ", tome 1", ", livre 2", "année 1")
  */
 export function cleanBookTitleForSearch(titre: string): string {
   return titre
     .replace(/\s*\(exemple\)\s*/gi, '')
-    .split(':')[0]
-    .replace(/,?\s*\b(tome|livre|ann[eé]e|vol\.?|volume)\s*\d+.*$/gi, '')
+    .split(/[:–—]/)[0]
+    .replace(/,?\s*\b(tome|livre|ann[eé]e|vol\.?|volume|t\.?)\s*\d+.*$/gi, '')
+    .replace(/,?\s*#\s*\d+.*$/gi, '')
     .replace(/[,;\-–—\s]+$/g, '')
     .trim();
 }

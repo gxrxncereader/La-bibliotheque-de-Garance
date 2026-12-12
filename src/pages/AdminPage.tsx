@@ -8,6 +8,7 @@ import {
   FileText,
   Lock,
   Plus,
+  RefreshCw,
   RotateCcw,
   Search,
   Trash2,
@@ -24,6 +25,7 @@ import {
   Livre,
   TaxonomyKey,
 } from '../types/library';
+import {clearAllCoverCache} from '../utils/coverLookup';
 import {
   createCsvTemplate,
   exportBooksToCsv,
@@ -372,16 +374,32 @@ export function AdminPage() {
                 />
               </div>
 
-              {sampleBookCount > 0 && (
+              <div className="flex flex-wrap items-center gap-2.5">
                 <button
                   type="button"
-                  onClick={() => setConfirmDeleteSamples(true)}
-                  className="inline-flex min-h-[42px] items-center gap-2 border border-[#4E1D2B] bg-[#4E1D2B]/10 px-4 py-2 font-serif text-xs sm:text-sm text-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer whitespace-nowrap"
+                  onClick={() => {
+                    clearAllCoverCache();
+                    showNotice(
+                      'Cache des couvertures vidé. La recherche automatique multi-sources a été relancée proprement.',
+                    );
+                  }}
+                  className="inline-flex min-h-[42px] items-center gap-2 border border-[#152238] bg-[#152238] px-4 py-2 font-serif text-xs sm:text-sm text-[#F8F5EE] hover:bg-[#1B3B2B] transition-colors cursor-pointer whitespace-nowrap"
                 >
-                  <Trash2 className="h-4 w-4" aria-hidden="true" />
-                  <span>Supprimer les {sampleBookCount} livres d’exemple</span>
+                  <RefreshCw className="h-4 w-4 text-[#DFC07A]" aria-hidden="true" />
+                  <span>Actualiser toutes les couvertures</span>
                 </button>
-              )}
+
+                {sampleBookCount > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => setConfirmDeleteSamples(true)}
+                    className="inline-flex min-h-[42px] items-center gap-2 border border-[#4E1D2B] bg-[#4E1D2B]/10 px-4 py-2 font-serif text-xs sm:text-sm text-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer whitespace-nowrap"
+                  >
+                    <Trash2 className="h-4 w-4" aria-hidden="true" />
+                    <span>Supprimer les {sampleBookCount} livres d’exemple</span>
+                  </button>
+                )}
+              </div>
             </div>
 
             {visibleBooks.length === 0 ? (

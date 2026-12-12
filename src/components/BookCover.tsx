@@ -1,6 +1,8 @@
 import React, {useEffect, useId, useRef, useState} from 'react';
 import {BindingMotif, Livre} from '../types/library';
 import {
+  COVER_CACHE_CLEARED_EVENT,
+  COVER_CACHE_KEY,
   fetchAutoBookCover,
   getCachedCoverUrl,
   removeCoverCacheEntry,
@@ -11,7 +13,7 @@ interface BookCoverProps {
   livre: Pick<
     Livre,
     'titre' | 'auteur' | 'couverture' | 'genrePrincipal' | 'exemple' | 'motifReliure'
-  >;
+  > & {editeur?: string};
   size?: 'sm' | 'md' | 'lg';
   className?: string;
 }
@@ -204,6 +206,31 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
     setImageError(false);
   }, [effectiveCoverUrl]);
 
+  const [refreshNonce, setRefreshNonce] = useState(0);
+
+  useEffect(() => {
+    const handleCacheCleared = () => {
+      if (!explicitCover) {
+        setAutoCoverUrl(null);
+        setImageError(false);
+        setRefreshNonce((n) => n + 1);
+      }
+    };
+
+    const handleStorage = (event: StorageEvent) => {
+      if (event.key === COVER_CACHE_KEY && !event.newValue) {
+        handleCacheCleared();
+      }
+    };
+
+    window.addEventListener(COVER_CACHE_CLEARED_EVENT, handleCacheCleared);
+    window.addEventListener('storage', handleStorage);
+    return () => {
+      window.removeEventListener(COVER_CACHE_CLEARED_EVENT, handleCacheCleared);
+      window.removeEventListener('storage', handleStorage);
+    };
+  }, [explicitCover]);
+
   useEffect(() => {
     if (explicitCover) {
       setAutoCoverUrl(null);
@@ -226,8 +253,11 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
     const triggerLookup = () => {
       if (started || cancelled) return;
       started = true;
-      fetchAutoBookCover(livre.titre, cleanAuthor).then((found) => {
+      fetchAutoBookCover(livre.titre, cleanAuthor, {
+        editeur: livre.editeur,
+      }).then((found) => {
         if (!cancelled && found) {
+          setImageError(false);
           setAutoCoverUrl(found);
         }
       });
@@ -264,7 +294,7 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
       cancelled = true;
       observer.disconnect();
     };
-  }, [explicitCover, livre.titre, cleanAuthor, size]);
+  }, [explicitCover, livre.titre, cleanAuthor, livre.editeur, size, refreshNonce]);
 
   const handleImageFailure = () => {
     // If an upgraded Google Books zoom=2 fails, step back to zoom=1 once before fallback
@@ -305,8 +335,8 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
             loading={size === 'lg' ? 'eager' : 'lazy'}
             referrerPolicy="no-referrer"
             onLoad={(e) => {
-              // Guard against 1x1 blank placeholder pixels returned by cover APIs
-              if (e.currentTarget.naturalWidth < 20 || e.currentTarget.naturalHeight < 20) {
+              // Guard against tiny broken/blank placeholder pixels (< 10px wide)
+              if (e.currentTarget.naturalWidth < 10 || e.currentTarget.naturalHeight < 10) {
                 handleImageFailure();
               }
             }}

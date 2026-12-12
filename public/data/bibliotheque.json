@@ -4278,7 +4278,8 @@
       "ambiances": [
         "Botanique",
         "Gothique",
-        "Estivale"
+        "Estivale",
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -4318,7 +4319,8 @@
       "ambiances": [
         "Botanique",
         "Gothique",
-        "Épique"
+        "Épique",
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -4640,7 +4642,8 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale"
+        "Estivale",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [],
@@ -4676,7 +4679,8 @@
       ],
       "ambiances": [
         "Épique",
-        "Automnale"
+        "Automnale",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [],
@@ -4714,7 +4718,9 @@
       "ambiances": [
         "Épique",
         "Botanique",
-        "Estivale"
+        "Estivale",
+        "Mythologie grecque",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [
@@ -4753,7 +4759,8 @@
       ],
       "ambiances": [
         "Estivale",
-        "Épique"
+        "Épique",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [
@@ -4792,7 +4799,8 @@
       ],
       "ambiances": [
         "Estivale",
-        "Épique"
+        "Épique",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [
@@ -5187,7 +5195,8 @@
       "ambiances": [
         "Dark Academia",
         "Épique",
-        "Estivale"
+        "Estivale",
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -5227,7 +5236,8 @@
       "ambiances": [
         "Dark Academia",
         "Gothique",
-        "Épique"
+        "Épique",
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -5267,7 +5277,8 @@
       "ambiances": [
         "Dark Academia",
         "Épique",
-        "Printanière"
+        "Printanière",
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -5306,7 +5317,8 @@
       "ambiances": [
         "Dark Academia",
         "Épique",
-        "Automnale"
+        "Automnale",
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -5346,7 +5358,8 @@
       "ambiances": [
         "Dark Academia",
         "Épique",
-        "Gothique"
+        "Gothique",
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -5654,7 +5667,9 @@
       "ambiances": [
         "Maritime",
         "Épique",
-        "Estivale"
+        "Estivale",
+        "Mythologie grecque",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [
@@ -5694,7 +5709,8 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale"
+        "Estivale",
+        "Antique"
       ],
       "geographie": [
         "Monde arabe & Perse"
@@ -6009,7 +6025,9 @@
         "Féerique",
         "Humoristique"
       ],
-      "geographie": [],
+      "geographie": [
+        "Europe de l'Est & Slave"
+      ],
       "creatures": [
         "Sorcières & Mages",
         "Fantômes & Esprits"
@@ -6296,7 +6314,9 @@
         "Hivernale",
         "Épique"
       ],
-      "geographie": [],
+      "geographie": [
+        "Europe de l'Est & Slave"
+      ],
       "creatures": [
         "Sorcières & Mages",
         "Fantômes & Esprits"
@@ -6539,7 +6559,9 @@
       ],
       "ambiances": [
         "Estivale",
-        "Gothique"
+        "Gothique",
+        "Mythologie égyptienne",
+        "Antique"
       ],
       "geographie": [
         "Afrique du Nord"
@@ -6581,7 +6603,10 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale"
+        "Estivale",
+        "Mythologie grecque",
+        "Mythologie égyptienne",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [
@@ -7490,7 +7515,8 @@
       "ambiances": [
         "Estivale",
         "Épique",
-        "Humoristique"
+        "Humoristique",
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -7921,7 +7947,8 @@
       "ambiances": [
         "Hivernale",
         "Épique",
-        "Maritime"
+        "Maritime",
+        "Mythologie nordique"
       ],
       "geographie": [],
       "creatures": [
@@ -7960,7 +7987,8 @@
       "ambiances": [
         "Hivernale",
         "Épique",
-        "Maritime"
+        "Maritime",
+        "Mythologie nordique"
       ],
       "geographie": [],
       "creatures": [

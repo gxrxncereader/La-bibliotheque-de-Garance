@@ -109,3 +109,35 @@ export function CreatureEngraving({className = 'w-14 h-14'}: EngravingProps) {
   );
 }
 
+/** Géographie: Antique Compass Rose & Celestial Globe (Sage Forest, Midnight & Aged Gold) */
+export function GeographieEngraving({className = 'w-14 h-14'}: EngravingProps) {
+  return (
+    <svg viewBox="0 0 80 80" fill="none" className={className} aria-hidden="true">
+      <circle cx="40" cy="40" r="36" stroke="#C8A252" strokeOpacity="0.65" strokeWidth="1" />
+      <circle cx="40" cy="40" r="31" stroke="#1B3B2B" strokeOpacity="0.28" strokeWidth="0.7" strokeDasharray="2 3" />
+      {/* Delicate latitude/longitude arcs */}
+      <circle cx="40" cy="40" r="22" stroke="#152238" strokeOpacity="0.45" strokeWidth="1" fill="#1B3B2B" fillOpacity="0.08" />
+      <ellipse cx="40" cy="40" rx="11" ry="22" stroke="#9E7D38" strokeOpacity="0.55" strokeWidth="0.8" />
+      <path d="M18 40H62M21 31C28 34 52 34 59 31M21 49C28 46 52 46 59 49" stroke="#9E7D38" strokeOpacity="0.5" strokeWidth="0.75" />
+      {/* Cardinal compass star */}
+      <path
+        d="M40 13L43.5 36.5L67 40L43.5 43.5L40 67L36.5 43.5L13 40L36.5 36.5L40 13Z"
+        stroke="#152238"
+        strokeWidth="1.15"
+        fill="#C8A252"
+        fillOpacity="0.28"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M27 27L38 38M53 27L42 38M27 53L38 42M53 53L42 42"
+        stroke="#4E1D2B"
+        strokeOpacity="0.65"
+        strokeWidth="0.9"
+        strokeLinecap="round"
+      />
+      <circle cx="40" cy="40" r="2.8" fill="#1B3B2B" stroke="#DFC07A" strokeWidth="0.9" />
+    </svg>
+  );
+}
+
+

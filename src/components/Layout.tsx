@@ -3,6 +3,7 @@ import {Menu, X} from 'lucide-react';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
 import {PageId} from '../types/library';
+import {BotanicalSideVines} from './ornaments/BotanicalSideVines';
 import {KeyAndVinesDivider} from './ornaments/EngravedDividers';
 
 const NAV_ITEMS: {id: PageId; label: string}[] = [
@@ -111,11 +112,14 @@ export function Layout({children}: {children: React.ReactNode}) {
         )}
       </header>
 
+      {/* Delicate botanical vines along desktop viewport margins */}
+      <BotanicalSideVines />
+
       {/* Main Page Content */}
-      <main className="flex-1">{children}</main>
+      <main className="relative z-20 flex-1">{children}</main>
 
       {/* Editorial Colophon Footer in Midnight Blue & Brass */}
-      <footer className="border-t border-[#C8A252]/35 bg-[#0D1626] text-[#EAE3D2]/80">
+      <footer className="relative z-20 border-t border-[#C8A252]/35 bg-[#0D1626] text-[#EAE3D2]/80">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
           <KeyAndVinesDivider tone="gold" className="mb-10 opacity-85" />
 
@@ -126,7 +130,7 @@ export function Layout({children}: {children: React.ReactNode}) {
               </h2>
               <p className="mt-2.5 max-w-sm font-serif text-sm leading-relaxed text-[#EAE3D2]/75">
                 Catalogue littéraire personnel consacré à la fantasy, à la romantasy et
-                aux mondes imaginaires, classé par genres, tropes et ambiances.
+                aux mondes imaginaires, classé par genres, tropes, ambiances et géographie.
               </p>
             </div>
 

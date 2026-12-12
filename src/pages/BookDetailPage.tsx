@@ -90,6 +90,7 @@ export function BookDetailPage() {
   const spicyLevel = livre.spicy ?? 0;
   const spicyMeta = getSpicyMeta(spicyLevel);
   const creatures = livre.creatures ?? [];
+  const geographie = livre.geographie ?? [];
   const info = livre.infosComplementaires ?? {};
   const accessionRows: {label: string; value: string}[] = [
     {label: 'Maison d’édition', value: livre.editeur},
@@ -320,6 +321,34 @@ export function BookDetailPage() {
                 </div>
 
                 <div>
+                  <h3 className="font-display text-sm font-semibold text-[#244435]">
+                    Géographie
+                  </h3>
+                  <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1.5 font-serif text-sm">
+                    {geographie.length > 0 ? (
+                      geographie.map((geo, idx) => (
+                        <React.Fragment key={geo}>
+                          {idx > 0 && (
+                            <span aria-hidden="true" className="text-[#C8A252]">
+                              ·
+                            </span>
+                          )}
+                          <button
+                            type="button"
+                            onClick={() => openCatalogueWith({geographie: [geo]})}
+                            className="text-[#141A24] hover:text-[#1B3B2B] underline decoration-[#C8A252]/65 underline-offset-4 hover:decoration-[#1B3B2B] transition-colors cursor-pointer"
+                          >
+                            {geo}
+                          </button>
+                        </React.Fragment>
+                      ))
+                    ) : (
+                      <span className="italic text-[#4A5362]">Non renseigné</span>
+                    )}
+                  </div>
+                </div>
+
+                <div>
                   <h3 className="font-display text-sm font-semibold text-[#4E1D2B]">
                     Créatures
                   </h3>
@@ -347,7 +376,7 @@ export function BookDetailPage() {
                   </div>
                 </div>
 
-                <div>
+                <div className="sm:col-span-2 border-t border-[#DFD6C3] pt-4">
                   <h3 className="font-display text-sm font-semibold text-[#152238]">
                     Mots-clés & tags
                   </h3>

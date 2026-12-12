@@ -15,7 +15,7 @@ import {
   normalizeText,
 } from '../utils/libraryEngine';
 
-type MultiFacetKey = 'genres' | 'tropes' | 'ambiances' | 'creatures' | 'tags';
+type MultiFacetKey = 'genres' | 'tropes' | 'ambiances' | 'geographie' | 'creatures' | 'tags';
 
 export function CataloguePage() {
   const {data, taxonomy} = useLibrary();
@@ -45,6 +45,7 @@ export function CataloguePage() {
       filters.genres.length > 0 ||
       filters.tropes.length > 0 ||
       filters.ambiances.length > 0 ||
+      filters.geographie.length > 0 ||
       filters.creatures.length > 0 ||
       filters.spicy !== null ||
       filters.tags.length > 0,
@@ -54,6 +55,7 @@ export function CataloguePage() {
     filters.genres.length +
     filters.tropes.length +
     filters.ambiances.length +
+    filters.geographie.length +
     filters.creatures.length +
     (filters.spicy !== null ? 1 : 0) +
     filters.tags.length +
@@ -211,6 +213,7 @@ export function CataloguePage() {
 
       {renderMultiFacetSection('Tropes', 'tropes', taxonomy.tropes, 'forest')}
       {renderMultiFacetSection('Ambiances', 'ambiances', taxonomy.ambiances, 'midnight')}
+      {renderMultiFacetSection('Géographie', 'geographie', taxonomy.geographie, 'forest')}
       {renderMultiFacetSection('Créatures', 'creatures', taxonomy.creatures, 'burgundy')}
     </div>
   );
@@ -228,8 +231,8 @@ export function CataloguePage() {
               Le <span className="italic font-normal text-[#DFC07A]">Catalogue</span>
             </h1>
             <p className="mt-3 font-serif text-sm sm:text-base text-[#EAE3D2]/85">
-              Combinez librement plusieurs genres, tropes, ambiances, créatures et
-              niveaux spicy pour affiner votre recherche.
+              Combinez librement plusieurs genres, tropes, ambiances, régions géographiques,
+              créatures et niveaux spicy pour affiner votre recherche.
             </p>
           </div>
 
@@ -414,6 +417,18 @@ export function CataloguePage() {
                       className="inline-flex items-center gap-1.5 rounded-full border border-[#152238] bg-[#152238] px-3 py-1 font-serif text-xs text-[#F8F5EE] hover:bg-[#1F3150] cursor-pointer"
                     >
                       <span>Ambiance : {item}</span>
+                      <X className="h-3 w-3 text-[#DFC07A]" aria-hidden="true" />
+                    </button>
+                  ))}
+
+                  {filters.geographie.map((item) => (
+                    <button
+                      key={`geo-${item}`}
+                      type="button"
+                      onClick={() => toggleMultiFacet('geographie', item)}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-[#2C4F3E] bg-[#244435] px-3 py-1 font-serif text-xs text-[#F8F5EE] hover:bg-[#1B3B2B] cursor-pointer"
+                    >
+                      <span>Géographie : {item}</span>
                       <X className="h-3 w-3 text-[#DFC07A]" aria-hidden="true" />
                     </button>
                   ))}

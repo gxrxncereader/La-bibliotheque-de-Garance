@@ -29,6 +29,7 @@ const LOCKED_TAXONOMIES: ReadonlySet<TaxonomyKey> = new Set([
   'genres',
   'tropes',
   'ambiances',
+  'geographie',
   'creatures',
 ]);
 

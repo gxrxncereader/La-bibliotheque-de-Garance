@@ -4,14 +4,18 @@ import {BookCard} from '../components/BookCard';
 import {
   CrownFolioDivider,
   DragonCrestDivider,
-  GrimoireAstrolabeDivider,
 } from '../components/ornaments/EngravedDividers';
-import {HeroFrontispiece} from '../components/ornaments/HeroFrontispiece';
+import {
+  HeroEditorialCrest,
+  HeroEditorialFlourishBottom,
+  HeroFrontispiece,
+} from '../components/ornaments/HeroFrontispiece';
 import {IlluminatedDropCap} from '../components/ornaments/IlluminatedDropCap';
 import {
   AmbianceEngraving,
   CreatureEngraving,
   GenreEngraving,
+  GeographieEngraving,
   TropeEngraving,
 } from '../components/ornaments/TaxonomyEngravings';
 import {useLibrary} from '../context/LibraryContext';
@@ -38,6 +42,7 @@ export function HomePage() {
     const genreCounts = new Map<string, number>();
     const tropeCounts = new Map<string, number>();
     const ambianceCounts = new Map<string, number>();
+    const geographieCounts = new Map<string, number>();
     const creatureCounts = new Map<string, number>();
 
     for (const livre of data.livres) {
@@ -53,13 +58,17 @@ export function HomePage() {
         const k = normalizeText(a);
         ambianceCounts.set(k, (ambianceCounts.get(k) ?? 0) + 1);
       }
+      for (const geo of livre.geographie ?? []) {
+        const k = normalizeText(geo);
+        geographieCounts.set(k, (geographieCounts.get(k) ?? 0) + 1);
+      }
       for (const c of livre.creatures ?? []) {
         const k = normalizeText(c);
         creatureCounts.set(k, (creatureCounts.get(k) ?? 0) + 1);
       }
     }
 
-    return {genreCounts, tropeCounts, ambianceCounts, creatureCounts};
+    return {genreCounts, tropeCounts, ambianceCounts, geographieCounts, creatureCounts};
   }, [data.livres]);
 
   const handleSearchSubmit = (e: React.FormEvent) => {
@@ -69,22 +78,28 @@ export function HomePage() {
 
   return (
     <div>
-      {/* 1. OPEN MIDNIGHT BLUE & AGED BRASS HERO */}
+      {/* 1. EDITORIAL MIDNIGHT BLUE, BOTANICAL GOLD & FAIRY TWINKLE HERO */}
       <section className="midnight-header-surface relative overflow-hidden border-b border-[#C8A252]/40">
         <HeroFrontispiece>
           <div className="mx-auto max-w-3xl text-center">
-            <p className="font-serif text-xs sm:text-sm italic tracking-[0.16em] text-[#DFC07A]">
+            <HeroEditorialCrest />
+
+            <p className="font-serif text-xs sm:text-sm italic tracking-[0.2em] text-[#DFC07A]/95">
               Catalogue littéraire personnel
             </p>
 
-            <h1 className="mt-3 font-display text-4xl sm:text-5xl lg:text-[3.85rem] font-semibold leading-[1.1] tracking-tight text-[#F8F5EE]">
+            <h1 className="mt-3.5 font-display text-4xl sm:text-5xl lg:text-[4.15rem] font-medium leading-[1.08] tracking-[0.015em] text-[#F8F5EE]">
               La Bibliothèque{' '}
-              <span className="italic font-normal text-[#DFC07A]">de Garance</span>
+              <span className="block sm:inline italic font-normal text-[#DFC07A] tracking-[0.01em]">
+                de Garance
+              </span>
             </h1>
 
+            <HeroEditorialFlourishBottom />
+
             <p className="mx-auto mt-6 max-w-2xl font-serif text-base sm:text-lg leading-relaxed text-[#EAE3D2]/90">
-              Explorez les rayonnages par genres, tropes et ambiances pour trouver votre
-              prochaine lecture envoûtante.
+              Explorez les rayonnages par genres, tropes, ambiances et géographie pour
+              trouver votre prochaine lecture envoûtante.
             </p>
 
             {/* Working integrated search bar */}
@@ -185,7 +200,7 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 3. PORTAILS D'EXPLORATION — 4 COLUMNS (GENRES, TROPES, AMBIANCES, CRÉATURES) */}
+      {/* 3. PORTAILS D'EXPLORATION — 5 COLUMNS (GENRES, TROPES, AMBIANCES, GÉOGRAPHIE, CRÉATURES) */}
       <section className="parchment-warm-surface border-y border-[#DFD6C3] py-16 sm:py-22">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <CrownFolioDivider tone="burgundy" className="mb-8" />
@@ -195,7 +210,7 @@ export function HomePage() {
               Index des rayonnages
             </p>
             <h2 className="mt-1.5 font-display text-3xl sm:text-4xl font-semibold text-[#141A24]">
-              Entrer par <span className="italic font-normal text-[#4E1D2B]">genres, tropes</span>, ambiances et créatures
+              Entrer par <span className="italic font-normal text-[#4E1D2B]">genres, tropes</span>, ambiances, géographie et créatures
             </h2>
             <p className="mt-3 font-serif text-sm sm:text-base text-[#4A5362]">
               Choisissez une entrée pour ouvrir immédiatement les ouvrages correspondants
@@ -203,9 +218,9 @@ export function HomePage() {
             </p>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {/* Genres */}
-            <div className="folio-frame-light bg-[#FAF7F0] p-5 sm:p-6 flex flex-col">
+            <div className="folio-frame-light bg-[#FAF7F0] p-5 flex flex-col">
               <div className="flex items-center gap-3 border-b border-[#DFD6C3] pb-4">
                 <GenreEngraving className="h-11 w-11 shrink-0" />
                 <div>
@@ -241,7 +256,7 @@ export function HomePage() {
             </div>
 
             {/* Tropes */}
-            <div className="folio-frame-light bg-[#FAF7F0] p-5 sm:p-6 flex flex-col">
+            <div className="folio-frame-light bg-[#FAF7F0] p-5 flex flex-col">
               <div className="flex items-center gap-3 border-b border-[#DFD6C3] pb-4">
                 <TropeEngraving className="h-11 w-11 shrink-0" />
                 <div>
@@ -277,7 +292,7 @@ export function HomePage() {
             </div>
 
             {/* Ambiances */}
-            <div className="folio-frame-light bg-[#FAF7F0] p-5 sm:p-6 flex flex-col">
+            <div className="folio-frame-light bg-[#FAF7F0] p-5 flex flex-col">
               <div className="flex items-center gap-3 border-b border-[#DFD6C3] pb-4">
                 <AmbianceEngraving className="h-11 w-11 shrink-0" />
                 <div>
@@ -312,8 +327,44 @@ export function HomePage() {
               </ul>
             </div>
 
+            {/* Géographie */}
+            <div className="folio-frame-light bg-[#FAF7F0] p-5 flex flex-col">
+              <div className="flex items-center gap-3 border-b border-[#DFD6C3] pb-4">
+                <GeographieEngraving className="h-11 w-11 shrink-0" />
+                <div>
+                  <h3 className="font-display text-xl font-semibold text-[#141A24]">
+                    Géographie
+                  </h3>
+                  <p className="font-serif text-xs text-[#244435] tabular-nums">
+                    {taxonomy.geographie.length} répertoriées
+                  </p>
+                </div>
+              </div>
+              <ul className="mt-4 space-y-1.5 flex-1">
+                {taxonomy.geographie.map((geo) => {
+                  const count = countBy.geographieCounts.get(normalizeText(geo)) ?? 0;
+                  return (
+                    <li key={geo}>
+                      <button
+                        type="button"
+                        onClick={() => openCatalogueWith({geographie: [geo]})}
+                        className="group flex w-full items-baseline justify-between gap-2 py-0.5 text-left font-serif text-sm text-[#141A24]/90 hover:text-[#1B3B2B] transition-colors cursor-pointer"
+                      >
+                        <span className="truncate group-hover:underline underline-offset-4">
+                          {geo}
+                        </span>
+                        <span className="text-xs text-[#7A6B4F] tabular-nums shrink-0">
+                          {count}
+                        </span>
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+
             {/* Créatures */}
-            <div className="folio-frame-light bg-[#FAF7F0] p-5 sm:p-6 flex flex-col">
+            <div className="folio-frame-light bg-[#FAF7F0] p-5 flex flex-col">
               <div className="flex items-center gap-3 border-b border-[#DFD6C3] pb-4">
                 <CreatureEngraving className="h-11 w-11 shrink-0" />
                 <div>
@@ -351,11 +402,9 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 4. DERNIERS AJOUTS — LIGHT PARCHMENT */}
+      {/* 4. DERNIERS AJOUTS — LIGHT PARCHMENT (sans icône de livre au-dessus) */}
       <section className="parchment-paper-surface py-16 sm:py-22">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <GrimoireAstrolabeDivider tone="forest" className="mb-8" />
-
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
               <p className="font-serif text-xs italic tracking-[0.14em] text-[#1B3B2B]">

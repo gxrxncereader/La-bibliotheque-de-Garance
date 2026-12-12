@@ -6,6 +6,7 @@ import {
   OFFICIAL_AMBIANCES,
   OFFICIAL_CREATURES,
   OFFICIAL_GENRES,
+  OFFICIAL_GEOGRAPHIE,
   OFFICIAL_TROPES,
   SPICY_LEVELS,
 } from '../../data/defaultLibrary';
@@ -246,6 +247,12 @@ export function BookFormModal({
   const [ambiances, setAmbiances] = useState<string[]>(() =>
     filterToOfficialList(initialBook?.ambiances ?? [], OFFICIAL_AMBIANCES),
   );
+  const [geographie, setGeographie] = useState<string[]>(() =>
+    filterToOfficialList(
+      [...(initialBook?.geographie ?? []), ...(initialBook?.ambiances ?? [])],
+      OFFICIAL_GEOGRAPHIE,
+    ),
+  );
   const [creatures, setCreatures] = useState<string[]>(() =>
     filterToOfficialList(initialBook?.creatures ?? [], OFFICIAL_CREATURES),
   );
@@ -364,6 +371,7 @@ export function BookFormModal({
       resume: resume.trim(),
       tropes: filterToOfficialList(tropes, OFFICIAL_TROPES),
       ambiances: filterToOfficialList(ambiances, OFFICIAL_AMBIANCES),
+      geographie: filterToOfficialList(geographie, OFFICIAL_GEOGRAPHIE),
       creatures: filterToOfficialList(creatures, OFFICIAL_CREATURES),
       spicy: normalizeSpicyLevel(spicy),
       tags,
@@ -674,6 +682,13 @@ export function BookFormModal({
               values={ambiances}
               suggestions={OFFICIAL_AMBIANCES}
               onChange={setAmbiances}
+              locked
+            />
+            <MultiSelectField
+              label="Géographie"
+              values={geographie}
+              suggestions={OFFICIAL_GEOGRAPHIE}
+              onChange={setGeographie}
               locked
             />
             <MultiSelectField

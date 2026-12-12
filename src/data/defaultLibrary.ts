@@ -43,6 +43,13 @@ export const OFFICIAL_AMBIANCES: readonly string[] = [
   'Féerique',
   'Épique',
   'Maritime',
+  'Mythologie grecque',
+  'Mythologie nordique',
+  'Mythologie égyptienne',
+  'Antique',
+] as const;
+
+export const OFFICIAL_GEOGRAPHIE: readonly string[] = [
   'Monde arabe & Perse',
   "Afrique de l'Ouest",
   'Afrique du Nord',
@@ -50,6 +57,9 @@ export const OFFICIAL_AMBIANCES: readonly string[] = [
   "Asie de l'Est",
   'Asie du Sud',
   'Asie du Sud-Est',
+  'Amérique du Sud',
+  'Celte & Arthurienne',
+  "Europe de l'Est & Slave",
 ] as const;
 
 export const OFFICIAL_CREATURES: readonly string[] = [
@@ -103,6 +113,7 @@ export const DEFAULT_LIBRARY_DATA: BibliothequeData = {
     genres: [...OFFICIAL_GENRES],
     tropes: [...OFFICIAL_TROPES],
     ambiances: [...OFFICIAL_AMBIANCES],
+    geographie: [...OFFICIAL_GEOGRAPHIE],
     creatures: [...OFFICIAL_CREATURES],
   },
 };

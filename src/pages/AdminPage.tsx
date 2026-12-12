@@ -43,6 +43,7 @@ const TAXONOMY_META: {key: TaxonomyKey; label: string; singular: string}[] = [
   {key: 'genres', label: 'Genres', singular: 'un genre'},
   {key: 'tropes', label: 'Tropes', singular: 'un trope'},
   {key: 'ambiances', label: 'Ambiances', singular: 'une ambiance'},
+  {key: 'geographie', label: 'Géographie', singular: 'une géographie'},
   {key: 'creatures', label: 'Créatures', singular: 'une créature'},
   {key: 'tags', label: 'Tags', singular: 'un tag'},
 ];
@@ -109,6 +110,11 @@ export function AdminPage() {
     if (category === 'genres') {
       return data.livres.filter((b) =>
         getBookGenres(b).some((g) => normalizeText(g) === norm),
+      ).length;
+    }
+    if (category === 'geographie') {
+      return data.livres.filter((b) =>
+        (b.geographie ?? []).some((item) => normalizeText(item) === norm),
       ).length;
     }
     if (category === 'creatures') {
@@ -467,11 +473,13 @@ export function AdminPage() {
 
                       {(livre.tropes.length > 0 ||
                         livre.ambiances.length > 0 ||
+                        (livre.geographie ?? []).length > 0 ||
                         (livre.creatures ?? []).length > 0) && (
                         <p className="mt-1.5 font-serif text-xs text-[#4A5362]/85 truncate">
                           {[
                             ...livre.tropes,
                             ...livre.ambiances,
+                            ...(livre.geographie ?? []),
                             ...(livre.creatures ?? []),
                           ].join(' · ')}
                         </p>
@@ -552,6 +560,7 @@ export function AdminPage() {
                   selectedTax === 'genres' ||
                   selectedTax === 'tropes' ||
                   selectedTax === 'ambiances' ||
+                  selectedTax === 'geographie' ||
                   selectedTax === 'creatures';
                 return (
                   <>

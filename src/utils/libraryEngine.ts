@@ -2,6 +2,7 @@ import {
   OFFICIAL_AMBIANCES,
   OFFICIAL_CREATURES,
   OFFICIAL_GENRES,
+  OFFICIAL_GEOGRAPHIE,
   OFFICIAL_TROPES,
 } from '../data/defaultLibrary';
 import {
@@ -15,6 +16,7 @@ import {
 export const DEFAULT_GENRES: string[] = [...OFFICIAL_GENRES];
 export const DEFAULT_TROPES: string[] = [...OFFICIAL_TROPES];
 export const DEFAULT_AMBIANCES: string[] = [...OFFICIAL_AMBIANCES];
+export const DEFAULT_GEOGRAPHIE: string[] = [...OFFICIAL_GEOGRAPHIE];
 export const DEFAULT_CREATURES: string[] = [...OFFICIAL_CREATURES];
 
 export const EMPTY_FILTERS: CatalogueFilters = {
@@ -22,6 +24,7 @@ export const EMPTY_FILTERS: CatalogueFilters = {
   genres: [],
   tropes: [],
   ambiances: [],
+  geographie: [],
   creatures: [],
   spicy: null,
   tags: [],
@@ -156,6 +159,7 @@ export function buildTaxonomy(
     genres: [...OFFICIAL_GENRES],
     tropes: [...OFFICIAL_TROPES],
     ambiances: [...OFFICIAL_AMBIANCES],
+    geographie: [...OFFICIAL_GEOGRAPHIE],
     creatures: [...OFFICIAL_CREATURES],
     tags: uniqueSorted([
       ...(custom?.tags ?? []),
@@ -178,6 +182,7 @@ export function matchesSearch(livre: Livre, recherche: string): boolean {
       ...livre.tags,
       ...livre.tropes,
       ...livre.ambiances,
+      ...(livre.geographie ?? []),
       ...(livre.creatures ?? []),
       livre.infosComplementaires?.serie ?? '',
     ].join(' '),
@@ -193,7 +198,7 @@ function hasAllValues(bookList: string[], required: string[]): boolean {
 
 /**
  * Strict combinable AND filtering across search, genres, tropes, ambiances,
- * creatures, spicy level, and tags.
+ * geographie, creatures, spicy level, and tags.
  */
 export function filterBooks(livres: Livre[], filters: CatalogueFilters): Livre[] {
   const filtered = livres.filter((livre) => {
@@ -203,6 +208,7 @@ export function filterBooks(livres: Livre[], filters: CatalogueFilters): Livre[]
     }
     if (!hasAllValues(livre.tropes, filters.tropes)) return false;
     if (!hasAllValues(livre.ambiances, filters.ambiances)) return false;
+    if (!hasAllValues(livre.geographie ?? [], filters.geographie)) return false;
     if (!hasAllValues(livre.creatures ?? [], filters.creatures)) return false;
     if (filters.spicy !== null) {
       if (normalizeSpicyLevel(livre.spicy ?? 0) !== filters.spicy) return false;
@@ -234,7 +240,7 @@ export function filterBooks(livres: Livre[], filters: CatalogueFilters): Livre[]
 export function countFacetOption(
   livres: Livre[],
   filters: CatalogueFilters,
-  facet: 'genres' | 'tropes' | 'ambiances' | 'creatures' | 'tags',
+  facet: 'genres' | 'tropes' | 'ambiances' | 'geographie' | 'creatures' | 'tags',
   value: string,
 ): number {
   const currentValues = filters[facet];
@@ -274,6 +280,7 @@ export function getSimilarBooks(
   const targetGenres = new Set(getBookGenres(target).map(normalizeText));
   const targetTropes = new Set(target.tropes.map(normalizeText));
   const targetAmbiances = new Set(target.ambiances.map(normalizeText));
+  const targetGeographie = new Set((target.geographie ?? []).map(normalizeText));
   const targetCreatures = new Set((target.creatures ?? []).map(normalizeText));
   const targetTags = new Set(target.tags.map(normalizeText));
 
@@ -300,6 +307,13 @@ export function getSimilarBooks(
       if (targetAmbiances.has(normalizeText(a))) {
         score += 2.2;
         if (raisons.length < 3) raisons.push(a);
+      }
+    }
+
+    for (const g of candidate.geographie ?? []) {
+      if (targetGeographie.has(normalizeText(g))) {
+        score += 2.2;
+        if (raisons.length < 3) raisons.push(g);
       }
     }
 
@@ -363,6 +377,7 @@ const CSV_HEADERS = [
   'genrePrincipal',
   'tropes',
   'ambiances',
+  'geographie',
   'creatures',
   'spicy',
   'tags',
@@ -404,6 +419,7 @@ export function exportBooksToCsv(livres: Livre[]): string {
       livre.genrePrincipal,
       livre.tropes.join(' | '),
       livre.ambiances.join(' | '),
+      (livre.geographie ?? []).join(' | '),
       (livre.creatures ?? []).join(' | '),
       String(normalizeSpicyLevel(livre.spicy ?? 0)),
       livre.tags.join(' | '),
@@ -438,6 +454,7 @@ export function createCsvTemplate(): string {
     genrePrincipal: 'Romantasy',
     tropes: ['Enemies to Lovers', 'Slow Burn'],
     ambiances: ['Hivernale', 'Féerique'],
+    geographie: ['Celte & Arthurienne'],
     creatures: ['Faes & Fées'],
     spicy: 2,
     tags: ['Magie', 'Saga'],
@@ -591,6 +608,12 @@ export function importBooksFromCsv(
     const pagesRaw = getCell(row, 'pages', 'nombrepages');
     const pagesNum = pagesRaw && !Number.isNaN(Number(pagesRaw)) ? Number(pagesRaw) : pagesRaw;
 
+    const rawAmbiances = splitMultiValue(getCell(row, 'ambiances', 'ambiance'));
+    const rawGeographie = [
+      ...splitMultiValue(getCell(row, 'geographie', 'geographies', 'region', 'regions')),
+      ...rawAmbiances,
+    ];
+
     const livre: Livre = {
       id,
       titre,
@@ -606,10 +629,8 @@ export function importBooksFromCsv(
         splitMultiValue(getCell(row, 'tropes', 'trope')),
         OFFICIAL_TROPES,
       ),
-      ambiances: filterToOfficialList(
-        splitMultiValue(getCell(row, 'ambiances', 'ambiance')),
-        OFFICIAL_AMBIANCES,
-      ),
+      ambiances: filterToOfficialList(rawAmbiances, OFFICIAL_AMBIANCES),
+      geographie: filterToOfficialList(rawGeographie, OFFICIAL_GEOGRAPHIE),
       creatures: filterToOfficialList(
         splitMultiValue(getCell(row, 'creatures', 'creature')),
         OFFICIAL_CREATURES,
@@ -657,6 +678,7 @@ export function validateImportedJson(raw: unknown): BibliothequeData | null {
         genres: [...OFFICIAL_GENRES],
         tropes: [...OFFICIAL_TROPES],
         ambiances: [...OFFICIAL_AMBIANCES],
+        geographie: [...OFFICIAL_GEOGRAPHIE],
         creatures: [...OFFICIAL_CREATURES],
         tags: [],
       },
@@ -688,6 +710,7 @@ export function validateImportedJson(raw: unknown): BibliothequeData | null {
       genres: [...OFFICIAL_GENRES],
       tropes: [...OFFICIAL_TROPES],
       ambiances: [...OFFICIAL_AMBIANCES],
+      geographie: [...OFFICIAL_GEOGRAPHIE],
       creatures: [...OFFICIAL_CREATURES],
       tags: Array.isArray(obj.taxonomie?.tags) ? obj.taxonomie.tags : [],
     },
@@ -708,6 +731,13 @@ export function validateImportedJson(raw: unknown): BibliothequeData | null {
 }
 
 export function sanitizeBook(raw: Partial<Livre>, idx = 0): Livre {
+  const rawAmbiances = Array.isArray(raw.ambiances)
+    ? raw.ambiances.map((s) => String(s))
+    : [];
+  const rawGeographie = Array.isArray(raw.geographie)
+    ? raw.geographie.map((s) => String(s))
+    : [];
+
   return {
     id: typeof raw.id === 'string' && raw.id.trim() ? raw.id.trim() : slugify(raw.titre || `livre-${idx + 1}`),
     titre: typeof raw.titre === 'string' ? raw.titre.trim() : 'Titre sans nom',
@@ -724,12 +754,11 @@ export function sanitizeBook(raw: Partial<Livre>, idx = 0): Livre {
     tropes: Array.isArray(raw.tropes)
       ? filterToOfficialList(raw.tropes.map((s) => String(s)), OFFICIAL_TROPES)
       : [],
-    ambiances: Array.isArray(raw.ambiances)
-      ? filterToOfficialList(
-          raw.ambiances.map((s) => String(s)),
-          OFFICIAL_AMBIANCES,
-        )
-      : [],
+    ambiances: filterToOfficialList(rawAmbiances, OFFICIAL_AMBIANCES),
+    geographie: filterToOfficialList(
+      [...rawGeographie, ...rawAmbiances],
+      OFFICIAL_GEOGRAPHIE,
+    ),
     creatures: Array.isArray(raw.creatures)
       ? filterToOfficialList(raw.creatures.map((s) => String(s)), OFFICIAL_CREATURES)
       : [],

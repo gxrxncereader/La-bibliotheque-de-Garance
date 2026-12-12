@@ -42,13 +42,10 @@
       "Féerique",
       "Épique",
       "Maritime",
-      "Monde arabe & Perse",
-      "Afrique de l'Ouest",
-      "Afrique du Nord",
-      "Afrique de l'Est",
-      "Asie de l'Est",
-      "Asie du Sud",
-      "Asie du Sud-Est"
+      "Mythologie grecque",
+      "Mythologie nordique",
+      "Mythologie égyptienne",
+      "Antique"
     ],
     "creatures": [
       "Dragons",
@@ -85,6 +82,18 @@
       "Elfes",
       "Tarot",
       "Romance MM"
+    ],
+    "geographie": [
+      "Monde arabe & Perse",
+      "Afrique de l'Ouest",
+      "Afrique du Nord",
+      "Afrique de l'Est",
+      "Asie de l'Est",
+      "Asie du Sud",
+      "Asie du Sud-Est",
+      "Amérique du Sud",
+      "Celte & Arthurienne",
+      "Europe de l'Est & Slave"
     ]
   },
   "aPropos": {
@@ -124,6 +133,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Démons & Anges"
       ],
@@ -162,6 +172,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Démons & Anges"
       ],
@@ -199,6 +210,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Démons & Anges"
       ],
@@ -240,6 +252,7 @@
         "Printanière",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -280,6 +293,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Monstres",
         "Sorcières & Mages"
@@ -320,6 +334,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Monstres",
         "Sorcières & Mages"
@@ -359,6 +374,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Monstres",
         "Sorcières & Mages"
@@ -403,6 +419,7 @@
         "Féerique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées"
       ],
@@ -445,6 +462,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées"
       ],
@@ -487,6 +505,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages",
@@ -531,6 +550,7 @@
         "Botanique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Démons & Anges"
@@ -572,6 +592,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -612,6 +633,7 @@
         "Hivernale",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -651,6 +673,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -689,6 +712,7 @@
         "Gothique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Loups-garous",
         "Métamorphes"
@@ -730,6 +754,7 @@
         "Humoristique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -768,6 +793,7 @@
         "Épique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Monstres"
       ],
@@ -807,6 +833,7 @@
         "Épique",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -846,6 +873,7 @@
         "Épique",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -887,6 +915,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -924,6 +953,7 @@
         "Épique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -961,6 +991,7 @@
         "Épique",
         "Dark Academia"
       ],
+      "geographie": [],
       "creatures": [
         "Monstres",
         "Fantômes & Esprits"
@@ -999,7 +1030,9 @@
       ],
       "ambiances": [
         "Dark Academia",
-        "Gothique",
+        "Gothique"
+      ],
+      "geographie": [
         "Afrique de l'Est"
       ],
       "creatures": [
@@ -1040,6 +1073,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -1079,6 +1113,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -1114,9 +1149,11 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Maritime",
         "Féerique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dragons",
@@ -1155,9 +1192,11 @@
         "Réécriture de conte"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Féerique",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dragons",
@@ -1198,10 +1237,12 @@
         "Réécriture de conte"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Féerique",
         "Printanière",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dragons",
@@ -1239,10 +1280,12 @@
         "Friends to Lovers"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Maritime",
         "Féerique",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dragons",
@@ -1284,6 +1327,7 @@
         "Estivale",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -1322,6 +1366,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -1354,9 +1399,11 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Afrique du Nord",
         "Estivale",
         "Maritime"
+      ],
+      "geographie": [
+        "Afrique du Nord"
       ],
       "creatures": [],
       "spicy": 0,
@@ -1395,6 +1442,7 @@
         "Automnale",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Fantômes & Esprits",
         "Sorcières & Mages"
@@ -1431,6 +1479,7 @@
         "Hivernale",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -1470,6 +1519,7 @@
         "Maritime",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Démons & Anges",
         "Sorcières & Mages"
@@ -1509,6 +1559,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées"
       ],
@@ -1546,6 +1597,7 @@
         "Gothique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Monstres"
@@ -1585,6 +1637,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées"
       ],
@@ -1622,6 +1675,7 @@
         "Gothique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires"
       ],
@@ -1662,6 +1716,7 @@
         "Féerique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Monstres"
@@ -1702,6 +1757,7 @@
         "Féerique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Monstres"
@@ -1744,6 +1800,7 @@
         "Automnale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Monstres"
@@ -1783,6 +1840,7 @@
         "Automnale",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -1821,6 +1879,7 @@
         "Automnale",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -1860,6 +1919,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sirènes & Tritons",
         "Faes & Fées",
@@ -1900,6 +1960,7 @@
         "Automnale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Loups-garous",
         "Métamorphes"
@@ -1942,6 +2003,7 @@
         "Maritime",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -1980,6 +2042,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Monstres"
       ],
@@ -2019,6 +2082,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -2055,9 +2119,11 @@
         "Réécriture de conte"
       ],
       "ambiances": [
-        "Monde arabe & Perse",
         "Épique",
         "Estivale"
+      ],
+      "geographie": [
+        "Monde arabe & Perse"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -2099,6 +2165,7 @@
         "Gothique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Dieux & Créatures mythiques"
@@ -2140,6 +2207,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées"
       ],
@@ -2180,6 +2248,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées"
       ],
@@ -2220,6 +2289,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -2263,6 +2333,7 @@
         "Printanière",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -2305,6 +2376,7 @@
         "Gothique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées"
       ],
@@ -2345,6 +2417,7 @@
         "Gothique",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -2386,6 +2459,7 @@
         "Gothique",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -2427,6 +2501,7 @@
         "Gothique",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -2466,6 +2541,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -2503,6 +2579,7 @@
         "Cozy",
         "Botanique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -2541,6 +2618,7 @@
         "Maritime",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -2576,8 +2654,10 @@
       ],
       "ambiances": [
         "Épique",
-        "Monde arabe & Perse",
         "Estivale"
+      ],
+      "geographie": [
+        "Monde arabe & Perse"
       ],
       "creatures": [
         "Démons & Anges",
@@ -2620,6 +2700,7 @@
         "Botanique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Fantômes & Esprits",
@@ -2661,6 +2742,7 @@
         "Botanique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Fantômes & Esprits",
@@ -2702,6 +2784,7 @@
         "Botanique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Fantômes & Esprits",
@@ -2743,6 +2826,7 @@
         "Botanique",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Monstres",
         "Dieux & Créatures mythiques",
@@ -2785,6 +2869,7 @@
         "Automnale",
         "Dark Academia"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -2825,6 +2910,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -2866,6 +2952,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -2906,6 +2993,7 @@
         "Épique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -2947,6 +3035,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -2988,6 +3077,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -3029,6 +3119,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Dieux & Créatures mythiques",
@@ -3067,10 +3158,12 @@
         "Morally Grey"
       ],
       "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
         "Afrique de l'Ouest",
         "Afrique du Nord",
-        "Monde arabe & Perse",
-        "Épique"
+        "Monde arabe & Perse"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -3109,10 +3202,12 @@
         "Enemies to Lovers"
       ],
       "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
         "Afrique de l'Ouest",
         "Afrique du Nord",
-        "Monde arabe & Perse",
-        "Épique"
+        "Monde arabe & Perse"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -3151,10 +3246,12 @@
         "Second Chance"
       ],
       "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
         "Afrique de l'Ouest",
         "Afrique du Nord",
-        "Monde arabe & Perse",
-        "Épique"
+        "Monde arabe & Perse"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -3195,6 +3292,7 @@
         "Estivale",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -3233,6 +3331,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -3272,6 +3371,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -3312,6 +3412,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -3354,6 +3455,7 @@
         "Maritime",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Fantômes & Esprits"
@@ -3395,6 +3497,7 @@
         "Maritime",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Fantômes & Esprits"
@@ -3433,6 +3536,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires"
       ],
@@ -3471,6 +3575,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires"
       ],
@@ -3510,6 +3615,7 @@
         "Maritime",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -3549,6 +3655,7 @@
         "Gothique",
         "Maritime"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -3587,6 +3694,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Monstres"
@@ -3626,6 +3734,7 @@
         "Estivale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Monstres"
@@ -3664,6 +3773,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Monstres"
@@ -3700,9 +3810,11 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Monde arabe & Perse",
         "Féerique",
         "Épique"
+      ],
+      "geographie": [
+        "Monde arabe & Perse"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -3741,9 +3853,11 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Monde arabe & Perse",
         "Féerique",
         "Épique"
+      ],
+      "geographie": [
+        "Monde arabe & Perse"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -3782,9 +3896,11 @@
         "Arranged Marriage"
       ],
       "ambiances": [
-        "Monde arabe & Perse",
         "Féerique",
         "Épique"
+      ],
+      "geographie": [
+        "Monde arabe & Perse"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -3824,6 +3940,7 @@
         "Gothique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Monstres",
         "Démons & Anges"
@@ -3864,6 +3981,7 @@
         "Féerique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Démons & Anges",
         "Faes & Fées"
@@ -3904,6 +4022,7 @@
         "Automnale",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Démons & Anges",
         "Vampires"
@@ -3945,6 +4064,7 @@
         "Dark Academia",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Démons & Anges",
         "Sorcières & Mages"
@@ -3986,6 +4106,7 @@
         "Hivernale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Sorcières & Mages"
@@ -4025,6 +4146,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -4061,6 +4183,7 @@
         "Épique",
         "Botanique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons"
       ],
@@ -4100,6 +4223,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
@@ -4139,6 +4263,7 @@
         "Gothique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
@@ -4178,6 +4303,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
@@ -4217,6 +4343,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Fantômes & Esprits"
@@ -4258,6 +4385,7 @@
         "Cozy",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées"
       ],
@@ -4297,6 +4425,7 @@
         "Humoristique",
         "Dark Academia"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées"
       ],
@@ -4336,6 +4465,7 @@
         "Automnale",
         "Dark Academia"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres"
@@ -4376,6 +4506,7 @@
         "Épique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres"
@@ -4415,6 +4546,7 @@
         "Automnale",
         "Dark Academia"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres"
@@ -4454,6 +4586,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres"
@@ -4492,6 +4625,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -4527,6 +4661,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -4564,6 +4699,7 @@
         "Botanique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Monstres"
@@ -4602,6 +4738,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -4640,6 +4777,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -4677,6 +4815,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -4713,6 +4852,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -4751,6 +4891,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -4789,6 +4930,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -4825,6 +4967,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Fantômes & Esprits",
         "Sorcières & Mages"
@@ -4863,6 +5006,7 @@
         "Printanière",
         "Cozy"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -4897,9 +5041,11 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Épique",
         "Printanière"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -4938,9 +5084,11 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Épique",
         "Estivale"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -4978,9 +5126,11 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Épique",
         "Automnale"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -5022,6 +5172,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Monstres"
@@ -5061,6 +5212,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Monstres"
@@ -5100,6 +5252,7 @@
         "Épique",
         "Printanière"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Monstres"
@@ -5138,6 +5291,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Monstres"
@@ -5177,6 +5331,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Monstres"
@@ -5217,6 +5372,7 @@
         "Féerique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres"
@@ -5258,6 +5414,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres"
@@ -5296,6 +5453,7 @@
         "Maritime",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -5333,6 +5491,7 @@
         "Maritime",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -5369,6 +5528,7 @@
         "Maritime",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -5406,6 +5566,7 @@
         "Dark Academia",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -5440,6 +5601,7 @@
         "Féerique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -5477,6 +5639,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Monstres"
@@ -5513,9 +5676,11 @@
         "Found Family"
       ],
       "ambiances": [
-        "Monde arabe & Perse",
         "Épique",
         "Estivale"
+      ],
+      "geographie": [
+        "Monde arabe & Perse"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -5554,6 +5719,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -5593,6 +5759,7 @@
         "Dark Academia",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Fantômes & Esprits"
@@ -5634,6 +5801,7 @@
         "Dark Academia",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Fantômes & Esprits"
@@ -5667,9 +5835,11 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Épique",
         "Maritime"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Monstres",
@@ -5704,8 +5874,10 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Monstres",
@@ -5740,8 +5912,10 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Monstres",
@@ -5781,6 +5955,7 @@
         "Gothique",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Fantômes & Esprits"
@@ -5817,6 +5992,7 @@
         "Féerique",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Fantômes & Esprits"
@@ -5851,10 +6027,12 @@
         "Réécriture de conte"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Hivernale",
         "Automnale",
         "Gothique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Métamorphes",
@@ -5890,8 +6068,10 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -5926,8 +6106,10 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -5969,6 +6151,7 @@
         "Gothique",
         "Botanique"
       ],
+      "geographie": [],
       "creatures": [
         "Monstres"
       ],
@@ -6010,6 +6193,7 @@
         "Féerique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Métamorphes",
@@ -6052,6 +6236,7 @@
         "Féerique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Métamorphes",
@@ -6094,6 +6279,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Fantômes & Esprits"
@@ -6133,6 +6319,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Démons & Anges",
         "Dieux & Créatures mythiques",
@@ -6174,6 +6361,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -6216,6 +6404,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -6254,6 +6443,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -6294,6 +6484,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Vampires"
@@ -6330,9 +6521,11 @@
         "Soulmates"
       ],
       "ambiances": [
-        "Afrique du Nord",
         "Estivale",
         "Gothique"
+      ],
+      "geographie": [
+        "Afrique du Nord"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -6373,6 +6566,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
@@ -6413,6 +6607,7 @@
         "Printanière",
         "Botanique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons"
       ],
@@ -6451,6 +6646,7 @@
         "Estivale",
         "Maritime"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons"
       ],
@@ -6488,6 +6684,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons"
       ],
@@ -6525,6 +6722,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires"
       ],
@@ -6563,6 +6761,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Fantômes & Esprits",
@@ -6603,6 +6802,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Fantômes & Esprits",
@@ -6645,6 +6845,7 @@
         "Automnale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -6685,6 +6886,7 @@
         "Maritime",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -6724,6 +6926,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -6762,6 +6965,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -6800,6 +7004,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Démons & Anges",
         "Dieux & Créatures mythiques"
@@ -6839,6 +7044,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Démons & Anges",
         "Dieux & Créatures mythiques"
@@ -6877,6 +7083,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Métamorphes"
@@ -6914,6 +7121,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Métamorphes"
@@ -6953,6 +7161,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Monstres",
@@ -6993,6 +7202,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Monstres",
@@ -7032,6 +7242,7 @@
         "Épique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Métamorphes"
@@ -7071,6 +7282,7 @@
         "Botanique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -7109,6 +7321,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées"
       ],
@@ -7146,6 +7359,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Loups-garous",
         "Métamorphes"
@@ -7184,6 +7398,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -7220,6 +7435,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
@@ -7259,6 +7475,7 @@
         "Épique",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -7294,9 +7511,11 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Monde arabe & Perse",
         "Estivale",
         "Féerique"
+      ],
+      "geographie": [
+        "Monde arabe & Perse"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -7335,6 +7554,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres",
@@ -7378,6 +7598,7 @@
         "Épique",
         "Dark Academia"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Monstres"
@@ -7417,6 +7638,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Monstres"
@@ -7458,6 +7680,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -7495,6 +7718,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -7533,6 +7757,7 @@
         "Estivale",
         "Maritime"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -7570,6 +7795,7 @@
         "Estivale",
         "Maritime"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -7606,6 +7832,7 @@
         "Maritime",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -7641,6 +7868,7 @@
         "Maritime",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -7678,6 +7906,7 @@
         "Épique",
         "Maritime"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
@@ -7716,6 +7945,7 @@
         "Épique",
         "Maritime"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
@@ -7757,6 +7987,7 @@
         "Botanique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Monstres"
@@ -7797,6 +8028,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Monstres"
@@ -7835,6 +8067,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Monstres"
@@ -7873,6 +8106,7 @@
         "Féerique",
         "Cozy"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées"
       ],
@@ -7912,6 +8146,7 @@
         "Épique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Monstres"
@@ -7949,6 +8184,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées"
       ],
@@ -7989,6 +8225,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Dieux & Créatures mythiques",
@@ -8030,6 +8267,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Dieux & Créatures mythiques",
@@ -8069,6 +8307,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Dieux & Créatures mythiques",
@@ -8109,6 +8348,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Dieux & Créatures mythiques",
@@ -8150,6 +8390,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Dieux & Créatures mythiques",
@@ -8192,6 +8433,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Dragons",
@@ -8232,6 +8474,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Dragons",
@@ -8271,6 +8514,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Dragons",
@@ -8310,6 +8554,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Dragons",
@@ -8349,6 +8594,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -8384,6 +8630,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -8418,6 +8665,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -8452,6 +8700,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
@@ -8488,6 +8737,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
@@ -8528,6 +8778,7 @@
         "Automnale",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Monstres",
         "Fantômes & Esprits",
@@ -8570,6 +8821,7 @@
         "Automnale",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Monstres",
         "Fantômes & Esprits",
@@ -8611,6 +8863,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -8648,6 +8901,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -8684,6 +8938,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -8718,6 +8973,7 @@
         "Estivale",
         "Cozy"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -8754,6 +9010,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -8790,6 +9047,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -8828,6 +9086,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -8866,6 +9125,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -8904,6 +9164,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -8943,6 +9204,7 @@
         "Automnale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -8981,6 +9243,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Loups-garous"
@@ -9020,6 +9283,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Vampires",
@@ -9061,6 +9325,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Sorcières & Mages"
@@ -9100,6 +9365,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Sorcières & Mages"
@@ -9139,6 +9405,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Métamorphes"
@@ -9177,6 +9444,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Métamorphes"
@@ -9214,6 +9482,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Métamorphes"
@@ -9252,6 +9521,7 @@
         "Maritime",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Métamorphes"
@@ -9291,6 +9561,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -9332,6 +9603,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -9372,6 +9644,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -9412,6 +9685,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -9452,6 +9726,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -9492,6 +9767,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -9533,6 +9809,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons"
       ],
@@ -9572,6 +9849,7 @@
         "Épique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons"
       ],
@@ -9610,6 +9888,7 @@
         "Dark Academia",
         "Maritime"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons"
       ],
@@ -9649,6 +9928,7 @@
         "Botanique",
         "Printanière"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
@@ -9687,6 +9967,7 @@
         "Gothique",
         "Botanique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
@@ -9725,6 +10006,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
@@ -9763,6 +10045,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
@@ -9801,6 +10084,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Sorcières & Mages"
@@ -9840,6 +10124,7 @@
         "Dark Academia",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -9877,6 +10162,7 @@
         "Gothique",
         "Dark Academia"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -9914,6 +10200,7 @@
         "Dark Academia",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -9949,10 +10236,12 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Monde arabe & Perse",
-        "Afrique du Nord",
         "Estivale",
         "Épique"
+      ],
+      "geographie": [
+        "Monde arabe & Perse",
+        "Afrique du Nord"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -9989,9 +10278,11 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Monde arabe & Perse",
         "Estivale",
         "Épique"
+      ],
+      "geographie": [
+        "Monde arabe & Perse"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -10028,10 +10319,12 @@
         "Found Family"
       ],
       "ambiances": [
-        "Monde arabe & Perse",
-        "Afrique du Nord",
         "Estivale",
         "Épique"
+      ],
+      "geographie": [
+        "Monde arabe & Perse",
+        "Afrique du Nord"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -10071,6 +10364,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -10105,6 +10399,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -10141,6 +10436,7 @@
         "Hivernale",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Fantômes & Esprits",
         "Monstres",
@@ -10180,6 +10476,7 @@
         "Hivernale",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Fantômes & Esprits",
         "Monstres",
@@ -10214,9 +10511,11 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Afrique de l'Ouest",
         "Épique",
         "Estivale"
+      ],
+      "geographie": [
+        "Afrique de l'Ouest"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -10251,9 +10550,11 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Afrique de l'Ouest",
         "Épique",
         "Estivale"
+      ],
+      "geographie": [
+        "Afrique de l'Ouest"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -10288,9 +10589,11 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Afrique de l'Ouest",
         "Épique",
         "Estivale"
+      ],
+      "geographie": [
+        "Afrique de l'Ouest"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -10332,6 +10635,7 @@
         "Féerique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dragons"
@@ -10371,6 +10675,7 @@
         "Féerique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dragons"
@@ -10410,6 +10715,7 @@
         "Féerique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dragons"
@@ -10447,6 +10753,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Loups-garous",
@@ -10486,6 +10793,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Loups-garous",
@@ -10524,6 +10832,7 @@
         "Féerique",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Loups-garous",
@@ -10562,6 +10871,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Loups-garous",
@@ -10599,6 +10909,7 @@
         "Féerique",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Loups-garous",
@@ -10636,6 +10947,7 @@
         "Estivale",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Loups-garous",
@@ -10672,6 +10984,7 @@
         "Hivernale",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Loups-garous",
@@ -10710,6 +11023,7 @@
         "Humoristique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Loups-garous",
@@ -10747,6 +11061,7 @@
         "Féerique",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Loups-garous",
@@ -10784,6 +11099,7 @@
         "Humoristique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Loups-garous",
@@ -10822,6 +11138,7 @@
         "Humoristique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Loups-garous",
@@ -10861,6 +11178,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Loups-garous",
@@ -10900,6 +11218,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Loups-garous",
@@ -10939,6 +11258,7 @@
         "Féerique",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Loups-garous",
@@ -10975,6 +11295,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Loups-garous",
@@ -11016,6 +11337,7 @@
         "Automnale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Démons & Anges"
@@ -11055,6 +11377,7 @@
         "Automnale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Démons & Anges"
@@ -11092,6 +11415,7 @@
         "Dark Academia",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Démons & Anges"
@@ -11129,6 +11453,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Métamorphes",
@@ -11166,6 +11491,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Métamorphes",
@@ -11203,6 +11529,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Métamorphes",
@@ -11240,6 +11567,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Métamorphes",
@@ -11277,6 +11605,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Métamorphes",
@@ -11314,6 +11643,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Métamorphes",
@@ -11353,6 +11683,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Démons & Anges"
@@ -11391,6 +11722,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Démons & Anges"
@@ -11429,6 +11761,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Démons & Anges"
@@ -11467,6 +11800,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -11506,6 +11840,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -11545,6 +11880,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -11582,6 +11918,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages",
@@ -11621,6 +11958,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -11658,6 +11996,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -11694,6 +12033,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -11729,6 +12069,7 @@
         "Maritime",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -11763,6 +12104,7 @@
         "Maritime",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -11799,6 +12141,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -11835,6 +12178,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -11872,6 +12216,7 @@
         "Automnale",
         "Botanique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Fantômes & Esprits"
@@ -11909,6 +12254,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -11945,6 +12291,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Fantômes & Esprits",
         "Démons & Anges",
@@ -11983,6 +12330,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Démons & Anges",
         "Fantômes & Esprits",
@@ -12021,6 +12369,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -12057,6 +12406,7 @@
         "Gothique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Démons & Anges"
       ],
@@ -12093,6 +12443,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -12125,6 +12476,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -12160,6 +12512,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Dieux & Créatures mythiques"
@@ -12199,6 +12552,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Dieux & Créatures mythiques"
@@ -12238,6 +12592,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Dieux & Créatures mythiques",
@@ -12278,6 +12633,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Dieux & Créatures mythiques",
@@ -12312,9 +12668,11 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Gothique",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -12349,10 +12707,12 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Gothique",
         "Botanique",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -12392,6 +12752,7 @@
         "Botanique",
         "Printanière"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -12429,6 +12790,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -12468,6 +12830,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres",
@@ -12507,6 +12870,7 @@
         "Gothique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -12542,6 +12906,7 @@
         "Automnale",
         "Dark Academia"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -12579,6 +12944,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -12616,6 +12982,7 @@
         "Estivale",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Démons & Anges"
@@ -12654,6 +13021,7 @@
         "Gothique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Démons & Anges"
@@ -12690,6 +13058,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Démons & Anges"
@@ -12729,6 +13098,7 @@
         "Botanique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -12765,6 +13135,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -12799,6 +13170,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
@@ -12835,6 +13207,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres"
@@ -12873,6 +13246,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -12909,6 +13283,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -12944,6 +13319,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Monstres",
         "Sorcières & Mages"
@@ -12979,6 +13355,7 @@
         "Maritime",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Dieux & Créatures mythiques"
@@ -13020,6 +13397,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres"
@@ -13059,6 +13437,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres"
@@ -13097,6 +13476,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres"
@@ -13135,6 +13515,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres"
@@ -13175,6 +13556,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages",
@@ -13216,6 +13598,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages",
@@ -13256,6 +13639,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages",
@@ -13298,6 +13682,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sirènes & Tritons",
@@ -13340,6 +13725,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sirènes & Tritons",
@@ -13382,6 +13768,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -13422,6 +13809,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -13462,6 +13850,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -13501,6 +13890,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -13538,6 +13928,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Métamorphes",
@@ -13576,6 +13967,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Métamorphes",
@@ -13614,6 +14006,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Métamorphes",
@@ -13655,6 +14048,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -13694,6 +14088,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -13732,6 +14127,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -13770,6 +14166,7 @@
         "Féerique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -13807,6 +14204,7 @@
         "Féerique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -13845,6 +14243,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -13883,6 +14282,7 @@
         "Hivernale",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées"
       ],
@@ -13920,6 +14320,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées"
       ],
@@ -13957,6 +14358,7 @@
         "Cozy",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -13994,6 +14396,7 @@
         "Cozy",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -14031,6 +14434,7 @@
         "Épique",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres"
@@ -14070,6 +14474,7 @@
         "Automnale",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -14105,10 +14510,12 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Afrique du Nord",
-        "Monde arabe & Perse",
         "Estivale",
         "Épique"
+      ],
+      "geographie": [
+        "Afrique du Nord",
+        "Monde arabe & Perse"
       ],
       "creatures": [
         "Sorcières & Mages"
@@ -14144,10 +14551,12 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Afrique du Nord",
-        "Monde arabe & Perse",
         "Estivale",
         "Épique"
+      ],
+      "geographie": [
+        "Afrique du Nord",
+        "Monde arabe & Perse"
       ],
       "creatures": [
         "Sorcières & Mages"
@@ -14187,6 +14596,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -14220,6 +14630,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Fantômes & Esprits",
         "Sorcières & Mages"
@@ -14257,6 +14668,7 @@
         "Épique",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages",
@@ -14296,6 +14708,7 @@
         "Maritime",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages",
@@ -14333,6 +14746,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages",
@@ -14369,6 +14783,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
@@ -14407,6 +14822,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
@@ -14445,6 +14861,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sirènes & Tritons",
@@ -14485,6 +14902,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -14524,6 +14942,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -14563,6 +14982,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Loups-garous",
@@ -14602,6 +15022,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -14639,6 +15060,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -14676,6 +15098,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -14715,6 +15138,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Faes & Fées",
@@ -14755,6 +15179,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Faes & Fées",
@@ -14794,6 +15219,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Faes & Fées",
@@ -14832,6 +15258,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Faes & Fées",
@@ -14871,6 +15298,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Faes & Fées",
@@ -14910,6 +15338,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -14948,6 +15377,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -14985,6 +15415,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 1,
       "infosComplementaires": {
@@ -15019,6 +15450,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -15053,6 +15485,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -15087,6 +15520,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -15124,6 +15558,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires"
       ],
@@ -15162,6 +15597,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires"
       ],
@@ -15199,6 +15635,7 @@
         "Dark Academia",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires"
       ],
@@ -15237,6 +15674,7 @@
         "Dark Academia",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -15275,6 +15713,7 @@
         "Dark Academia",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -15313,6 +15752,7 @@
         "Dark Academia",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -15351,6 +15791,7 @@
         "Dark Academia",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -15390,6 +15831,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -15428,6 +15870,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -15466,6 +15909,7 @@
         "Automnale",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Vampires"
@@ -15506,6 +15950,7 @@
         "Automnale",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Vampires"
@@ -15545,6 +15990,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Vampires"
@@ -15585,6 +16031,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -15624,6 +16071,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -15662,6 +16110,7 @@
         "Féerique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Monstres",
         "Sorcières & Mages"
@@ -15700,6 +16149,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -15736,6 +16186,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -15773,6 +16224,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -15809,6 +16261,7 @@
         "Automnale",
         "Cozy"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -15847,6 +16300,7 @@
         "Printanière",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Faes & Fées"
@@ -15886,6 +16340,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Monstres",
         "Sorcières & Mages"
@@ -15921,6 +16376,7 @@
         "Épique",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -15956,6 +16412,7 @@
         "Estivale",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -15992,6 +16449,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Monstres"
@@ -16026,6 +16484,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Fantômes & Esprits",
         "Sorcières & Mages"
@@ -16061,9 +16520,11 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Automnale",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -16103,9 +16564,11 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Automnale",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -16145,9 +16608,11 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Automnale",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -16187,9 +16652,11 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Automnale",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -16228,9 +16695,11 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Automnale",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -16269,10 +16738,12 @@
         "Found Family"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Féerique",
         "Épique",
         "Humoristique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -16311,10 +16782,12 @@
         "Found Family"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Féerique",
         "Épique",
         "Humoristique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -16353,10 +16826,12 @@
         "Found Family"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Féerique",
         "Épique",
         "Humoristique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -16395,10 +16870,12 @@
         "Found Family"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Féerique",
         "Épique",
         "Humoristique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -16437,10 +16914,12 @@
         "Found Family"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Féerique",
         "Épique",
         "Humoristique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -16483,6 +16962,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Sirènes & Tritons",
         "Monstres",
@@ -16522,6 +17002,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Sirènes & Tritons",
         "Monstres",
@@ -16560,6 +17041,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Sirènes & Tritons",
         "Monstres",
@@ -16597,6 +17079,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Sirènes & Tritons",
         "Monstres",
@@ -16635,6 +17118,7 @@
         "Automnale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -16674,6 +17158,7 @@
         "Automnale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -16712,6 +17197,7 @@
         "Automnale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -16750,6 +17236,7 @@
         "Automnale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -16787,6 +17274,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -16825,6 +17313,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -16862,6 +17351,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -16899,6 +17389,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -16935,6 +17426,7 @@
         "Estivale",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Sirènes & Tritons"
       ],
@@ -16972,6 +17464,7 @@
         "Estivale",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Sirènes & Tritons"
       ],
@@ -17008,6 +17501,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -17043,6 +17537,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -17079,6 +17574,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -17112,6 +17608,7 @@
         "Maritime",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sirènes & Tritons",
         "Sorcières & Mages"
@@ -17148,6 +17645,7 @@
         "Maritime",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sirènes & Tritons",
         "Sorcières & Mages"
@@ -17182,9 +17680,11 @@
         "Found Family"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Féerique",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -17219,9 +17719,11 @@
         "Found Family"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Féerique",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -17258,9 +17760,11 @@
         "Found Family"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Féerique",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -17301,6 +17805,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
@@ -17336,6 +17841,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Monstres"
       ],
@@ -17374,6 +17880,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
@@ -17413,6 +17920,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
@@ -17452,6 +17960,7 @@
         "Féerique",
         "Maritime"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -17491,6 +18000,7 @@
         "Féerique",
         "Maritime"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -17529,6 +18039,7 @@
         "Automnale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Métamorphes"
@@ -17568,6 +18079,7 @@
         "Automnale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Loups-garous",
@@ -17606,6 +18118,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -17643,6 +18156,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -17680,6 +18194,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Vampires",
@@ -17719,6 +18234,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Vampires",
@@ -17759,6 +18275,7 @@
         "Hivernale",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Sorcières & Mages"
@@ -17798,6 +18315,7 @@
         "Hivernale",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Métamorphes",
         "Sorcières & Mages"
@@ -17835,6 +18353,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -17871,6 +18390,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -17908,6 +18428,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -17946,6 +18467,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -17984,6 +18506,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -18023,6 +18546,7 @@
         "Automnale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Dieux & Créatures mythiques"
@@ -18062,6 +18586,7 @@
         "Automnale",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Dieux & Créatures mythiques"
@@ -18102,6 +18627,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Dieux & Créatures mythiques"
@@ -18139,6 +18665,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Faes & Fées"
@@ -18177,6 +18704,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Sorcières & Mages"
@@ -18214,6 +18742,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Sorcières & Mages"
@@ -18251,6 +18780,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Sorcières & Mages"
@@ -18291,6 +18821,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Faes & Fées"
@@ -18331,6 +18862,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Faes & Fées"
@@ -18370,6 +18902,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Faes & Fées"
@@ -18408,6 +18941,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Faes & Fées"
@@ -18444,6 +18978,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Faes & Fées"
@@ -18481,6 +19016,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -18517,6 +19053,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -18553,6 +19090,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
@@ -18589,6 +19127,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -18624,6 +19163,7 @@
       "ambiances": [
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Loups-garous",
         "Métamorphes"
@@ -18660,6 +19200,7 @@
       "ambiances": [
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Loups-garous",
         "Métamorphes"
@@ -18696,6 +19237,7 @@
       "ambiances": [
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Loups-garous",
         "Métamorphes"
@@ -18732,6 +19274,7 @@
       "ambiances": [
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Loups-garous",
         "Métamorphes"
@@ -18768,6 +19311,7 @@
       "ambiances": [
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Loups-garous",
         "Métamorphes"
@@ -18804,6 +19348,7 @@
       "ambiances": [
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Loups-garous",
         "Métamorphes"
@@ -18839,6 +19384,7 @@
       "ambiances": [
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Loups-garous",
         "Métamorphes"
@@ -18876,6 +19422,7 @@
         "Gothique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires"
       ],
@@ -18912,6 +19459,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -18950,6 +19498,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -18987,6 +19536,7 @@
         "Hivernale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -19024,6 +19574,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Sorcières & Mages"
@@ -19061,6 +19612,7 @@
         "Maritime",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Sirènes & Tritons",
         "Sorcières & Mages"
@@ -19099,6 +19651,7 @@
         "Automnale",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Fantômes & Esprits"
       ],
@@ -19136,6 +19689,7 @@
         "Automnale",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Fantômes & Esprits"
       ],
@@ -19173,6 +19727,7 @@
         "Automnale",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Fantômes & Esprits"
       ],
@@ -19209,6 +19764,7 @@
         "Automnale",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Fantômes & Esprits"
       ],
@@ -19245,6 +19801,7 @@
         "Maritime",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -19282,6 +19839,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Métamorphes",
@@ -19323,6 +19881,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Métamorphes",
@@ -19363,6 +19922,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Métamorphes",
@@ -19403,6 +19963,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Faes & Fées"
@@ -19442,6 +20003,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Faes & Fées"
@@ -19481,6 +20043,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Faes & Fées"
@@ -19519,6 +20082,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Faes & Fées"
@@ -19556,6 +20120,7 @@
         "Dark Academia",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Démons & Anges"
@@ -19593,6 +20158,7 @@
         "Dark Academia",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Démons & Anges"
@@ -19630,6 +20196,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Démons & Anges"
@@ -19667,6 +20234,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Sorcières & Mages"
@@ -19702,6 +20270,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Vampires",
@@ -19740,6 +20309,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Vampires",
@@ -19778,6 +20348,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Vampires",
@@ -19815,6 +20386,7 @@
         "Automnale",
         "Cozy"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques",
@@ -19852,6 +20424,7 @@
         "Gothique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées",
         "Vampires",
@@ -19888,6 +20461,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -19923,6 +20497,7 @@
         "Humoristique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Sorcières & Mages"
@@ -19958,6 +20533,7 @@
         "Féerique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Faes & Fées"
       ],
@@ -19993,6 +20569,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -20027,6 +20604,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -20059,10 +20637,12 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Féerique",
         "Humoristique",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -20100,10 +20680,12 @@
         "Found Family"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Féerique",
         "Humoristique",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -20146,6 +20728,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Fantômes & Esprits"
@@ -20186,6 +20769,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Fantômes & Esprits"
@@ -20227,6 +20811,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Fantômes & Esprits"
@@ -20267,6 +20852,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Fantômes & Esprits"
@@ -20304,6 +20890,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -20338,6 +20925,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -20372,6 +20960,7 @@
         "Féerique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -20407,6 +20996,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -20440,6 +21030,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -20476,6 +21067,7 @@
         "Botanique",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Faes & Fées",
@@ -20511,6 +21103,7 @@
         "Épique",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres"
@@ -20546,6 +21139,7 @@
         "Printanière",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -20581,6 +21175,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -20615,6 +21210,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -20651,6 +21247,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -20686,6 +21283,7 @@
         "Gothique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Fantômes & Esprits",
         "Sorcières & Mages"
@@ -20721,6 +21319,7 @@
         "Botanique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
@@ -20756,6 +21355,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -20790,6 +21390,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -20824,6 +21425,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -20861,6 +21463,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Monstres",
@@ -20900,6 +21503,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Monstres",
@@ -20939,6 +21543,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Monstres",
@@ -20977,6 +21582,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Métamorphes",
@@ -21015,6 +21621,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Métamorphes",
@@ -21053,6 +21660,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dragons",
         "Métamorphes",
@@ -21091,6 +21699,7 @@
         "Automnale",
         "Maritime"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Fantômes & Esprits",
@@ -21129,6 +21738,7 @@
         "Automnale",
         "Maritime"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Fantômes & Esprits",
@@ -21167,6 +21777,7 @@
         "Automnale",
         "Maritime"
       ],
+      "geographie": [],
       "creatures": [
         "Vampires",
         "Fantômes & Esprits",
@@ -21206,6 +21817,7 @@
         "Épique",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Faes & Fées"
@@ -21244,6 +21856,7 @@
         "Épique",
         "Féerique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Faes & Fées"
@@ -21281,6 +21894,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
@@ -21318,6 +21932,7 @@
         "Épique",
         "Estivale"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
@@ -21355,6 +21970,7 @@
         "Épique",
         "Hivernale"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
@@ -21390,6 +22006,7 @@
         "Estivale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
@@ -21423,6 +22040,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -21457,6 +22075,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -21486,9 +22105,11 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Afrique du Nord",
         "Estivale",
         "Épique"
+      ],
+      "geographie": [
+        "Afrique du Nord"
       ],
       "creatures": [],
       "spicy": 0,
@@ -21521,6 +22142,7 @@
         "Estivale",
         "Maritime"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -21554,6 +22176,7 @@
         "Épique",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -21589,6 +22212,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
@@ -21625,6 +22249,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
@@ -21663,6 +22288,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -21696,6 +22322,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Monstres"
@@ -21735,6 +22362,7 @@
         "Féerique",
         "Humoristique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -21768,8 +22396,10 @@
         "Réécriture de conte"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dragons",
@@ -21807,8 +22437,10 @@
         "Réécriture de conte"
       ],
       "ambiances": [
-        "Asie de l'Est",
         "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
       ],
       "creatures": [
         "Dragons",
@@ -21849,6 +22481,7 @@
         "Épique",
         "Gothique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -21884,6 +22517,7 @@
         "Gothique",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -21916,9 +22550,11 @@
         "Found Family"
       ],
       "ambiances": [
-        "Asie du Sud",
         "Gothique",
         "Épique"
+      ],
+      "geographie": [
+        "Asie du Sud"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -21954,6 +22590,7 @@
         "Automnale",
         "Épique"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -21986,6 +22623,7 @@
         "Épique",
         "Automnale"
       ],
+      "geographie": [],
       "creatures": [
         "Sorcières & Mages"
       ],

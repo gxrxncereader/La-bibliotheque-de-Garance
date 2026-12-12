@@ -19,6 +19,7 @@ export function BookCard({livre, subtitleNote, showDate = false}: BookCardProps)
   // Limit displayed descriptive tags under each card to 2–3 max for airy editorial balance
   const conciseHighlights = [
     ...livre.ambiances.slice(0, 1),
+    ...(livre.geographie ?? []).slice(0, 1),
     ...livre.tropes.slice(0, 2),
   ].slice(0, 3);
 

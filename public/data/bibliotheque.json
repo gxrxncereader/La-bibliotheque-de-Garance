@@ -1,5 +1,5 @@
 {
-  "version": "2.10",
+  "version": "2.11",
   "misAJourLe": "2026-12-11",
   "taxonomie": {
     "genres": [
@@ -15569,10 +15569,11 @@
       "resume": "Premier tome de la duologie de dark fantasy Fallen Crows d'Émilie Chevallier, publié aux éditions Korrigan.",
       "editeur": "Korrigan",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "Dark Fantasy",
+      "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Urban Fantasy"
+        "Dark Fantasy",
+        "Intrigues politiques"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -15582,8 +15583,8 @@
       ],
       "ambiances": [
         "Gothique",
-        "Dark Academia",
-        "Automnale"
+        "Automnale",
+        "Épique"
       ],
       "creatures": [
         "Sorcières & Mages"
@@ -15607,10 +15608,11 @@
       "resume": "Deuxième tome de la duologie de dark fantasy Fallen Crows d'Émilie Chevallier, publié aux éditions Korrigan.",
       "editeur": "Korrigan",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "Dark Fantasy",
+      "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Urban Fantasy"
+        "Dark Fantasy",
+        "Intrigues politiques"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -15620,8 +15622,8 @@
       ],
       "ambiances": [
         "Gothique",
-        "Dark Academia",
-        "Automnale"
+        "Automnale",
+        "Épique"
       ],
       "creatures": [
         "Sorcières & Mages"
@@ -15692,15 +15694,15 @@
         "Enemies to Lovers",
         "Slow Burn",
         "Forced Proximity",
+        "Fake Dating",
         "Forbidden Love"
       ],
       "ambiances": [
-        "Féerique",
+        "Automnale",
         "Épique"
       ],
       "creatures": [
-        "Sorcières & Mages",
-        "Faes & Fées"
+        "Sorcières & Mages"
       ],
       "spicy": 2,
       "infosComplementaires": {
@@ -15732,12 +15734,11 @@
         "Found Family"
       ],
       "ambiances": [
-        "Féerique",
+        "Automnale",
         "Épique"
       ],
       "creatures": [
-        "Sorcières & Mages",
-        "Faes & Fées"
+        "Sorcières & Mages"
       ],
       "spicy": 2,
       "infosComplementaires": {
@@ -16062,9 +16063,8 @@
       ],
       "ambiances": [
         "Asie de l'Est",
-        "Gothique",
-        "Épique",
-        "Humoristique"
+        "Automnale",
+        "Épique"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -16105,9 +16105,8 @@
       ],
       "ambiances": [
         "Asie de l'Est",
-        "Gothique",
-        "Épique",
-        "Humoristique"
+        "Automnale",
+        "Épique"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -16148,9 +16147,8 @@
       ],
       "ambiances": [
         "Asie de l'Est",
-        "Gothique",
-        "Épique",
-        "Humoristique"
+        "Automnale",
+        "Épique"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -16191,9 +16189,8 @@
       ],
       "ambiances": [
         "Asie de l'Est",
-        "Gothique",
-        "Épique",
-        "Humoristique"
+        "Automnale",
+        "Épique"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -16233,9 +16230,8 @@
       ],
       "ambiances": [
         "Asie de l'Est",
-        "Gothique",
-        "Épique",
-        "Humoristique"
+        "Automnale",
+        "Épique"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -16943,7 +16939,7 @@
       "creatures": [
         "Sirènes & Tritons"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "La Fille du roi pirate",
         "tome": "Tome 1",
@@ -16980,7 +16976,7 @@
       "creatures": [
         "Sirènes & Tritons"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "La Fille du roi pirate",
         "tome": "Tome 2",
@@ -17016,7 +17012,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "La Forge des secrets",
         "tome": "Tome 1",
@@ -17051,7 +17047,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "La Forge des secrets",
         "tome": "Tome 2",
@@ -17326,10 +17322,10 @@
       "resume": "Premier tome de la série de dark fantasy The Killing Rules de Bree Despain, publié chez Hugo Stardust.",
       "editeur": "Hugo Stardust",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "Dark Fantasy",
+      "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy",
-        "High Fantasy"
+        "Dark Fantasy",
+        "Romantasy"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -17339,18 +17335,17 @@
       ],
       "ambiances": [
         "Gothique",
-        "Automnale",
-        "Épique"
+        "Automnale"
       ],
       "creatures": [
-        "Sorcières & Mages"
+        "Monstres"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "The Killing Rules",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult / Adulte"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -17384,7 +17379,7 @@
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "The House of Shadows",
         "tome": "Tome 1",
@@ -17423,7 +17418,7 @@
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "The House of Shadows",
         "tome": "Tome 2",
@@ -17615,7 +17610,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Fire & Frost",
         "tome": "Tome 1",
@@ -17652,7 +17647,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Fire & Frost",
         "tome": "Tome 2",
@@ -18013,24 +18008,25 @@
       "resume": "Premier tome de la série de fantasy urbaine Les Chroniques de Ren de Faith Kean, publié aux Éditions Bookmark.",
       "editeur": "Éditions Bookmark",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "Urban Fantasy",
+      "genrePrincipal": "Dark Fantasy",
       "tags": [
         "Romantasy",
-        "Dark Fantasy"
+        "High Fantasy",
+        "Romance MM"
       ],
       "tropes": [
-        "Found Family",
+        "Enemies to Lovers",
+        "Forced Proximity",
         "Slow Burn",
-        "Morally Grey",
-        "Forced Proximity"
+        "Morally Grey"
       ],
       "ambiances": [
         "Automnale",
         "Gothique"
       ],
       "creatures": [
-        "Métamorphes",
-        "Sorcières & Mages"
+        "Vampires",
+        "Dieux & Créatures mythiques"
       ],
       "spicy": 2,
       "infosComplementaires": {
@@ -18051,24 +18047,25 @@
       "resume": "Deuxième tome de la série de fantasy urbaine Les Chroniques de Ren de Faith Kean, publié aux Éditions Bookmark.",
       "editeur": "Éditions Bookmark",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "Urban Fantasy",
+      "genrePrincipal": "Dark Fantasy",
       "tags": [
         "Romantasy",
-        "Dark Fantasy"
+        "High Fantasy",
+        "Romance MM"
       ],
       "tropes": [
-        "Found Family",
+        "Enemies to Lovers",
+        "Forced Proximity",
         "Slow Burn",
-        "Morally Grey",
-        "Forced Proximity"
+        "Morally Grey"
       ],
       "ambiances": [
         "Automnale",
         "Gothique"
       ],
       "creatures": [
-        "Métamorphes",
-        "Sorcières & Mages"
+        "Vampires",
+        "Dieux & Créatures mythiques"
       ],
       "spicy": 2,
       "infosComplementaires": {
@@ -18089,15 +18086,17 @@
       "resume": "Troisième tome de la série de fantasy urbaine Les Chroniques de Ren de Faith Kean, publié aux Éditions Bookmark.",
       "editeur": "Éditions Bookmark",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "Urban Fantasy",
+      "genrePrincipal": "Dark Fantasy",
       "tags": [
         "Romantasy",
-        "Dark Fantasy"
+        "High Fantasy",
+        "Romance MM"
       ],
       "tropes": [
         "Found Family",
         "Slow Burn",
-        "Morally Grey"
+        "Morally Grey",
+        "Forced Proximity"
       ],
       "ambiances": [
         "Automnale",
@@ -18105,8 +18104,8 @@
         "Épique"
       ],
       "creatures": [
-        "Métamorphes",
-        "Sorcières & Mages"
+        "Vampires",
+        "Dieux & Créatures mythiques"
       ],
       "spicy": 2,
       "infosComplementaires": {
@@ -18470,7 +18469,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "Medieval Fantasy",
-        "High Fantasy"
+        "High Fantasy",
+        "Intrigues politiques"
       ],
       "tropes": [
         "Arranged Marriage",
@@ -18482,9 +18482,7 @@
         "Hivernale",
         "Épique"
       ],
-      "creatures": [
-        "Sorcières & Mages"
-      ],
+      "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
         "serie": "Le Royaume du Nord",
@@ -18507,7 +18505,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "Medieval Fantasy",
-        "High Fantasy"
+        "High Fantasy",
+        "Intrigues politiques"
       ],
       "tropes": [
         "Arranged Marriage",
@@ -18519,9 +18518,7 @@
         "Hivernale",
         "Épique"
       ],
-      "creatures": [
-        "Sorcières & Mages"
-      ],
+      "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
         "serie": "Le Royaume du Nord",
@@ -18545,7 +18542,8 @@
       "tags": [
         "Medieval Fantasy",
         "High Fantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Intrigues politiques"
       ],
       "tropes": [
         "Slow Burn",
@@ -18556,9 +18554,7 @@
         "Hivernale",
         "Épique"
       ],
-      "creatures": [
-        "Sorcières & Mages"
-      ],
+      "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
         "serie": "Le Royaume du Nord",
@@ -18578,10 +18574,11 @@
       "resume": "Roman de dark fantasy gothique de Rohan Lockhart publié aux Éditions Bookmark.",
       "editeur": "Éditions Bookmark",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "Dark Fantasy",
+      "genrePrincipal": "High Fantasy",
       "tags": [
-        "High Fantasy",
-        "Romantasy"
+        "Romantasy",
+        "Romance MM",
+        "Intrigues politiques"
       ],
       "tropes": [
         "Slow Burn",
@@ -18590,17 +18587,18 @@
         "Found Family"
       ],
       "ambiances": [
-        "Gothique",
-        "Automnale"
+        "Estivale",
+        "Épique"
       ],
       "creatures": [
-        "Sorcières & Mages",
-        "Monstres"
+        "Sorcières & Mages"
       ],
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "serie": "Le Pavillon des chimères",
+        "tome": "Tome 1"
       },
       "selection": false,
       "exemple": false,
@@ -18625,8 +18623,7 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Automnale",
-        "Gothique"
+        "Automnale"
       ],
       "creatures": [
         "Loups-garous",
@@ -18662,8 +18659,7 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Automnale",
-        "Gothique"
+        "Automnale"
       ],
       "creatures": [
         "Loups-garous",
@@ -18699,8 +18695,7 @@
         "Found Family"
       ],
       "ambiances": [
-        "Automnale",
-        "Gothique"
+        "Automnale"
       ],
       "creatures": [
         "Loups-garous",
@@ -18736,8 +18731,7 @@
         "Found Family"
       ],
       "ambiances": [
-        "Automnale",
-        "Gothique"
+        "Automnale"
       ],
       "creatures": [
         "Loups-garous",
@@ -18773,8 +18767,7 @@
         "Found Family"
       ],
       "ambiances": [
-        "Automnale",
-        "Gothique"
+        "Automnale"
       ],
       "creatures": [
         "Loups-garous",
@@ -18810,8 +18803,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Automnale",
-        "Gothique"
+        "Automnale"
       ],
       "creatures": [
         "Loups-garous",
@@ -18846,8 +18838,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Automnale",
-        "Gothique"
+        "Automnale"
       ],
       "creatures": [
         "Loups-garous",
@@ -18912,25 +18903,25 @@
         "Romantasy"
       ],
       "tropes": [
+        "Enemies to Lovers",
         "Slow Burn",
         "Found Family",
-        "Morally Grey",
-        "Forbidden Love"
+        "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
+        "Dark Academia",
         "Hivernale",
         "Épique"
       ],
       "creatures": [
-        "Sorcières & Mages",
-        "Dieux & Créatures mythiques"
+        "Sorcières & Mages"
       ],
       "spicy": 2,
       "infosComplementaires": {
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "serie": "Les Royaumes de Zelmya"
       },
       "selection": false,
       "exemple": false,

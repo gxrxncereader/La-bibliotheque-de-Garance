@@ -1,4 +1,4 @@
-import React, {createContext, useContext, useEffect, useMemo, useState} from 'react';
+import React, {createContext, useContext, useEffect, useMemo, useRef, useState} from 'react';
 import {DEFAULT_LIBRARY_DATA} from '../data/defaultLibrary';
 import {
   BibliothequeData,
@@ -11,10 +11,20 @@ import {
   buildTaxonomy,
   createUniqueId,
   normalizeText,
+  sanitizeBook,
   validateImportedJson,
 } from '../utils/libraryEngine';
+import {
+  SYNC_STATE_STORAGE_KEY,
+  clearDraftOverlay,
+  computeDraftFromTarget,
+  computeLibrarySignature,
+  loadPersistedState,
+  normalizePublishedData,
+  reconcileWithPublished,
+  savePersistedState,
+} from '../utils/storage';
 
-const DRAFT_STORAGE_KEY = 'bibliotheque_garance_draft_v5';
 const LOCKED_TAXONOMIES: ReadonlySet<TaxonomyKey> = new Set([
   'genres',
   'tropes',
@@ -43,55 +53,67 @@ interface LibraryContextValue {
 
 const LibraryContext = createContext<LibraryContextValue | null>(null);
 
-function saveDraftToStorage(data: BibliothequeData): void {
-  try {
-    localStorage.setItem(DRAFT_STORAGE_KEY, JSON.stringify(data));
-  } catch {
-    // Storage quota exceeded (for example with very large uncompressed covers)
-  }
-}
+const INITIAL_PUBLISHED = normalizePublishedData(DEFAULT_LIBRARY_DATA);
 
 export function LibraryProvider({children}: {children: React.ReactNode}) {
-  const [publishedData, setPublishedData] = useState<BibliothequeData>(DEFAULT_LIBRARY_DATA);
-  const [data, setData] = useState<BibliothequeData>(() => {
-    try {
-      const saved = localStorage.getItem(DRAFT_STORAGE_KEY);
-      if (saved) {
-        const parsed = validateImportedJson(JSON.parse(saved));
-        if (parsed) return parsed;
-      }
-    } catch {
-      // Ignore malformed draft
-    }
-    return DEFAULT_LIBRARY_DATA;
-  });
+  const initialHydration = useMemo(() => {
+    const persisted = loadPersistedState(INITIAL_PUBLISHED);
+    const reconciled = reconcileWithPublished(INITIAL_PUBLISHED, persisted.draft);
 
-  const [hasLocalDraft, setHasLocalDraft] = useState<boolean>(() => {
-    try {
-      return Boolean(localStorage.getItem(DRAFT_STORAGE_KEY));
-    } catch {
-      return false;
+    // If the repository JSON/official lists changed since the last visit, immediately
+    // persist the refreshed signature + reconciled draft to localStorage.
+    if (persisted.repoSignature !== reconciled.repoSignature) {
+      savePersistedState({
+        schemaVersion: 1,
+        repoSignature: reconciled.repoSignature,
+        draft: reconciled.draft,
+      });
     }
-  });
 
+    return reconciled;
+  }, []);
+
+  const [publishedData, setPublishedData] = useState<BibliothequeData>(INITIAL_PUBLISHED);
+  const [data, setData] = useState<BibliothequeData>(initialHydration.data);
+  const [hasLocalDraft, setHasLocalDraft] = useState<boolean>(initialHydration.hasDraft);
   const [isLoading, setIsLoading] = useState<boolean>(true);
+
+  const publishedRef = useRef<BibliothequeData>(publishedData);
+  publishedRef.current = publishedData;
 
   useEffect(() => {
     let active = true;
+
     fetch('./data/bibliotheque.json', {cache: 'no-store'})
       .then((res) => (res.ok ? res.json() : null))
       .then((json) => {
         if (!active || !json) return;
         const validated = validateImportedJson(json);
         if (!validated) return;
-        setPublishedData(validated);
-        const hasSavedDraft = Boolean(localStorage.getItem(DRAFT_STORAGE_KEY));
-        if (!hasSavedDraft) {
-          setData(validated);
+
+        const normalizedPublished = normalizePublishedData(validated);
+        const persisted = loadPersistedState(normalizedPublished);
+        const reconciled = reconcileWithPublished(normalizedPublished, persisted.draft);
+
+        publishedRef.current = normalizedPublished;
+        setPublishedData(normalizedPublished);
+        setData(reconciled.data);
+        setHasLocalDraft(reconciled.hasDraft);
+
+        // Always update stored repoSignature when bibliotheque.json changed
+        if (
+          persisted.repoSignature !== reconciled.repoSignature ||
+          JSON.stringify(persisted.draft) !== JSON.stringify(reconciled.draft)
+        ) {
+          savePersistedState({
+            schemaVersion: 1,
+            repoSignature: reconciled.repoSignature,
+            draft: reconciled.draft,
+          });
         }
       })
       .catch(() => {
-        // Fallback to bundled DEFAULT_LIBRARY_DATA seamlessly
+        // Fallback seamlessly to bundled INITIAL_PUBLISHED
       })
       .finally(() => {
         if (active) setIsLoading(false);
@@ -102,18 +124,41 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
     };
   }, []);
 
+  // Keep multiple open tabs (e.g. Admin and public catalog) synchronized automatically
+  useEffect(() => {
+    const handleStorage = (event: StorageEvent) => {
+      if (event.key !== SYNC_STATE_STORAGE_KEY) return;
+      const currentPublished = publishedRef.current;
+      const persisted = loadPersistedState(currentPublished);
+      const reconciled = reconcileWithPublished(currentPublished, persisted.draft);
+      setData(reconciled.data);
+      setHasLocalDraft(reconciled.hasDraft);
+    };
+
+    window.addEventListener('storage', handleStorage);
+    return () => window.removeEventListener('storage', handleStorage);
+  }, []);
+
   const commitDraft = (updater: (prev: BibliothequeData) => BibliothequeData) => {
     setData((prev) => {
-      const next: BibliothequeData = {
-        ...updater(prev),
-        misAJourLe: new Date().toISOString().slice(0, 10),
-      };
-      saveDraftToStorage(next);
-      setHasLocalDraft(true);
-      return next;
+      const currentPublished = publishedRef.current;
+      const candidateTarget = updater(prev);
+      const nextDraft = computeDraftFromTarget(currentPublished, candidateTarget);
+      const reconciled = reconcileWithPublished(currentPublished, nextDraft);
+
+      savePersistedState({
+        schemaVersion: 1,
+        repoSignature: reconciled.repoSignature,
+        draft: reconciled.draft,
+      });
+
+      setHasLocalDraft(reconciled.hasDraft);
+      return reconciled.data;
     });
   };
 
+  // Official Genres, Tropes, Ambiances, and Créatures always come directly from
+  // src/data/defaultLibrary.ts; only custom free-form tags merge from data/Admin.
   const taxonomy = useMemo(
     () => buildTaxonomy(data.livres, data.taxonomie),
     [data.livres, data.taxonomie],
@@ -126,10 +171,10 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
         ? bookInput.id
         : createUniqueId(bookInput.titre, existingIds);
 
-    const newBook: Livre = {
+    const newBook: Livre = sanitizeBook({
       ...bookInput,
       id,
-    };
+    });
 
     commitDraft((prev) => ({
       ...prev,
@@ -140,9 +185,10 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
   };
 
   const updateBook = (id: string, updated: Livre) => {
+    const cleanUpdated = sanitizeBook({...updated, id});
     commitDraft((prev) => ({
       ...prev,
-      livres: prev.livres.map((b) => (b.id === id ? {...updated, id} : b)),
+      livres: prev.livres.map((b) => (b.id === id ? cleanUpdated : b)),
     }));
   };
 
@@ -164,11 +210,11 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
   };
 
   const addTaxonomyItem = (category: TaxonomyKey, value: string) => {
-    if (LOCKED_TAXONOMIES.has(category)) return;
+    if (LOCKED_TAXONOMIES.has(category) || category !== 'tags') return;
     const cleaned = value.trim();
     if (!cleaned) return;
     commitDraft((prev) => {
-      const existing = prev.taxonomie[category] ?? [];
+      const existing = prev.taxonomie.tags ?? [];
       if (existing.some((item) => normalizeText(item) === normalizeText(cleaned))) {
         return prev;
       }
@@ -176,7 +222,7 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
         ...prev,
         taxonomie: {
           ...prev.taxonomie,
-          [category]: [...existing, cleaned],
+          tags: [...existing, cleaned],
         },
       };
     });
@@ -187,7 +233,7 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
     oldValue: string,
     newValue: string,
   ) => {
-    if (LOCKED_TAXONOMIES.has(category)) return;
+    if (LOCKED_TAXONOMIES.has(category) || category !== 'tags') return;
     const cleanedNew = newValue.trim();
     if (!cleanedNew) return;
     const oldNorm = normalizeText(oldValue);
@@ -195,7 +241,7 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
     commitDraft((prev) => {
       const updatedTaxList = Array.from(
         new Set(
-          (prev.taxonomie[category] ?? []).map((item) =>
+          (prev.taxonomie.tags ?? []).map((item) =>
             normalizeText(item) === oldNorm ? cleanedNew : item,
           ),
         ),
@@ -205,25 +251,20 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
       }
 
       const updatedBooks = prev.livres.map((livre) => {
-        if (category === 'genres') {
-          return normalizeText(livre.genrePrincipal) === oldNorm
-            ? {...livre, genrePrincipal: cleanedNew}
-            : livre;
-        }
-        const list = livre[category] ?? [];
+        const list = livre.tags ?? [];
         const nextList = Array.from(
           new Set(
             list.map((item) => (normalizeText(item) === oldNorm ? cleanedNew : item)),
           ),
         );
-        return {...livre, [category]: nextList};
+        return {...livre, tags: nextList};
       });
 
       return {
         ...prev,
         taxonomie: {
           ...prev.taxonomie,
-          [category]: updatedTaxList,
+          tags: updatedTaxList,
         },
         livres: updatedBooks,
       };
@@ -231,32 +272,23 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
   };
 
   const deleteTaxonomyItem = (category: TaxonomyKey, value: string) => {
-    if (LOCKED_TAXONOMIES.has(category)) return;
+    if (LOCKED_TAXONOMIES.has(category) || category !== 'tags') return;
     const targetNorm = normalizeText(value);
     commitDraft((prev) => {
-      const updatedTaxList = (prev.taxonomie[category] ?? []).filter(
+      const updatedTaxList = (prev.taxonomie.tags ?? []).filter(
         (item) => normalizeText(item) !== targetNorm,
       );
 
-      const updatedBooks = prev.livres.map((livre) => {
-        if (category === 'genres') {
-          return normalizeText(livre.genrePrincipal) === targetNorm
-            ? {...livre, genrePrincipal: 'Fantasy'}
-            : livre;
-        }
-        return {
-          ...livre,
-          [category]: (livre[category] ?? []).filter(
-            (item) => normalizeText(item) !== targetNorm,
-          ),
-        };
-      });
+      const updatedBooks = prev.livres.map((livre) => ({
+        ...livre,
+        tags: (livre.tags ?? []).filter((item) => normalizeText(item) !== targetNorm),
+      }));
 
       return {
         ...prev,
         taxonomie: {
           ...prev.taxonomie,
-          [category]: updatedTaxList,
+          tags: updatedTaxList,
         },
         livres: updatedBooks,
       };
@@ -275,17 +307,18 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
   };
 
   const mergeImportedBooks = (books: Livre[], mode: 'merge' | 'replace'): number => {
+    const cleanBooks = books.map((book, idx) => sanitizeBook(book, idx));
     if (mode === 'replace') {
       commitDraft((prev) => ({
         ...prev,
-        livres: books,
+        livres: cleanBooks,
       }));
-      return books.length;
+      return cleanBooks.length;
     }
 
     commitDraft((prev) => {
       const existingById = new Map(prev.livres.map((b) => [b.id, b]));
-      for (const book of books) {
+      for (const book of cleanBooks) {
         existingById.set(book.id, book);
       }
       return {
@@ -293,17 +326,15 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
         livres: Array.from(existingById.values()),
       };
     });
-    return books.length;
+    return cleanBooks.length;
   };
 
   const resetLocalDraft = () => {
-    try {
-      localStorage.removeItem(DRAFT_STORAGE_KEY);
-    } catch {
-      // Ignore
-    }
+    const currentPublished = normalizePublishedData(publishedRef.current);
+    const repoSignature = computeLibrarySignature(currentPublished);
+    clearDraftOverlay(repoSignature);
     setHasLocalDraft(false);
-    setData(publishedData);
+    setData(currentPublished);
   };
 
   return (

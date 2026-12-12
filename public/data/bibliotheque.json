@@ -1,5 +1,5 @@
 {
-  "version": "1.4",
+  "version": "1.5",
   "misAJourLe": "2026-12-11",
   "taxonomie": {
     "genres": [
@@ -27,7 +27,6 @@
       "Fake Dating",
       "Small Town",
       "Reverse Harem",
-      "Monster Romance",
       "Réécriture de conte"
     ],
     "ambiances": [
@@ -119,8 +118,7 @@
         "Morally Grey",
         "Slow Burn",
         "Forced Proximity",
-        "Forbidden Love",
-        "Monster Romance"
+        "Forbidden Love"
       ],
       "ambiances": [
         "Gothique",
@@ -158,8 +156,7 @@
         "Enemies to Lovers",
         "Morally Grey",
         "Forbidden Love",
-        "Second Chance",
-        "Monster Romance"
+        "Second Chance"
       ],
       "ambiances": [
         "Gothique",
@@ -196,8 +193,7 @@
       "tropes": [
         "Morally Grey",
         "Found Family",
-        "Forbidden Love",
-        "Monster Romance"
+        "Forbidden Love"
       ],
       "ambiances": [
         "Gothique",
@@ -523,8 +519,7 @@
         "Grumpy / Sunshine",
         "Forced Proximity",
         "Enemies to Lovers",
-        "Small Town",
-        "Monster Romance"
+        "Small Town"
       ],
       "ambiances": [
         "Cozy",
@@ -683,8 +678,7 @@
         "Enemies to Lovers",
         "Morally Grey",
         "Forbidden Love",
-        "Forced Proximity",
-        "Monster Romance"
+        "Forced Proximity"
       ],
       "ambiances": [
         "Gothique",
@@ -762,8 +756,7 @@
         "Enemies to Lovers",
         "Forced Proximity",
         "Morally Grey",
-        "Forbidden Love",
-        "Monster Romance"
+        "Forbidden Love"
       ],
       "ambiances": [
         "Gothique",
@@ -996,8 +989,7 @@
         "Morally Grey",
         "Forced Proximity",
         "Forbidden Love",
-        "Slow Burn",
-        "Monster Romance"
+        "Slow Burn"
       ],
       "ambiances": [
         "Dark Academia",
@@ -1152,7 +1144,6 @@
         "Arranged Marriage",
         "Enemies to Lovers",
         "Slow Burn",
-        "Monster Romance",
         "Found Family",
         "Réécriture de conte"
       ],
@@ -1547,7 +1538,6 @@
       "tropes": [
         "Found Family",
         "Forbidden Love",
-        "Monster Romance",
         "Slow Burn"
       ],
       "ambiances": [
@@ -1625,7 +1615,6 @@
         "Forced Proximity",
         "Morally Grey",
         "Forbidden Love",
-        "Monster Romance",
         "Enemies to Lovers"
       ],
       "ambiances": [
@@ -1905,8 +1894,7 @@
         "Forced Proximity",
         "Morally Grey",
         "Found Family",
-        "Small Town",
-        "Monster Romance"
+        "Small Town"
       ],
       "ambiances": [
         "Automnale",
@@ -3832,8 +3820,7 @@
         "Enemies to Lovers",
         "Forced Proximity",
         "Morally Grey",
-        "Slow Burn",
-        "Monster Romance"
+        "Slow Burn"
       ],
       "ambiances": [
         "Gothique",
@@ -3872,8 +3859,7 @@
         "Enemies to Lovers",
         "Forced Proximity",
         "Morally Grey",
-        "Forbidden Love",
-        "Monster Romance"
+        "Forbidden Love"
       ],
       "ambiances": [
         "Gothique",
@@ -3913,8 +3899,7 @@
         "Enemies to Lovers",
         "Forced Proximity",
         "Morally Grey",
-        "Slow Burn",
-        "Monster Romance"
+        "Slow Burn"
       ],
       "ambiances": [
         "Gothique",

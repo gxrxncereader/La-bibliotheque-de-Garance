@@ -709,7 +709,7 @@ export function validateImportedJson(raw: unknown): BibliothequeData | null {
   };
 }
 
-function sanitizeBook(raw: Partial<Livre>, idx: number): Livre {
+export function sanitizeBook(raw: Partial<Livre>, idx = 0): Livre {
   return {
     id: typeof raw.id === 'string' && raw.id.trim() ? raw.id.trim() : slugify(raw.titre || `livre-${idx + 1}`),
     titre: typeof raw.titre === 'string' ? raw.titre.trim() : 'Titre sans nom',

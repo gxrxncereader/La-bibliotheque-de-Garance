@@ -27,7 +27,6 @@ export const OFFICIAL_TROPES: readonly string[] = [
   'Fake Dating',
   'Small Town',
   'Reverse Harem',
-  'Monster Romance',
   'Réécriture de conte',
 ] as const;
 

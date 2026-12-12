@@ -17356,7 +17356,9 @@
         "Épique",
         "Gothique"
       ],
-      "geographie": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -17885,7 +17887,8 @@
       ],
       "ambiances": [
         "Estivale",
-        "Épique"
+        "Épique",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [
@@ -17960,7 +17963,9 @@
       "ambiances": [
         "Gothique",
         "Automnale",
-        "Épique"
+        "Épique",
+        "Mythologie grecque",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [
@@ -18000,7 +18005,9 @@
       "ambiances": [
         "Gothique",
         "Automnale",
-        "Épique"
+        "Épique",
+        "Mythologie grecque",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [
@@ -18276,7 +18283,9 @@
         "Gothique",
         "Automnale"
       ],
-      "geographie": [],
+      "geographie": [
+        "Europe de l'Est & Slave"
+      ],
       "creatures": [
         "Faes & Fées",
         "Vampires",
@@ -18316,7 +18325,9 @@
         "Gothique",
         "Automnale"
       ],
-      "geographie": [],
+      "geographie": [
+        "Europe de l'Est & Slave"
+      ],
       "creatures": [
         "Faes & Fées",
         "Vampires",

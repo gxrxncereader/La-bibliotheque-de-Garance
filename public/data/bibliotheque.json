@@ -252,7 +252,9 @@
         "Printanière",
         "Épique"
       ],
-      "geographie": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
       "creatures": [
         "Faes & Fées",
         "Sorcières & Mages"
@@ -633,7 +635,9 @@
         "Hivernale",
         "Automnale"
       ],
-      "geographie": [],
+      "geographie": [
+        "Europe de l'Est & Slave"
+      ],
       "creatures": [
         "Sorcières & Mages"
       ],
@@ -1325,7 +1329,8 @@
       "ambiances": [
         "Épique",
         "Estivale",
-        "Automnale"
+        "Automnale",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [],
@@ -2120,7 +2125,8 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale"
+        "Estivale",
+        "Antique"
       ],
       "geographie": [
         "Monde arabe & Perse"
@@ -2165,7 +2171,9 @@
         "Gothique",
         "Hivernale"
       ],
-      "geographie": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
       "creatures": [
         "Faes & Fées",
         "Dieux & Créatures mythiques"
@@ -2616,7 +2624,8 @@
       "ambiances": [
         "Épique",
         "Maritime",
-        "Hivernale"
+        "Hivernale",
+        "Mythologie nordique"
       ],
       "geographie": [],
       "creatures": [
@@ -3455,7 +3464,9 @@
         "Maritime",
         "Automnale"
       ],
-      "geographie": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
       "creatures": [
         "Faes & Fées",
         "Fantômes & Esprits"
@@ -3497,7 +3508,9 @@
         "Maritime",
         "Hivernale"
       ],
-      "geographie": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
       "creatures": [
         "Faes & Fées",
         "Fantômes & Esprits"
@@ -4106,7 +4119,9 @@
         "Hivernale",
         "Gothique"
       ],
-      "geographie": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
       "creatures": [
         "Dragons",
         "Sorcières & Mages"
@@ -4146,7 +4161,9 @@
         "Épique",
         "Automnale"
       ],
-      "geographie": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {

@@ -1,4 +1,13 @@
-import {normalizeText} from './libraryEngine';
+import {
+  GoogleBooksItem,
+  buildBookLookupKey,
+  cleanBookTitleForSearch,
+  extractAuthorLastName,
+  extractBestGoogleDescription,
+  saveOfficialSummaryCache,
+} from './summaryLookup';
+
+export {cleanBookTitleForSearch, extractAuthorLastName};
 
 const COVER_CACHE_KEY = 'bibliotheque_garance_cover_cache_v1';
 const MAX_CONCURRENT_REQUESTS = 3;
@@ -38,7 +47,6 @@ function pumpQueue(): void {
   lastDispatchTime = Date.now();
   next();
 
-  // Schedule next slot if more requests are queued
   if (waitQueue.length > 0 && activeRequests < MAX_CONCURRENT_REQUESTS) {
     pumpQueue();
   }
@@ -87,11 +95,9 @@ function loadCache(): CoverCacheMap {
             'url' in entry &&
             isValidCoverUrl((entry as {url?: unknown}).url)
           ) {
-            // Migrate valid URLs from previous {url, ts} format
             cleaned[key] = String((entry as {url: string}).url).trim();
             hadInvalidEntries = true;
           } else {
-            // Discard null, empty string, or malformed entries
             hadInvalidEntries = true;
           }
         }
@@ -116,13 +122,12 @@ function persistCache(cache: CoverCacheMap): void {
   }
 }
 
-// Purge empty/stale entries immediately upon module load in browser environments
 if (typeof window !== 'undefined' && typeof localStorage !== 'undefined') {
   loadCache();
 }
 
 export function buildCoverCacheKey(titre: string, auteur: string): string {
-  return `${normalizeText(titre)}::${normalizeText(auteur)}`;
+  return buildBookLookupKey(titre, auteur);
 }
 
 export function getCachedCoverUrl(
@@ -144,7 +149,6 @@ export function saveCoverCacheEntry(
   auteur: string,
   url: string | null,
 ): void {
-  // Never cache failures or empty strings
   if (!isValidCoverUrl(url)) return;
   const cache = loadCache();
   const key = buildCoverCacheKey(titre, auteur);
@@ -161,59 +165,6 @@ export function removeCoverCacheEntry(titre: string, auteur: string): void {
   }
 }
 
-/**
- * Cleans book titles before querying APIs:
- * - removes anything following a colon (":")
- * - removes volume/book/year markers (e.g. ", tome 1", ", livre 2", "année 1")
- */
-export function cleanBookTitleForSearch(titre: string): string {
-  return titre
-    .replace(/\s*\(exemple\)\s*/gi, '')
-    .split(':')[0]
-    .replace(/,?\s*\b(tome|livre|ann[eé]e|vol\.?|volume)\s*\d+.*$/gi, '')
-    .replace(/[,;\-–—\s]+$/g, '')
-    .trim();
-}
-
-const SURNAME_PARTICLES = new Set([
-  'st',
-  'st.',
-  'saint',
-  'sainte',
-  'de',
-  'du',
-  'des',
-  'da',
-  'del',
-  'la',
-  'le',
-  'van',
-  'von',
-  'mc',
-  'mac',
-]);
-
-/**
- * Extracts only the primary author's surname to broaden API recall.
- */
-export function extractAuthorLastName(auteur: string): string {
-  const cleaned = auteur
-    .replace(/\s*\(exemple\)\s*/gi, '')
-    .split(/\s+et\s+|&|,/i)[0]
-    .trim();
-  if (!cleaned) return '';
-
-  const parts = cleaned.split(/\s+/).filter(Boolean);
-  if (parts.length <= 1) return parts[0] ?? '';
-
-  const last = parts[parts.length - 1];
-  const prev = parts[parts.length - 2];
-  if (prev && SURNAME_PARTICLES.has(prev.toLowerCase())) {
-    return `${prev} ${last}`;
-  }
-  return last;
-}
-
 function upgradeGoogleBooksUrl(rawUrl: string): string {
   let upgraded = rawUrl
     .replace(/^http:\/\//i, 'https://')
@@ -226,9 +177,7 @@ function upgradeGoogleBooksUrl(rawUrl: string): string {
   return upgraded;
 }
 
-function extractBestGoogleCover(
-  items: Array<{volumeInfo?: {imageLinks?: Record<string, string>}}>,
-): string | null {
+function extractBestGoogleCover(items: GoogleBooksItem[]): string | null {
   for (const item of items) {
     const links = item?.volumeInfo?.imageLinks;
     if (!links) continue;
@@ -245,15 +194,18 @@ function extractBestGoogleCover(
   return null;
 }
 
-async function queryGoogleBooks(query: string): Promise<string | null> {
+async function queryGoogleBooks(
+  query: string,
+  langRestrictFr: boolean,
+): Promise<GoogleBooksItem[]> {
+  const langParam = langRestrictFr ? '&langRestrict=fr' : '';
   const url = `https://www.googleapis.com/books/v1/volumes?q=${encodeURIComponent(
     query,
-  )}&maxResults=3`;
+  )}${langParam}&maxResults=3`;
   const res = await fetch(url);
-  if (!res.ok) return null;
+  if (!res.ok) return [];
   const json = await res.json();
-  if (!Array.isArray(json?.items) || json.items.length === 0) return null;
-  return extractBestGoogleCover(json.items);
+  return Array.isArray(json?.items) ? (json.items as GoogleBooksItem[]) : [];
 }
 
 async function queryOpenLibrary(
@@ -274,10 +226,12 @@ async function queryOpenLibrary(
 }
 
 /**
- * Cascading cover search:
- * 1. Flexible Google Books query (cleaned title + author surname, no strict intitle/inauthor)
- * 2. Immediate Open Library fallback if Google Books returns no cover image
- * Rate-limited to max 3 concurrent requests spaced by 250ms; only valid URLs are cached.
+ * Cascading cover + French official summary lookup:
+ * 1. Google Books with &langRestrict=fr&maxResults=3 (extracts BOTH cover imageLinks
+ *    AND official French description, caching both in localStorage).
+ * 2. Google Books broader query (without langRestrict) if no French cover image was returned.
+ * 3. Immediate Open Library fallback if Google Books returns no cover image.
+ * Rate-limited to max 3 concurrent requests spaced by 250ms; only valid entries are cached.
  */
 export async function fetchAutoBookCover(
   titre: string,
@@ -306,12 +260,37 @@ export async function fetchAutoBookCover(
         ? `${titreNettoye} ${nomAuteur}`
         : titreNettoye;
 
+      // 1. French Google Books first: retrieves official French cover AND caches official French summary
       try {
-        found = await queryGoogleBooks(flexibleQuery);
+        const frItems = await queryGoogleBooks(flexibleQuery, true);
+        if (frItems.length > 0) {
+          const officialDesc = extractBestGoogleDescription(
+            frItems,
+            titreNettoye,
+            nomAuteur,
+          );
+          if (officialDesc) {
+            saveOfficialSummaryCache(titre, auteur, officialDesc);
+          }
+          found = extractBestGoogleCover(frItems);
+        }
       } catch {
-        // Proceed immediately to Open Library fallback
+        // Proceed to fallback
       }
 
+      // 2. Broader Google Books query if French listing had no cover image
+      if (!found) {
+        try {
+          const anyItems = await queryGoogleBooks(flexibleQuery, false);
+          if (anyItems.length > 0) {
+            found = extractBestGoogleCover(anyItems);
+          }
+        } catch {
+          // Proceed immediately to Open Library fallback
+        }
+      }
+
+      // 3. Open Library fallback
       if (!found) {
         try {
           found = await queryOpenLibrary(titreNettoye, nomAuteur);

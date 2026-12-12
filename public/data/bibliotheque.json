@@ -1,5 +1,5 @@
 {
-  "version": "1.6",
+  "version": "1.7",
   "misAJourLe": "2026-12-11",
   "taxonomie": {
     "genres": [
@@ -4626,6 +4626,2822 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
+    },
+    {
+      "id": "persona-tome-2-la-citadelle-sainte",
+      "titre": "Persona, tome 2 : La Citadelle Sainte",
+      "auteur": "Ielenna",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de fantasy Persona d'Ielenna, publié chez Hachette Romans. La suite directe de l'aventure au cœur d'un univers régi par la magie et les secrets politiques.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Persona",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "grace-and-fury",
+      "titre": "Grace and Fury",
+      "auteur": "Tracy Banghart",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de fantasy de Tracy Banghart, suivant deux sœurs aux destins opposés dans un royaume où les femmes n'ont aucun droit : l'une destinée au palais royal, l'autre envoyée sur une île-prison.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Forced Proximity",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Grace and Fury",
+        "tome": "Tome 1 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [],
+      "spicy": 1
+    },
+    {
+      "id": "queen-of-ruin",
+      "titre": "Queen of Ruin",
+      "auteur": "Tracy Banghart",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie Grace and Fury de Tracy Banghart, publié chez Hachette Romans, poursuivant la lutte des deux sœurs pour renverser le pouvoir établi.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "Epic Fantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Slow Burn",
+        "Found Family",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Grace and Fury",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [],
+      "spicy": 1
+    },
+    {
+      "id": "la-vengeance-des-etoiles-tome-1",
+      "titre": "La Vengeance des étoiles, tome 1",
+      "auteur": "Tara Sim",
+      "couverture": "",
+      "resume": "Premier tome de la saga de fantasy de Tara Sim (The City of Dusk / Scavenge the Stars) publiée en français chez Hachette Romans, mêlant vengeance, magie et destinées croisées.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Épique",
+        "Asie du Sud",
+        "Estivale",
+        "Maritime"
+      ],
+      "infosComplementaires": {
+        "serie": "La Vengeance des étoiles",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "la-vengeance-des-etoiles-tome-2",
+      "titre": "La Vengeance des étoiles, tome 2",
+      "auteur": "Tara Sim",
+      "couverture": "",
+      "resume": "Deuxième tome de la série de fantasy La Vengeance des étoiles de Tara Sim, édité en France par Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique",
+        "Asie du Sud",
+        "Estivale",
+        "Maritime"
+      ],
+      "infosComplementaires": {
+        "serie": "La Vengeance des étoiles",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "la-lignee-des-maudits",
+      "titre": "La Lignée des maudits",
+      "auteur": "Bleuenn Guillou",
+      "couverture": "",
+      "resume": "Roman de fantasy sombre de l'autrice française Bleuenn Guillou, publié chez Hachette Romans, autour d'une malédiction héréditaire et de lourds secrets de famille.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "High Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Forbidden Love",
+        "Slow Burn",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "tome": "One-shot / Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Sorcières & Mages",
+        "Démons & Anges"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "les-fleurs-les-plus-dangereuses-n-ont-pas-d-epines",
+      "titre": "Les Fleurs les plus dangereuses n'ont pas d'épines",
+      "auteur": "Lydie Tabarin",
+      "couverture": "",
+      "resume": "Roman de fantasy francophone de Lydie Tabarin publié aux éditions Hachette Romans, mêlant botanique vénéneuse, faux-semblants et intrigues.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Botanique",
+        "Gothique",
+        "Printanière"
+      ],
+      "infosComplementaires": {
+        "tome": "One-shot / Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "l-empire-des-cinq-clans-tome-1-la-voie-du-kirin",
+      "titre": "L'Empire des Cinq Clans, tome 1 : La Voie du Kirin",
+      "auteur": "Célia Flaux",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de fantasy d'inspiration asiatique L'Empire des Cinq Clans de Célia Flaux, publiée chez Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Enemies to Lovers",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Épique",
+        "Printanière"
+      ],
+      "infosComplementaires": {
+        "serie": "L'Empire des Cinq Clans",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Dragons",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "l-empire-des-cinq-clans-tome-2-le-chant-du-phenix",
+      "titre": "L'Empire des Cinq Clans, tome 2 : Le Chant du Phénix",
+      "auteur": "Célia Flaux",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de fantasy L'Empire des Cinq Clans de Célia Flaux, édité chez Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Enemies to Lovers",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "L'Empire des Cinq Clans",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Dragons",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "l-empire-des-cinq-clans-tome-3-le-labyrinthe-de-la-tortue",
+      "titre": "L'Empire des Cinq Clans, tome 3 : Le Labyrinthe de la Tortue",
+      "auteur": "Célia Flaux",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie de fantasy d'inspiration asiatique L'Empire des Cinq Clans de Célia Flaux, publié chez Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Épique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "L'Empire des Cinq Clans",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Dragons",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "demigods-academy-annee-1-zeus",
+      "titre": "Demigods Academy, année 1 : Zeus",
+      "auteur": "Elisa S. Amore et Kiera Legend",
+      "couverture": "",
+      "resume": "Premier tome de la saga Demigods Academy d'Elisa S. Amore et Kiera Legend chez Hachette Romans, se déroulant dans une académie secrète formant les descendants des dieux grecs.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Demigods Academy",
+        "tome": "Année 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "demigods-academy-annee-2-hades",
+      "titre": "Demigods Academy, année 2 : Hadès",
+      "auteur": "Elisa S. Amore et Kiera Legend",
+      "couverture": "",
+      "resume": "Deuxième tome de la série Demigods Academy d'Elisa S. Amore et Kiera Legend, publié chez Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Demigods Academy",
+        "tome": "Année 2",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "demigods-academy-annee-3-aphrodite",
+      "titre": "Demigods Academy, année 3 : Aphrodite",
+      "auteur": "Elisa S. Amore et Kiera Legend",
+      "couverture": "",
+      "resume": "Troisième tome de la saga mythologique Demigods Academy d'Elisa S. Amore et Kiera Legend, publié chez Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Épique",
+        "Printanière"
+      ],
+      "infosComplementaires": {
+        "serie": "Demigods Academy",
+        "tome": "Année 3",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "demigods-academy-tome-4-le-fil-de-la-vie",
+      "titre": "Demigods Academy, tome 4 : Le Fil de la vie",
+      "auteur": "Elisa S. Amore et Kiera Legend",
+      "couverture": "",
+      "resume": "Quatrième tome de la série Demigods Academy d'Elisa S. Amore et Kiera Legend, publié en France aux éditions Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Épique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Demigods Academy",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "demigods-academy-tome-5-le-jour-funeste",
+      "titre": "Demigods Academy, tome 5 : Le Jour funeste",
+      "auteur": "Elisa S. Amore et Kiera Legend",
+      "couverture": "",
+      "resume": "Cinquième tome de la saga Demigods Academy d'Elisa S. Amore et Kiera Legend, publié chez Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Épique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Demigods Academy",
+        "tome": "Tome 5",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "havenfall-tome-1",
+      "titre": "Havenfall, tome 1",
+      "auteur": "Sara Holland",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de Sara Holland chez Hachette Romans, situé dans l'auberge sanctuaire de Havenfall, carrefour magique reliant d'anciens royaumes.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Romantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forced Proximity",
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Cozy",
+        "Féerique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Havenfall",
+        "tome": "Tome 1 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "havenfall-tome-2",
+      "titre": "Havenfall, tome 2",
+      "auteur": "Sara Holland",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie Havenfall de Sara Holland, publié en français chez Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Romantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forced Proximity",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Féerique",
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Havenfall",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "chasseurs-d-eclairs-tome-1-le-capitaine-disparu",
+      "titre": "Chasseurs d'éclairs, tome 1 : Le Capitaine disparu",
+      "auteur": "Abigaëlle Michel",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie d'aventure et de fantasy Chasseurs d'éclairs d'Abigaëlle Michel, publiée aux éditions Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Pirates"
+      ],
+      "tropes": [
+        "Found Family",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Maritime",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Chasseurs d'éclairs",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0
+    },
+    {
+      "id": "chasseurs-d-eclairs-tome-2-les-joyaux-d-ellenis",
+      "titre": "Chasseurs d'éclairs, tome 2 : Les Joyaux d'Ellenis",
+      "auteur": "Abigaëlle Michel",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie Chasseurs d'éclairs d'Abigaëlle Michel, édité chez Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Pirates"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Épique",
+        "Maritime",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Chasseurs d'éclairs",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0
+    },
+    {
+      "id": "chasseurs-d-eclairs-tome-3-le-maitre-des-tempetes",
+      "titre": "Chasseurs d'éclairs, tome 3 : Le Maître des tempêtes",
+      "auteur": "Abigaëlle Michel",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie de fantasy Chasseurs d'éclairs d'Abigaëlle Michel, publié chez Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Pirates"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Maritime",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Chasseurs d'éclairs",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0
+    },
+    {
+      "id": "l-arche-ou-le-dernier-reve-d-iris",
+      "titre": "L'Arche ou le dernier rêve d'Iris",
+      "auteur": "Élodie Chardon",
+      "couverture": "",
+      "resume": "Roman de fantasy francophone d'Élodie Chardon, publié aux éditions Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique",
+        "Botanique"
+      ],
+      "infosComplementaires": {
+        "tome": "One-shot",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "chroniques-de-silverthrown-la-conteuse-et-le-renard-dore",
+      "titre": "Chroniques de Silverthrown : La Conteuse et le Renard Doré",
+      "auteur": "Chloé Bell",
+      "couverture": "",
+      "resume": "Roman de fantasy de Chloé Bell issu de l'univers Chroniques de Silverthrown, publié en France aux éditions Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Contes",
+        "Magie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Réécriture de conte"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Automnale",
+        "Botanique"
+      ],
+      "infosComplementaires": {
+        "serie": "Chroniques de Silverthrown",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Métamorphes",
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "le-sang-et-la-mer-chroniques-de-l-argo-tome-1",
+      "titre": "Le Sang et la Mer : Chroniques de l'Argo, tome 1",
+      "auteur": "Adrien Tomas",
+      "couverture": "",
+      "resume": "Réécriture fantasy du mythe des Argonautes et de la Toison d'or par Adrien Tomas chez Rageot, suivant quatre mercenaires recrutés par le prince Iason à bord du navire extraordinaire l'Argo.",
+      "editeur": "Rageot",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie",
+        "Pirates"
+      ],
+      "tropes": [
+        "Found Family",
+        "Forced Proximity",
+        "Morally Grey",
+        "Réécriture de conte"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Chroniques de l'Argo",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "heir",
+      "titre": "Heir",
+      "auteur": "Sabaa Tahir",
+      "couverture": "",
+      "resume": "Roman de fantasy de Sabaa Tahir situé vingt ans après la saga Une braise sous la cendre, publié en France chez Big Bang et centré sur une nouvelle génération d'héritiers face au destin de l'Empire.",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Forbidden Love",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Monde arabe & Perse",
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Heir",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": true,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "le-cri-soleil",
+      "titre": "Le Cri Soleil",
+      "auteur": "Siècle Vaëlban",
+      "couverture": "",
+      "resume": "Roman de fantasy de Siècle Vaëlban publié en France aux éditions Big Bang.",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "tome": "One-shot / Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "de-la-lune-et-des-marees",
+      "titre": "De la Lune et des Marées",
+      "auteur": "Pascale Lacelle",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de fantasy sombre de Pascale Lacelle (Curious Tides), publié chez Big Bang, dans une académie de magie lunaire hantée par des sociétés secrètes et des marées mystérieuses.",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Gothique",
+        "Dark Academia",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Sombres Marées",
+        "tome": "Tome 1 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "d-autres-cieux-mysterieux",
+      "titre": "D'autres cieux mystérieux",
+      "auteur": "Pascale Lacelle",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie de Pascale Lacelle (Stranger Skies), publié en français aux éditions Big Bang.",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Gothique",
+        "Dark Academia",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Sombres Marées",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "les-monstres-de-papier-tome-1-les-cites-rebelles",
+      "titre": "Les Monstres de papier, tome 1 : Les Cités rebelles",
+      "auteur": "Ann Sei Lin",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de fantasy d'Ann Sei Lin (Rebel Skies) aux éditions Lumen, dans un monde de cités flottantes où des artisans donnent vie à des créatures d'origami.",
+      "editeur": "Lumen",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Épique",
+        "Maritime"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Monstres de papier",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0
+    },
+    {
+      "id": "les-monstres-de-papier-tome-2-l-oiseau-de-feu",
+      "titre": "Les Monstres de papier, tome 2 : L'Oiseau de feu",
+      "auteur": "Ann Sei Lin",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie Les Monstres de papier d'Ann Sei Lin, publié en français aux éditions Lumen.",
+      "editeur": "Lumen",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Monstres de papier",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0
+    },
+    {
+      "id": "les-monstres-de-papier-tome-3-la-derniere-etoile",
+      "titre": "Les Monstres de papier, tome 3 : La Dernière étoile",
+      "auteur": "Ann Sei Lin",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie de fantasy Les Monstres de papier d'Ann Sei Lin, publié chez Lumen.",
+      "editeur": "Lumen",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Monstres de papier",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0
+    },
+    {
+      "id": "les-disparus-du-pays-imaginaire",
+      "titre": "Les Disparus du Pays imaginaire",
+      "auteur": "Aiden Thomas",
+      "couverture": "",
+      "resume": "Réécriture contemporaine et sombre de Peter Pan par Aiden Thomas (Lost in the Never Woods), publiée aux Éditions Sabran, où Wendy Darling enquête sur de mystérieuses disparitions d'enfants.",
+      "editeur": "Éditions Sabran",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Contes"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique",
+        "Féerique"
+      ],
+      "infosComplementaires": {
+        "tome": "One-shot",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Faes & Fées",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0
+    },
+    {
+      "id": "la-maison-aux-pattes-de-poulet",
+      "titre": "La Maison aux pattes de poulet",
+      "auteur": "GennaRose Nethercott",
+      "couverture": "",
+      "resume": "Roman de GennaRose Nethercott (Thistlefoot) chez Albin Michel Imaginaire, dans lequel un frère et une sœur héritent de la légendaire maison sur pattes de poulet de Baba Yaga.",
+      "editeur": "Albin Michel Imaginaire",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Cozy Fantasy",
+        "Contes"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Féerique",
+        "Gothique",
+        "Humoristique"
+      ],
+      "infosComplementaires": {
+        "tome": "One-shot",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0
+    },
+    {
+      "id": "la-dame-renard",
+      "titre": "La Dame renard",
+      "auteur": "Yangsze Choo",
+      "couverture": "",
+      "resume": "Roman historique et fantastique de Yangsze Choo (The Fox Wife) chez Hachette Heroes, situé en Mandchourie au début du XXe siècle sur les traces d'une renarde métamorphe en quête de vengeance et d'un détective.",
+      "editeur": "Hachette Heroes",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Mythologie",
+        "Contes"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Morally Grey",
+        "Réécriture de conte"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Hivernale",
+        "Automnale",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "tome": "One-shot",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": true,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Métamorphes",
+        "Fantômes & Esprits",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "l-oiseau-qui-boit-des-larmes-tome-1-le-c-ur-des-nagas",
+      "titre": "L'Oiseau qui boit des larmes, tome 1 : Le Cœur des Nagas",
+      "auteur": "Lee Young-do",
+      "couverture": "",
+      "resume": "Premier tome de la grande fresque de fantasy coréenne de Lee Young-do publiée chez Hachette Heroes, réunissant des héros issus de quatre peuples mythiques dans une mission périlleuse.",
+      "editeur": "Hachette Heroes",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "L'Oiseau qui boit des larmes",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 0
+    },
+    {
+      "id": "l-oiseau-qui-boit-des-larmes-tome-2",
+      "titre": "L'Oiseau qui boit des larmes, tome 2",
+      "auteur": "Lee Young-do",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de fantasy coréenne L'Oiseau qui boit des larmes de Lee Young-do, publié aux éditions Hachette Heroes.",
+      "editeur": "Hachette Heroes",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "L'Oiseau qui boit des larmes",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 0
+    },
+    {
+      "id": "l-epreuve-des-sept-clans",
+      "titre": "L'Épreuve des sept clans",
+      "auteur": "Susan Dennard",
+      "couverture": "",
+      "resume": "Roman de fantasy de Susan Dennard publié en français aux éditions La Martinière Jeunesse.",
+      "editeur": "La Martinière Jeunesse",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale",
+        "Botanique"
+      ],
+      "infosComplementaires": {
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0
+    },
+    {
+      "id": "la-malediction-des-roses",
+      "titre": "La Malédiction des roses",
+      "auteur": "K.F. Breene",
+      "couverture": "",
+      "resume": "Premier tome de la saga Délicieusement Sombre de K.F. Breene (A Ruin of Roses) aux Éditions Bookmark, une réécriture sombre et sensuelle de La Belle et la Bête.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Contes",
+        "Faës"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Forced Proximity",
+        "Enemies to Lovers",
+        "Grumpy / Sunshine",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Botanique",
+        "Féerique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Délicieusement Sombre",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Faes & Fées",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "le-trone-maudit",
+      "titre": "Le Trône maudit",
+      "auteur": "K.F. Breene",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga Délicieusement Sombre de K.F. Breene (A Throne of Ruin), publié en France aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Contes",
+        "Faës"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Forced Proximity",
+        "Enemies to Lovers",
+        "Grumpy / Sunshine"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Botanique",
+        "Féerique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Délicieusement Sombre",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Faes & Fées",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "les-promesses-de-la-mort",
+      "titre": "Les Promesses de la mort",
+      "auteur": "Laura R. Samotin",
+      "couverture": "",
+      "resume": "Roman de dark fantasy de Laura R. Samotin (The Sins on Their Bones) publié aux Éditions Bookmark, inspiré du folklore d'Europe de l'Est et centré sur des luttes de pouvoir et la nécromancie.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Morally Grey",
+        "Enemies to Lovers",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Hivernale",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-colere-des-dechus",
+      "titre": "La Colère des déchus",
+      "auteur": "Amber V. Nicole",
+      "couverture": "",
+      "resume": "Tome de la série Les Dieux et les Monstres (Gods & Monsters) d'Amber V. Nicole, publié en français aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Urban Fantasy",
+        "Démons"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Dieux et les Monstres",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "les-couronnes-de-glace",
+      "titre": "Les Couronnes de glace",
+      "auteur": "Krista Street",
+      "couverture": "",
+      "resume": "Quatrième tome de la saga de romantasy Les Secrets du givre et de la neige de Krista Street, publié en France aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Faës",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Féerique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Secrets du givre et de la neige",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "le-baiser-des-abysses",
+      "titre": "Le Baiser des abysses",
+      "auteur": "M. M. Reeves",
+      "couverture": "",
+      "resume": "Roman de romantasy maritime de M. M. Reeves, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Sirènes & Tritons",
+        "Monstres"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "un-eclat-d-or-et-de-folie",
+      "titre": "Un éclat d'or et de folie",
+      "auteur": "K.L. DeVore",
+      "couverture": "",
+      "resume": "Premier tome de la série de romantasy Les Célestes d'Arcadia de K.L. DeVore, publié en français aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Célestes d'Arcadia",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "d-ombres-et-de-sauge",
+      "titre": "D'ombres et de sauge",
+      "auteur": "A.N. Payton",
+      "couverture": "",
+      "resume": "Deuxième tome de la série Alliances Éternelles d'A.N. Payton, publié aux Éditions Bookmark (collection Lost Kingdom).",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forbidden Love",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Botanique",
+        "Gothique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Alliances Éternelles",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "le-pretre-d-anubis",
+      "titre": "Le Prêtre d'Anubis",
+      "auteur": "Moïra Verdandi",
+      "couverture": "",
+      "resume": "Premier tome de la saga de fantasy mythologique Les Héritiers de Moïra Verdandi, publié aux Éditions Bookmark (label MxM Bookmark).",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Mythologie",
+        "Romance MM"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forbidden Love",
+        "Forced Proximity",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Afrique du Nord",
+        "Estivale",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Héritiers",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "l-elu-d-hermes",
+      "titre": "L'Élu d'Hermès",
+      "auteur": "Moïra Verdandi",
+      "couverture": "",
+      "resume": "Deuxième tome de la série de fantasy mythologique Les Héritiers de Moïra Verdandi, publié aux Éditions Bookmark (label MxM Bookmark).",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Mythologie",
+        "Romance MM"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forbidden Love",
+        "Found Family",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Héritiers",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "le-petit-guide-de-miss-percy",
+      "titre": "Le Petit Guide de Miss Percy",
+      "auteur": "Quenby Olson",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de cozy fantasy historique de Quenby Olson chez Milady, dans lequel Mildred Percy hérite d'une malle contenant un œuf de dragon qui éclot en pleine Angleterre géorgienne.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Dragons"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Friends to Lovers",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Humoristique",
+        "Printanière",
+        "Botanique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Guides de Miss Percy",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": true,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Dragons"
+      ],
+      "spicy": 0
+    },
+    {
+      "id": "le-guide-de-voyage-de-miss-percy",
+      "titre": "Le Guide de voyage de Miss Percy",
+      "auteur": "Quenby Olson",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de cozy fantasy de Quenby Olson chez Milady, poursuivant les aventures de Miss Percy et de son jeune dragon.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Dragons"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Friends to Lovers"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Humoristique",
+        "Estivale",
+        "Maritime"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Guides de Miss Percy",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Dragons"
+      ],
+      "spicy": 0
+    },
+    {
+      "id": "le-guide-complet-de-miss-percy",
+      "titre": "Le Guide complet de Miss Percy",
+      "auteur": "Quenby Olson",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie de cozy fantasy de Quenby Olson, publié en français chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Dragons"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Friends to Lovers"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Humoristique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Guides de Miss Percy",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Dragons"
+      ],
+      "spicy": 0
+    },
+    {
+      "id": "un-royaume-d-etoiles-et-d-ombres",
+      "titre": "Un royaume d'étoiles et d'ombres",
+      "auteur": "Holly Renee",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy d'Holly Renee (A Kingdom of Stars and Shadows) publié chez Milady, mêlant mariage arrangé, cour vampirique et attirance interdite.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Forbidden Love",
+        "Enemies to Lovers",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Étoiles et les Ombres",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Vampires"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "la-ballade-fabuleuse-de-twyla-et-frank",
+      "titre": "La Ballade fabuleuse de Twyla et Frank",
+      "auteur": "Megan Bannen",
+      "couverture": "",
+      "resume": "Deuxième roman de Megan Bannen dans l'univers de Hart et Mercy (The Twyla and Frank), publié chez Milady, suivant Twyla et Frank dans une romance fantasy tendre et pleine d'humour.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "Romantasy",
+        "Urban Fantasy"
+      ],
+      "tropes": [
+        "Friends to Lovers",
+        "Slow Burn",
+        "Grumpy / Sunshine",
+        "Second Chance"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Humoristique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "La Ballade de Hart et Mercy",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Fantômes & Esprits",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-ballade-funebre-de-hart-et-mercy",
+      "titre": "La Ballade funèbre de Hart et Mercy",
+      "auteur": "Megan Bannen",
+      "couverture": "",
+      "resume": "Premier tome de Megan Bannen chez Milady, mettant en scène un marshal solitaire et une croque-mort qui se détestent en face mais entretiennent une correspondance anonyme sans connaître l'identité de l'autre.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "Romantasy",
+        "Urban Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Humoristique",
+        "Automnale",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "La Ballade de Hart et Mercy",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": true,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-derniere-couronne",
+      "titre": "La Dernière Couronne",
+      "auteur": "Eulalie Lombard",
+      "couverture": "",
+      "resume": "Roman de romantasy de l'autrice française Eulalie Lombard, publié aux éditions BMR.",
+      "editeur": "BMR",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "un-ocean-de-tenebres",
+      "titre": "Un Océan de Ténèbres",
+      "auteur": "Eulalie Lombard",
+      "couverture": "",
+      "resume": "Roman de romantasy d'Eulalie Lombard, édité en France aux éditions BMR.",
+      "editeur": "BMR",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Sirènes & Tritons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "l-etreinte-de-l-oubli",
+      "titre": "L'Étreinte de l'oubli",
+      "auteur": "Mills Coleman",
+      "couverture": "",
+      "resume": "Roman de romantasy de Mills Coleman, publié en France aux éditions BMR.",
+      "editeur": "BMR",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "L'Étreinte de l'oubli",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Vampires",
+        "Démons & Anges"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-morsure-du-destin",
+      "titre": "La Morsure du destin",
+      "auteur": "Mills Coleman",
+      "couverture": "",
+      "resume": "Roman de romantasy de Mills Coleman, publié aux éditions BMR.",
+      "editeur": "BMR",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Soulmates",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "L'Étreinte de l'oubli",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Vampires"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "plumes-de-chaos",
+      "titre": "Plumes de Chaos",
+      "auteur": "Kalypso Caldin",
+      "couverture": "",
+      "resume": "Premier tome de la romantasy Plumes de Chaos de Kalypso Caldin, publié aux éditions BMR.",
+      "editeur": "BMR",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "High Fantasy",
+        "Démons"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Plumes de Chaos",
+        "tome": "Tome 1 (Duologie)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "plumes-de-lumiere",
+      "titre": "Plumes de lumière",
+      "auteur": "Kalypso Caldin",
+      "couverture": "",
+      "resume": "Second tome de la série de romantasy de Kalypso Caldin, publié en France chez BMR.",
+      "editeur": "BMR",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "High Fantasy",
+        "Démons"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Plumes de Chaos",
+        "tome": "Tome 2 (Duologie)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-fiancee-du-roi-des-flammes",
+      "titre": "La Fiancée du Roi des Flammes",
+      "auteur": "Chloe Chastaine",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy de Chloe Chastaine (The Flame King's Captive) chez BMR, autour d'un lien d'âmes sœurs et d'un roi dragon.",
+      "editeur": "BMR",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dragons"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Roi des Flammes",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Dragons",
+        "Métamorphes"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "la-reine-du-roi-des-flammes",
+      "titre": "La Reine du Roi des Flammes",
+      "auteur": "Chloe Chastaine",
+      "couverture": "",
+      "resume": "Deuxième tome de la série de romantasy Le Roi des Flammes de Chloe Chastaine, publié chez BMR.",
+      "editeur": "BMR",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dragons"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Forced Proximity",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Roi des Flammes",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Dragons",
+        "Métamorphes"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "house-of-war-and-bone",
+      "titre": "House of War and Bone",
+      "auteur": "Leia Stone",
+      "couverture": "",
+      "resume": "Premier tome de la série de romantasy de Leia Stone, publié en France aux éditions BMR.",
+      "editeur": "BMR",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "The Fallen",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "house-of-light-and-ether",
+      "titre": "House of Light and Ether",
+      "auteur": "Leia Stone",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de romantasy de Leia Stone, publié aux éditions BMR.",
+      "editeur": "BMR",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "The Fallen",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "the-last-dragon-king",
+      "titre": "The Last Dragon King",
+      "auteur": "Leia Stone",
+      "couverture": "",
+      "resume": "Premier tome de la série de romantasy Kings of Avalier de Leia Stone publiée chez Yra, centré sur le dernier roi dragon en quête d'une épouse.",
+      "editeur": "Yra",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dragons"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Grumpy / Sunshine"
+      ],
+      "ambiances": [
+        "Épique",
+        "Hivernale"
+      ],
+      "infosComplementaires": {
+        "serie": "Kings of Avalier",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Dragons",
+        "Métamorphes"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "the-broken-elf-king",
+      "titre": "The Broken Elf King",
+      "auteur": "Leia Stone",
+      "couverture": "",
+      "resume": "Deuxième tome de la série Kings of Avalier de Leia Stone publié en français chez Yra, dédié au roi elfe.",
+      "editeur": "Yra",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Elfes"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Botanique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Kings of Avalier",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "the-ruthless-fae-king",
+      "titre": "The Ruthless Fae King",
+      "auteur": "Leia Stone",
+      "couverture": "",
+      "resume": "Troisième tome de la saga Kings of Avalier de Leia Stone publié chez Yra, consacré au roi fae.",
+      "editeur": "Yra",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Kings of Avalier",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "the-forbidden-wolf-king",
+      "titre": "The Forbidden Wolf King",
+      "auteur": "Leia Stone",
+      "couverture": "",
+      "resume": "Quatrième tome de la série de romantasy Kings of Avalier de Leia Stone, publié aux éditions Yra.",
+      "editeur": "Yra",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Kings of Avalier",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "les-amants-maudits",
+      "titre": "Les Amants maudits",
+      "auteur": "Lucille Chaponnay",
+      "couverture": "",
+      "resume": "Roman de romantasy de l'autrice française Lucille Chaponnay, publié aux éditions BMR.",
+      "editeur": "BMR",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "tome": "One-shot / Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Sorcières & Mages",
+        "Démons & Anges"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "the-last-gods-tome-2",
+      "titre": "The Last Gods, tome 2",
+      "auteur": "Inès Heck",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de romantasy mythologique The Last Gods d'Inès Heck, publié chez BMR.",
+      "editeur": "BMR",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "The Last Gods",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "witch-and-god-tome-3",
+      "titre": "Witch and God, tome 3",
+      "auteur": "Liv Stone",
+      "couverture": "",
+      "resume": "Troisième tome de la saga de romantasy mythologique Witch and God de Liv Stone, publié aux éditions BMR.",
+      "editeur": "BMR",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Mythologie",
+        "Sorcières"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Épique",
+        "Humoristique"
+      ],
+      "infosComplementaires": {
+        "serie": "Witch and God",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-djinn-et-jafar",
+      "titre": "La Djinn et Jafar",
+      "auteur": "Samantha Morgan",
+      "couverture": "",
+      "resume": "Réécriture romantasy inspirée des Mille et Une Nuits et d'Aladdin par Samantha Morgan, publiée aux éditions BMR.",
+      "editeur": "BMR",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Contes"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Monde arabe & Perse",
+        "Estivale",
+        "Féerique"
+      ],
+      "infosComplementaires": {
+        "tome": "One-shot",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "eldritch",
+      "titre": "Eldritch",
+      "auteur": "Keri Lake",
+      "couverture": "",
+      "resume": "Suite directe d'Anathema dans la duologie de dark romantasy gothique de Keri Lake, publiée en France aux éditions BMR.",
+      "editeur": "BMR",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forbidden Love",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Dark Academia",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Anathema",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "creatures": [
+        "Démons & Anges",
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "dire-bound",
+      "titre": "Dire Bound",
+      "auteur": "Sable Sorensen",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy The Wolves of Ruin de Sable Sorensen publié chez Yra, mêlant épreuves militaires brutales et lien magique avec des loups géants.",
+      "editeur": "Yra",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Hivernale",
+        "Épique",
+        "Dark Academia"
+      ],
+      "infosComplementaires": {
+        "serie": "The Wolves of Ruin",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "creatures": [
+        "Loups-garous",
+        "Monstres"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "fury-bound",
+      "titre": "Fury Bound",
+      "auteur": "Sable Sorensen",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de romantasy The Wolves of Ruin de Sable Sorensen, publié en français chez Yra.",
+      "editeur": "Yra",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Hivernale",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "The Wolves of Ruin",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "creatures": [
+        "Loups-garous",
+        "Monstres"
+      ],
+      "spicy": 3
     }
   ]
 }

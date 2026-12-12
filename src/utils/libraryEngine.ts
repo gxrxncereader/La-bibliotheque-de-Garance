@@ -1,5 +1,4 @@
 import {
-  MAX_AMBIANCES_PER_BOOK,
   OFFICIAL_AMBIANCES,
   OFFICIAL_CREATURES,
   OFFICIAL_GENRES,
@@ -610,7 +609,6 @@ export function importBooksFromCsv(
       ambiances: filterToOfficialList(
         splitMultiValue(getCell(row, 'ambiances', 'ambiance')),
         OFFICIAL_AMBIANCES,
-        MAX_AMBIANCES_PER_BOOK,
       ),
       creatures: filterToOfficialList(
         splitMultiValue(getCell(row, 'creatures', 'creature')),
@@ -730,7 +728,6 @@ export function sanitizeBook(raw: Partial<Livre>, idx = 0): Livre {
       ? filterToOfficialList(
           raw.ambiances.map((s) => String(s)),
           OFFICIAL_AMBIANCES,
-          MAX_AMBIANCES_PER_BOOK,
         )
       : [],
     creatures: Array.isArray(raw.creatures)

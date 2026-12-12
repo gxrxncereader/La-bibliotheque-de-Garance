@@ -1,8 +1,3 @@
-import {
-  buildCoverCacheKey,
-  cleanBookTitleForSearch,
-  extractAuthorLastName,
-} from './coverLookup';
 import {normalizeText} from './libraryEngine';
 
 const SUMMARY_CACHE_KEY = 'bibliotheque_garance_summary_cache_v1';
@@ -12,6 +7,74 @@ type SummaryCacheMap = Record<string, string>;
 
 let memoryCache: SummaryCacheMap | null = null;
 const inFlight = new Map<string, Promise<string | null>>();
+
+export interface GoogleBooksItem {
+  volumeInfo?: {
+    title?: string;
+    subtitle?: string;
+    authors?: string[];
+    description?: string;
+    language?: string;
+    imageLinks?: Record<string, string>;
+  };
+}
+
+export function buildBookLookupKey(titre: string, auteur: string): string {
+  return `${normalizeText(titre)}::${normalizeText(auteur)}`;
+}
+
+/**
+ * Cleans book titles before querying APIs:
+ * - removes anything following a colon (":")
+ * - removes volume/book/year markers (e.g. ", tome 1", ", livre 2", "année 1")
+ */
+export function cleanBookTitleForSearch(titre: string): string {
+  return titre
+    .replace(/\s*\(exemple\)\s*/gi, '')
+    .split(':')[0]
+    .replace(/,?\s*\b(tome|livre|ann[eé]e|vol\.?|volume)\s*\d+.*$/gi, '')
+    .replace(/[,;\-–—\s]+$/g, '')
+    .trim();
+}
+
+const SURNAME_PARTICLES = new Set([
+  'st',
+  'st.',
+  'saint',
+  'sainte',
+  'de',
+  'du',
+  'des',
+  'da',
+  'del',
+  'la',
+  'le',
+  'van',
+  'von',
+  'mc',
+  'mac',
+]);
+
+/**
+ * Extracts only the primary author's surname to broaden API recall.
+ */
+export function extractAuthorLastName(auteur: string): string {
+  const cleaned = auteur
+    .replace(/\s*\(exemple\)\s*/gi, '')
+    .split(/\s+et\s+|&|,/i)[0]
+    .trim();
+  if (!cleaned) return '';
+
+  const parts = cleaned.split(/\s+/).filter(Boolean);
+  if (parts.length <= 1) return parts[0] ?? '';
+
+  const last = parts[parts.length - 1];
+  const prev = parts[parts.length - 2];
+  if (prev && SURNAME_PARTICLES.has(prev.toLowerCase())) {
+    return `${prev} ${last}`;
+  }
+  return last;
+}
 
 function isValidSummary(value: unknown): value is string {
   return (
@@ -138,7 +201,7 @@ export function getCachedOfficialSummary(
 ): string | null {
   if (!titre.trim()) return null;
   const cache = loadCache();
-  const key = buildCoverCacheKey(titre, auteur);
+  const key = buildBookLookupKey(titre, auteur);
   const hit = cache[key];
   return isValidSummary(hit) ? hit : null;
 }
@@ -150,19 +213,9 @@ export function saveOfficialSummaryCache(
 ): void {
   if (!isValidSummary(summary)) return;
   const cache = loadCache();
-  const key = buildCoverCacheKey(titre, auteur);
+  const key = buildBookLookupKey(titre, auteur);
   cache[key] = summary.trim();
   persistCache(cache);
-}
-
-interface GoogleBooksItem {
-  volumeInfo?: {
-    title?: string;
-    subtitle?: string;
-    authors?: string[];
-    description?: string;
-    language?: string;
-  };
 }
 
 function scoreGoogleBookMatch(
@@ -201,7 +254,7 @@ function scoreGoogleBookMatch(
   return score;
 }
 
-function extractBestGoogleDescription(
+export function extractBestGoogleDescription(
   items: GoogleBooksItem[],
   titreNettoye: string,
   nomAuteur: string,
@@ -225,7 +278,6 @@ function extractBestGoogleDescription(
     }
   }
 
-  // Require at least minimal relevance (author or title match, or French language)
   if (bestText && bestScore >= 5) {
     return bestText;
   }
@@ -251,7 +303,7 @@ export async function fetchOfficialBookSummary(
     if (cached) return cached;
   }
 
-  const key = buildCoverCacheKey(titre, auteur);
+  const key = buildBookLookupKey(titre, auteur);
   if (!options?.force && inFlight.has(key)) {
     return inFlight.get(key)!;
   }

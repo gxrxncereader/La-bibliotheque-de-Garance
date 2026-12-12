@@ -3,7 +3,6 @@ import {BookOpen, Lock, Plus, Search, Upload, X} from 'lucide-react';
 import {BookCover} from '../BookCover';
 import {SpicyIndicator} from '../SpicyIndicator';
 import {
-  MAX_AMBIANCES_PER_BOOK,
   OFFICIAL_AMBIANCES,
   OFFICIAL_CREATURES,
   OFFICIAL_GENRES,
@@ -245,11 +244,7 @@ export function BookFormModal({
     filterToOfficialList(initialBook?.tropes ?? [], OFFICIAL_TROPES),
   );
   const [ambiances, setAmbiances] = useState<string[]>(() =>
-    filterToOfficialList(
-      initialBook?.ambiances ?? [],
-      OFFICIAL_AMBIANCES,
-      MAX_AMBIANCES_PER_BOOK,
-    ),
+    filterToOfficialList(initialBook?.ambiances ?? [], OFFICIAL_AMBIANCES),
   );
   const [creatures, setCreatures] = useState<string[]>(() =>
     filterToOfficialList(initialBook?.creatures ?? [], OFFICIAL_CREATURES),
@@ -367,11 +362,7 @@ export function BookFormModal({
       motifReliure,
       resume: resume.trim(),
       tropes: filterToOfficialList(tropes, OFFICIAL_TROPES),
-      ambiances: filterToOfficialList(
-        ambiances,
-        OFFICIAL_AMBIANCES,
-        MAX_AMBIANCES_PER_BOOK,
-      ),
+      ambiances: filterToOfficialList(ambiances, OFFICIAL_AMBIANCES),
       creatures: filterToOfficialList(creatures, OFFICIAL_CREATURES),
       spicy: normalizeSpicyLevel(spicy),
       tags,
@@ -682,7 +673,6 @@ export function BookFormModal({
               suggestions={OFFICIAL_AMBIANCES}
               onChange={setAmbiances}
               locked
-              maxItems={MAX_AMBIANCES_PER_BOOK}
             />
             <MultiSelectField
               label="Créatures"

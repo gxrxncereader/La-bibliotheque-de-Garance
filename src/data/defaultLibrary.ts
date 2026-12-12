@@ -94,8 +94,6 @@ export const SPICY_LEVELS: readonly {
   },
 ] as const;
 
-export const MAX_AMBIANCES_PER_BOOK = 4;
-
 const parsed = rawData as BibliothequeData;
 
 export const DEFAULT_LIBRARY_DATA: BibliothequeData = {

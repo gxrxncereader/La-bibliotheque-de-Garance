@@ -80,12 +80,19 @@ function parseFiltersFromParams(params: URLSearchParams): Partial<CatalogueFilte
   const genre = params.get('genre');
   const trope = params.get('trope');
   const ambiance = params.get('ambiance');
+  const creature = params.get('creature');
+  const spicyRaw = params.get('spicy');
   const tag = params.get('tag');
 
   if (q) preset.recherche = q;
-  if (genre) preset.genre = genre;
+  if (genre) preset.genres = [genre];
   if (trope) preset.tropes = [trope];
   if (ambiance) preset.ambiances = [ambiance];
+  if (creature) preset.creatures = [creature];
+  if (spicyRaw !== null && spicyRaw !== '') {
+    const n = Number(spicyRaw);
+    if (!Number.isNaN(n) && n >= 0 && n <= 3) preset.spicy = Math.round(n);
+  }
   if (tag) preset.tags = [tag];
   return preset;
 }
@@ -99,9 +106,11 @@ function buildHash(page: PageId, options?: {bookId?: string; cataloguePreset?: P
     const params = new URLSearchParams();
     const p = options?.cataloguePreset;
     if (p?.recherche) params.set('q', p.recherche);
-    if (p?.genre) params.set('genre', p.genre);
+    if (p?.genres?.[0]) params.set('genre', p.genres[0]);
     if (p?.tropes?.[0]) params.set('trope', p.tropes[0]);
     if (p?.ambiances?.[0]) params.set('ambiance', p.ambiances[0]);
+    if (p?.creatures?.[0]) params.set('creature', p.creatures[0]);
+    if (p?.spicy !== undefined && p?.spicy !== null) params.set('spicy', String(p.spicy));
     if (p?.tags?.[0]) params.set('tag', p.tags[0]);
     const qs = params.toString();
     return qs ? `#/catalogue?${qs}` : '#/catalogue';

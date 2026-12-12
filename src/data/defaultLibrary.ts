@@ -1,4 +1,109 @@
 import rawData from '../../public/data/bibliotheque.json';
-import {BibliothequeData} from '../types/library';
+import {BibliothequeData, SpicyLevel} from '../types/library';
 
-export const DEFAULT_LIBRARY_DATA: BibliothequeData = rawData as BibliothequeData;
+export const OFFICIAL_GENRES: readonly string[] = [
+  'High Fantasy',
+  'Dark Fantasy',
+  'Cozy Fantasy',
+  'Urban Fantasy',
+  'Romantasy',
+  'Medieval Fantasy',
+  'Epic Fantasy',
+] as const;
+
+export const OFFICIAL_TROPES: readonly string[] = [
+  'Enemies to Lovers',
+  'Friends to Lovers',
+  'Slow Burn',
+  'Forced Proximity',
+  'Arranged Marriage',
+  'Second Chance',
+  'Grumpy / Sunshine',
+  'Morally Grey',
+  'Found Family',
+  'Soulmates',
+  'Forbidden Love',
+  'Age Gap',
+  'Fake Dating',
+  'Small Town',
+  'Reverse Harem',
+  'Monster Romance',
+  'Réécriture de conte',
+] as const;
+
+export const OFFICIAL_AMBIANCES: readonly string[] = [
+  'Hivernale',
+  'Automnale',
+  'Estivale',
+  'Printanière & Botanique',
+  'Cozy',
+  'Gothique',
+  'Dark Academia',
+  'Féerique',
+  'Épique',
+  'Maritime',
+  'Monde arabe & Perse',
+  "Afrique de l'Ouest",
+  'Afrique du Nord',
+  "Afrique de l'Est",
+  "Asie de l'Est",
+  'Asie du Sud',
+  'Asie du Sud-Est',
+] as const;
+
+export const OFFICIAL_CREATURES: readonly string[] = [
+  'Dragons',
+  'Faes & Fées',
+  'Vampires',
+  'Loups-garous',
+  'Métamorphes',
+  'Sirènes & Tritons',
+  'Démons & Anges',
+  'Sorcières & Mages',
+  'Dieux & Créatures mythiques',
+  'Monstres',
+  'Aliens',
+  'Fantômes & Esprits',
+] as const;
+
+export const SPICY_LEVELS: readonly {
+  level: SpicyLevel;
+  shortLabel: string;
+  description: string;
+}[] = [
+  {
+    level: 0,
+    shortLabel: 'Sans romance explicite',
+    description: 'Sans romance explicite (Clean / Closed door)',
+  },
+  {
+    level: 1,
+    shortLabel: 'Romance douce',
+    description: 'Romance douce (1 piment)',
+  },
+  {
+    level: 2,
+    shortLabel: 'Spicy modéré',
+    description: 'Spicy modéré (2 piments)',
+  },
+  {
+    level: 3,
+    shortLabel: 'Très spicy',
+    description: 'Très spicy (3 piments)',
+  },
+] as const;
+
+export const MAX_AMBIANCES_PER_BOOK = 4;
+
+const parsed = rawData as BibliothequeData;
+
+export const DEFAULT_LIBRARY_DATA: BibliothequeData = {
+  ...parsed,
+  taxonomie: {
+    ...parsed.taxonomie,
+    genres: [...OFFICIAL_GENRES],
+    tropes: [...OFFICIAL_TROPES],
+    ambiances: [...OFFICIAL_AMBIANCES],
+    creatures: [...OFFICIAL_CREATURES],
+  },
+};

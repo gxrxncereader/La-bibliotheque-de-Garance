@@ -14,7 +14,13 @@ import {
   validateImportedJson,
 } from '../utils/libraryEngine';
 
-const DRAFT_STORAGE_KEY = 'bibliotheque_garance_draft_v2';
+const DRAFT_STORAGE_KEY = 'bibliotheque_garance_draft_v4';
+const LOCKED_TAXONOMIES: ReadonlySet<TaxonomyKey> = new Set([
+  'genres',
+  'tropes',
+  'ambiances',
+  'creatures',
+]);
 
 interface LibraryContextValue {
   data: BibliothequeData;
@@ -158,6 +164,7 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
   };
 
   const addTaxonomyItem = (category: TaxonomyKey, value: string) => {
+    if (LOCKED_TAXONOMIES.has(category)) return;
     const cleaned = value.trim();
     if (!cleaned) return;
     commitDraft((prev) => {
@@ -180,6 +187,7 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
     oldValue: string,
     newValue: string,
   ) => {
+    if (LOCKED_TAXONOMIES.has(category)) return;
     const cleanedNew = newValue.trim();
     if (!cleanedNew) return;
     const oldNorm = normalizeText(oldValue);
@@ -202,7 +210,7 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
             ? {...livre, genrePrincipal: cleanedNew}
             : livre;
         }
-        const list = livre[category];
+        const list = livre[category] ?? [];
         const nextList = Array.from(
           new Set(
             list.map((item) => (normalizeText(item) === oldNorm ? cleanedNew : item)),
@@ -223,6 +231,7 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
   };
 
   const deleteTaxonomyItem = (category: TaxonomyKey, value: string) => {
+    if (LOCKED_TAXONOMIES.has(category)) return;
     const targetNorm = normalizeText(value);
     commitDraft((prev) => {
       const updatedTaxList = (prev.taxonomie[category] ?? []).filter(
@@ -237,7 +246,7 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
         }
         return {
           ...livre,
-          [category]: livre[category].filter(
+          [category]: (livre[category] ?? []).filter(
             (item) => normalizeText(item) !== targetNorm,
           ),
         };

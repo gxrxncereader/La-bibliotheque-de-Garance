@@ -81,3 +81,31 @@ export function AmbianceEngraving({className = 'w-14 h-14'}: EngravingProps) {
     </svg>
   );
 }
+
+/** Créatures: Winged Heraldic Dragon & Crescent Moon (Burgundy, Forest & Brass) */
+export function CreatureEngraving({className = 'w-14 h-14'}: EngravingProps) {
+  return (
+    <svg viewBox="0 0 80 80" fill="none" className={className} aria-hidden="true">
+      <circle cx="40" cy="40" r="36" stroke="#C8A252" strokeOpacity="0.65" strokeWidth="1" />
+      <circle cx="40" cy="40" r="31" stroke="#1B3B2B" strokeOpacity="0.28" strokeWidth="0.7" strokeDasharray="2 3" />
+      <path
+        d="M17 39C24 25 34 22 40 31C46 22 56 25 63 39C55 37 49 41 46 48C43 41 37 41 34 48C31 41 25 37 17 39Z"
+        stroke="#4E1D2B"
+        strokeWidth="1.25"
+        fill="#4E1D2B"
+        fillOpacity="0.14"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M40 20V60M35 53L40 61L45 53"
+        stroke="#152238"
+        strokeWidth="1.2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path d="M42 12A4.2 4.2 0 1 0 42 19.5A3.2 3.2 0 1 1 42 12Z" fill="#9E7D38" />
+      <circle cx="40" cy="34" r="2.6" fill="#C8A252" />
+    </svg>
+  );
+}
+

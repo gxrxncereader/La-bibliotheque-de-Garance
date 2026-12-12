@@ -3,6 +3,7 @@ import {useRouter} from '../context/RouterContext';
 import {Livre} from '../types/library';
 import {formatFrenchDate, formatPublicAuthor} from '../utils/libraryEngine';
 import {BookCover} from './BookCover';
+import {SpicyIndicator} from './SpicyIndicator';
 
 interface BookCardProps {
   livre: Livre;
@@ -13,6 +14,7 @@ interface BookCardProps {
 export function BookCard({livre, subtitleNote, showDate = false}: BookCardProps) {
   const {openBook, hrefFor} = useRouter();
   const publicAuthor = formatPublicAuthor(livre.auteur);
+  const spicyLevel = livre.spicy ?? 0;
 
   // Limit displayed descriptive tags under each card to 2–3 max for airy editorial balance
   const conciseHighlights = [
@@ -38,17 +40,22 @@ export function BookCard({livre, subtitleNote, showDate = false}: BookCardProps)
 
         {/* Clean editorial metadata on parchment ground */}
         <div className="mt-4 flex flex-1 flex-col">
-          <p className="font-serif text-xs text-[#4E1D2B]">
-            <span className="font-medium">{livre.genrePrincipal}</span>
-            {livre.editeur && (
-              <>
-                <span aria-hidden="true" className="mx-1.5 text-[#C8A252]">
-                  ·
-                </span>
-                <span className="text-[#4A5362]">{livre.editeur}</span>
-              </>
+          <div className="flex items-center justify-between gap-2">
+            <p className="font-serif text-xs text-[#4E1D2B] truncate">
+              <span className="font-medium">{livre.genrePrincipal}</span>
+              {livre.editeur && (
+                <>
+                  <span aria-hidden="true" className="mx-1.5 text-[#C8A252]">
+                    ·
+                  </span>
+                  <span className="text-[#4A5362]">{livre.editeur}</span>
+                </>
+              )}
+            </p>
+            {spicyLevel > 0 && (
+              <SpicyIndicator level={spicyLevel} size="xs" className="shrink-0" />
             )}
-          </p>
+          </div>
 
           <h3 className="mt-1.5 font-display text-lg sm:text-[19px] font-semibold leading-snug text-[#141A24] group-hover:text-[#4E1D2B] transition-colors line-clamp-2">
             {livre.titre}

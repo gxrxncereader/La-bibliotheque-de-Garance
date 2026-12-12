@@ -1,12 +1,27 @@
 import React, {useState} from 'react';
-import {Plus, Upload, X} from 'lucide-react';
+import {Lock, Plus, Search, Upload, X} from 'lucide-react';
 import {BookCover} from '../BookCover';
+import {SpicyIndicator} from '../SpicyIndicator';
+import {
+  MAX_AMBIANCES_PER_BOOK,
+  OFFICIAL_AMBIANCES,
+  OFFICIAL_CREATURES,
+  OFFICIAL_GENRES,
+  OFFICIAL_TROPES,
+  SPICY_LEVELS,
+} from '../../data/defaultLibrary';
 import {
   BindingMotif,
   Livre,
   TaxonomiePersonnalisee,
 } from '../../types/library';
-import {normalizeText} from '../../utils/libraryEngine';
+import {fetchAutoBookCover} from '../../utils/coverLookup';
+import {
+  filterToOfficialList,
+  normalizeOfficialGenre,
+  normalizeSpicyLevel,
+  normalizeText,
+} from '../../utils/libraryEngine';
 
 interface BookFormModalProps {
   initialBook?: Livre | null;
@@ -64,16 +79,22 @@ function MultiSelectField({
   suggestions,
   onChange,
   placeholder,
+  locked = false,
+  maxItems,
 }: {
   label: string;
   values: string[];
-  suggestions: string[];
+  suggestions: readonly string[];
   onChange: (next: string[]) => void;
-  placeholder: string;
+  placeholder?: string;
+  locked?: boolean;
+  maxItems?: number;
 }) {
   const [draft, setDraft] = useState('');
+  const limitReached = maxItems !== undefined && values.length >= maxItems;
 
   const addItem = (raw: string) => {
+    if (locked) return;
     const parts = raw
       .split(',')
       .map((s) => s.trim())
@@ -82,6 +103,7 @@ function MultiSelectField({
 
     const next = [...values];
     for (const part of parts) {
+      if (maxItems !== undefined && next.length >= maxItems) break;
       if (!next.some((v) => normalizeText(v) === normalizeText(part))) {
         next.push(part);
       }
@@ -95,15 +117,35 @@ function MultiSelectField({
     if (exists) {
       onChange(values.filter((v) => normalizeText(v) !== normalizeText(item)));
     } else {
+      if (maxItems !== undefined && values.length >= maxItems) return;
       onChange([...values, item]);
     }
   };
 
   return (
     <div className="space-y-2.5">
-      <label className="block font-display text-sm font-semibold text-[#141A24]">
-        {label}
-      </label>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <label className="block font-display text-sm font-semibold text-[#141A24]">
+          {label}
+        </label>
+        <div className="flex items-center gap-2 font-serif text-[11px] text-[#4A5362]">
+          {locked && (
+            <span className="inline-flex items-center gap-1 text-[#4E1D2B]">
+              <Lock className="h-3 w-3" aria-hidden="true" />
+              <span>Liste officielle</span>
+            </span>
+          )}
+          {maxItems !== undefined && (
+            <span
+              className={`tabular-nums ${
+                limitReached ? 'font-semibold text-[#4E1D2B]' : 'text-[#4A5362]'
+              }`}
+            >
+              {values.length} / {maxItems} max
+            </span>
+          )}
+        </div>
+      </div>
 
       {values.length > 0 && (
         <div className="flex flex-wrap gap-1.5">
@@ -121,29 +163,31 @@ function MultiSelectField({
         </div>
       )}
 
-      <div className="flex gap-2">
-        <input
-          type="text"
-          value={draft}
-          onChange={(e) => setDraft(e.target.value)}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter') {
-              e.preventDefault();
-              addItem(draft);
-            }
-          }}
-          placeholder={placeholder}
-          className="h-10 flex-1 border border-[#DFD6C3] bg-white px-3 font-serif text-sm text-[#141A24] placeholder:text-[#4A5362]/60 focus:border-[#C8A252] focus:outline-none"
-        />
-        <button
-          type="button"
-          onClick={() => addItem(draft)}
-          className="inline-flex h-10 items-center gap-1 border border-[#152238] bg-[#152238] px-3 font-serif text-xs text-[#F8F5EE] hover:bg-[#1B3B2B] cursor-pointer whitespace-nowrap"
-        >
-          <Plus className="h-3.5 w-3.5" />
-          <span>Ajouter</span>
-        </button>
-      </div>
+      {!locked && (
+        <div className="flex gap-2">
+          <input
+            type="text"
+            value={draft}
+            onChange={(e) => setDraft(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter') {
+                e.preventDefault();
+                addItem(draft);
+              }
+            }}
+            placeholder={placeholder}
+            className="h-10 flex-1 border border-[#DFD6C3] bg-white px-3 font-serif text-sm text-[#141A24] placeholder:text-[#4A5362]/60 focus:border-[#C8A252] focus:outline-none"
+          />
+          <button
+            type="button"
+            onClick={() => addItem(draft)}
+            className="inline-flex h-10 items-center gap-1 border border-[#152238] bg-[#152238] px-3 font-serif text-xs text-[#F8F5EE] hover:bg-[#1B3B2B] cursor-pointer whitespace-nowrap"
+          >
+            <Plus className="h-3.5 w-3.5" />
+            <span>Ajouter</span>
+          </button>
+        </div>
+      )}
 
       {suggestions.length > 0 && (
         <div className="flex flex-wrap gap-1.5 pt-1">
@@ -156,8 +200,13 @@ function MultiSelectField({
               <button
                 key={item}
                 type="button"
+                disabled={limitReached}
                 onClick={() => toggleItem(item)}
-                className="border border-[#DFD6C3] bg-[#F1ECE1] px-2 py-0.5 font-serif text-xs text-[#2B3340] hover:border-[#C8A252] hover:bg-white cursor-pointer"
+                className={`border px-2 py-0.5 font-serif text-xs transition-colors ${
+                  limitReached
+                    ? 'border-[#DFD6C3]/60 bg-[#F1ECE1]/50 text-[#4A5362]/45 cursor-not-allowed'
+                    : 'border-[#DFD6C3] bg-[#F1ECE1] text-[#2B3340] hover:border-[#C8A252] hover:bg-white cursor-pointer'
+                }`}
               >
                 + {item}
               </button>
@@ -184,15 +233,29 @@ export function BookFormModal({
     initialBook?.dateAjout ?? new Date().toISOString().slice(0, 10),
   );
   const [genrePrincipal, setGenrePrincipal] = useState(
-    initialBook?.genrePrincipal ?? taxonomy.genres[0] ?? 'Romantasy',
+    normalizeOfficialGenre(initialBook?.genrePrincipal ?? OFFICIAL_GENRES[0]),
   );
   const [couverture, setCouverture] = useState(initialBook?.couverture ?? '');
   const [motifReliure, setMotifReliure] = useState<BindingMotif>(
     initialBook?.motifReliure ?? 'grimoire',
   );
   const [resume, setResume] = useState(initialBook?.resume ?? '');
-  const [tropes, setTropes] = useState<string[]>(initialBook?.tropes ?? []);
-  const [ambiances, setAmbiances] = useState<string[]>(initialBook?.ambiances ?? []);
+  const [tropes, setTropes] = useState<string[]>(() =>
+    filterToOfficialList(initialBook?.tropes ?? [], OFFICIAL_TROPES),
+  );
+  const [ambiances, setAmbiances] = useState<string[]>(() =>
+    filterToOfficialList(
+      initialBook?.ambiances ?? [],
+      OFFICIAL_AMBIANCES,
+      MAX_AMBIANCES_PER_BOOK,
+    ),
+  );
+  const [creatures, setCreatures] = useState<string[]>(() =>
+    filterToOfficialList(initialBook?.creatures ?? [], OFFICIAL_CREATURES),
+  );
+  const [spicy, setSpicy] = useState<number>(() =>
+    normalizeSpicyLevel(initialBook?.spicy ?? 0),
+  );
   const [tags, setTags] = useState<string[]>(initialBook?.tags ?? []);
   const [selection, setSelection] = useState<boolean>(initialBook?.selection ?? false);
   const [exemple, setExemple] = useState<boolean>(initialBook?.exemple ?? false);
@@ -210,7 +273,36 @@ export function BookFormModal({
   const [isbn, setIsbn] = useState(info.isbn ?? '');
 
   const [uploadError, setUploadError] = useState('');
+  const [coverLookupStatus, setCoverLookupStatus] = useState<string>('');
+  const [isLookingUpCover, setIsLookingUpCover] = useState(false);
   const [formError, setFormError] = useState('');
+
+  const handleAutoCoverLookup = async () => {
+    if (!titre.trim()) {
+      setCoverLookupStatus('Renseignez d’abord le titre du livre.');
+      return;
+    }
+    setUploadError('');
+    setCoverLookupStatus('');
+    setIsLookingUpCover(true);
+    try {
+      const found = await fetchAutoBookCover(titre.trim(), auteur.trim(), {
+        force: true,
+      });
+      if (found) {
+        setCouverture(found);
+        setCoverLookupStatus('Couverture trouvée et ajoutée automatiquement.');
+      } else {
+        setCoverLookupStatus(
+          'Aucune couverture trouvée sur Google Books ou Open Library pour ce titre.',
+        );
+      }
+    } catch {
+      setCoverLookupStatus('La recherche automatique a échoué. Réessayez plus tard.');
+    } finally {
+      setIsLookingUpCover(false);
+    }
+  };
 
   const handleCoverUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
@@ -239,12 +331,18 @@ export function BookFormModal({
       auteur: auteur.trim(),
       editeur: editeur.trim() || 'Éditeur non précisé',
       dateAjout: dateAjout || new Date().toISOString().slice(0, 10),
-      genrePrincipal: genrePrincipal.trim() || 'Fantasy',
+      genrePrincipal: normalizeOfficialGenre(genrePrincipal),
       couverture: couverture.trim(),
       motifReliure,
       resume: resume.trim(),
-      tropes,
-      ambiances,
+      tropes: filterToOfficialList(tropes, OFFICIAL_TROPES),
+      ambiances: filterToOfficialList(
+        ambiances,
+        OFFICIAL_AMBIANCES,
+        MAX_AMBIANCES_PER_BOOK,
+      ),
+      creatures: filterToOfficialList(creatures, OFFICIAL_CREATURES),
+      spicy: normalizeSpicyLevel(spicy),
       tags,
       selection,
       exemple,
@@ -352,19 +450,17 @@ export function BookFormModal({
                   <label className="block font-display text-sm font-semibold text-[#141A24]">
                     Genre principal
                   </label>
-                  <input
-                    type="text"
-                    list="genres-datalist"
+                  <select
                     value={genrePrincipal}
                     onChange={(e) => setGenrePrincipal(e.target.value)}
-                    placeholder="Ex. : Romantasy, Dark Fantasy…"
-                    className="mt-1.5 h-11 w-full border border-[#DFD6C3] bg-white px-3.5 font-serif text-sm text-[#141A24] focus:border-[#C8A252] focus:outline-none"
-                  />
-                  <datalist id="genres-datalist">
-                    {taxonomy.genres.map((g) => (
-                      <option key={g} value={g} />
+                    className="mt-1.5 h-11 w-full border border-[#DFD6C3] bg-white px-3.5 font-serif text-sm text-[#141A24] focus:border-[#C8A252] focus:outline-none cursor-pointer"
+                  >
+                    {OFFICIAL_GENRES.map((g) => (
+                      <option key={g} value={g}>
+                        {g}
+                      </option>
                     ))}
-                  </datalist>
+                  </select>
                 </div>
 
                 <div>
@@ -380,7 +476,7 @@ export function BookFormModal({
                 </div>
               </div>
 
-              {/* Cover URL + Upload */}
+              {/* Cover URL + Auto Lookup + Upload */}
               <div className="border border-[#DFD6C3] bg-[#F1ECE1] p-4 space-y-3">
                 <label className="block font-display text-sm font-semibold text-[#141A24]">
                   Couverture du livre
@@ -389,13 +485,27 @@ export function BookFormModal({
                   type="text"
                   value={couverture}
                   onChange={(e) => setCouverture(e.target.value)}
-                  placeholder="Chemin ./covers/mon-livre.jpg ou adresse URL de l’image"
+                  placeholder="Laisser vide pour la recherche auto, ou coller une URL / ./covers/nom.jpg"
                   className="h-10 w-full border border-[#DFD6C3] bg-white px-3 font-serif text-xs text-[#141A24] placeholder:text-[#4A5362]/60 focus:border-[#C8A252] focus:outline-none"
                 />
-                <div className="flex flex-wrap items-center gap-3">
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <button
+                    type="button"
+                    disabled={isLookingUpCover}
+                    onClick={handleAutoCoverLookup}
+                    className="inline-flex min-h-[40px] items-center gap-2 border border-[#4E1D2B] bg-[#4E1D2B] px-3.5 py-2 font-serif text-xs text-[#F8F5EE] hover:bg-[#612536] disabled:opacity-55 transition-colors cursor-pointer"
+                  >
+                    <Search className="h-3.5 w-3.5 text-[#DFC07A]" />
+                    <span>
+                      {isLookingUpCover
+                        ? 'Recherche en cours…'
+                        : 'Rechercher automatiquement la couverture'}
+                    </span>
+                  </button>
+
                   <label className="inline-flex min-h-[40px] items-center gap-2 border border-[#152238] bg-[#152238] px-3.5 py-2 font-serif text-xs text-[#F8F5EE] hover:bg-[#1B3B2B] cursor-pointer">
                     <Upload className="h-3.5 w-3.5 text-[#DFC07A]" />
-                    <span>Importer une image depuis l’ordinateur</span>
+                    <span>Importer une image</span>
                     <input
                       type="file"
                       accept="image/*"
@@ -403,23 +513,29 @@ export function BookFormModal({
                       className="sr-only"
                     />
                   </label>
+
                   {couverture && (
                     <button
                       type="button"
-                      onClick={() => setCouverture('')}
+                      onClick={() => {
+                        setCouverture('');
+                        setCoverLookupStatus('');
+                      }}
                       className="font-serif text-xs text-[#4E1D2B] underline underline-offset-4 cursor-pointer"
                     >
                       Retirer la couverture
                     </button>
                   )}
                 </div>
+                {coverLookupStatus && (
+                  <p className="font-serif text-xs text-[#1B3B2B]">{coverLookupStatus}</p>
+                )}
                 {uploadError && (
                   <p className="font-serif text-xs text-[#4E1D2B]">{uploadError}</p>
                 )}
                 <p className="font-serif text-[11px] text-[#4A5362]">
-                  Astuce GitHub Pages : vous pouvez soit importer l’image ici (compressée
-                  automatiquement), soit déposer vos couvertures dans{' '}
-                  <code>public/covers/</code> et indiquer <code>./covers/nom.jpg</code>.
+                  Si le champ reste vide, le site recherche automatiquement la vraie
+                  couverture via Google Books / Open Library (avec mise en cache locale).
                 </p>
               </div>
             </div>
@@ -500,22 +616,65 @@ export function BookFormModal({
             />
           </div>
 
-          {/* Classification Multi-Selects */}
+          {/* Classification Multi-Selects & Niveau Spicy */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 border-t border-[#DFD6C3] pt-6">
             <MultiSelectField
               label="Tropes"
               values={tropes}
-              suggestions={taxonomy.tropes}
+              suggestions={OFFICIAL_TROPES}
               onChange={setTropes}
-              placeholder="Ajouter un trope (Entrée)"
+              locked
             />
             <MultiSelectField
               label="Ambiances"
               values={ambiances}
-              suggestions={taxonomy.ambiances}
+              suggestions={OFFICIAL_AMBIANCES}
               onChange={setAmbiances}
-              placeholder="Ajouter une ambiance (Entrée)"
+              locked
+              maxItems={MAX_AMBIANCES_PER_BOOK}
             />
+            <MultiSelectField
+              label="Créatures"
+              values={creatures}
+              suggestions={OFFICIAL_CREATURES}
+              onChange={setCreatures}
+              locked
+            />
+
+            {/* Niveau Spicy Selector */}
+            <div className="space-y-2.5">
+              <label className="block font-display text-sm font-semibold text-[#141A24]">
+                Niveau Spicy (romance explicite)
+              </label>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                {SPICY_LEVELS.map((item) => {
+                  const active = spicy === item.level;
+                  return (
+                    <button
+                      key={item.level}
+                      type="button"
+                      onClick={() => setSpicy(item.level)}
+                      aria-pressed={active}
+                      className={`flex items-center gap-2 border px-3 py-2.5 text-left font-serif text-xs transition-colors cursor-pointer ${
+                        active
+                          ? 'border-[#4E1D2B] bg-[#4E1D2B] text-[#F8F5EE]'
+                          : 'border-[#DFD6C3] bg-white text-[#141A24] hover:border-[#C8A252]'
+                      }`}
+                    >
+                      <SpicyIndicator
+                        level={item.level}
+                        size="xs"
+                        showZero
+                        tone={active ? 'dark' : 'parchment'}
+                        className="shrink-0"
+                      />
+                      <span className="leading-snug">{item.shortLabel}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
             <div className="md:col-span-2">
               <MultiSelectField
                 label="Tags / Mots-clés"

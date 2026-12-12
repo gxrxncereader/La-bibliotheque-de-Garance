@@ -2,6 +2,7 @@ import React, {useMemo} from 'react';
 import {ArrowLeft} from 'lucide-react';
 import {BookCard} from '../components/BookCard';
 import {BookCover} from '../components/BookCover';
+import {getSpicyMeta, SpicyIndicator} from '../components/SpicyIndicator';
 import {
   CrownFolioDivider,
   KeyAndVinesDivider,
@@ -54,9 +55,13 @@ export function BookDetailPage() {
   }
 
   const publicAuthor = formatPublicAuthor(livre.auteur);
+  const spicyLevel = livre.spicy ?? 0;
+  const spicyMeta = getSpicyMeta(spicyLevel);
+  const creatures = livre.creatures ?? [];
   const info = livre.infosComplementaires ?? {};
   const accessionRows: {label: string; value: string}[] = [
     {label: 'Maison d’édition', value: livre.editeur},
+    {label: 'Niveau Spicy', value: spicyMeta.description},
     {label: 'Ajouté le', value: formatFrenchDate(livre.dateAjout)},
     ...(info.serie ? [{label: 'Série / Saga', value: info.serie}] : []),
     ...(info.tome ? [{label: 'Volume', value: info.tome}] : []),
@@ -91,7 +96,7 @@ export function BookDetailPage() {
           </span>
           <button
             type="button"
-            onClick={() => openCatalogueWith({genre: livre.genrePrincipal})}
+            onClick={() => openCatalogueWith({genres: [livre.genrePrincipal]})}
             className="hover:text-[#DFC07A] transition-colors cursor-pointer"
           >
             {livre.genrePrincipal}
@@ -142,10 +147,26 @@ export function BookDetailPage() {
             <div className="flex flex-wrap items-center gap-3 font-serif text-xs tracking-wide text-[#4E1D2B]">
               <button
                 type="button"
-                onClick={() => openCatalogueWith({genre: livre.genrePrincipal})}
+                onClick={() => openCatalogueWith({genres: [livre.genrePrincipal]})}
                 className="font-semibold hover:underline underline-offset-4 cursor-pointer"
               >
                 {livre.genrePrincipal}
+              </button>
+              <span aria-hidden="true" className="text-[#C8A252]">
+                ·
+              </span>
+              <button
+                type="button"
+                onClick={() => openCatalogueWith({spicy: spicyLevel})}
+                title={spicyMeta.description}
+                className="inline-flex items-center gap-1.5 border border-[#C8A252]/55 bg-[#FCFBF7] px-2.5 py-0.5 hover:border-[#4E1D2B] transition-colors cursor-pointer"
+              >
+                <SpicyIndicator
+                  level={spicyLevel}
+                  size="sm"
+                  showLabel
+                  showZero
+                />
               </button>
               {livre.selection && (
                 <>
@@ -208,7 +229,7 @@ export function BookDetailPage() {
                 le catalogue.
               </p>
 
-              <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-6">
+              <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
                   <h3 className="font-display text-sm font-semibold text-[#4E1D2B]">
                     Tropes
@@ -261,6 +282,34 @@ export function BookDetailPage() {
                       ))
                     ) : (
                       <span className="italic text-[#4A5362]">Non renseigné</span>
+                    )}
+                  </div>
+                </div>
+
+                <div>
+                  <h3 className="font-display text-sm font-semibold text-[#4E1D2B]">
+                    Créatures
+                  </h3>
+                  <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1.5 font-serif text-sm">
+                    {creatures.length > 0 ? (
+                      creatures.map((creature, idx) => (
+                        <React.Fragment key={creature}>
+                          {idx > 0 && (
+                            <span aria-hidden="true" className="text-[#C8A252]">
+                              ·
+                            </span>
+                          )}
+                          <button
+                            type="button"
+                            onClick={() => openCatalogueWith({creatures: [creature]})}
+                            className="text-[#141A24] hover:text-[#4E1D2B] underline decoration-[#C8A252]/65 underline-offset-4 hover:decoration-[#4E1D2B] transition-colors cursor-pointer"
+                          >
+                            {creature}
+                          </button>
+                        </React.Fragment>
+                      ))
+                    ) : (
+                      <span className="italic text-[#4A5362]">Aucune créature particulière</span>
                     )}
                   </div>
                 </div>

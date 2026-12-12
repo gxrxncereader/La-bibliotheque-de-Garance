@@ -10,12 +10,13 @@ import {HeroFrontispiece} from '../components/ornaments/HeroFrontispiece';
 import {IlluminatedDropCap} from '../components/ornaments/IlluminatedDropCap';
 import {
   AmbianceEngraving,
+  CreatureEngraving,
   GenreEngraving,
   TropeEngraving,
 } from '../components/ornaments/TaxonomyEngravings';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
-import {normalizeText} from '../utils/libraryEngine';
+import {getBookGenres, normalizeText} from '../utils/libraryEngine';
 
 export function HomePage() {
   const {data, taxonomy} = useLibrary();
@@ -37,10 +38,13 @@ export function HomePage() {
     const genreCounts = new Map<string, number>();
     const tropeCounts = new Map<string, number>();
     const ambianceCounts = new Map<string, number>();
+    const creatureCounts = new Map<string, number>();
 
     for (const livre of data.livres) {
-      const g = normalizeText(livre.genrePrincipal);
-      genreCounts.set(g, (genreCounts.get(g) ?? 0) + 1);
+      for (const genre of getBookGenres(livre)) {
+        const g = normalizeText(genre);
+        genreCounts.set(g, (genreCounts.get(g) ?? 0) + 1);
+      }
       for (const t of livre.tropes) {
         const k = normalizeText(t);
         tropeCounts.set(k, (tropeCounts.get(k) ?? 0) + 1);
@@ -49,9 +53,13 @@ export function HomePage() {
         const k = normalizeText(a);
         ambianceCounts.set(k, (ambianceCounts.get(k) ?? 0) + 1);
       }
+      for (const c of livre.creatures ?? []) {
+        const k = normalizeText(c);
+        creatureCounts.set(k, (creatureCounts.get(k) ?? 0) + 1);
+      }
     }
 
-    return {genreCounts, tropeCounts, ambianceCounts};
+    return {genreCounts, tropeCounts, ambianceCounts, creatureCounts};
   }, [data.livres]);
 
   const handleSearchSubmit = (e: React.FormEvent) => {
@@ -177,7 +185,7 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 3. PORTAILS D'EXPLORATION — 3 CLEAN COLUMNS (GENRES, TROPES, AMBIANCES) */}
+      {/* 3. PORTAILS D'EXPLORATION — 4 COLUMNS (GENRES, TROPES, AMBIANCES, CRÉATURES) */}
       <section className="parchment-warm-surface border-y border-[#DFD6C3] py-16 sm:py-22">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <CrownFolioDivider tone="burgundy" className="mb-8" />
@@ -187,19 +195,19 @@ export function HomePage() {
               Index des rayonnages
             </p>
             <h2 className="mt-1.5 font-display text-3xl sm:text-4xl font-semibold text-[#141A24]">
-              Entrer par <span className="italic font-normal text-[#4E1D2B]">genres, tropes</span> et ambiances
+              Entrer par <span className="italic font-normal text-[#4E1D2B]">genres, tropes</span>, ambiances et créatures
             </h2>
             <p className="mt-3 font-serif text-sm sm:text-base text-[#4A5362]">
-              Chaque catégorie est générée automatiquement à partir du catalogue.
-              Choisissez une entrée pour ouvrir les ouvrages correspondants.
+              Choisissez une entrée pour ouvrir immédiatement les ouvrages correspondants
+              et combiner vos filtres dans le catalogue.
             </p>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 gap-7 md:grid-cols-3">
+          <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {/* Genres */}
-            <div className="folio-frame-light bg-[#FAF7F0] p-6 sm:p-7 flex flex-col">
-              <div className="flex items-center gap-3.5 border-b border-[#DFD6C3] pb-4">
-                <GenreEngraving className="h-12 w-12 shrink-0" />
+            <div className="folio-frame-light bg-[#FAF7F0] p-5 sm:p-6 flex flex-col">
+              <div className="flex items-center gap-3 border-b border-[#DFD6C3] pb-4">
+                <GenreEngraving className="h-11 w-11 shrink-0" />
                 <div>
                   <h3 className="font-display text-xl font-semibold text-[#141A24]">
                     Genres
@@ -209,15 +217,15 @@ export function HomePage() {
                   </p>
                 </div>
               </div>
-              <ul className="mt-4 space-y-2 flex-1">
+              <ul className="mt-4 space-y-1.5 flex-1">
                 {taxonomy.genres.map((genre) => {
                   const count = countBy.genreCounts.get(normalizeText(genre)) ?? 0;
                   return (
                     <li key={genre}>
                       <button
                         type="button"
-                        onClick={() => openCatalogueWith({genre})}
-                        className="group flex w-full items-baseline justify-between gap-2 py-1 text-left font-serif text-sm text-[#141A24]/90 hover:text-[#4E1D2B] transition-colors cursor-pointer"
+                        onClick={() => openCatalogueWith({genres: [genre]})}
+                        className="group flex w-full items-baseline justify-between gap-2 py-0.5 text-left font-serif text-sm text-[#141A24]/90 hover:text-[#4E1D2B] transition-colors cursor-pointer"
                       >
                         <span className="truncate group-hover:underline underline-offset-4">
                           {genre}
@@ -233,9 +241,9 @@ export function HomePage() {
             </div>
 
             {/* Tropes */}
-            <div className="folio-frame-light bg-[#FAF7F0] p-6 sm:p-7 flex flex-col">
-              <div className="flex items-center gap-3.5 border-b border-[#DFD6C3] pb-4">
-                <TropeEngraving className="h-12 w-12 shrink-0" />
+            <div className="folio-frame-light bg-[#FAF7F0] p-5 sm:p-6 flex flex-col">
+              <div className="flex items-center gap-3 border-b border-[#DFD6C3] pb-4">
+                <TropeEngraving className="h-11 w-11 shrink-0" />
                 <div>
                   <h3 className="font-display text-xl font-semibold text-[#141A24]">
                     Tropes
@@ -245,15 +253,15 @@ export function HomePage() {
                   </p>
                 </div>
               </div>
-              <ul className="mt-4 space-y-2 flex-1">
-                {taxonomy.tropes.slice(0, 10).map((trope) => {
+              <ul className="mt-4 space-y-1.5 flex-1">
+                {taxonomy.tropes.map((trope) => {
                   const count = countBy.tropeCounts.get(normalizeText(trope)) ?? 0;
                   return (
                     <li key={trope}>
                       <button
                         type="button"
                         onClick={() => openCatalogueWith({tropes: [trope]})}
-                        className="group flex w-full items-baseline justify-between gap-2 py-1 text-left font-serif text-sm text-[#141A24]/90 hover:text-[#1B3B2B] transition-colors cursor-pointer"
+                        className="group flex w-full items-baseline justify-between gap-2 py-0.5 text-left font-serif text-sm text-[#141A24]/90 hover:text-[#1B3B2B] transition-colors cursor-pointer"
                       >
                         <span className="truncate group-hover:underline underline-offset-4">
                           {trope}
@@ -269,9 +277,9 @@ export function HomePage() {
             </div>
 
             {/* Ambiances */}
-            <div className="folio-frame-light bg-[#FAF7F0] p-6 sm:p-7 flex flex-col">
-              <div className="flex items-center gap-3.5 border-b border-[#DFD6C3] pb-4">
-                <AmbianceEngraving className="h-12 w-12 shrink-0" />
+            <div className="folio-frame-light bg-[#FAF7F0] p-5 sm:p-6 flex flex-col">
+              <div className="flex items-center gap-3 border-b border-[#DFD6C3] pb-4">
+                <AmbianceEngraving className="h-11 w-11 shrink-0" />
                 <div>
                   <h3 className="font-display text-xl font-semibold text-[#141A24]">
                     Ambiances
@@ -281,7 +289,7 @@ export function HomePage() {
                   </p>
                 </div>
               </div>
-              <ul className="mt-4 grid grid-cols-1 gap-y-1.5 flex-1">
+              <ul className="mt-4 space-y-1.5 flex-1">
                 {taxonomy.ambiances.map((ambiance) => {
                   const count = countBy.ambianceCounts.get(normalizeText(ambiance)) ?? 0;
                   return (
@@ -293,6 +301,42 @@ export function HomePage() {
                       >
                         <span className="truncate group-hover:underline underline-offset-4">
                           {ambiance}
+                        </span>
+                        <span className="text-xs text-[#7A6B4F] tabular-nums shrink-0">
+                          {count}
+                        </span>
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+
+            {/* Créatures */}
+            <div className="folio-frame-light bg-[#FAF7F0] p-5 sm:p-6 flex flex-col">
+              <div className="flex items-center gap-3 border-b border-[#DFD6C3] pb-4">
+                <CreatureEngraving className="h-11 w-11 shrink-0" />
+                <div>
+                  <h3 className="font-display text-xl font-semibold text-[#141A24]">
+                    Créatures
+                  </h3>
+                  <p className="font-serif text-xs text-[#4E1D2B] tabular-nums">
+                    {taxonomy.creatures.length} répertoriées
+                  </p>
+                </div>
+              </div>
+              <ul className="mt-4 space-y-1.5 flex-1">
+                {taxonomy.creatures.map((creature) => {
+                  const count = countBy.creatureCounts.get(normalizeText(creature)) ?? 0;
+                  return (
+                    <li key={creature}>
+                      <button
+                        type="button"
+                        onClick={() => openCatalogueWith({creatures: [creature]})}
+                        className="group flex w-full items-baseline justify-between gap-2 py-0.5 text-left font-serif text-sm text-[#141A24]/90 hover:text-[#1B3B2B] transition-colors cursor-pointer"
+                      >
+                        <span className="truncate group-hover:underline underline-offset-4">
+                          {creature}
                         </span>
                         <span className="text-xs text-[#7A6B4F] tabular-nums shrink-0">
                           {count}

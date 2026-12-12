@@ -1,5 +1,6 @@
-import React, {useId, useState} from 'react';
+import React, {useEffect, useId, useRef, useState} from 'react';
 import {BindingMotif, Livre} from '../types/library';
+import {fetchAutoBookCover, getCachedCoverUrl} from '../utils/coverLookup';
 import {formatPublicAuthor, normalizeText} from '../utils/libraryEngine';
 
 interface BookCoverProps {
@@ -71,20 +72,20 @@ function pickBindingTheme(genre: string, titre: string): BindingTheme {
   if (g.includes('romantasy') || g.includes('romance')) {
     return GENRE_BINDING_THEMES.burgundy;
   }
-  if (g.includes('dark') || g.includes('sombre') || g.includes('horreur')) {
+  if (g.includes('dark') || g.includes('sombre')) {
     return GENRE_BINDING_THEMES.plum;
   }
-  if (g.includes('high') || g.includes('epique') || g.includes('gothique') || g.includes('urbaine')) {
-    return GENRE_BINDING_THEMES.midnight;
-  }
-  if (g.includes('botanique') || g.includes('conte') || g.includes('foret') || g.includes('cozy')) {
+  if (g.includes('cozy') || g.includes('botanique')) {
     return GENRE_BINDING_THEMES.emerald;
   }
-  if (g.includes('medieval') || g.includes('historique') || g.includes('heroic')) {
+  if (g.includes('medieval')) {
     return GENRE_BINDING_THEMES.leather;
   }
+  if (g.includes('high') || g.includes('epic') || g.includes('urban')) {
+    return GENRE_BINDING_THEMES.midnight;
+  }
 
-  // Deterministic variety across all 5 palettes for any other custom genre
+  // Deterministic variety across all 5 palettes
   const seed = (g + titre)
     .split('')
     .reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
@@ -181,12 +182,89 @@ function BindingEmblem({motif}: {motif: BindingMotif}) {
 }
 
 export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) {
-  const [imageError, setImageError] = useState(false);
+  const containerRef = useRef<HTMLDivElement | null>(null);
   const grainId = useId();
-  const hasRealCover = Boolean(livre.couverture && livre.couverture.trim()) && !imageError;
+  const cleanAuthor = formatPublicAuthor(livre.auteur);
+  const explicitCover = (livre.couverture ?? '').trim();
+
+  const [autoCoverUrl, setAutoCoverUrl] = useState<string | null>(() => {
+    if (explicitCover) return null;
+    const cached = getCachedCoverUrl(livre.titre, cleanAuthor);
+    return cached.hit ? cached.url : null;
+  });
+  const [imageError, setImageError] = useState(false);
+
+  const effectiveCoverUrl = explicitCover || autoCoverUrl || '';
+
+  useEffect(() => {
+    setImageError(false);
+  }, [effectiveCoverUrl]);
+
+  useEffect(() => {
+    if (explicitCover) {
+      setAutoCoverUrl(null);
+      return;
+    }
+
+    const cached = getCachedCoverUrl(livre.titre, cleanAuthor);
+    if (cached.hit) {
+      setAutoCoverUrl(cached.url);
+      return;
+    }
+
+    if (!livre.titre.trim() || livre.titre === 'Titre du livre') {
+      return;
+    }
+
+    let cancelled = false;
+    let started = false;
+
+    const triggerLookup = () => {
+      if (started || cancelled) return;
+      started = true;
+      fetchAutoBookCover(livre.titre, cleanAuthor).then((found) => {
+        if (!cancelled && found) {
+          setAutoCoverUrl(found);
+        }
+      });
+    };
+
+    // Detail view fetches immediately; grid covers fetch lazily as they approach the viewport
+    if (size === 'lg' || typeof IntersectionObserver === 'undefined') {
+      triggerLookup();
+      return () => {
+        cancelled = true;
+      };
+    }
+
+    const el = containerRef.current;
+    if (!el) {
+      triggerLookup();
+      return () => {
+        cancelled = true;
+      };
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          observer.disconnect();
+          triggerLookup();
+        }
+      },
+      {rootMargin: '260px 0px'},
+    );
+    observer.observe(el);
+
+    return () => {
+      cancelled = true;
+      observer.disconnect();
+    };
+  }, [explicitCover, livre.titre, cleanAuthor, size]);
+
+  const hasRealCover = Boolean(effectiveCoverUrl) && !imageError;
   const motif: BindingMotif = livre.motifReliure ?? 'grimoire';
   const theme = pickBindingTheme(livre.genrePrincipal, livre.titre);
-  const cleanAuthor = formatPublicAuthor(livre.auteur);
 
   const titleSize =
     size === 'lg'
@@ -200,13 +278,15 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
 
   return (
     <div
+      ref={containerRef}
       className={`relative aspect-[2/3] w-full overflow-hidden rounded-[2px] border border-[#C8A252]/40 bg-[#0D1626] book-spine-shadow ${className}`}
     >
       {hasRealCover ? (
         <>
           <img
-            src={livre.couverture}
+            src={effectiveCoverUrl}
             alt={`Couverture de ${livre.titre}`}
+            loading={size === 'lg' ? 'eager' : 'lazy'}
             referrerPolicy="no-referrer"
             onError={() => setImageError(true)}
             className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"

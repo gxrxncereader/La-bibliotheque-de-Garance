@@ -8,6 +8,8 @@ export type BindingMotif =
   | 'epee'
   | 'fleur';
 
+export type SpicyLevel = 0 | 1 | 2 | 3;
+
 export interface InfosComplementaires {
   serie?: string;
   tome?: string;
@@ -33,6 +35,8 @@ export interface Livre {
   tags: string[];
   tropes: string[];
   ambiances: string[];
+  creatures?: string[];
+  spicy?: number;
   infosComplementaires: InfosComplementaires;
   selection?: boolean;
   exemple?: boolean;
@@ -43,6 +47,7 @@ export interface TaxonomiePersonnalisee {
   genres: string[];
   tropes: string[];
   ambiances: string[];
+  creatures: string[];
   tags: string[];
 }
 
@@ -68,14 +73,16 @@ export interface BibliothequeData {
 
 export interface CatalogueFilters {
   recherche: string;
-  genre: string;
+  genres: string[];
   tropes: string[];
   ambiances: string[];
+  creatures: string[];
+  spicy: number | null;
   tags: string[];
   tri: 'recent' | 'ancien' | 'titre' | 'auteur';
 }
 
-export type TaxonomyKey = 'genres' | 'tropes' | 'ambiances' | 'tags';
+export type TaxonomyKey = 'genres' | 'tropes' | 'ambiances' | 'creatures' | 'tags';
 
 export type PageId =
   | 'accueil'

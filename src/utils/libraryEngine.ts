@@ -1,4 +1,11 @@
 import {
+  MAX_AMBIANCES_PER_BOOK,
+  OFFICIAL_AMBIANCES,
+  OFFICIAL_CREATURES,
+  OFFICIAL_GENRES,
+  OFFICIAL_TROPES,
+} from '../data/defaultLibrary';
+import {
   BibliothequeData,
   BindingMotif,
   CatalogueFilters,
@@ -6,27 +13,18 @@ import {
   TaxonomiePersonnalisee,
 } from '../types/library';
 
-export const DEFAULT_AMBIANCES: string[] = [
-  'Hivernale & Enneigée',
-  'Automnale',
-  'Estivale',
-  'Printanière & Botanique',
-  'Cozy',
-  'Gothique & Mystérieuse',
-  'Dark Academia',
-  'Sombre',
-  'Féerique & Onirique',
-  'Épique',
-  'Maritime',
-  'Orientale',
-  'Asiatique',
-];
+export const DEFAULT_GENRES: string[] = [...OFFICIAL_GENRES];
+export const DEFAULT_TROPES: string[] = [...OFFICIAL_TROPES];
+export const DEFAULT_AMBIANCES: string[] = [...OFFICIAL_AMBIANCES];
+export const DEFAULT_CREATURES: string[] = [...OFFICIAL_CREATURES];
 
 export const EMPTY_FILTERS: CatalogueFilters = {
   recherche: '',
-  genre: '',
+  genres: [],
   tropes: [],
   ambiances: [],
+  creatures: [],
+  spicy: null,
   tags: [],
   tri: 'recent',
 };
@@ -73,42 +71,93 @@ function uniqueSorted(values: string[]): string[] {
   return Array.from(map.values()).sort((a, b) => a.localeCompare(b, 'fr', {sensitivity: 'base'}));
 }
 
-function uniquePreservingOrder(primary: string[], extras: string[]): string[] {
-  const map = new Map<string, string>();
-  for (const raw of [...primary, ...extras]) {
-    const cleaned = raw.trim();
-    if (!cleaned) continue;
-    const key = normalizeText(cleaned);
-    if (!map.has(key)) {
-      map.set(key, cleaned);
+export function filterToOfficialList(
+  values: string[],
+  officialList: readonly string[],
+  maxItems?: number,
+): string[] {
+  const canonicalByNorm = new Map<string, string>();
+  for (const item of officialList) {
+    canonicalByNorm.set(normalizeText(item), item);
+  }
+  const seen = new Set<string>();
+  const result: string[] = [];
+  for (const raw of values) {
+    const norm = normalizeText(String(raw));
+    const canonical = canonicalByNorm.get(norm);
+    if (canonical && !seen.has(norm)) {
+      seen.add(norm);
+      result.push(canonical);
+      if (maxItems !== undefined && result.length >= maxItems) {
+        break;
+      }
     }
   }
-  return Array.from(map.values());
+  return result;
+}
+
+const LEGACY_GENRE_MAP: Record<string, string> = {
+  'high fantasy': 'High Fantasy',
+  'dark fantasy': 'Dark Fantasy',
+  'cozy fantasy': 'Cozy Fantasy',
+  'urban fantasy': 'Urban Fantasy',
+  'fantasy urbaine': 'Urban Fantasy',
+  romantasy: 'Romantasy',
+  'medieval fantasy': 'Medieval Fantasy',
+  'fantasy medievale': 'Medieval Fantasy',
+  'epic fantasy': 'Epic Fantasy',
+  'fantasy epique': 'Epic Fantasy',
+  'fantasy gothique': 'Dark Fantasy',
+  'fantasy botanique': 'Cozy Fantasy',
+  'new adult': 'Romantasy',
+  'young adult': 'High Fantasy',
+};
+
+export function normalizeOfficialGenre(raw?: string): string {
+  if (!raw || !raw.trim()) return 'Romantasy';
+  const norm = normalizeText(raw);
+  return LEGACY_GENRE_MAP[norm] ?? 'High Fantasy';
+}
+
+export function normalizeSpicyLevel(raw: unknown): number {
+  const num = Number(raw);
+  if (Number.isNaN(num)) return 0;
+  return Math.max(0, Math.min(3, Math.round(num)));
+}
+
+const OFFICIAL_GENRE_NORM_SET = new Set(OFFICIAL_GENRES.map(normalizeText));
+
+/**
+ * Returns all official genres associated with a book: its primary genre
+ * plus any official sub-genres listed in its tags.
+ */
+export function getBookGenres(livre: Livre): string[] {
+  const list: string[] = [normalizeOfficialGenre(livre.genrePrincipal)];
+  for (const tag of livre.tags ?? []) {
+    const norm = normalizeText(tag);
+    if (OFFICIAL_GENRE_NORM_SET.has(norm)) {
+      const canonical = LEGACY_GENRE_MAP[norm];
+      if (canonical && !list.includes(canonical)) {
+        list.push(canonical);
+      }
+    }
+  }
+  return list;
 }
 
 /**
- * Generates all taxonomy lists automatically from the books,
- * merged with custom categories added in Administration.
+ * Generates taxonomy lists while keeping Genres, Tropes, Ambiances, and Créatures
+ * strictly locked to the official closed lists.
  */
 export function buildTaxonomy(
   livres: Livre[],
   custom?: Partial<TaxonomiePersonnalisee>,
 ): TaxonomiePersonnalisee {
   return {
-    genres: uniqueSorted([
-      ...(custom?.genres ?? []),
-      ...livres.map((l) => l.genrePrincipal),
-    ]),
-    tropes: uniqueSorted([
-      ...(custom?.tropes ?? []),
-      ...livres.flatMap((l) => l.tropes),
-    ]),
-    ambiances: uniquePreservingOrder(
-      custom?.ambiances && custom.ambiances.length > 0
-        ? custom.ambiances
-        : DEFAULT_AMBIANCES,
-      livres.flatMap((l) => l.ambiances),
-    ),
+    genres: [...OFFICIAL_GENRES],
+    tropes: [...OFFICIAL_TROPES],
+    ambiances: [...OFFICIAL_AMBIANCES],
+    creatures: [...OFFICIAL_CREATURES],
     tags: uniqueSorted([
       ...(custom?.tags ?? []),
       ...livres.flatMap((l) => l.tags),
@@ -130,6 +179,7 @@ export function matchesSearch(livre: Livre, recherche: string): boolean {
       ...livre.tags,
       ...livre.tropes,
       ...livre.ambiances,
+      ...(livre.creatures ?? []),
       livre.infosComplementaires?.serie ?? '',
     ].join(' '),
   );
@@ -143,19 +193,21 @@ function hasAllValues(bookList: string[], required: string[]): boolean {
 }
 
 /**
- * Combinable AND filtering across search, genre, tropes, ambiances, and tags.
+ * Strict combinable AND filtering across search, genres, tropes, ambiances,
+ * creatures, spicy level, and tags.
  */
 export function filterBooks(livres: Livre[], filters: CatalogueFilters): Livre[] {
   const filtered = livres.filter((livre) => {
     if (!matchesSearch(livre, filters.recherche)) return false;
-    if (
-      filters.genre &&
-      normalizeText(livre.genrePrincipal) !== normalizeText(filters.genre)
-    ) {
-      return false;
+    if (filters.genres.length > 0) {
+      if (!hasAllValues(getBookGenres(livre), filters.genres)) return false;
     }
     if (!hasAllValues(livre.tropes, filters.tropes)) return false;
     if (!hasAllValues(livre.ambiances, filters.ambiances)) return false;
+    if (!hasAllValues(livre.creatures ?? [], filters.creatures)) return false;
+    if (filters.spicy !== null) {
+      if (normalizeSpicyLevel(livre.spicy ?? 0) !== filters.spicy) return false;
+    }
     if (!hasAllValues(livre.tags, filters.tags)) return false;
     return true;
   });
@@ -183,17 +235,9 @@ export function filterBooks(livres: Livre[], filters: CatalogueFilters): Livre[]
 export function countFacetOption(
   livres: Livre[],
   filters: CatalogueFilters,
-  facet: 'genre' | 'tropes' | 'ambiances' | 'tags',
+  facet: 'genres' | 'tropes' | 'ambiances' | 'creatures' | 'tags',
   value: string,
 ): number {
-  if (facet === 'genre') {
-    const probe: CatalogueFilters = {
-      ...filters,
-      genre: value,
-    };
-    return filterBooks(livres, probe).length;
-  }
-
   const currentValues = filters[facet];
   const alreadySelected = currentValues.some(
     (item) => normalizeText(item) === normalizeText(value),
@@ -201,6 +245,18 @@ export function countFacetOption(
   const probe: CatalogueFilters = {
     ...filters,
     [facet]: alreadySelected ? currentValues : [...currentValues, value],
+  };
+  return filterBooks(livres, probe).length;
+}
+
+export function countSpicyOption(
+  livres: Livre[],
+  filters: CatalogueFilters,
+  level: number,
+): number {
+  const probe: CatalogueFilters = {
+    ...filters,
+    spicy: level,
   };
   return filterBooks(livres, probe).length;
 }
@@ -216,9 +272,10 @@ export function getSimilarBooks(
   allBooks: Livre[],
   limit = 4,
 ): BookRecommendation[] {
-  const targetGenre = normalizeText(target.genrePrincipal);
+  const targetGenres = new Set(getBookGenres(target).map(normalizeText));
   const targetTropes = new Set(target.tropes.map(normalizeText));
   const targetAmbiances = new Set(target.ambiances.map(normalizeText));
+  const targetCreatures = new Set((target.creatures ?? []).map(normalizeText));
   const targetTags = new Set(target.tags.map(normalizeText));
 
   const scored: BookRecommendation[] = [];
@@ -228,7 +285,7 @@ export function getSimilarBooks(
     let score = 0;
     const raisons: string[] = [];
 
-    if (normalizeText(candidate.genrePrincipal) === targetGenre) {
+    if (targetGenres.has(normalizeText(candidate.genrePrincipal))) {
       score += 3;
       raisons.push(candidate.genrePrincipal);
     }
@@ -247,9 +304,16 @@ export function getSimilarBooks(
       }
     }
 
+    for (const c of candidate.creatures ?? []) {
+      if (targetCreatures.has(normalizeText(c))) {
+        score += 2;
+        if (raisons.length < 3) raisons.push(c);
+      }
+    }
+
     for (const tag of candidate.tags) {
       if (targetTags.has(normalizeText(tag))) {
-        score += 1;
+        score += 0.8;
       }
     }
 
@@ -300,6 +364,8 @@ const CSV_HEADERS = [
   'genrePrincipal',
   'tropes',
   'ambiances',
+  'creatures',
+  'spicy',
   'tags',
   'resume',
   'couverture',
@@ -339,6 +405,8 @@ export function exportBooksToCsv(livres: Livre[]): string {
       livre.genrePrincipal,
       livre.tropes.join(' | '),
       livre.ambiances.join(' | '),
+      (livre.creatures ?? []).join(' | '),
+      String(normalizeSpicyLevel(livre.spicy ?? 0)),
       livre.tags.join(' | '),
       livre.resume,
       livre.couverture,
@@ -370,7 +438,9 @@ export function createCsvTemplate(): string {
     dateAjout: new Date().toISOString().slice(0, 10),
     genrePrincipal: 'Romantasy',
     tropes: ['Enemies to Lovers', 'Slow Burn'],
-    ambiances: ['Hivernale & Enneigée', 'Féerique & Onirique'],
+    ambiances: ['Hivernale', 'Féerique'],
+    creatures: ['Faes & Fées'],
+    spicy: 2,
     tags: ['Magie', 'Saga'],
     resume: 'Résumé du livre ici...',
     couverture: './covers/mon-premier-livre.jpg',
@@ -530,10 +600,23 @@ export function importBooksFromCsv(
       dateAjout:
         getCell(row, 'dateajout', 'date', 'ajout') ||
         new Date().toISOString().slice(0, 10),
-      genrePrincipal:
-        getCell(row, 'genreprincipal', 'genre') || 'Fantasy',
-      tropes: splitMultiValue(getCell(row, 'tropes', 'trope')),
-      ambiances: splitMultiValue(getCell(row, 'ambiances', 'ambiance')),
+      genrePrincipal: normalizeOfficialGenre(
+        getCell(row, 'genreprincipal', 'genre'),
+      ),
+      tropes: filterToOfficialList(
+        splitMultiValue(getCell(row, 'tropes', 'trope')),
+        OFFICIAL_TROPES,
+      ),
+      ambiances: filterToOfficialList(
+        splitMultiValue(getCell(row, 'ambiances', 'ambiance')),
+        OFFICIAL_AMBIANCES,
+        MAX_AMBIANCES_PER_BOOK,
+      ),
+      creatures: filterToOfficialList(
+        splitMultiValue(getCell(row, 'creatures', 'creature')),
+        OFFICIAL_CREATURES,
+      ),
+      spicy: normalizeSpicyLevel(getCell(row, 'spicy', 'piment', 'piments') || 0),
       tags: splitMultiValue(getCell(row, 'tags', 'motscles')),
       resume: getCell(row, 'resume', 'synopsis', 'description') || '',
       couverture: getCell(row, 'couverture', 'image', 'cover') || '',
@@ -570,9 +653,15 @@ export function validateImportedJson(raw: unknown): BibliothequeData | null {
     );
     if (validBooks.length === 0) return null;
     return {
-      version: '1.1',
+      version: '1.3',
       misAJourLe: new Date().toISOString().slice(0, 10),
-      taxonomie: {genres: [], tropes: [], ambiances: DEFAULT_AMBIANCES, tags: []},
+      taxonomie: {
+        genres: [...OFFICIAL_GENRES],
+        tropes: [...OFFICIAL_TROPES],
+        ambiances: [...OFFICIAL_AMBIANCES],
+        creatures: [...OFFICIAL_CREATURES],
+        tags: [],
+      },
       aPropos: {
         sousTitre: '',
         portraitUrl: '',
@@ -592,18 +681,16 @@ export function validateImportedJson(raw: unknown): BibliothequeData | null {
   if (!Array.isArray(obj.livres)) return null;
 
   return {
-    version: typeof obj.version === 'string' ? obj.version : '1.1',
+    version: typeof obj.version === 'string' ? obj.version : '1.3',
     misAJourLe:
       typeof obj.misAJourLe === 'string'
         ? obj.misAJourLe
         : new Date().toISOString().slice(0, 10),
     taxonomie: {
-      genres: Array.isArray(obj.taxonomie?.genres) ? obj.taxonomie.genres : [],
-      tropes: Array.isArray(obj.taxonomie?.tropes) ? obj.taxonomie.tropes : [],
-      ambiances:
-        Array.isArray(obj.taxonomie?.ambiances) && obj.taxonomie.ambiances.length > 0
-          ? obj.taxonomie.ambiances
-          : DEFAULT_AMBIANCES,
+      genres: [...OFFICIAL_GENRES],
+      tropes: [...OFFICIAL_TROPES],
+      ambiances: [...OFFICIAL_AMBIANCES],
+      creatures: [...OFFICIAL_CREATURES],
       tags: Array.isArray(obj.taxonomie?.tags) ? obj.taxonomie.tags : [],
     },
     aPropos: {
@@ -634,13 +721,22 @@ function sanitizeBook(raw: Partial<Livre>, idx: number): Livre {
       typeof raw.dateAjout === 'string' && raw.dateAjout.trim()
         ? raw.dateAjout.trim()
         : new Date().toISOString().slice(0, 10),
-    genrePrincipal:
-      typeof raw.genrePrincipal === 'string' && raw.genrePrincipal.trim()
-        ? raw.genrePrincipal.trim()
-        : 'Fantasy',
+    genrePrincipal: normalizeOfficialGenre(raw.genrePrincipal),
     tags: Array.isArray(raw.tags) ? raw.tags.map((s) => String(s).trim()).filter(Boolean) : [],
-    tropes: Array.isArray(raw.tropes) ? raw.tropes.map((s) => String(s).trim()).filter(Boolean) : [],
-    ambiances: Array.isArray(raw.ambiances) ? raw.ambiances.map((s) => String(s).trim()).filter(Boolean) : [],
+    tropes: Array.isArray(raw.tropes)
+      ? filterToOfficialList(raw.tropes.map((s) => String(s)), OFFICIAL_TROPES)
+      : [],
+    ambiances: Array.isArray(raw.ambiances)
+      ? filterToOfficialList(
+          raw.ambiances.map((s) => String(s)),
+          OFFICIAL_AMBIANCES,
+          MAX_AMBIANCES_PER_BOOK,
+        )
+      : [],
+    creatures: Array.isArray(raw.creatures)
+      ? filterToOfficialList(raw.creatures.map((s) => String(s)), OFFICIAL_CREATURES)
+      : [],
+    spicy: normalizeSpicyLevel(raw.spicy ?? 0),
     infosComplementaires:
       raw.infosComplementaires && typeof raw.infosComplementaires === 'object'
         ? raw.infosComplementaires

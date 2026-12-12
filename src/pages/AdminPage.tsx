@@ -6,6 +6,7 @@ import {
   Eye,
   FileSpreadsheet,
   FileText,
+  Lock,
   Plus,
   RotateCcw,
   Search,
@@ -13,6 +14,7 @@ import {
   Upload,
 } from 'lucide-react';
 import {BookCover} from '../components/BookCover';
+import {SpicyIndicator} from '../components/SpicyIndicator';
 import {BookFormModal} from '../components/admin/BookFormModal';
 import {KeyAndVinesDivider} from '../components/ornaments/EngravedDividers';
 import {useLibrary} from '../context/LibraryContext';
@@ -25,6 +27,7 @@ import {
 import {
   createCsvTemplate,
   exportBooksToCsv,
+  getBookGenres,
   importBooksFromCsv,
   matchesSearch,
   normalizeText,
@@ -35,9 +38,10 @@ import {
 type AdminTab = 'livres' | 'categories' | 'import-export' | 'a-propos';
 
 const TAXONOMY_META: {key: TaxonomyKey; label: string; singular: string}[] = [
-  {key: 'genres', label: 'Genres principaux', singular: 'un genre'},
+  {key: 'genres', label: 'Genres', singular: 'un genre'},
   {key: 'tropes', label: 'Tropes', singular: 'un trope'},
   {key: 'ambiances', label: 'Ambiances', singular: 'une ambiance'},
+  {key: 'creatures', label: 'Créatures', singular: 'une créature'},
   {key: 'tags', label: 'Tags', singular: 'un tag'},
 ];
 
@@ -101,7 +105,14 @@ export function AdminPage() {
   const countUsage = (category: TaxonomyKey, value: string): number => {
     const norm = normalizeText(value);
     if (category === 'genres') {
-      return data.livres.filter((b) => normalizeText(b.genrePrincipal) === norm).length;
+      return data.livres.filter((b) =>
+        getBookGenres(b).some((g) => normalizeText(g) === norm),
+      ).length;
+    }
+    if (category === 'creatures') {
+      return data.livres.filter((b) =>
+        (b.creatures ?? []).some((item) => normalizeText(item) === norm),
+      ).length;
     }
     return data.livres.filter((b) =>
       b[category].some((item) => normalizeText(item) === norm),
@@ -410,6 +421,12 @@ export function AdminPage() {
                         <span className="text-[#4A5362] tabular-nums">
                           {livre.dateAjout}
                         </span>
+                        {(livre.spicy ?? 0) > 0 && (
+                          <>
+                            <span aria-hidden="true" className="text-[#C8A252]">·</span>
+                            <SpicyIndicator level={livre.spicy} size="xs" />
+                          </>
+                        )}
                         {livre.selection && (
                           <>
                             <span aria-hidden="true" className="text-[#C8A252]">·</span>
@@ -430,9 +447,15 @@ export function AdminPage() {
                         {livre.auteur}
                       </p>
 
-                      {(livre.tropes.length > 0 || livre.ambiances.length > 0) && (
+                      {(livre.tropes.length > 0 ||
+                        livre.ambiances.length > 0 ||
+                        (livre.creatures ?? []).length > 0) && (
                         <p className="mt-1.5 font-serif text-xs text-[#4A5362]/85 truncate">
-                          {[...livre.tropes, ...livre.ambiances].join(' · ')}
+                          {[
+                            ...livre.tropes,
+                            ...livre.ambiances,
+                            ...(livre.creatures ?? []),
+                          ].join(' · ')}
                         </p>
                       )}
                     </div>
@@ -506,124 +529,152 @@ export function AdminPage() {
             </div>
 
             <div className="lg:col-span-8 folio-frame-light bg-[#FCFBF7] p-6">
-              <h2 className="font-display text-2xl font-semibold text-[#141A24]">
-                {TAXONOMY_META.find((c) => c.key === selectedTax)?.label}
-              </h2>
-
-              <form
-                onSubmit={(e) => {
-                  e.preventDefault();
-                  if (!newTaxValue.trim()) return;
-                  addTaxonomyItem(selectedTax, newTaxValue);
-                  setNewTaxValue('');
-                  showNotice('Catégorie ajoutée.');
-                }}
-                className="mt-4 flex flex-col sm:flex-row gap-2.5"
-              >
-                <input
-                  type="text"
-                  value={newTaxValue}
-                  onChange={(e) => setNewTaxValue(e.target.value)}
-                  placeholder={`Ajouter ${TAXONOMY_META.find((c) => c.key === selectedTax)?.singular}…`}
-                  className="h-11 flex-1 border border-[#DFD6C3] bg-white px-3.5 font-serif text-sm text-[#141A24] focus:border-[#C8A252] focus:outline-none"
-                />
-                <button
-                  type="submit"
-                  className="inline-flex h-11 items-center justify-center gap-1.5 border border-[#1B3B2B] bg-[#1B3B2B] px-5 font-serif text-sm font-medium text-[#F8F5EE] hover:bg-[#244D39] cursor-pointer whitespace-nowrap"
-                >
-                  <Plus className="h-4 w-4" />
-                  <span>Ajouter</span>
-                </button>
-              </form>
-
-              <div className="mt-6 divide-y divide-[#DFD6C3] border-t border-[#DFD6C3]">
-                {taxonomy[selectedTax].map((item) => {
-                  const usedCount = countUsage(selectedTax, item);
-                  const isRenaming = renamingItem?.oldVal === item;
-
-                  return (
-                    <div
-                      key={item}
-                      className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 py-3"
-                    >
-                      {isRenaming ? (
-                        <form
-                          onSubmit={(e) => {
-                            e.preventDefault();
-                            renameTaxonomyItem(
-                              selectedTax,
-                              item,
-                              renamingItem.draft,
-                            );
-                            setRenamingItem(null);
-                            showNotice('Catégorie renommée sur l’ensemble du catalogue.');
-                          }}
-                          className="flex flex-1 items-center gap-2"
-                        >
-                          <input
-                            type="text"
-                            value={renamingItem.draft}
-                            onChange={(e) =>
-                              setRenamingItem({
-                                oldVal: item,
-                                draft: e.target.value,
-                              })
-                            }
-                            className="h-9 flex-1 border border-[#C8A252] bg-white px-3 font-serif text-sm text-[#141A24]"
-                            autoFocus
-                          />
-                          <button
-                            type="submit"
-                            className="inline-flex h-9 items-center gap-1 bg-[#1B3B2B] px-3 font-serif text-xs text-[#F8F5EE] cursor-pointer"
-                          >
-                            <Check className="h-3.5 w-3.5" />
-                            <span>Valider</span>
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => setRenamingItem(null)}
-                            className="h-9 border border-[#DFD6C3] bg-white px-3 font-serif text-xs text-[#141A24] cursor-pointer"
-                          >
-                            Annuler
-                          </button>
-                        </form>
-                      ) : (
-                        <>
-                          <div>
-                            <span className="font-serif text-sm text-[#141A24]">
-                              {item}
-                            </span>
-                            <span className="ml-2.5 font-serif text-xs text-[#7A6B4F] tabular-nums">
-                              ({usedCount} {usedCount > 1 ? 'livres' : 'livre'})
-                            </span>
-                          </div>
-                          <div className="flex items-center gap-2">
-                            <button
-                              type="button"
-                              onClick={() =>
-                                setRenamingItem({oldVal: item, draft: item})
-                              }
-                              className="border border-[#DFD6C3] bg-white px-3 py-1 font-serif text-xs text-[#141A24] hover:border-[#C8A252] cursor-pointer"
-                            >
-                              Renommer
-                            </button>
-                            <button
-                              type="button"
-                              onClick={() => {
-                                deleteTaxonomyItem(selectedTax, item);
-                                showNotice(`« ${item} » a été retiré.`);
-                              }}
-                              className="border border-[#4E1D2B]/40 bg-white px-3 py-1 font-serif text-xs text-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer"
-                            >
-                              Supprimer
-                            </button>
-                          </div>
-                        </>
+              {(() => {
+                const isLockedCategory =
+                  selectedTax === 'genres' ||
+                  selectedTax === 'tropes' ||
+                  selectedTax === 'ambiances' ||
+                  selectedTax === 'creatures';
+                return (
+                  <>
+                    <div className="flex flex-wrap items-center justify-between gap-3">
+                      <h2 className="font-display text-2xl font-semibold text-[#141A24]">
+                        {TAXONOMY_META.find((c) => c.key === selectedTax)?.label}
+                      </h2>
+                      {isLockedCategory && (
+                        <span className="inline-flex items-center gap-1.5 border border-[#4E1D2B]/35 bg-[#4E1D2B]/10 px-3 py-1 font-serif text-xs font-medium text-[#4E1D2B]">
+                          <Lock className="h-3.5 w-3.5" aria-hidden="true" />
+                          <span>Liste officielle verrouillée</span>
+                        </span>
                       )}
                     </div>
-                  );
-                })}
-              </div>
+
+                    {isLockedCategory ? (
+                      <p className="mt-3 font-serif text-xs text-[#4A5362]">
+                        Cette liste fermée officielle est verrouillée afin de garantir
+                        l’harmonie des filtres et des fiches livres.
+                      </p>
+                    ) : (
+                      <form
+                        onSubmit={(e) => {
+                          e.preventDefault();
+                          if (!newTaxValue.trim()) return;
+                          addTaxonomyItem(selectedTax, newTaxValue);
+                          setNewTaxValue('');
+                          showNotice('Catégorie ajoutée.');
+                        }}
+                        className="mt-4 flex flex-col sm:flex-row gap-2.5"
+                      >
+                        <input
+                          type="text"
+                          value={newTaxValue}
+                          onChange={(e) => setNewTaxValue(e.target.value)}
+                          placeholder={`Ajouter ${TAXONOMY_META.find((c) => c.key === selectedTax)?.singular}…`}
+                          className="h-11 flex-1 border border-[#DFD6C3] bg-white px-3.5 font-serif text-sm text-[#141A24] focus:border-[#C8A252] focus:outline-none"
+                        />
+                        <button
+                          type="submit"
+                          className="inline-flex h-11 items-center justify-center gap-1.5 border border-[#1B3B2B] bg-[#1B3B2B] px-5 font-serif text-sm font-medium text-[#F8F5EE] hover:bg-[#244D39] cursor-pointer whitespace-nowrap"
+                        >
+                          <Plus className="h-4 w-4" />
+                          <span>Ajouter</span>
+                        </button>
+                      </form>
+                    )}
+
+                    <div className="mt-6 divide-y divide-[#DFD6C3] border-t border-[#DFD6C3]">
+                      {taxonomy[selectedTax].map((item) => {
+                        const usedCount = countUsage(selectedTax, item);
+                        const isRenaming = !isLockedCategory && renamingItem?.oldVal === item;
+
+                        return (
+                          <div
+                            key={item}
+                            className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 py-3"
+                          >
+                            {isRenaming ? (
+                              <form
+                                onSubmit={(e) => {
+                                  e.preventDefault();
+                                  renameTaxonomyItem(
+                                    selectedTax,
+                                    item,
+                                    renamingItem.draft,
+                                  );
+                                  setRenamingItem(null);
+                                  showNotice('Catégorie renommée sur l’ensemble du catalogue.');
+                                }}
+                                className="flex flex-1 items-center gap-2"
+                              >
+                                <input
+                                  type="text"
+                                  value={renamingItem.draft}
+                                  onChange={(e) =>
+                                    setRenamingItem({
+                                      oldVal: item,
+                                      draft: e.target.value,
+                                    })
+                                  }
+                                  className="h-9 flex-1 border border-[#C8A252] bg-white px-3 font-serif text-sm text-[#141A24]"
+                                  autoFocus
+                                />
+                                <button
+                                  type="submit"
+                                  className="inline-flex h-9 items-center gap-1 bg-[#1B3B2B] px-3 font-serif text-xs text-[#F8F5EE] cursor-pointer"
+                                >
+                                  <Check className="h-3.5 w-3.5" />
+                                  <span>Valider</span>
+                                </button>
+                                <button
+                                  type="button"
+                                  onClick={() => setRenamingItem(null)}
+                                  className="h-9 border border-[#DFD6C3] bg-white px-3 font-serif text-xs text-[#141A24] cursor-pointer"
+                                >
+                                  Annuler
+                                </button>
+                              </form>
+                            ) : (
+                              <>
+                                <div>
+                                  <span className="font-serif text-sm text-[#141A24]">
+                                    {item}
+                                  </span>
+                                  <span className="ml-2.5 font-serif text-xs text-[#7A6B4F] tabular-nums">
+                                    ({usedCount} {usedCount > 1 ? 'livres' : 'livre'})
+                                  </span>
+                                </div>
+                                {!isLockedCategory && (
+                                  <div className="flex items-center gap-2">
+                                    <button
+                                      type="button"
+                                      onClick={() =>
+                                        setRenamingItem({oldVal: item, draft: item})
+                                      }
+                                      className="border border-[#DFD6C3] bg-white px-3 py-1 font-serif text-xs text-[#141A24] hover:border-[#C8A252] cursor-pointer"
+                                    >
+                                      Renommer
+                                    </button>
+                                    <button
+                                      type="button"
+                                      onClick={() => {
+                                        deleteTaxonomyItem(selectedTax, item);
+                                        showNotice(`« ${item} » a été retiré.`);
+                                      }}
+                                      className="border border-[#4E1D2B]/40 bg-white px-3 py-1 font-serif text-xs text-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer"
+                                    >
+                                      Supprimer
+                                    </button>
+                                  </div>
+                                )}
+                              </>
+                            )}
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </>
+                );
+              })()}
             </div>
           </div>
         )}

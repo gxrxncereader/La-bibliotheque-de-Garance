@@ -1,5 +1,5 @@
 import React, {useState} from 'react';
-import {Lock, Plus, Search, Upload, X} from 'lucide-react';
+import {BookOpen, Lock, Plus, Search, Upload, X} from 'lucide-react';
 import {BookCover} from '../BookCover';
 import {SpicyIndicator} from '../SpicyIndicator';
 import {
@@ -16,6 +16,7 @@ import {
   TaxonomiePersonnalisee,
 } from '../../types/library';
 import {fetchAutoBookCover} from '../../utils/coverLookup';
+import {fetchOfficialBookSummary} from '../../utils/summaryLookup';
 import {
   filterToOfficialList,
   normalizeOfficialGenre,
@@ -275,7 +276,37 @@ export function BookFormModal({
   const [uploadError, setUploadError] = useState('');
   const [coverLookupStatus, setCoverLookupStatus] = useState<string>('');
   const [isLookingUpCover, setIsLookingUpCover] = useState(false);
+  const [summaryLookupStatus, setSummaryLookupStatus] = useState<string>('');
+  const [isLookingUpSummary, setIsLookingUpSummary] = useState(false);
   const [formError, setFormError] = useState('');
+
+  const handleAutoSummaryLookup = async () => {
+    if (!titre.trim()) {
+      setSummaryLookupStatus('Renseignez d’abord le titre du livre.');
+      return;
+    }
+    setSummaryLookupStatus('');
+    setIsLookingUpSummary(true);
+    try {
+      const found = await fetchOfficialBookSummary(titre.trim(), auteur.trim(), {
+        force: true,
+      });
+      if (found) {
+        setResume(found);
+        setSummaryLookupStatus('Résumé officiel importé depuis Google Books.');
+      } else {
+        setSummaryLookupStatus(
+          'Aucun résumé français officiel trouvé sur Google Books pour ce titre.',
+        );
+      }
+    } catch {
+      setSummaryLookupStatus(
+        'La récupération du résumé officiel a échoué. Réessayez plus tard.',
+      );
+    } finally {
+      setIsLookingUpSummary(false);
+    }
+  };
 
   const handleAutoCoverLookup = async () => {
     if (!titre.trim()) {
@@ -604,16 +635,36 @@ export function BookFormModal({
 
           {/* Résumé */}
           <div>
-            <label className="block font-display text-sm font-semibold text-[#141A24]">
-              Résumé
-            </label>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <label className="block font-display text-sm font-semibold text-[#141A24]">
+                Résumé
+              </label>
+              <button
+                type="button"
+                disabled={isLookingUpSummary}
+                onClick={handleAutoSummaryLookup}
+                className="inline-flex min-h-[36px] items-center gap-2 border border-[#152238] bg-[#152238] px-3 py-1.5 font-serif text-xs text-[#F8F5EE] hover:bg-[#1B3B2B] disabled:opacity-55 transition-colors cursor-pointer"
+              >
+                <BookOpen className="h-3.5 w-3.5 text-[#DFC07A]" />
+                <span>
+                  {isLookingUpSummary
+                    ? 'Recherche du résumé…'
+                    : 'Importer le résumé officiel'}
+                </span>
+              </button>
+            </div>
             <textarea
-              rows={4}
+              rows={5}
               value={resume}
               onChange={(e) => setResume(e.target.value)}
               placeholder="Saisissez le résumé ou la quatrième de couverture du roman…"
-              className="mt-1.5 w-full border border-[#DFD6C3] bg-white p-3.5 font-serif text-sm leading-relaxed text-[#141A24] focus:border-[#C8A252] focus:outline-none"
+              className="mt-2 w-full border border-[#DFD6C3] bg-white p-3.5 font-serif text-sm leading-relaxed text-[#141A24] focus:border-[#C8A252] focus:outline-none"
             />
+            {summaryLookupStatus && (
+              <p className="mt-1.5 font-serif text-xs text-[#1B3B2B]">
+                {summaryLookupStatus}
+              </p>
+            )}
           </div>
 
           {/* Classification Multi-Selects & Niveau Spicy */}

@@ -1,4 +1,4 @@
-import React, {useMemo} from 'react';
+import React, {useEffect, useMemo, useState} from 'react';
 import {ArrowLeft} from 'lucide-react';
 import {BookCard} from '../components/BookCard';
 import {BookCover} from '../components/BookCover';
@@ -15,6 +15,10 @@ import {
   formatPublicAuthor,
   getSimilarBooks,
 } from '../utils/libraryEngine';
+import {
+  fetchOfficialBookSummary,
+  getCachedOfficialSummary,
+} from '../utils/summaryLookup';
 
 export function BookDetailPage() {
   const {data} = useLibrary();
@@ -29,6 +33,32 @@ export function BookDetailPage() {
     if (!livre) return [];
     return getSimilarBooks(livre, data.livres, 4);
   }, [livre, data.livres]);
+
+  const [officialSummary, setOfficialSummary] = useState<string | null>(() =>
+    livre ? getCachedOfficialSummary(livre.titre, livre.auteur) : null,
+  );
+
+  useEffect(() => {
+    if (!livre) {
+      setOfficialSummary(null);
+      return;
+    }
+
+    const cached = getCachedOfficialSummary(livre.titre, livre.auteur);
+    setOfficialSummary(cached);
+    if (cached) return;
+
+    let cancelled = false;
+    fetchOfficialBookSummary(livre.titre, livre.auteur).then((found) => {
+      if (!cancelled && found) {
+        setOfficialSummary(found);
+      }
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [livre?.id, livre?.titre, livre?.auteur]);
 
   if (!livre) {
     return (
@@ -209,6 +239,7 @@ export function BookDetailPage() {
                 <IlluminatedDropCap
                   variant="midnight"
                   text={
+                    officialSummary ||
                     livre.resume ||
                     'Aucun résumé n’a encore été rédigé pour cet ouvrage.'
                   }

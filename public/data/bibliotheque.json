@@ -1,5 +1,5 @@
 {
-  "version": "1.7",
+  "version": "1.8",
   "misAJourLe": "2026-12-11",
   "taxonomie": {
     "genres": [
@@ -7440,6 +7440,2006 @@
       "creatures": [
         "Loups-garous",
         "Monstres"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "le-pont-des-tempetes",
+      "titre": "Le Pont des tempêtes",
+      "auteur": "Danielle L. Jensen",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy de Danielle L. Jensen chez Bragelonne, suivant Lara, élevée en espionne pour détruire le royaume du Pont en épousant son souverain Aren.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Pont des tempêtes",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": true,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [],
+      "spicy": 2
+    },
+    {
+      "id": "la-reine-traitresse",
+      "titre": "La Reine traîtresse",
+      "auteur": "Danielle L. Jensen",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga Le Pont des tempêtes de Danielle L. Jensen chez Bragelonne, poursuivant l'histoire de Lara et Aren alors que la guerre embrase Ithicana.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Second Chance",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Pont des tempêtes",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [],
+      "spicy": 2
+    },
+    {
+      "id": "l-heritier-insoumis",
+      "titre": "L'Héritier insoumis",
+      "auteur": "Danielle L. Jensen",
+      "couverture": "",
+      "resume": "Troisième tome de la saga Le Pont des tempêtes de Danielle L. Jensen chez Bragelonne, consacré au prince Keris de Maridrina et à la générale Zarrah.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale",
+        "Maritime"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Pont des tempêtes",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [],
+      "spicy": 2
+    },
+    {
+      "id": "la-guerre-sans-fin",
+      "titre": "La Guerre sans fin",
+      "auteur": "Danielle L. Jensen",
+      "couverture": "",
+      "resume": "Quatrième tome de la saga Le Pont des tempêtes de Danielle L. Jensen chez Bragelonne, concluant l'arc de Keris et Zarrah au cœur du conflit entre Maridrina et Valcotta.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale",
+        "Maritime"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Pont des tempêtes",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [],
+      "spicy": 2
+    },
+    {
+      "id": "le-trone-tourmente",
+      "titre": "Le Trône tourmenté",
+      "auteur": "Danielle L. Jensen",
+      "couverture": "",
+      "resume": "Cinquième tome de la saga Le Pont des tempêtes de Danielle L. Jensen, publié en français chez Bragelonne, consacré à Ahnna et James.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Pont des tempêtes",
+        "tome": "Tome 5",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [],
+      "spicy": 2
+    },
+    {
+      "id": "la-lame-des-tempetes",
+      "titre": "La Lame des tempêtes",
+      "auteur": "Danielle L. Jensen",
+      "couverture": "",
+      "resume": "Sixième tome de la saga Le Pont des tempêtes de Danielle L. Jensen, publié en français aux éditions Bragelonne.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Pont des tempêtes",
+        "tome": "Tome 6",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [],
+      "spicy": 2
+    },
+    {
+      "id": "un-destin-encre-dans-le-sang",
+      "titre": "Un destin encré dans le sang",
+      "auteur": "Danielle L. Jensen",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de romantasy d'inspiration nordique de Danielle L. Jensen (A Fate Inked in Blood) chez Bragelonne, suivant Freya, porteuse d'une goutte de sang divin.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Forced Proximity",
+        "Slow Burn",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique",
+        "Maritime"
+      ],
+      "infosComplementaires": {
+        "serie": "La Saga des Sans-Destin",
+        "tome": "Tome 1 (Duologie)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "un-sort-grave-dans-les-os",
+      "titre": "Un sort gravé dans les os",
+      "auteur": "Danielle L. Jensen",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie nordique de Danielle L. Jensen (A Curse Carved in Bone), publié chez Bragelonne.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique",
+        "Maritime"
+      ],
+      "infosComplementaires": {
+        "serie": "La Saga des Sans-Destin",
+        "tome": "Tome 2 (Duologie)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "un-palais-d-epines-et-de-roses",
+      "titre": "Un palais d'épines et de roses",
+      "auteur": "Sarah J. Maas",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy de Sarah J. Maas chez La Martinière : après avoir abattu un loup en forêt, la chasseresse humaine Feyre est emmenée dans le royaume fae de Prythian.",
+      "editeur": "La Martinière",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Faës",
+        "Contes"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Réécriture de conte",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Printanière",
+        "Botanique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Un palais d'épines et de roses",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": true,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Faes & Fées",
+        "Monstres"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "un-palais-de-colere-et-de-brume",
+      "titre": "Un palais de colère et de brume",
+      "auteur": "Sarah J. Maas",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga Un palais d'épines et de roses de Sarah J. Maas chez La Martinière, suivant Feyre entre la Cour du Printemps et la Cour de la Nuit.",
+      "editeur": "La Martinière",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Soulmates",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Un palais d'épines et de roses",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Faes & Fées",
+        "Monstres"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "un-palais-de-cendres-et-de-ruines",
+      "titre": "Un palais de cendres et de ruines",
+      "auteur": "Sarah J. Maas",
+      "couverture": "",
+      "resume": "Troisième tome de la saga de romantasy de Sarah J. Maas chez La Martinière, alors que la guerre contre le roi d'Hybern menace Prythian et le monde mortel.",
+      "editeur": "La Martinière",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Un palais d'épines et de roses",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Faes & Fées",
+        "Monstres"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "un-palais-de-glace-et-de-lumiere",
+      "titre": "Un palais de glace et de lumière",
+      "auteur": "Sarah J. Maas",
+      "couverture": "",
+      "resume": "Roman intermédiaire de la saga Un palais d'épines et de roses de Sarah J. Maas chez La Martinière, situé à Velaris à l'approche du solstice d'hiver.",
+      "editeur": "La Martinière",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Cozy Fantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Found Family",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Féerique",
+        "Cozy"
+      ],
+      "infosComplementaires": {
+        "serie": "Un palais d'épines et de roses",
+        "tome": "Tome 3.5 (Hors-série)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "un-palais-de-flammes-d-argent",
+      "titre": "Un palais de flammes d'argent",
+      "auteur": "Sarah J. Maas",
+      "couverture": "",
+      "resume": "Quatrième tome principal de la saga de Sarah J. Maas chez La Martinière, centré sur Nesta Archeron et Cassian à la Cour de la Nuit.",
+      "editeur": "La Martinière",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Soulmates",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique",
+        "Hivernale"
+      ],
+      "infosComplementaires": {
+        "serie": "Un palais d'épines et de roses",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Faes & Fées",
+        "Monstres"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "un-palais-d-harmonie-brisee",
+      "titre": "Un palais d'Harmonie Brisée",
+      "auteur": "Sarah J. Maas",
+      "couverture": "",
+      "resume": "Suite de la saga Un palais d'épines et de roses de Sarah J. Maas, publiée aux éditions La Martinière.",
+      "editeur": "La Martinière",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Un palais d'épines et de roses",
+        "tome": "Tome 5",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "le-sang-et-la-cendre",
+      "titre": "Le Sang et la Cendre",
+      "auteur": "Jennifer L. Armentrout",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy de Jennifer L. Armentrout chez De Saxus, suivant Poppy, la Pucelle choisie dès sa naissance pour l'Ascension, et son nouveau garde Hawke.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Sang et la Cendre",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": true,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Vampires",
+        "Dieux & Créatures mythiques",
+        "Métamorphes"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "un-royaume-de-chair-et-de-feu",
+      "titre": "Un royaume de chair et de feu",
+      "auteur": "Jennifer L. Armentrout",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga Le Sang et la Cendre de Jennifer L. Armentrout chez De Saxus, poursuivant le périple de Poppy et Casteel vers l'Atlantie.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Arranged Marriage",
+        "Soulmates",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Sang et la Cendre",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Vampires",
+        "Dieux & Créatures mythiques",
+        "Métamorphes"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "la-couronne-d-os-dores",
+      "titre": "La Couronne d'os dorés",
+      "auteur": "Jennifer L. Armentrout",
+      "couverture": "",
+      "resume": "Troisième tome de la saga Le Sang et la Cendre de Jennifer L. Armentrout, publié en français chez De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Sang et la Cendre",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Vampires",
+        "Dieux & Créatures mythiques",
+        "Métamorphes",
+        "Dragons"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "la-guerre-des-deux-reines",
+      "titre": "La Guerre des deux reines",
+      "auteur": "Jennifer L. Armentrout",
+      "couverture": "",
+      "resume": "Quatrième tome de la saga Le Sang et la Cendre de Jennifer L. Armentrout, publié aux éditions De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Sang et la Cendre",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Vampires",
+        "Dieux & Créatures mythiques",
+        "Métamorphes",
+        "Dragons"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "une-ame-de-cendre-et-de-sang",
+      "titre": "Une âme de cendre et de sang",
+      "auteur": "Jennifer L. Armentrout",
+      "couverture": "",
+      "resume": "Cinquième tome de la saga Le Sang et la Cendre de Jennifer L. Armentrout chez De Saxus, revisitant les événements du premier tome du point de vue de Casteel.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Enemies to Lovers",
+        "Soulmates",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Sang et la Cendre",
+        "tome": "Tome 5",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Vampires",
+        "Dieux & Créatures mythiques",
+        "Métamorphes"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "une-ombre-dans-la-braise",
+      "titre": "Une ombre dans la braise",
+      "auteur": "Jennifer L. Armentrout",
+      "couverture": "",
+      "resume": "Premier tome de la saga préquelle La Chair et le Feu de Jennifer L. Armentrout chez De Saxus, suivant Sera, destinée à devenir l'épouse du Primal de la Mort pour mieux l'assassiner.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "La Chair et le Feu",
+        "tome": "Tome 1 (Préquelle)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Dragons",
+        "Vampires"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "une-lumiere-dans-la-flamme",
+      "titre": "Une lumière dans la flamme",
+      "auteur": "Jennifer L. Armentrout",
+      "couverture": "",
+      "resume": "Deuxième tome de la série préquelle La Chair et le Feu de Jennifer L. Armentrout, publié chez De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Soulmates",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "La Chair et le Feu",
+        "tome": "Tome 2 (Préquelle)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Dragons",
+        "Vampires"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "un-feu-dans-la-chair",
+      "titre": "Un feu dans la chair",
+      "auteur": "Jennifer L. Armentrout",
+      "couverture": "",
+      "resume": "Troisième tome de la saga La Chair et le Feu de Jennifer L. Armentrout, publié en français chez De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "La Chair et le Feu",
+        "tome": "Tome 3 (Préquelle)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Dragons",
+        "Vampires"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "nee-du-sang-et-de-la-cendre",
+      "titre": "Née du sang et de la cendre",
+      "auteur": "Jennifer L. Armentrout",
+      "couverture": "",
+      "resume": "Quatrième et dernier tome de la saga préquelle La Chair et le Feu de Jennifer L. Armentrout, édité en France chez De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "La Chair et le Feu",
+        "tome": "Tome 4 (Final)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Dragons",
+        "Vampires"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "powerless",
+      "titre": "Powerless",
+      "auteur": "Lauren Roberts",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de romantasy de Lauren Roberts chez Olympe : dans le royaume d'Ilya, Paedyn, une Ordinaire sans pouvoir, doit survivre aux Épreuves mortelles face au prince Kai.",
+      "editeur": "Olympe",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Powerless",
+        "tome": "Tome 1 (Trilogie)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": true,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [],
+      "spicy": 1
+    },
+    {
+      "id": "reckless",
+      "titre": "Reckless",
+      "auteur": "Lauren Roberts",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie Powerless de Lauren Roberts chez Olympe, alors que Kai traque Paedyn à travers le désert des Scorches.",
+      "editeur": "Olympe",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Powerless",
+        "tome": "Tome 2 (Trilogie)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [],
+      "spicy": 1
+    },
+    {
+      "id": "fearless",
+      "titre": "Fearless",
+      "auteur": "Lauren Roberts",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie de romantasy Powerless de Lauren Roberts, publié en français chez Olympe.",
+      "editeur": "Olympe",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Powerless",
+        "tome": "Tome 3 (Trilogie)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [],
+      "spicy": 1
+    },
+    {
+      "id": "divines-rivalites",
+      "titre": "Divines Rivalités",
+      "auteur": "Rebecca Ross",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de Rebecca Ross chez De Saxus, dans lequel deux jeunes journalistes rivaux, Iris Winnow et Roman Kitt, correspondent sans le savoir grâce à des machines à écrire magiques sur fond de guerre des dieux.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Épique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Lettres d'enchantement",
+        "tome": "Tome 1 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": true,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "ruthless-vows",
+      "titre": "Ruthless Vows",
+      "auteur": "Rebecca Ross",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie Lettres d'enchantement de Rebecca Ross, publié en français chez De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Second Chance",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Épique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Lettres d'enchantement",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "une-fenetre-sur-les-tenebres",
+      "titre": "Une fenêtre sur les ténèbres",
+      "auteur": "Rachel Gillig",
+      "couverture": "",
+      "resume": "Premier tome de la duologie gothique de Rachel Gillig (One Dark Window) chez De Saxus, suivant Elspeth Spindle, habitée par un esprit ancien dans un royaume enveloppé de brume régi par les cartes de la Providence.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "High Fantasy",
+        "Magie",
+        "Tarot"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forced Proximity",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Hivernale"
+      ],
+      "infosComplementaires": {
+        "serie": "The Shepherd King",
+        "tome": "Tome 1 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": true,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Monstres",
+        "Fantômes & Esprits",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "deux-couronnes-corrompues",
+      "titre": "Deux couronnes corrompues",
+      "auteur": "Rachel Gillig",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie The Shepherd King de Rachel Gillig (Two Twisted Crowns), publié chez De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "High Fantasy",
+        "Magie",
+        "Tarot"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Hivernale"
+      ],
+      "infosComplementaires": {
+        "serie": "The Shepherd King",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Monstres",
+        "Fantômes & Esprits",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "l-esclave",
+      "titre": "L'Esclave",
+      "auteur": "C.S. Pacat",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie Prince Captif de C.S. Pacat chez Bragelonne : trahi par son demi-frère, Damen, prince héritier d'Akielos, est réduit en esclavage et offert au prince Laurent de Vere.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "Romantasy",
+        "Intrigues politiques",
+        "Romance MM"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Prince Captif",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [],
+      "spicy": 2
+    },
+    {
+      "id": "le-guerrier",
+      "titre": "Le Guerrier",
+      "auteur": "C.S. Pacat",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie Prince Captif de C.S. Pacat chez Bragelonne, suivant Damen et Laurent en campagne militaire le long de la frontière.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "Romantasy",
+        "Intrigues politiques",
+        "Romance MM"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Prince Captif",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [],
+      "spicy": 2
+    },
+    {
+      "id": "le-roi",
+      "titre": "Le Roi",
+      "auteur": "C.S. Pacat",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie politique et romantique Prince Captif de C.S. Pacat, publié aux éditions Bragelonne.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "Romantasy",
+        "Intrigues politiques",
+        "Romance MM"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Prince Captif",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [],
+      "spicy": 2
+    },
+    {
+      "id": "le-palais-d-ete-et-autres-nouvelles",
+      "titre": "Le Palais d'été et autres nouvelles",
+      "auteur": "C.S. Pacat",
+      "couverture": "",
+      "resume": "Recueil de nouvelles officielles prolongeant l'univers de la trilogie Prince Captif de C.S. Pacat, publié chez Bragelonne.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Cozy Fantasy",
+        "Romance MM"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Cozy"
+      ],
+      "infosComplementaires": {
+        "serie": "Prince Captif",
+        "tome": "Tome 3.5 (Recueil de nouvelles)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [],
+      "spicy": 2
+    },
+    {
+      "id": "la-guerisseuse-de-zalindov",
+      "titre": "La Guérisseuse de Zalindov",
+      "auteur": "Lynette Noni",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de fantasy de Lynette Noni chez Hachette Romans : guérisseuse dans la sinistre prison de Zalindov, Kiva accepte de subir l'Épreuve élémentaire à la place de la Reine Rebelle.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forced Proximity",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "The Prison Healer",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0
+    },
+    {
+      "id": "le-sang-des-oublies",
+      "titre": "Le Sang des oubliés",
+      "auteur": "Lynette Noni",
+      "couverture": "",
+      "resume": "Roman de fantasy de Lynette Noni publié en français aux éditions Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "The Prison Healer",
+        "tome": "Suite / Univers Zalindov",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "la-traitresse-de-la-couronne",
+      "titre": "La Traîtresse de la couronne",
+      "auteur": "Lynette Noni",
+      "couverture": "",
+      "resume": "Roman de fantasy de Lynette Noni publié en français aux éditions Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Intrigues politiques",
+        "Magie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "The Prison Healer",
+        "tome": "Suite / Univers Zalindov",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "la-princesse-rebelle",
+      "titre": "La Princesse rebelle",
+      "auteur": "Lynette Noni",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie The Prison Healer de Lynette Noni (The Gilded Cage) chez Hachette Romans, suivant Kiva au cœur du palais royal de Vallenia.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Intrigues politiques",
+        "Magie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "The Prison Healer",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "le-sang-de-la-trahison",
+      "titre": "Le Sang de la trahison",
+      "auteur": "Lynette Noni",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie The Prison Healer de Lynette Noni (The Blood Traitor), publié en français chez Hachette Romans.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Second Chance",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "The Prison Healer",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "serpent-dove",
+      "titre": "Serpent & Dove",
+      "auteur": "Shelby Mahurin",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de Shelby Mahurin chez De Saxus : à Cesarine, la sorcière Lou se voit contrainte d'épouser Reid, un chasseur de sorcières dévoué à l'Église.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Sorcières",
+        "Magie"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique",
+        "Humoristique"
+      ],
+      "infosComplementaires": {
+        "serie": "Serpent & Dove",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "blood-honey",
+      "titre": "Blood & Honey",
+      "auteur": "Shelby Mahurin",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie Serpent & Dove de Shelby Mahurin chez De Saxus, alors que Lou, Reid et leurs alliés fuient la menace grandissante de Morgane.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Sorcières"
+      ],
+      "tropes": [
+        "Found Family",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Serpent & Dove",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Sorcières & Mages",
+        "Loups-garous"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "gods-monsters",
+      "titre": "Gods & Monsters",
+      "auteur": "Shelby Mahurin",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie Serpent & Dove de Shelby Mahurin, publié en français chez De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Sorcières"
+      ],
+      "tropes": [
+        "Found Family",
+        "Second Chance",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Serpent & Dove",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Sorcières & Mages",
+        "Vampires",
+        "Loups-garous"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "le-voile-ecarlate",
+      "titre": "Le Voile écarlate",
+      "auteur": "Shelby Mahurin",
+      "couverture": "",
+      "resume": "Premier tome du spin-off vampirique de l'univers Serpent & Dove par Shelby Mahurin (The Scarlet Veil) chez De Saxus, centré sur Célie et le roi vampire Michal.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Vampires",
+        "Sorcières"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Forbidden Love",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Voile écarlate",
+        "tome": "Tome 1 (Duologie)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Vampires",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-promise-de-l-ombre",
+      "titre": "La Promise de l'ombre",
+      "auteur": "Shelby Mahurin",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie Le Voile écarlate de Shelby Mahurin (The Shadow Bride), publié aux éditions De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Vampires",
+        "Sorcières"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Voile écarlate",
+        "tome": "Tome 2 (Duologie)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Vampires",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-maison-aux-ailes-deployees",
+      "titre": "La Maison aux ailes déployées",
+      "auteur": "Olivia Wildenstein",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy Le Royaume des Corbeaux d'Olivia Wildenstein (House of Beating Wings) chez Korrigan, suivant Fallon, mi-humaine mi-fae, dans une cité d'inspiration italienne.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Estivale",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Royaume des Corbeaux",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Faes & Fées",
+        "Métamorphes",
+        "Dragons"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-maison-aux-c-urs-exaltes",
+      "titre": "La Maison aux cœurs exaltés",
+      "auteur": "Olivia Wildenstein",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga Le Royaume des Corbeaux d'Olivia Wildenstein (House of Pounding Hearts), publié chez Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Royaume des Corbeaux",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Faes & Fées",
+        "Métamorphes"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "la-maison-aux-promesses-ardentes",
+      "titre": "La Maison aux promesses ardentes",
+      "auteur": "Olivia Wildenstein",
+      "couverture": "",
+      "resume": "Troisième tome de la saga Le Royaume des Corbeaux d'Olivia Wildenstein (House of Striking Oaths), publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forbidden Love",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Royaume des Corbeaux",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Faes & Fées",
+        "Métamorphes",
+        "Dragons"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "la-maison-aux-marees-mouvantes",
+      "titre": "La Maison aux marées mouvantes",
+      "auteur": "Olivia Wildenstein",
+      "couverture": "",
+      "resume": "Quatrième tome de la saga Le Royaume des Corbeaux d'Olivia Wildenstein (House of Shifting Tides), publié en français chez Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Maritime",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Royaume des Corbeaux",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Faes & Fées",
+        "Métamorphes"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "gild",
+      "titre": "Gild",
+      "auteur": "Raven Kennedy",
+      "couverture": "",
+      "resume": "Premier tome de la saga de dark romantasy de Raven Kennedy chez Hugo Roman, librement inspirée du mythe du roi Midas à travers le regard d'Auren, entièrement changée en or.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Contes",
+        "Faës"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "La Saga d'Auren",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "glint",
+      "titre": "Glint",
+      "auteur": "Raven Kennedy",
+      "couverture": "",
+      "resume": "Deuxième tome de La Saga d'Auren (The Plated Prisoner) de Raven Kennedy, publié en français chez Hugo Roman.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Contes",
+        "Faës"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "La Saga d'Auren",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "gleam",
+      "titre": "Gleam",
+      "auteur": "Raven Kennedy",
+      "couverture": "",
+      "resume": "Troisième tome de La Saga d'Auren de Raven Kennedy, publié aux éditions Hugo Roman.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Contes",
+        "Faës"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "La Saga d'Auren",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "glow",
+      "titre": "Glow",
+      "auteur": "Raven Kennedy",
+      "couverture": "",
+      "resume": "Quatrième tome de La Saga d'Auren (The Plated Prisoner) de Raven Kennedy, publié chez Hugo Roman.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Contes",
+        "Faës"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Slow Burn",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "La Saga d'Auren",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
       ],
       "spicy": 3
     }

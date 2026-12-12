@@ -1,5 +1,5 @@
 {
-  "version": "2.4",
+  "version": "2.7",
   "misAJourLe": "2026-12-11",
   "taxonomie": {
     "genres": [
@@ -278,7 +278,6 @@
       ],
       "ambiances": [
         "Épique",
-        "Gothique",
         "Automnale"
       ],
       "infosComplementaires": {
@@ -319,7 +318,7 @@
       ],
       "ambiances": [
         "Épique",
-        "Gothique"
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "La Couronne d'éclats",
@@ -358,7 +357,7 @@
       ],
       "ambiances": [
         "Épique",
-        "Gothique"
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "La Couronne d'éclats",
@@ -386,10 +385,12 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "Dark Fantasy",
-        "Mythologie"
+        "High Fantasy",
+        "Faës"
       ],
       "tropes": [
         "Enemies to Lovers",
+        "Arranged Marriage",
         "Forced Proximity",
         "Morally Grey",
         "Forbidden Love",
@@ -412,7 +413,6 @@
       "exemple": false,
       "motifReliure": "lanterne",
       "creatures": [
-        "Dieux & Créatures mythiques",
         "Faes & Fées"
       ],
       "spicy": 2
@@ -428,14 +428,17 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "Dark Fantasy",
-        "Mythologie"
+        "High Fantasy",
+        "Faës"
       ],
       "tropes": [
         "Enemies to Lovers",
+        "Arranged Marriage",
         "Morally Grey",
         "Forbidden Love",
         "Slow Burn",
-        "Soulmates"
+        "Soulmates",
+        "Réécriture de conte"
       ],
       "ambiances": [
         "Gothique",
@@ -452,7 +455,6 @@
       "exemple": false,
       "motifReliure": "couronne",
       "creatures": [
-        "Dieux & Créatures mythiques",
         "Faes & Fées"
       ],
       "spicy": 2
@@ -468,6 +470,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Dark Fantasy",
         "Faës"
       ],
       "tropes": [
@@ -495,7 +498,8 @@
       "motifReliure": "fleur",
       "creatures": [
         "Faes & Fées",
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Monstres"
       ],
       "spicy": 2
     },
@@ -561,11 +565,11 @@
         "Grumpy / Sunshine",
         "Forced Proximity",
         "Forbidden Love",
+        "Arranged Marriage",
         "Found Family"
       ],
       "ambiances": [
         "Épique",
-        "Printanière",
         "Automnale"
       ],
       "infosComplementaires": {
@@ -599,13 +603,13 @@
       "tropes": [
         "Enemies to Lovers",
         "Slow Burn",
+        "Forced Proximity",
         "Morally Grey",
-        "Arranged Marriage",
         "Forbidden Love"
       ],
       "ambiances": [
-        "Féerique",
         "Gothique",
+        "Hivernale",
         "Automnale"
       ],
       "infosComplementaires": {
@@ -672,13 +676,14 @@
       "genrePrincipal": "Dark Fantasy",
       "tags": [
         "Romantasy",
-        "Vampires"
+        "Urban Fantasy",
+        "Romance MM"
       ],
       "tropes": [
-        "Enemies to Lovers",
-        "Morally Grey",
+        "Friends to Lovers",
         "Forbidden Love",
-        "Forced Proximity"
+        "Morally Grey",
+        "Slow Burn"
       ],
       "ambiances": [
         "Gothique",
@@ -694,8 +699,8 @@
       "exemple": false,
       "motifReliure": "dragon",
       "creatures": [
-        "Vampires",
-        "Monstres"
+        "Loups-garous",
+        "Métamorphes"
       ],
       "spicy": 2
     },
@@ -785,9 +790,9 @@
       "resume": "Jeune femme ordinaire qui rêve secrètement d'aventures, de magie et de liberté, Shaï voit son vœu exaucé de manière brutale lorsqu'elle est arrachée à sa réalité pour se réveiller dans un monde inconnu, Oshen Saadun. Traversé par des complots mortels et peuplé de créatures étranges et de peuples aux dons magiques, ce territoire l'entraîne dans un pacte mystérieux qui la lie à Sahin, l'un des cinq astres veillant sur cet univers. Pour survivre et espérer rentrer chez elle, Shaï doit apprendre à faire confiance à Noone, le Prince déchu dont la voix magnétique résonne dans ses pensées, ainsi qu'à ses nouveaux alliés Komé et Hawa.",
       "editeur": "Hachette Romans",
       "dateAjout": "2026-11-24",
-      "genrePrincipal": "Epic Fantasy",
+      "genrePrincipal": "High Fantasy",
       "tags": [
-        "High Fantasy",
+        "Epic Fantasy",
         "Romantasy",
         "Magie"
       ],
@@ -800,8 +805,7 @@
       ],
       "ambiances": [
         "Épique",
-        "Monde arabe & Perse",
-        "Estivale"
+        "Féerique"
       ],
       "infosComplementaires": {
         "serie": "Le Retour de Sahin",
@@ -813,9 +817,10 @@
       "exemple": false,
       "motifReliure": "astrolabe",
       "creatures": [
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "le-retour-de-sahin-livre-2",
@@ -825,9 +830,9 @@
       "resume": "L'Astre Sahin est toujours maudit et le Noone que Shaï a connu n'est plus. Après avoir franchi la frontière du temps aux côtés de ses fidèles alliés, Shaï sait que son Prince déchu est parti pour de bon, mais elle refuse d'abandonner. Portée par le souvenir de leur complicité et de leur amour naissant, elle est déterminée à honorer sa promesse jusqu'au bout : sauver Sahin. Tous les moments précieux qu'ils ont partagés appartiennent désormais à un futur qui n'existe plus — à moins que Shaï ne parvienne à repousser les limites du temps et de la magie pour réécrire le destin.",
       "editeur": "Hachette Romans",
       "dateAjout": "2026-11-23",
-      "genrePrincipal": "Epic Fantasy",
+      "genrePrincipal": "High Fantasy",
       "tags": [
-        "High Fantasy",
+        "Epic Fantasy",
         "Romantasy",
         "Magie"
       ],
@@ -839,7 +844,7 @@
       ],
       "ambiances": [
         "Épique",
-        "Monde arabe & Perse"
+        "Féerique"
       ],
       "infosComplementaires": {
         "serie": "Le Retour de Sahin",
@@ -851,9 +856,10 @@
       "exemple": false,
       "motifReliure": "epee",
       "creatures": [
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "un-heritage-d-honneur-et-de-sang",
@@ -891,7 +897,7 @@
       "exemple": false,
       "motifReliure": "couronne",
       "creatures": [],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "un-heritage-d-aigreur-et-de-rage",
@@ -928,7 +934,7 @@
       "exemple": false,
       "motifReliure": "epee",
       "creatures": [],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "shadow-reaper-la-traque-des-faucheurs",
@@ -1008,7 +1014,7 @@
       "creatures": [
         "Vampires"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "l-eclat-et-la-nuit",
@@ -1027,12 +1033,12 @@
         "Enemies to Lovers",
         "Forbidden Love",
         "Slow Burn",
-        "Soulmates"
+        "Morally Grey",
+        "Forced Proximity"
       ],
       "ambiances": [
-        "Féerique",
-        "Gothique",
-        "Hivernale"
+        "Épique",
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "Roman indépendant",
@@ -1046,7 +1052,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "elles-et-le-feu",
@@ -1056,17 +1062,18 @@
       "resume": "Dans un royaume où le feu est une magie aussi crainte que réprimée, des jeunes femmes refusent de se soumettre à l'ordre qui cherche à les réduire au silence. Liées par la révolte, la sororité et des pouvoirs qu'elles apprennent à dompter, elles s'engagent dans une lutte périlleuse contre la tyrannie. Entre secrets ancestraux, alliances incandescentes et quête de liberté, leur courage pourrait bien embraser tout l'empire.",
       "editeur": "Hachette Romans",
       "dateAjout": "2026-11-17",
-      "genrePrincipal": "Epic Fantasy",
+      "genrePrincipal": "High Fantasy",
       "tags": [
-        "High Fantasy",
         "Romantasy",
+        "Epic Fantasy",
         "Magie"
       ],
       "tropes": [
         "Found Family",
         "Forbidden Love",
         "Slow Burn",
-        "Morally Grey"
+        "Morally Grey",
+        "Arranged Marriage"
       ],
       "ambiances": [
         "Épique",
@@ -1094,9 +1101,9 @@
       "resume": "Truyan Saiki possède un don rare et dangereux : ses pinceaux peuvent peindre l'avenir. Pour sauver sa famille de la ruine et fuir un mariage sans issue, elle conclut un pacte audacieux avec Elang, un mystérieux seigneur dragon, qui l'emmène dans son palais sous-marin. Mais entre les intrigues du royaume des mers, les mensonges qu'elle doit peindre et ses sentiments naissants pour son hôte énigmatique, Truyan réalise que falsifier le destin a un prix redoutable.",
       "editeur": "Rageot",
       "dateAjout": "2026-11-16",
-      "genrePrincipal": "Romantasy",
+      "genrePrincipal": "High Fantasy",
       "tags": [
-        "High Fantasy",
+        "Romantasy",
         "Dragons"
       ],
       "tropes": [
@@ -1219,9 +1226,9 @@
       "resume": "Pour honorer le serment fait à sa belle-mère sur son lit de mort, la princesse Shiori doit rapporter la perle du dragon à son légitime propriétaire, au cœur du royaume sous-marin d'Ai'long. Mais la perle renferme une magie instable et convoitée, aussi bien par les dragons que par des forces obscures qui menacent de plonger Kiata dans le chaos. Entourée de Takkan et de ses frères, Shiori affronte complots royaux et épreuves marines pour tenir sa promesse sans perdre ceux qu'elle aime.",
       "editeur": "Rageot",
       "dateAjout": "2026-11-13",
-      "genrePrincipal": "Epic Fantasy",
+      "genrePrincipal": "High Fantasy",
       "tags": [
-        "High Fantasy",
+        "Epic Fantasy",
         "Romantasy",
         "Dragons"
       ],
@@ -1287,7 +1294,7 @@
       "exemple": false,
       "motifReliure": "epee",
       "creatures": [],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "fable-l-aventuriere-des-mers",
@@ -1348,9 +1355,8 @@
       ],
       "ambiances": [
         "Afrique du Nord",
-        "Monde arabe & Perse",
         "Estivale",
-        "Gothique"
+        "Maritime"
       ],
       "infosComplementaires": {
         "serie": "Secrets of the Nile",
@@ -1361,9 +1367,7 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "cle",
-      "creatures": [
-        "Fantômes & Esprits"
-      ],
+      "creatures": [],
       "spicy": 0
     },
     {
@@ -1386,9 +1390,10 @@
         "Found Family"
       ],
       "ambiances": [
+        "Dark Academia",
         "Gothique",
         "Automnale",
-        "Dark Academia"
+        "Hivernale"
       ],
       "infosComplementaires": {
         "serie": "Roman indépendant",
@@ -1415,19 +1420,16 @@
       "dateAjout": "2026-11-08",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Dark Fantasy",
         "Contes"
       ],
       "tropes": [
-        "Forbidden Love",
-        "Slow Burn",
+        "Réécriture de conte",
         "Found Family",
-        "Réécriture de conte"
+        "Slow Burn"
       ],
       "ambiances": [
-        "Féerique",
-        "Gothique",
-        "Automnale"
+        "Hivernale",
+        "Féerique"
       ],
       "infosComplementaires": {
         "serie": "Roman indépendant",
@@ -1439,8 +1441,7 @@
       "exemple": false,
       "motifReliure": "fleur",
       "creatures": [
-        "Sorcières & Mages",
-        "Faes & Fées"
+        "Sorcières & Mages"
       ],
       "spicy": 0
     },
@@ -1482,7 +1483,7 @@
         "Démons & Anges",
         "Sorcières & Mages"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "l-offrande",
@@ -1674,7 +1675,7 @@
         "Faes & Fées",
         "Monstres"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "l-heritier-trahi",
@@ -1714,7 +1715,7 @@
         "Faes & Fées",
         "Monstres"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "au-plus-profond-de-la-foret",
@@ -1792,7 +1793,6 @@
       "exemple": false,
       "motifReliure": "grimoire",
       "creatures": [
-        "Fantômes & Esprits",
         "Sorcières & Mages"
       ],
       "spicy": 1
@@ -1831,7 +1831,6 @@
       "exemple": false,
       "motifReliure": "cle",
       "creatures": [
-        "Fantômes & Esprits",
         "Sorcières & Mages"
       ],
       "spicy": 1
@@ -1872,7 +1871,8 @@
       "motifReliure": "couronne",
       "creatures": [
         "Sirènes & Tritons",
-        "Monstres"
+        "Faes & Fées",
+        "Sorcières & Mages"
       ],
       "spicy": 0
     },
@@ -1952,11 +1952,9 @@
       "exemple": false,
       "motifReliure": "fleur",
       "creatures": [
-        "Sorcières & Mages",
-        "Sirènes & Tritons",
-        "Dieux & Créatures mythiques"
+        "Sorcières & Mages"
       ],
-      "spicy": 0
+      "spicy": 1
     },
     {
       "id": "l-oiseau-dans-la-bibliotheque",
@@ -1966,20 +1964,19 @@
       "resume": "Dans un royaume où les savoirs anciens et les manuscrits magiques sont jalousement gardés à l'abri des regards, une jeune érudite se voit entraînée bien au-delà des rayonnages qu'elle chérit. Confrontée à des secrets capables de faire trembler la couronne, elle croise la route d'un seigneur énigmatique dont les ambitions demeurent indéchiffrables. Entre bibliothèques mystérieuses, luttes de pouvoir et tension grandissante, chaque page tournée rapproche le danger.",
       "editeur": "Bragelonne",
       "dateAjout": "2026-10-25",
-      "genrePrincipal": "Romantasy",
+      "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "High Fantasy",
-        "Magie"
+        "Romantasy",
+        "Dark Fantasy"
       ],
       "tropes": [
         "Enemies to Lovers",
         "Slow Burn",
         "Forced Proximity",
-        "Forbidden Love",
-        "Morally Grey"
+        "Morally Grey",
+        "Réécriture de conte"
       ],
       "ambiances": [
-        "Dark Academia",
         "Gothique",
         "Automnale"
       ],
@@ -1993,9 +1990,9 @@
       "exemple": false,
       "motifReliure": "grimoire",
       "creatures": [
-        "Sorcières & Mages"
+        "Monstres"
       ],
-      "spicy": 1
+      "spicy": 2
     },
     {
       "id": "rose-in-chains",
@@ -2020,7 +2017,6 @@
       ],
       "ambiances": [
         "Gothique",
-        "Dark Academia",
         "Épique"
       ],
       "infosComplementaires": {
@@ -2093,15 +2089,15 @@
       ],
       "tropes": [
         "Enemies to Lovers",
-        "Morally Grey",
+        "Arranged Marriage",
         "Forced Proximity",
-        "Slow Burn",
-        "Forbidden Love"
+        "Morally Grey",
+        "Réécriture de conte"
       ],
       "ambiances": [
         "Féerique",
         "Gothique",
-        "Automnale"
+        "Hivernale"
       ],
       "infosComplementaires": {
         "serie": "Les Ombres de la Cour de Tenebris",
@@ -2114,7 +2110,7 @@
       "motifReliure": "dragon",
       "creatures": [
         "Faes & Fées",
-        "Métamorphes"
+        "Dieux & Créatures mythiques"
       ],
       "spicy": 3
     },
@@ -2268,7 +2264,7 @@
         "Hivernale"
       ],
       "infosComplementaires": {
-        "serie": "Mariée à la magie",
+        "serie": "Mariés à la magie",
         "tome": "Tome 1 (Série de romans indépendants)",
         "langue": "Français",
         "publicCible": "New Adult"
@@ -2310,7 +2306,7 @@
         "Hivernale"
       ],
       "infosComplementaires": {
-        "serie": "Mariée à la magie",
+        "serie": "Mariés à la magie",
         "tome": "Tome 2 (Série de romans indépendants)",
         "langue": "Français",
         "publicCible": "New Adult"
@@ -2319,7 +2315,8 @@
       "exemple": false,
       "motifReliure": "lanterne",
       "creatures": [
-        "Faes & Fées"
+        "Faes & Fées",
+        "Sorcières & Mages"
       ],
       "spicy": 1
     },
@@ -2346,13 +2343,14 @@
       "ambiances": [
         "Maritime",
         "Épique",
-        "Gothique"
+        "Gothique",
+        "Humoristique"
       ],
       "infosComplementaires": {
         "serie": "Les Arcanes du Tarot",
         "tome": "Tome 1 (Série en cours)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -2465,13 +2463,11 @@
       ],
       "ambiances": [
         "Botanique",
-        "Épique",
-        "Automnale"
+        "Estivale",
+        "Féerique",
+        "Épique"
       ],
-      "creatures": [
-        "Sorcières & Mages",
-        "Dieux & Créatures mythiques"
-      ],
+      "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Roman indépendant",
@@ -2547,13 +2543,11 @@
         "Hivernale"
       ],
       "creatures": [
-        "Dragons",
-        "Monstres",
         "Sorcières & Mages"
       ],
       "spicy": 1,
       "infosComplementaires": {
-        "serie": "L'Âge de la Colère",
+        "serie": "L'Âge de la Fureur",
         "tome": "Tome 1 (Trilogie en cours)",
         "langue": "Français",
         "publicCible": "Adulte"
@@ -2938,6 +2932,7 @@
       "dateAjout": "2026-10-01",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Epic Fantasy",
         "Faës",
         "Intrigues politiques"
@@ -2978,6 +2973,7 @@
       "dateAjout": "2026-09-30",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Epic Fantasy",
         "Faës",
         "Magie"
@@ -3018,6 +3014,7 @@
       "dateAjout": "2026-09-29",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Epic Fantasy",
         "Faës",
         "Magie"
@@ -3060,6 +3057,7 @@
       "genrePrincipal": "Epic Fantasy",
       "tags": [
         "High Fantasy",
+        "Dark Fantasy",
         "Intrigues politiques",
         "Magie"
       ],
@@ -3100,6 +3098,7 @@
       "dateAjout": "2026-09-27",
       "genrePrincipal": "Epic Fantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
         "Intrigues politiques",
         "Magie"
@@ -3112,6 +3111,7 @@
       ],
       "ambiances": [
         "Afrique de l'Ouest",
+        "Afrique du Nord",
         "Monde arabe & Perse",
         "Épique"
       ],
@@ -3140,6 +3140,7 @@
       "dateAjout": "2026-09-26",
       "genrePrincipal": "Epic Fantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
         "Intrigues politiques",
         "Magie"
@@ -3152,6 +3153,7 @@
       ],
       "ambiances": [
         "Afrique de l'Ouest",
+        "Afrique du Nord",
         "Monde arabe & Perse",
         "Épique"
       ],
@@ -3191,14 +3193,13 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Estivale",
         "Automnale"
       ],
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Les Oiselles de Nuit",
         "tome": "Tome 1 (Duologie terminée)",
@@ -3230,14 +3231,13 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Épique",
         "Automnale"
       ],
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Les Oiselles de Nuit",
         "tome": "Tome 2 (Duologie terminée)",
@@ -3271,14 +3271,13 @@
       ],
       "ambiances": [
         "Gothique",
-        "Automnale",
-        "Dark Academia"
+        "Automnale"
       ],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Les Sept Saints sans visage",
         "tome": "Tome 1 (Duologie terminée)",
@@ -3311,14 +3310,14 @@
       ],
       "ambiances": [
         "Gothique",
-        "Épique",
-        "Automnale"
+        "Automnale",
+        "Épique"
       ],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Les Sept Saints sans visage",
         "tome": "Tome 2 (Duologie terminée)",
@@ -3360,7 +3359,7 @@
         "Faes & Fées",
         "Fantômes & Esprits"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Un passé englouti",
         "tome": "Tome 1 (Duologie terminée)",
@@ -3401,7 +3400,7 @@
         "Faes & Fées",
         "Fantômes & Esprits"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Un passé englouti",
         "tome": "Tome 2 (Duologie terminée)",
@@ -3438,7 +3437,7 @@
       "creatures": [
         "Vampires"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "De thé et de sang",
         "tome": "Tome 1 (Duologie terminée)",
@@ -3476,7 +3475,7 @@
       "creatures": [
         "Vampires"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "De thé et de sang",
         "tome": "Tome 2 (Duologie terminée)",
@@ -3710,7 +3709,7 @@
         "Dieux & Créatures mythiques",
         "Démons & Anges"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Ce royaume tissé",
         "tome": "Tome 1 (Série en cours)",
@@ -3751,7 +3750,7 @@
         "Dieux & Créatures mythiques",
         "Démons & Anges"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Ce royaume tissé",
         "tome": "Tome 2 (Série en cours)",
@@ -3792,7 +3791,7 @@
         "Dieux & Créatures mythiques",
         "Démons & Anges"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Ce royaume tissé",
         "tome": "Tome 3 (Série en cours)",
@@ -3830,7 +3829,7 @@
         "Monstres",
         "Démons & Anges"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Roman indépendant",
         "tome": "One-shot",
@@ -3951,7 +3950,7 @@
         "Démons & Anges",
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Une lumière sans pitié",
         "tome": "Tome 1 (Série)",
@@ -4006,38 +4005,34 @@
     {
       "id": "la-revanche-d-une-princesse",
       "titre": "La Revanche d'une princesse",
-      "auteur": "Stephanie Burgis",
+      "auteur": "Cait Jacobs",
       "couverture": "",
-      "resume": "Dans le royaume enchanteur d'Angland où les femmes gouvernent la politique et les hommes pratiquent la magie, une princesse pleine d'esprit refuse catégoriquement de se plier aux plans matrimoniaux qui lui sont imposés. Bien décidée à déjouer les intrigues de cour avec ruse, humour et quelques sortilèges inattendus, elle croise la route d'un adversaire aussi brillant qu'exaspérant. Une comédie fantasy pétillante, chaleureuse et irrésistiblement romantique.",
+      "resume": "Après que le prince héritier rompt publiquement leurs fiançailles, la princesse Clía refuse l'humiliation et intègre l'académie militaire d'élite de Caisleán Costa pour forger son propre destin. Entre entraînement impitoyable, rivalités politiques et rapprochements inattendus, cette romantasy young adult de Cait Jacobs publiée chez De Saxus mêle vengeance royale et seconde chance.",
       "editeur": "De Saxus",
       "dateAjout": "2026-09-04",
-      "genrePrincipal": "Cozy Fantasy",
+      "genrePrincipal": "Romantasy",
       "tags": [
-        "Romantasy",
-        "Magie"
+        "High Fantasy",
+        "Medieval Fantasy",
+        "Intrigues politiques"
       ],
       "tropes": [
         "Enemies to Lovers",
-        "Grumpy / Sunshine",
+        "Forced Proximity",
         "Slow Burn",
-        "Arranged Marriage"
+        "Second Chance"
       ],
       "ambiances": [
-        "Cozy",
-        "Humoristique",
-        "Printanière",
-        "Féerique"
+        "Épique",
+        "Automnale"
       ],
-      "creatures": [
-        "Sorcières & Mages",
-        "Faes & Fées"
-      ],
-      "spicy": 1,
+      "creatures": [],
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Roman indépendant",
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -4046,37 +4041,34 @@
     {
       "id": "parmi-les-fleurs-embrasees",
       "titre": "Parmi les fleurs embrasées",
-      "auteur": "S.A. Chakraborty",
+      "auteur": "Samantha Shannon",
       "couverture": "",
-      "resume": "Porté par un souffle épique et des paysages baignés de soleil, ce récit plonge dans un royaume de jardins flamboyants, de secrets anciens et de luttes de pouvoir où la magie s'éveille au cœur des braises. Confrontés à des choix décisifs entre loyauté, mémoire et survie, des personnages nuancés traversent une fresque riche en mythologie et en intrigues politiques. Un voyage dépaysant et envoûtant à la croisée du merveilleux et du drame.",
+      "resume": "Préquel du Prieuré de l'Oranger dans l'univers des Racines du Chaos, ce roman de Samantha Shannon publié chez De Saxus suit la chute du royaume d'Yscalin face au réveil des wyrms et au pouvoir corrupteur des dragons. Entre intrigues politiques, dévotion et tragédie épique, une cour entière vacille au seuil des flammes.",
       "editeur": "De Saxus",
       "dateAjout": "2026-09-03",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Epic Fantasy",
       "tags": [
-        "Epic Fantasy",
-        "Mythologie",
-        "Magie"
+        "High Fantasy",
+        "Dragons",
+        "Intrigues politiques"
       ],
       "tropes": [
         "Morally Grey",
-        "Found Family",
-        "Slow Burn",
-        "Forbidden Love"
+        "Forbidden Love",
+        "Slow Burn"
       ],
       "ambiances": [
-        "Monde arabe & Perse",
-        "Botanique",
+        "Estivale",
         "Épique",
-        "Estivale"
+        "Botanique"
       ],
       "creatures": [
-        "Dieux & Créatures mythiques",
-        "Sorcières & Mages"
+        "Dragons"
       ],
       "spicy": 1,
       "infosComplementaires": {
-        "serie": "Roman indépendant",
-        "tome": "One-shot",
+        "serie": "Les Racines du Chaos",
+        "tome": "Tome 0.5 (Préquel)",
         "langue": "Français",
         "publicCible": "Adulte"
       },
@@ -4112,7 +4104,7 @@
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Univers Divines Rivalités",
         "tome": "Préquel (One-shot)",
@@ -4349,7 +4341,7 @@
         "Sorcières & Mages",
         "Monstres"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Celui qui devait mourir",
         "tome": "Tome 1 (Duologie terminée)",
@@ -4389,7 +4381,7 @@
         "Sorcières & Mages",
         "Monstres"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Celui qui devait mourir",
         "tome": "Tome 2 (Duologie terminée)",
@@ -4502,7 +4494,7 @@
         "Estivale"
       ],
       "creatures": [],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "L'Empire des femmes",
         "tome": "Tome 1 (Duologie terminée)",
@@ -4537,7 +4529,7 @@
         "Automnale"
       ],
       "creatures": [],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "L'Empire des femmes",
         "tome": "Tome 2 (Duologie terminée)",
@@ -4577,7 +4569,7 @@
         "Dieux & Créatures mythiques",
         "Monstres"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Atalante",
         "tome": "Tome 1 (Série)",
@@ -4596,27 +4588,25 @@
       "resume": "Dans un univers sombre où les apparences sont trompeuses et où chacun dissimule sa véritable nature derrière un masque, une jeune héroïne se retrouve prise au piège d'un jeu de pouvoir qui la dépasse. Confrontée à des pouvoirs mystérieux, des alliances incertaines et un adversaire aussi fascinant que dangereux, elle doit percer les secrets enfouis derrière les façades avant de se perdre elle-même. Un premier tome captivant mêlant mystère, tension psychologique et magie obscure.",
       "editeur": "Hachette Romans",
       "dateAjout": "2026-08-20",
-      "genrePrincipal": "Dark Fantasy",
+      "genrePrincipal": "High Fantasy",
       "tags": [
-        "Urban Fantasy",
+        "Romantasy",
         "Magie"
       ],
       "tropes": [
-        "Morally Grey",
-        "Enemies to Lovers",
+        "Found Family",
+        "Slow Burn",
         "Forced Proximity",
-        "Slow Burn"
+        "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
-        "Dark Academia",
-        "Automnale"
+        "Estivale",
+        "Épique"
       ],
       "creatures": [
-        "Sorcières & Mages",
-        "Fantômes & Esprits"
+        "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Persona",
         "tome": "Tome 1 (Série)",
@@ -4642,15 +4632,14 @@
         "Magie"
       ],
       "tropes": [
-        "Slow Burn",
         "Found Family",
+        "Slow Burn",
         "Morally Grey",
         "Forbidden Love"
       ],
       "ambiances": [
-        "Épique",
-        "Gothique",
-        "Automnale"
+        "Estivale",
+        "Épique"
       ],
       "infosComplementaires": {
         "serie": "Persona",
@@ -4662,10 +4651,9 @@
       "exemple": false,
       "motifReliure": "dragon",
       "creatures": [
-        "Sorcières & Mages",
-        "Dieux & Créatures mythiques"
+        "Sorcières & Mages"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "grace-and-fury",
@@ -4688,7 +4676,7 @@
       ],
       "ambiances": [
         "Épique",
-        "Gothique"
+        "Estivale"
       ],
       "infosComplementaires": {
         "serie": "Grace and Fury",
@@ -4700,7 +4688,7 @@
       "exemple": false,
       "motifReliure": "fleur",
       "creatures": [],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "queen-of-ruin",
@@ -4724,7 +4712,7 @@
       ],
       "ambiances": [
         "Épique",
-        "Gothique"
+        "Estivale"
       ],
       "infosComplementaires": {
         "serie": "Grace and Fury",
@@ -4736,7 +4724,7 @@
       "exemple": false,
       "motifReliure": "epee",
       "creatures": [],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "la-vengeance-des-etoiles-tome-1",
@@ -4750,19 +4738,19 @@
       "tags": [
         "Epic Fantasy",
         "Romantasy",
-        "Magie"
+        "Pirates"
       ],
       "tropes": [
         "Enemies to Lovers",
         "Morally Grey",
         "Slow Burn",
-        "Forced Proximity"
+        "Forced Proximity",
+        "Réécriture de conte"
       ],
       "ambiances": [
-        "Épique",
-        "Asie du Sud",
+        "Maritime",
         "Estivale",
-        "Maritime"
+        "Épique"
       ],
       "infosComplementaires": {
         "serie": "La Vengeance des étoiles",
@@ -4773,11 +4761,8 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire",
-      "creatures": [
-        "Dieux & Créatures mythiques",
-        "Sorcières & Mages"
-      ],
-      "spicy": 1
+      "creatures": [],
+      "spicy": 0
     },
     {
       "id": "la-vengeance-des-etoiles-tome-2",
@@ -4791,19 +4776,19 @@
       "tags": [
         "Epic Fantasy",
         "Romantasy",
-        "Magie"
+        "Pirates"
       ],
       "tropes": [
         "Enemies to Lovers",
         "Morally Grey",
         "Slow Burn",
-        "Found Family"
+        "Found Family",
+        "Réécriture de conte"
       ],
       "ambiances": [
-        "Épique",
-        "Asie du Sud",
+        "Maritime",
         "Estivale",
-        "Maritime"
+        "Épique"
       ],
       "infosComplementaires": {
         "serie": "La Vengeance des étoiles",
@@ -4814,11 +4799,8 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon",
-      "creatures": [
-        "Dieux & Créatures mythiques",
-        "Sorcières & Mages"
-      ],
-      "spicy": 1
+      "creatures": [],
+      "spicy": 0
     },
     {
       "id": "la-lignee-des-maudits",
@@ -4830,8 +4812,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
+        "Urban Fantasy",
         "Romantasy",
-        "High Fantasy",
         "Magie"
       ],
       "tropes": [
@@ -4842,8 +4824,7 @@
       ],
       "ambiances": [
         "Gothique",
-        "Automnale",
-        "Épique"
+        "Automnale"
       ],
       "infosComplementaires": {
         "tome": "One-shot / Tome 1",
@@ -4854,10 +4835,10 @@
       "exemple": false,
       "motifReliure": "fleur",
       "creatures": [
-        "Sorcières & Mages",
-        "Démons & Anges"
+        "Fantômes & Esprits",
+        "Sorcières & Mages"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "les-fleurs-les-plus-dangereuses-n-ont-pas-d-epines",
@@ -4870,7 +4851,6 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Dark Fantasy",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -4881,8 +4861,8 @@
       ],
       "ambiances": [
         "Botanique",
-        "Gothique",
-        "Printanière"
+        "Printanière",
+        "Cozy"
       ],
       "infosComplementaires": {
         "tome": "One-shot / Tome 1",
@@ -4895,7 +4875,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "l-empire-des-cinq-clans-tome-1-la-voie-du-kirin",
@@ -4936,7 +4916,7 @@
         "Dragons",
         "Fantômes & Esprits"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "l-empire-des-cinq-clans-tome-2-le-chant-du-phenix",
@@ -4977,7 +4957,7 @@
         "Dragons",
         "Fantômes & Esprits"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "l-empire-des-cinq-clans-tome-3-le-labyrinthe-de-la-tortue",
@@ -5017,7 +4997,7 @@
         "Dragons",
         "Fantômes & Esprits"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "demigods-academy-annee-1-zeus",
@@ -5056,7 +5036,7 @@
         "Dieux & Créatures mythiques",
         "Monstres"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "demigods-academy-annee-2-hades",
@@ -5095,7 +5075,7 @@
         "Dieux & Créatures mythiques",
         "Monstres"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "demigods-academy-annee-3-aphrodite",
@@ -5134,7 +5114,7 @@
         "Dieux & Créatures mythiques",
         "Monstres"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "demigods-academy-tome-4-le-fil-de-la-vie",
@@ -5172,7 +5152,7 @@
         "Dieux & Créatures mythiques",
         "Monstres"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "demigods-academy-tome-5-le-jour-funeste",
@@ -5211,7 +5191,7 @@
         "Dieux & Créatures mythiques",
         "Monstres"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "havenfall-tome-1",
@@ -5235,7 +5215,6 @@
       ],
       "ambiances": [
         "Automnale",
-        "Cozy",
         "Féerique",
         "Gothique"
       ],
@@ -5252,7 +5231,7 @@
         "Sorcières & Mages",
         "Monstres"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "havenfall-tome-2",
@@ -5293,7 +5272,7 @@
         "Sorcières & Mages",
         "Monstres"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "chasseurs-d-eclairs-tome-1-le-capitaine-disparu",
@@ -5416,7 +5395,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Magie"
+        "Intrigues politiques"
       ],
       "tropes": [
         "Slow Burn",
@@ -5424,9 +5403,9 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Féerique",
-        "Épique",
-        "Botanique"
+        "Maritime",
+        "Dark Academia",
+        "Épique"
       ],
       "infosComplementaires": {
         "tome": "One-shot",
@@ -5436,10 +5415,8 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon",
-      "creatures": [
-        "Sorcières & Mages"
-      ],
-      "spicy": 1
+      "creatures": [],
+      "spicy": 0
     },
     {
       "id": "chroniques-de-silverthrown-la-conteuse-et-le-renard-dore",
@@ -5452,19 +5429,17 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Contes",
-        "Magie"
+        "Intrigues politiques"
       ],
       "tropes": [
         "Slow Burn",
         "Forced Proximity",
         "Grumpy / Sunshine",
-        "Réécriture de conte"
+        "Forbidden Love"
       ],
       "ambiances": [
         "Féerique",
-        "Automnale",
-        "Botanique"
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "Chroniques de Silverthrown",
@@ -5475,12 +5450,8 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur",
-      "creatures": [
-        "Métamorphes",
-        "Faes & Fées",
-        "Sorcières & Mages"
-      ],
-      "spicy": 1
+      "creatures": [],
+      "spicy": 0
     },
     {
       "id": "le-sang-et-la-mer-chroniques-de-l-argo-tome-1",
@@ -5511,7 +5482,7 @@
         "serie": "Chroniques de l'Argo",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -5520,7 +5491,7 @@
         "Dieux & Créatures mythiques",
         "Monstres"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "heir",
@@ -5560,7 +5531,7 @@
         "Dieux & Créatures mythiques",
         "Fantômes & Esprits"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "le-cri-soleil",
@@ -5573,7 +5544,6 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
-        "Romantasy",
         "Magie"
       ],
       "tropes": [
@@ -5582,7 +5552,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Estivale",
+        "Hivernale",
         "Épique"
       ],
       "infosComplementaires": {
@@ -5594,10 +5564,9 @@
       "exemple": false,
       "motifReliure": "dragon",
       "creatures": [
-        "Sorcières & Mages",
-        "Dieux & Créatures mythiques"
+        "Sorcières & Mages"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "de-la-lune-et-des-marees",
@@ -5638,7 +5607,7 @@
         "Sorcières & Mages",
         "Fantômes & Esprits"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "d-autres-cieux-mysterieux",
@@ -5679,7 +5648,7 @@
         "Sorcières & Mages",
         "Fantômes & Esprits"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "les-monstres-de-papier-tome-1-les-cites-rebelles",
@@ -5847,7 +5816,6 @@
       "ambiances": [
         "Automnale",
         "Féerique",
-        "Gothique",
         "Humoristique"
       ],
       "infosComplementaires": {
@@ -5985,31 +5953,33 @@
       "resume": "Roman de fantasy de Susan Dennard publié en français aux éditions La Martinière Jeunesse.",
       "editeur": "La Martinière Jeunesse",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Epic Fantasy",
-        "Magie"
+        "Dark Fantasy",
+        "High Fantasy"
       ],
       "tropes": [
+        "Small Town",
         "Found Family",
+        "Second Chance",
         "Slow Burn",
         "Forced Proximity"
       ],
       "ambiances": [
-        "Épique",
         "Automnale",
+        "Gothique",
         "Botanique"
       ],
       "infosComplementaires": {
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "serie": "The Luminaries"
       },
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire",
       "creatures": [
-        "Sorcières & Mages",
         "Monstres"
       ],
       "spicy": 0
@@ -6111,7 +6081,8 @@
       "tags": [
         "High Fantasy",
         "Romantasy",
-        "Intrigues politiques"
+        "Intrigues politiques",
+        "Romance MM"
       ],
       "tropes": [
         "Arranged Marriage",
@@ -6125,9 +6096,10 @@
         "Épique"
       ],
       "infosComplementaires": {
-        "tome": "Tome 1",
+        "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "serie": "La Couronne maudite"
       },
       "selection": false,
       "exemple": false,
@@ -6216,7 +6188,7 @@
         "Faes & Fées",
         "Sorcières & Mages"
       ],
-      "spicy": 2
+      "spicy": 3
     },
     {
       "id": "le-baiser-des-abysses",
@@ -6229,29 +6201,33 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "Dark Fantasy",
-        "Mythologie"
+        "Pirates",
+        "Magie"
       ],
       "tropes": [
         "Enemies to Lovers",
-        "Forbidden Love",
+        "Slow Burn",
         "Forced Proximity",
+        "Found Family",
         "Morally Grey"
       ],
       "ambiances": [
         "Maritime",
-        "Gothique"
+        "Gothique",
+        "Hivernale",
+        "Épique"
       ],
       "infosComplementaires": {
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "New Adult",
+        "serie": "Les Pillards des marées"
       },
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur",
       "creatures": [
-        "Sirènes & Tritons",
-        "Monstres"
+        "Sorcières & Mages"
       ],
       "spicy": 2
     },
@@ -6289,7 +6265,6 @@
       "exemple": false,
       "motifReliure": "epee",
       "creatures": [
-        "Dieux & Créatures mythiques",
         "Sorcières & Mages"
       ],
       "spicy": 2
@@ -6305,12 +6280,14 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Vampires",
         "Magie"
       ],
       "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
         "Slow Burn",
         "Forbidden Love",
-        "Forced Proximity",
         "Morally Grey"
       ],
       "ambiances": [
@@ -6319,7 +6296,7 @@
         "Automnale"
       ],
       "infosComplementaires": {
-        "serie": "Alliances Éternelles",
+        "serie": "Alliances éternelles",
         "tome": "Tome 2",
         "langue": "Français",
         "publicCible": "New Adult"
@@ -6329,7 +6306,7 @@
       "motifReliure": "grimoire",
       "creatures": [
         "Sorcières & Mages",
-        "Faes & Fées"
+        "Vampires"
       ],
       "spicy": 2
     },
@@ -6597,8 +6574,9 @@
       "exemple": false,
       "motifReliure": "epee",
       "creatures": [
+        "Dieux & Créatures mythiques",
         "Fantômes & Esprits",
-        "Dieux & Créatures mythiques"
+        "Monstres"
       ],
       "spicy": 2
     },
@@ -6624,8 +6602,7 @@
       "ambiances": [
         "Cozy",
         "Humoristique",
-        "Automnale",
-        "Gothique"
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "La Ballade de Hart et Mercy",
@@ -6638,8 +6615,8 @@
       "motifReliure": "grimoire",
       "creatures": [
         "Dieux & Créatures mythiques",
-        "Monstres",
-        "Fantômes & Esprits"
+        "Fantômes & Esprits",
+        "Monstres"
       ],
       "spicy": 2
     },
@@ -6654,6 +6631,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Dark Fantasy",
+        "Faës",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -6664,17 +6643,20 @@
       ],
       "ambiances": [
         "Épique",
-        "Automnale"
+        "Automnale",
+        "Gothique"
       ],
       "infosComplementaires": {
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "New Adult",
+        "serie": "Fae de sel et de sang"
       },
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon",
       "creatures": [
+        "Faes & Fées",
         "Sorcières & Mages"
       ],
       "spicy": 2
@@ -6689,8 +6671,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
-        "High Fantasy"
+        "Faës"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -6699,20 +6682,21 @@
         "Morally Grey"
       ],
       "ambiances": [
+        "Épique",
         "Maritime",
-        "Gothique",
-        "Épique"
+        "Gothique"
       ],
       "infosComplementaires": {
-        "tome": "Tome 1",
+        "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "New Adult",
+        "serie": "Fae de sel et de sang"
       },
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur",
       "creatures": [
-        "Sirènes & Tritons",
+        "Faes & Fées",
         "Sorcières & Mages"
       ],
       "spicy": 2
@@ -6727,7 +6711,7 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "Dark Fantasy",
+        "High Fantasy",
         "Magie"
       ],
       "tropes": [
@@ -6737,12 +6721,13 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Gothique",
+        "Maritime",
+        "Épique",
         "Automnale"
       ],
       "infosComplementaires": {
-        "serie": "L'Étreinte de l'oubli",
-        "tome": "Tome 1",
+        "serie": "Les Sources de pouvoir",
+        "tome": "Tome 2",
         "langue": "Français",
         "publicCible": "New Adult"
       },
@@ -6750,8 +6735,7 @@
       "exemple": false,
       "motifReliure": "epee",
       "creatures": [
-        "Vampires",
-        "Démons & Anges"
+        "Sorcières & Mages"
       ],
       "spicy": 2
     },
@@ -6765,8 +6749,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "Dark Fantasy",
-        "Vampires"
+        "High Fantasy",
+        "Magie"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -6775,12 +6759,13 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
+        "Maritime",
+        "Épique",
         "Automnale"
       ],
       "infosComplementaires": {
-        "serie": "L'Étreinte de l'oubli",
-        "tome": "Tome 2",
+        "serie": "Les Sources de pouvoir",
+        "tome": "Tome 3",
         "langue": "Français",
         "publicCible": "New Adult"
       },
@@ -6788,7 +6773,7 @@
       "exemple": false,
       "motifReliure": "grimoire",
       "creatures": [
-        "Vampires"
+        "Sorcières & Mages"
       ],
       "spicy": 2
     },
@@ -20307,6 +20292,1720 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
+    },
+    {
+      "id": "saules-de-brume",
+      "titre": "Saules de Brume",
+      "auteur": "Jeff Wheeler",
+      "couverture": "",
+      "resume": "Roman de fantasy de Jeff Wheeler publié aux éditions Rivka.",
+      "editeur": "Rivka",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "porte-miroir",
+      "titre": "Porte Miroir",
+      "auteur": "Jeff Wheeler",
+      "couverture": "",
+      "resume": "Roman de fantasy de Jeff Wheeler publié aux éditions Rivka.",
+      "editeur": "Rivka",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "ciel-dorage",
+      "titre": "Ciel d'Orage",
+      "auteur": "Jeff Wheeler",
+      "couverture": "",
+      "resume": "Roman de fantasy de Jeff Wheeler publié aux éditions Rivka.",
+      "editeur": "Rivka",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "sombres-terres",
+      "titre": "Sombres Terres",
+      "auteur": "Jeff Wheeler",
+      "couverture": "",
+      "resume": "Roman de fantasy de Jeff Wheeler publié aux éditions Rivka.",
+      "editeur": "Rivka",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "coeur-de-flammes-jeff-wheeler",
+      "titre": "Cœur de Flammes",
+      "auteur": "Jeff Wheeler",
+      "couverture": "",
+      "resume": "Roman de fantasy de Jeff Wheeler publié aux éditions Rivka.",
+      "editeur": "Rivka",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-bois-maudits",
+      "titre": "Les Bois maudits",
+      "auteur": "Barbara Kloss",
+      "couverture": "",
+      "resume": "Roman de fantasy sombre et romantique de Barbara Kloss publié aux éditions Rivka.",
+      "editeur": "Rivka",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Botanique",
+        "Féerique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "les-heritiers-des-chimeres",
+      "titre": "Les Héritiers des Chimères",
+      "auteur": "Priscilla Grano",
+      "couverture": "",
+      "resume": "Roman de fantasy de Priscilla Grano publié aux éditions Rivka.",
+      "editeur": "Rivka",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Féerique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-coeurs-oiseaux",
+      "titre": "Les Cœurs-Oiseaux",
+      "auteur": "Clara Le Corre",
+      "couverture": "",
+      "resume": "Roman de fantasy de Clara Le Corre publié aux éditions Rivka.",
+      "editeur": "Rivka",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Printanière",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "la-voleuse-des-toits",
+      "titre": "La Voleuse des toits",
+      "auteur": "Laure Dargelos",
+      "couverture": "",
+      "resume": "Roman de fantasy de Laure Dargelos publié aux éditions Rivka.",
+      "editeur": "Rivka",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult / Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "la-brume-sous-les-tours-tome-1",
+      "titre": "La Brume sous les Tours, tome 1 : Les Flammes illusoires",
+      "auteur": "Sandy Bizzozero",
+      "couverture": "",
+      "resume": "Premier tome de la série de fantasy La Brume sous les Tours de Sandy Bizzozero, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "La Brume sous les Tours",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "la-mer-devoilee",
+      "titre": "La Mer dévoilée",
+      "auteur": "Sandy Bizzozero",
+      "couverture": "",
+      "resume": "Roman de fantasy maritime de Sandy Bizzozero publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique"
+      ],
+      "creatures": [
+        "Sirènes & Tritons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "le-gardien-des-ames",
+      "titre": "Le Gardien des âmes",
+      "auteur": "Marie Fabre",
+      "couverture": "",
+      "resume": "Roman de dark fantasy de Marie Fabre publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Fantômes & Esprits",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "lire-de-nemesis-tome-1-le-lotus-de-loubli",
+      "titre": "L'Ire de Némésis, tome 1 : Le Lotus de l'oubli",
+      "auteur": "Marine Orenga",
+      "couverture": "",
+      "resume": "Premier tome de la série de fantasy L'Ire de Némésis de Marine Orenga, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Botanique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "L'Ire de Némésis",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "le-serment-des-sept-miroirs-tome-1",
+      "titre": "Le Serment des Sept Miroirs, tome 1 : Les Vents de Terreciel",
+      "auteur": "Samuel Rouget",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de fantasy Le Serment des Sept Miroirs de Samuel Rouget, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Le Serment des Sept Miroirs",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "le-serment-des-sept-miroirs-tome-2",
+      "titre": "Le Serment des Sept Miroirs, tome 2 : La Mémoire du Désert",
+      "auteur": "Samuel Rouget",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de fantasy Le Serment des Sept Miroirs de Samuel Rouget, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Le Serment des Sept Miroirs",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "le-serment-des-sept-miroirs-tome-3",
+      "titre": "Le Serment des Sept Miroirs, tome 3 : Le Secret de Terre Creuse",
+      "auteur": "Samuel Rouget",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie de fantasy Le Serment des Sept Miroirs de Samuel Rouget, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Le Serment des Sept Miroirs",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "runborn-tome-1-tyr",
+      "titre": "Runbørn, tome 1 : Tyr",
+      "auteur": "Ariel Holzl",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de dark fantasy d'inspiration nordique Runbørn d'Ariel Holzl, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Runbørn",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "runborn-tome-2-hel",
+      "titre": "Runbørn, tome 2 : Hel",
+      "auteur": "Ariel Holzl",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de dark fantasy d'inspiration nordique Runbørn d'Ariel Holzl, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Runbørn",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "runborn-tome-3-sigyn",
+      "titre": "Runbørn, tome 3 : Sigyn",
+      "auteur": "Ariel Holzl",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie de dark fantasy d'inspiration nordique Runbørn d'Ariel Holzl, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Runbørn",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "decailles-et-dobscurite-tome-1-obsidienne",
+      "titre": "D'écailles et d'obscurité, tome 1 : Obsidienne",
+      "auteur": "Gaëlle Maumont",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de fantasy D'écailles et d'obscurité de Gaëlle Maumont, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "D'écailles et d'obscurité",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "decailles-et-dobscurite-tome-2-changeur-de-peau",
+      "titre": "D'écailles et d'obscurité, tome 2 : Changeur de peau",
+      "auteur": "Gaëlle Maumont",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de fantasy D'écailles et d'obscurité de Gaëlle Maumont, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "D'écailles et d'obscurité",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "decailles-et-dobscurite-tome-3-silcyde",
+      "titre": "D'écailles et d'obscurité, tome 3 : Silcyde",
+      "auteur": "Gaëlle Maumont",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie de fantasy D'écailles et d'obscurité de Gaëlle Maumont, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "D'écailles et d'obscurité",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "salicornia-tome-1-lordre-du-vampire",
+      "titre": "Salicornia, tome 1 : L'Ordre du Vampire",
+      "auteur": "Fabien Clavel",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de fantasy gothique Salicornia de Fabien Clavel, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Maritime"
+      ],
+      "creatures": [
+        "Vampires",
+        "Fantômes & Esprits",
+        "Faes & Fées"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Salicornia",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "salicornia-tome-2-le-chant-des-banshees",
+      "titre": "Salicornia, tome 2 : Le Chant des Banshees",
+      "auteur": "Fabien Clavel",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de fantasy gothique Salicornia de Fabien Clavel, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Maritime"
+      ],
+      "creatures": [
+        "Vampires",
+        "Fantômes & Esprits",
+        "Faes & Fées"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Salicornia",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "salicornia-tome-3-lexil-des-elfes",
+      "titre": "Salicornia, tome 3 : L'Exil des Elfes",
+      "auteur": "Fabien Clavel",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie de fantasy gothique Salicornia de Fabien Clavel, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Maritime"
+      ],
+      "creatures": [
+        "Vampires",
+        "Fantômes & Esprits",
+        "Faes & Fées"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Salicornia",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "chroniques-des-cinq-trones-tome-1-moities-dame",
+      "titre": "Chroniques des Cinq-Trônes, tome 1 : Moitiés d'âme",
+      "auteur": "Anthelme Hauchecorne",
+      "couverture": "",
+      "resume": "Premier tome de la série de fantasy Chroniques des Cinq-Trônes d'Anthelme Hauchecorne, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Épique",
+        "Féerique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Chroniques des Cinq-Trônes",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "chroniques-des-cinq-trones-tome-2-le-prince-faine",
+      "titre": "Chroniques des Cinq-Trônes, tome 2 : Le Prince Faïne",
+      "auteur": "Anthelme Hauchecorne",
+      "couverture": "",
+      "resume": "Deuxième tome de la série de fantasy Chroniques des Cinq-Trônes d'Anthelme Hauchecorne, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Épique",
+        "Féerique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Chroniques des Cinq-Trônes",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "demos-tome-1-la-benie-de-cesare",
+      "titre": "DEMOS, tome 1 : La Bénie de Césaré",
+      "auteur": "Lys Krysler",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie d'epic fantasy DEMOS de Lys Krysler, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "DEMOS",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "demos-tome-2-le-prince-sans-terre",
+      "titre": "DEMOS, tome 2 : Le Prince sans-terre",
+      "auteur": "Lys Krysler",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie d'epic fantasy DEMOS de Lys Krysler, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "DEMOS",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "demos-tome-3-la-guerriere-de-lours",
+      "titre": "DEMOS, tome 3 : La Guerrière de l'Ours",
+      "auteur": "Lys Krysler",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie d'epic fantasy DEMOS de Lys Krysler, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Hivernale"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "DEMOS",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "le-lion-de-chrysos",
+      "titre": "Le Lion de Chrysos",
+      "auteur": "Seana Landchild",
+      "couverture": "",
+      "resume": "Roman de fantasy épique de Seana Landchild publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-dernier-lion-dalbatre",
+      "titre": "Le Dernier Lion d'Albâtre",
+      "auteur": "Dana B. Chalys",
+      "couverture": "",
+      "resume": "Roman de fantasy médiévale de Dana B. Chalys publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-loi-du-sanctuaire",
+      "titre": "La Loi du Sanctuaire",
+      "auteur": "Élodie Bouchet",
+      "couverture": "",
+      "resume": "Roman de fantasy sombre d'Élodie Bouchet publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "lenfant-de-lacheb",
+      "titre": "L'Enfant de l'Acheb",
+      "auteur": "Nathan Gibert",
+      "couverture": "",
+      "resume": "Roman de fantasy d'inspiration désertique de Nathan Gibert publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Afrique du Nord",
+        "Estivale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "hero-perle-de-messine",
+      "titre": "Hero, perle de Messine",
+      "auteur": "Thomas Mariani",
+      "couverture": "",
+      "resume": "Roman de fantasy d'inspiration méditerranéenne de Thomas Mariani publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Maritime"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "serruria-tome-1-le-voleur-de-trousseaux",
+      "titre": "Serruria, tome 1 : Le Voleur de trousseaux",
+      "auteur": "Martin Meyronne",
+      "couverture": "",
+      "resume": "Premier tome de la série de fantasy Serruria de Martin Meyronne, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Épique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Serruria",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "la-prophetie-de-lambre-tome-1-le-dernier-phenix",
+      "titre": "La Prophétie de l'ambre, tome 1 : Le Dernier Phénix",
+      "auteur": "Carina Rozenfeld",
+      "couverture": "",
+      "resume": "Premier tome de la série de fantasy La Prophétie de l'ambre de Carina Rozenfeld, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "La Prophétie de l'ambre",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "la-prophetie-de-lambre-tome-2-le-sceau-de-la-confidente",
+      "titre": "La Prophétie de l'ambre, tome 2 : Le Sceau de la Confidente",
+      "auteur": "Carina Rozenfeld",
+      "couverture": "",
+      "resume": "Deuxième tome de la série de fantasy La Prophétie de l'ambre de Carina Rozenfeld, publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "La Prophétie de l'ambre",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "le-serment-de-noirceur",
+      "titre": "Le Serment de Noirceur",
+      "auteur": "Ielenna",
+      "couverture": "",
+      "resume": "Roman de dark fantasy d'Ielenna publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-confrerie-nous-protege",
+      "titre": "La Confrérie nous protège",
+      "auteur": "Adrien Tomas",
+      "couverture": "",
+      "resume": "Roman de fantasy d'Adrien Tomas publié chez Gulf Stream.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "lile-aux-jardins-enchantes",
+      "titre": "L'Île aux jardins enchantés",
+      "auteur": "Sarah Beth Durst",
+      "couverture": "",
+      "resume": "Roman de cozy fantasy botanique de Sarah Beth Durst publié aux éditions Bragelonne.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Botanique",
+        "Printanière",
+        "Féerique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "a-laube-les-flammes",
+      "titre": "À l'aube, les flammes",
+      "auteur": "K. X. Song",
+      "couverture": "",
+      "resume": "Premier tome de la duologie d'epic fantasy d'inspiration asiatique de K. X. Song, publié chez Bragelonne.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love",
+        "Réécriture de conte"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "quand-tonne-le-dragon",
+      "titre": "Quand tonne le dragon",
+      "auteur": "K. X. Song",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie d'epic fantasy d'inspiration asiatique de K. X. Song, publié chez Bragelonne.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love",
+        "Réécriture de conte"
+      ],
+      "ambiances": [
+        "Asie de l'Est",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "anji-tueuse-de-roi",
+      "titre": "Anji, tueuse de roi",
+      "auteur": "Evan Leikam",
+      "couverture": "",
+      "resume": "Roman de dark fantasy médiévale d'Evan Leikam publié aux éditions Bragelonne.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Forced Proximity",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Épique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "fille-des-corbeaux",
+      "titre": "Fille des corbeaux",
+      "auteur": "Mark Lawrence",
+      "couverture": "",
+      "resume": "Premier tome de la série de dark fantasy L'Académie de la bienveillance de Mark Lawrence, publié aux éditions Bragelonne.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "L'Académie de la bienveillance",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "les-portes-de-lumiere",
+      "titre": "Les Portes de Lumière",
+      "auteur": "Vajra Chandrasekera",
+      "couverture": "",
+      "resume": "Roman de fantasy d'inspiration sud-asiatique de Vajra Chandrasekera publié aux éditions Bragelonne.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Urban Fantasy"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Asie du Sud",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Démons & Anges"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "plein-ciel",
+      "titre": "Plein-Ciel",
+      "auteur": "Siècle Vaëlban",
+      "couverture": "",
+      "resume": "Roman de fantasy baroque de Siècle Vaëlban situé autour d'un opéra insulaire, publié aux éditions Bragelonne.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Maritime",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult / Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "le-roi-des-cendres",
+      "titre": "Le Roi des cendres",
+      "auteur": "Raymond E. Feist",
+      "couverture": "",
+      "resume": "Premier tome de la saga d'epic fantasy médiévale La Légende de Firemane de Raymond E. Feist, publié aux éditions Bragelonne.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "La Légende de Firemane",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
     }
   ]
 }

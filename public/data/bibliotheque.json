@@ -1,5 +1,5 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "misAJourLe": "2026-12-11",
   "taxonomie": {
     "genres": [
@@ -13330,6 +13330,1989 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
+    },
+    {
+      "id": "le-royaume-eternel-tome-2-la-reine-deternite",
+      "titre": "Le Royaume éternel, tome 2 : La Reine d'éternité",
+      "auteur": "L. J. Andrews",
+      "couverture": "",
+      "resume": "Deuxième tome de la série de romantasy maritime Le Royaume éternel de L. J. Andrews, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Féerique",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sirènes & Tritons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Le Royaume éternel",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-royaume-eternel-tome-3-la-voleuse-de-brume",
+      "titre": "Le Royaume éternel, tome 3 : La Voleuse de brume",
+      "auteur": "L. J. Andrews",
+      "couverture": "",
+      "resume": "Troisième tome de la série de romantasy maritime Le Royaume éternel de L. J. Andrews, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Féerique",
+        "Hivernale",
+        "Épique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Le Royaume éternel",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "la-guerre-des-royaumes-tome-1",
+      "titre": "La Guerre des royaumes, tome 1 : Un royaume d'ombres et d'épines",
+      "auteur": "L. J. Andrews",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy La Guerre des royaumes de L. J. Andrews, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Hivernale",
+        "Épique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Guerre des royaumes",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-guerre-des-royaumes-tome-2",
+      "titre": "La Guerre des royaumes, tome 2 : Un royaume de glace et de cendres",
+      "auteur": "L. J. Andrews",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de romantasy La Guerre des royaumes de L. J. Andrews, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Found Family",
+        "Morally Grey",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Hivernale",
+        "Épique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "La Guerre des royaumes",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "une-couronne-de-sang-et-de-larmes",
+      "titre": "Une couronne de sang et de larmes",
+      "auteur": "L. J. Andrews",
+      "couverture": "",
+      "resume": "Troisième tome de la saga de romantasy La Guerre des royaumes de L. J. Andrews, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Hivernale",
+        "Épique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "La Guerre des royaumes",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-couronne-du-dragon-tome-1",
+      "titre": "La Couronne du dragon, tome 1 : Le Royaume du Dragon",
+      "auteur": "G. Bailey",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de romantasy La Couronne du dragon de G. Bailey, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Reverse Harem",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "La Couronne du dragon",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "la-couronne-du-dragon-tome-2",
+      "titre": "La Couronne du dragon, tome 2 : La Cour du dragon",
+      "auteur": "G. Bailey",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de romantasy La Couronne du dragon de G. Bailey, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Reverse Harem",
+        "Forced Proximity",
+        "Soulmates",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "La Couronne du dragon",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "la-couronne-du-dragon-tome-3",
+      "titre": "La Couronne du dragon, tome 3 : Le Trône du dragon",
+      "auteur": "G. Bailey",
+      "couverture": "",
+      "resume": "Troisième tome de la trilogie de romantasy La Couronne du dragon de G. Bailey, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Reverse Harem",
+        "Soulmates",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "La Couronne du dragon",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "mauvais-augure-tome-1",
+      "titre": "Mauvais augure, tome 1 : Le Prix de la haine",
+      "auteur": "Liz E. Myers",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de romantasy sombre Mauvais augure de Liz E. Myers, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Démons & Anges"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Mauvais augure",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "mauvais-augure-tome-2",
+      "titre": "Mauvais augure, tome 2 : Le Prix de l'amour",
+      "auteur": "Liz E. Myers",
+      "couverture": "",
+      "resume": "Deuxième tome de la duologie de romantasy sombre Mauvais augure de Liz E. Myers, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Démons & Anges"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Mauvais augure",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "shadow-fae-tome-1-la-cour-des-ombres",
+      "titre": "Shadow Fae, tome 1 : La Cour des Ombres",
+      "auteur": "C. N. Crawford",
+      "couverture": "",
+      "resume": "Premier tome de la série d'urban fantasy fae Shadow Fae de C. N. Crawford, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Morally Grey",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Gothique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Shadow Fae",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "shadow-fae-tome-2-la-cour-de-la-nuit",
+      "titre": "Shadow Fae, tome 2 : La Cour de la Nuit",
+      "auteur": "C. N. Crawford",
+      "couverture": "",
+      "resume": "Deuxième tome de la série d'urban fantasy fae Shadow Fae de C. N. Crawford, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Morally Grey",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Gothique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Shadow Fae",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "shadow-fae-tome-3-la-cour-des-tenebres",
+      "titre": "Shadow Fae, tome 3 : La Cour des ténèbres",
+      "auteur": "C. N. Crawford",
+      "couverture": "",
+      "resume": "Troisième tome de la série d'urban fantasy fae Shadow Fae de C. N. Crawford, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Gothique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Shadow Fae",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "shadow-fae-tome-4-la-cour-des-sorcieres",
+      "titre": "Shadow Fae, tome 4 : La Cour des sorcières",
+      "auteur": "C. N. Crawford",
+      "couverture": "",
+      "resume": "Quatrième tome de la série d'urban fantasy fae Shadow Fae de C. N. Crawford, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Shadow Fae",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "frost-and-nectar-tome-1-frost",
+      "titre": "Frost & Nectar, tome 1 : Frost",
+      "auteur": "C. N. Crawford",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de romantasy hivernale Frost & Nectar de C. N. Crawford, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Féerique"
+      ],
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Frost & Nectar",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "frost-and-nectar-tome-2-ambrosia",
+      "titre": "Frost & Nectar, tome 2 : Ambrosia",
+      "auteur": "C. N. Crawford",
+      "couverture": "",
+      "resume": "Deuxième tome de la duologie de romantasy hivernale Frost & Nectar de C. N. Crawford, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Frost & Nectar",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "les-reines-infames-tome-1",
+      "titre": "Les Reines infâmes, tome 1 : La Bibliothèque de la reine sorcière",
+      "auteur": "Sarah Rees Brennan",
+      "couverture": "",
+      "resume": "Premier tome de la série de fantasy Les Reines infâmes de Sarah Rees Brennan, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Found Family",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Gothique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Reines infâmes",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "les-reines-infames-tome-2",
+      "titre": "Les Reines infâmes, tome 2 : L'Enchantement de la Reine Faé",
+      "auteur": "Sarah Rees Brennan",
+      "couverture": "",
+      "resume": "Deuxième tome de la série de fantasy Les Reines infâmes de Sarah Rees Brennan, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Found Family",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Gothique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Reines infâmes",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-temps-de-lacier-tome-1-longue-vie-au-mal",
+      "titre": "Le Temps de l'acier, tome 1 : Longue vie au mal",
+      "auteur": "Sarah Rees Brennan",
+      "couverture": "",
+      "resume": "Premier tome de la série de dark fantasy satirique Le Temps de l'acier de Sarah Rees Brennan, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Found Family",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Gothique",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Le Temps de l'acier",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-fables-de-la-fileuse-tome-1",
+      "titre": "Les Fables de la Fileuse, tome 1 : La Maison du Fléau",
+      "auteur": "Maxyme M. Martineau",
+      "couverture": "",
+      "resume": "Premier tome de la série de dark fantasy Les Fables de la Fileuse de Maxyme M. Martineau, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Fables de la Fileuse",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "le-trone-ardent-tome-1-lheritiere-de-jasad",
+      "titre": "Le Trône ardent, tome 1 : L'Héritière de Jasad",
+      "auteur": "Sara Hashem",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de fantasy d'inspiration égyptienne Le Trône ardent de Sara Hashem, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Afrique du Nord",
+        "Monde arabe & Perse",
+        "Estivale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Le Trône ardent",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-trone-ardent-tome-2-la-couronne-de-jasad",
+      "titre": "Le Trône ardent, tome 2 : La Couronne de Jasad",
+      "auteur": "Sara Hashem",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie Le Trône ardent de Sara Hashem, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Afrique du Nord",
+        "Monde arabe & Perse",
+        "Estivale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Le Trône ardent",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-princesse-des-ames",
+      "titre": "La Princesse des âmes",
+      "auteur": "Alexandra Christo",
+      "couverture": "",
+      "resume": "Roman de fantasy d'Alexandra Christo librement inspiré du conte Raiponce, publié chez De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Gothique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "la-bibliotheque-des-ombres",
+      "titre": "La Bibliothèque des ombres",
+      "auteur": "Rachel Moore",
+      "couverture": "",
+      "resume": "Roman de fantasy gothique et dark academia de Rachel Moore, publié chez De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Urban Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Gothique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Fantômes & Esprits",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "la-faiseuse-de-rois-tome-1-promesse-de-feu",
+      "titre": "La Faiseuse de rois, tome 1 : Promesse de feu",
+      "auteur": "Amanda Bouchet",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy d'inspiration mythologique La Faiseuse de rois d'Amanda Bouchet, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Épique",
+        "Humoristique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "La Faiseuse de rois",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-faiseuse-de-rois-tome-2-souffle-de-feu",
+      "titre": "La Faiseuse de rois, tome 2 : Souffle de feu",
+      "auteur": "Amanda Bouchet",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de romantasy La Faiseuse de rois d'Amanda Bouchet, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Soulmates",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Maritime",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "La Faiseuse de rois",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "la-faiseuse-de-rois-tome-3-coeur-en-feu",
+      "titre": "La Faiseuse de rois, tome 3 : Cœur en feu",
+      "auteur": "Amanda Bouchet",
+      "couverture": "",
+      "resume": "Troisième tome de la saga de romantasy La Faiseuse de rois d'Amanda Bouchet, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "La Faiseuse de rois",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-faiseuse-de-rois-tome-3-5-destin-de-feu",
+      "titre": "La Faiseuse de rois, tome 3.5 : Destin de feu",
+      "auteur": "Amanda Bouchet",
+      "couverture": "",
+      "resume": "Tome compagnon (3.5) de la saga de romantasy La Faiseuse de rois d'Amanda Bouchet, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Faiseuse de rois",
+        "tome": "Tome 3.5",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "la-faiseuse-de-rois-tome-4-une-malediction-royale",
+      "titre": "La Faiseuse de rois, tome 4 : Une malédiction royale",
+      "auteur": "Amanda Bouchet",
+      "couverture": "",
+      "resume": "Quatrième tome de la saga de romantasy La Faiseuse de rois d'Amanda Bouchet, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Found Family",
+        "Grumpy / Sunshine"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "La Faiseuse de rois",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-faiseuse-de-rois-tome-5-sous-la-mer-ardente",
+      "titre": "La Faiseuse de rois, tome 5 : Sous la mer ardente",
+      "auteur": "Amanda Bouchet",
+      "couverture": "",
+      "resume": "Cinquième tome de la saga de romantasy La Faiseuse de rois d'Amanda Bouchet, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Estivale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sirènes & Tritons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "La Faiseuse de rois",
+        "tome": "Tome 5",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "witch-walker-tome-1-le-faucheur-de-sorcieres",
+      "titre": "Witch Walker, tome 1 : Le Faucheur de sorcières",
+      "auteur": "Charissa Weaks",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy Witch Walker de Charissa Weaks, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Witch Walker",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "witch-walker-tome-2-la-cite-des-ruines",
+      "titre": "Witch Walker, tome 2 : La Cité des ruines",
+      "auteur": "Charissa Weaks",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de romantasy Witch Walker de Charissa Weaks, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Morally Grey",
+        "Found Family",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Witch Walker",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "witch-walker-tome-3-le-loup-et-la-sorciere",
+      "titre": "Witch Walker, tome 3 : Le Loup et la sorcière",
+      "auteur": "Charissa Weaks",
+      "couverture": "",
+      "resume": "Troisième tome de la saga de romantasy Witch Walker de Charissa Weaks, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Witch Walker",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "godstone-tome-1-dompter-le-vent",
+      "titre": "Godstone, tome 1 : Dompter le vent",
+      "auteur": "Jocelynn Drake",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de fantasy Godstone de Jocelynn Drake, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Slow Burn",
+        "Found Family",
+        "Grumpy / Sunshine"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Godstone",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "godstone-tome-2-capturer-la-vie",
+      "titre": "Godstone, tome 2 : Capturer la vie",
+      "auteur": "Jocelynn Drake",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de fantasy Godstone de Jocelynn Drake, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Godstone",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "godstone-tome-3-briser-la-mort",
+      "titre": "Godstone, tome 3 : Briser la mort",
+      "auteur": "Jocelynn Drake",
+      "couverture": "",
+      "resume": "Troisième tome de la trilogie de fantasy Godstone de Jocelynn Drake, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Soulmates",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Gothique"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Godstone",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-amants-maudits-tome-1-la-maison-des-dragons",
+      "titre": "Les Amants maudits, tome 1 : La Maison des dragons",
+      "auteur": "K.A. Linde",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy Les Amants maudits de K.A. Linde, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Automnale",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Amants maudits",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "les-amants-maudits-tome-2-la-maison-des-ombres",
+      "titre": "Les Amants maudits, tome 2 : La Maison des Ombres",
+      "auteur": "K.A. Linde",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de romantasy Les Amants maudits de K.A. Linde, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Amants maudits",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "les-amants-maudits-tome-3-la-maison-des-maledictions",
+      "titre": "Les Amants maudits, tome 3 : La Maison des malédictions",
+      "auteur": "K.A. Linde",
+      "couverture": "",
+      "resume": "Troisième tome de la saga de romantasy Les Amants maudits de K.A. Linde, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Morally Grey",
+        "Second Chance"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Amants maudits",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "les-amants-maudits-tome-4-la-maison-des-dieux",
+      "titre": "Les Amants maudits, tome 4 : La Maison des Dieux",
+      "auteur": "K.A. Linde",
+      "couverture": "",
+      "resume": "Quatrième tome de la saga de romantasy Les Amants maudits de K.A. Linde, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Faes & Fées",
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Amants maudits",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-amants-maudits-tome-5-la-maison-des-braises",
+      "titre": "Les Amants maudits, tome 5 : La Maison des Braises",
+      "auteur": "K.A. Linde",
+      "couverture": "",
+      "resume": "Cinquième tome de la saga de romantasy Les Amants maudits de K.A. Linde, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Dragons",
+        "Faes & Fées",
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Amants maudits",
+        "tome": "Tome 5",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "heritiers-du-solstice-tome-1",
+      "titre": "Héritiers du solstice, tome 1 : Au crépuscule de l'hiver",
+      "auteur": "Florie Marie F.",
+      "couverture": "",
+      "resume": "Premier tome de la série de romantasy Héritiers du solstice de Florie Marie F., publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Héritiers du solstice",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "heritiers-du-solstice-tome-2",
+      "titre": "Héritiers du solstice, tome 2 : Le Cycle des saisons",
+      "auteur": "Florie Marie F.",
+      "couverture": "",
+      "resume": "Deuxième tome de la série de romantasy Héritiers du solstice de Florie Marie F., publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Printanière",
+        "Féerique",
+        "Épique"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Héritiers du solstice",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "accords-corrompus-tome-1-reves-de-glace",
+      "titre": "Accords corrompus, tome 1 : Rêves de glace",
+      "auteur": "Kelly St. Clare",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy Accords corrompus de Kelly St. Clare, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Accords corrompus",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "accords-corrompus-tome-2-reves-denvol",
+      "titre": "Accords corrompus, tome 2 : Rêves d'envol",
+      "auteur": "Kelly St. Clare",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de romantasy Accords corrompus de Kelly St. Clare, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Accords corrompus",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "accords-corrompus-tome-3-reves-de-feu",
+      "titre": "Accords corrompus, tome 3 : Rêves de feu",
+      "auteur": "Kelly St. Clare",
+      "couverture": "",
+      "resume": "Troisième tome de la saga de romantasy Accords corrompus de Kelly St. Clare, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Accords corrompus",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "accords-corrompus-tome-4-reves-de-liberte",
+      "titre": "Accords corrompus, tome 4 : Rêves de liberté",
+      "auteur": "Kelly St. Clare",
+      "couverture": "",
+      "resume": "Quatrième et dernier tome de la saga de romantasy Accords corrompus de Kelly St. Clare, publié aux Éditions Bookmark.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Accords corrompus",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "broken-bloodlines-tome-1-forges-dans-le-sang",
+      "titre": "Broken Bloodlines, tome 1 : Forgés dans le sang",
+      "auteur": "Sadie Kincaid",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de dark romantasy vampirique Broken Bloodlines de Sadie Kincaid, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Urban Fantasy"
+      ],
+      "tropes": [
+        "Reverse Harem",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Gothique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Vampires"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Broken Bloodlines",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "broken-bloodlines-tome-2-promesses-de-sang",
+      "titre": "Broken Bloodlines, tome 2 : Promesses de sang",
+      "auteur": "Sadie Kincaid",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie de dark romantasy vampirique Broken Bloodlines de Sadie Kincaid, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Urban Fantasy"
+      ],
+      "tropes": [
+        "Reverse Harem",
+        "Morally Grey",
+        "Forced Proximity",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Gothique",
+        "Automnale"
+      ],
+      "creatures": [
+        "Vampires"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Broken Bloodlines",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "broken-bloodlines-tome-3-lies-par-le-sang",
+      "titre": "Broken Bloodlines, tome 3 : Liés par le sang",
+      "auteur": "Sadie Kincaid",
+      "couverture": "",
+      "resume": "Troisième tome de la trilogie de dark romantasy vampirique Broken Bloodlines de Sadie Kincaid, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Urban Fantasy"
+      ],
+      "tropes": [
+        "Reverse Harem",
+        "Morally Grey",
+        "Soulmates",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Gothique"
+      ],
+      "creatures": [
+        "Vampires"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Broken Bloodlines",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "les-liens-du-destin-tome-1-broken-bonds",
+      "titre": "Les Liens du destin, tome 1 : Broken Bonds",
+      "auteur": "J. Bree",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy urbaine Les Liens du destin de J. Bree, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Reverse Harem",
+        "Enemies to Lovers",
+        "Soulmates",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Liens du destin",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "les-liens-du-destin-tome-2-savage-bonds",
+      "titre": "Les Liens du destin, tome 2 : Savage Bonds",
+      "auteur": "J. Bree",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga de romantasy urbaine Les Liens du destin de J. Bree, publié aux éditions Korrigan.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Dark Fantasy"
+      ],
+      "tropes": [
+        "Reverse Harem",
+        "Enemies to Lovers",
+        "Soulmates",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Automnale"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Liens du destin",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     }
   ]
 }

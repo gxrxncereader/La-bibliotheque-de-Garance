@@ -1,5 +1,5 @@
 {
-  "version": "1.8",
+  "version": "1.9",
   "misAJourLe": "2026-12-11",
   "taxonomie": {
     "genres": [
@@ -9442,6 +9442,1982 @@
         "Sorcières & Mages"
       ],
       "spicy": 3
+    },
+    {
+      "id": "gold",
+      "titre": "Gold",
+      "auteur": "Raven Kennedy",
+      "couverture": "",
+      "resume": "Cinquième tome de La Saga d'Auren (The Plated Prisoner) de Raven Kennedy, publié en français chez Hugo Roman.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Contes",
+        "Faës"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Slow Burn",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "La Saga d'Auren",
+        "tome": "Tome 5",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "goldfinch",
+      "titre": "Goldfinch",
+      "auteur": "Raven Kennedy",
+      "couverture": "",
+      "resume": "Sixième et dernier tome de La Saga d'Auren (The Plated Prisoner) de Raven Kennedy, publié chez Hugo Roman.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Contes",
+        "Faës"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Morally Grey",
+        "Found Family",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "La Saga d'Auren",
+        "tome": "Tome 6 (Final)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "fourth-wing",
+      "titre": "Fourth Wing",
+      "auteur": "Rebecca Yarros",
+      "couverture": "",
+      "resume": "Premier tome de la saga de romantasy de Rebecca Yarros chez Hugo Roman, suivant Violet Sorrengail contrainte d'intégrer le redoutable quadrant des cavaliers de dragons de l'académie militaire de Basgiath.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Dragons"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Épique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "The Empyrean",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": true,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Dragons"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "iron-flame",
+      "titre": "Iron Flame",
+      "auteur": "Rebecca Yarros",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga The Empyrean de Rebecca Yarros chez Hugo Roman, poursuivant la formation de Violet Sorrengail à Basgiath face aux secrets de Navarre.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Dragons"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Épique",
+        "Hivernale"
+      ],
+      "infosComplementaires": {
+        "serie": "The Empyrean",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Dragons"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "onyx-storm",
+      "titre": "Onyx Storm",
+      "auteur": "Rebecca Yarros",
+      "couverture": "",
+      "resume": "Troisième tome de la saga The Empyrean de Rebecca Yarros, publié en français aux éditions Hugo Roman.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Dragons"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Épique",
+        "Dark Academia",
+        "Maritime"
+      ],
+      "infosComplementaires": {
+        "serie": "The Empyrean",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Dragons"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "hades-et-persephone-tome-1",
+      "titre": "Hadès et Perséphone, tome 1",
+      "auteur": "Scarlett St. Clair",
+      "couverture": "",
+      "resume": "Premier tome de la réécriture moderne du mythe d'Hadès et Perséphone par Scarlett St. Clair (A Touch of Darkness), publié chez Hugo New Romance.",
+      "editeur": "Hugo New Romance",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Mythologie",
+        "Contes"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Enemies to Lovers",
+        "Age Gap",
+        "Réécriture de conte"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Botanique",
+        "Printanière"
+      ],
+      "infosComplementaires": {
+        "serie": "Hadès et Perséphone",
+        "tome": "Tome 1 (A Touch of Darkness)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "hades-et-persephone-tome-2",
+      "titre": "Hadès et Perséphone, tome 2",
+      "auteur": "Scarlett St. Clair",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga Hadès et Perséphone de Scarlett St. Clair (A Touch of Ruin), publié aux éditions Hugo New Romance.",
+      "editeur": "Hugo New Romance",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Mythologie",
+        "Contes"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Age Gap",
+        "Réécriture de conte",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Botanique"
+      ],
+      "infosComplementaires": {
+        "serie": "Hadès et Perséphone",
+        "tome": "Tome 2 (A Touch of Ruin)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "hades-et-persephone-tome-3",
+      "titre": "Hadès et Perséphone, tome 3",
+      "auteur": "Scarlett St. Clair",
+      "couverture": "",
+      "resume": "Troisième tome de la saga Hadès et Perséphone de Scarlett St. Clair (A Touch of Malice), publié en France chez Hugo New Romance.",
+      "editeur": "Hugo New Romance",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Mythologie",
+        "Contes"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Age Gap",
+        "Réécriture de conte",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Hadès et Perséphone",
+        "tome": "Tome 3 (A Touch of Malice)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "hades-et-persephone-tome-4",
+      "titre": "Hadès et Perséphone, tome 4",
+      "auteur": "Scarlett St. Clair",
+      "couverture": "",
+      "resume": "Quatrième et dernier tome de la saga Hadès et Perséphone de Scarlett St. Clair (A Touch of Chaos), publié chez Hugo New Romance.",
+      "editeur": "Hugo New Romance",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Mythologie",
+        "Contes"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Age Gap",
+        "Réécriture de conte",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Hadès et Perséphone",
+        "tome": "Tome 4 (A Touch of Chaos)",
+        "langue": "Français",
+        "publicCible": "New Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "le-roi-de-la-guerre-et-du-sang",
+      "titre": "Le Roi de la guerre et du sang",
+      "auteur": "Scarlett St. Clair",
+      "couverture": "",
+      "resume": "Premier tome de la saga de dark romantasy de Scarlett St. Clair (King of Battle and Blood) chez Hugo Roman, dans lequel Isolde accepte d'épouser le roi vampire Adrian pour sauver son peuple.",
+      "editeur": "Hugo Roman",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Hivernale",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "Adrian x Isolde",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Vampires",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3
+    },
+    {
+      "id": "les-loups-dores",
+      "titre": "Les Loups dorés",
+      "auteur": "Roshani Chokshi",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de Roshani Chokshi chez De Saxus, situé dans le Paris de 1889 où Séverin Montagnet-Alarie et sa bande de marginaux cherchent un artefact ancien.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey",
+        "Friends to Lovers"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Dark Academia",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Loups dorés",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "les-serpents-argentes",
+      "titre": "Les Serpents argentés",
+      "auteur": "Roshani Chokshi",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie Les Loups dorés de Roshani Chokshi, publié en français chez De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Gothique",
+        "Dark Academia"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Loups dorés",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "les-creatures-de-bronze",
+      "titre": "Les Créatures de bronze",
+      "auteur": "Roshani Chokshi",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie Les Loups dorés de Roshani Chokshi, publié aux éditions De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Magie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Dark Academia",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Loups dorés",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "la-cite-de-laiton",
+      "titre": "La Cité de laiton",
+      "auteur": "S.A. Chakraborty",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de Daevabad de S.A. Chakraborty chez De Saxus : au Caire au XVIIIe siècle, Nahri, une jeune escroc, invoque par accident un guerrier djinn qui la mène vers la cité légendaire de Daevabad.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Mythologie",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Monde arabe & Perse",
+        "Afrique du Nord",
+        "Estivale",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "La Trilogie de Daevabad",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": true,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "le-royaume-de-cuivre",
+      "titre": "Le Royaume de cuivre",
+      "auteur": "S.A. Chakraborty",
+      "couverture": "",
+      "resume": "Deuxième tome de La Trilogie de Daevabad de S.A. Chakraborty, publié aux éditions De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Mythologie",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Monde arabe & Perse",
+        "Estivale",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "La Trilogie de Daevabad",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "l-empire-d-or",
+      "titre": "L'Empire d'or",
+      "auteur": "S.A. Chakraborty",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de La Trilogie de Daevabad de S.A. Chakraborty, publié en français chez De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Mythologie",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Monde arabe & Perse",
+        "Estivale",
+        "Épique"
+      ],
+      "infosComplementaires": {
+        "serie": "La Trilogie de Daevabad",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "le-palais-des-automae",
+      "titre": "Le Palais des Automae",
+      "auteur": "Nina Varela",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de fantasy de Nina Varela (Crier's War) chez De Saxus, suivant Ayla, servante humaine en quête de vengeance auprès de Lady Crier, héritière des Automae.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Palais des Automae",
+        "tome": "Tome 1 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [],
+      "spicy": 1
+    },
+    {
+      "id": "le-trone-des-automae",
+      "titre": "Le Trône des Automae",
+      "auteur": "Nina Varela",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie de Nina Varela (Iron Heart), publié aux éditions De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Intrigues politiques"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Le Palais des Automae",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [],
+      "spicy": 1
+    },
+    {
+      "id": "gilded",
+      "titre": "Gilded",
+      "auteur": "Marissa Meyer",
+      "couverture": "",
+      "resume": "Premier tome de la duologie de Marissa Meyer chez De Saxus, réécriture sombre du conte de Rumpelstiltskin autour de Serilda, fille de meunier marquée par le dieu des histoires.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Contes"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Hivernale",
+        "Féerique"
+      ],
+      "infosComplementaires": {
+        "serie": "Gilded",
+        "tome": "Tome 1 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Fantômes & Esprits",
+        "Monstres",
+        "Faes & Fées"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "cursed",
+      "titre": "Cursed",
+      "auteur": "Marissa Meyer",
+      "couverture": "",
+      "resume": "Second et dernier tome de la duologie Gilded de Marissa Meyer, publié en français chez De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Contes"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Hivernale",
+        "Féerique"
+      ],
+      "infosComplementaires": {
+        "serie": "Gilded",
+        "tome": "Tome 2 (Duologie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Fantômes & Esprits",
+        "Monstres",
+        "Faes & Fées"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "les-guerrieres-au-sang-dore",
+      "titre": "Les Guerrières au sang doré",
+      "auteur": "Namina Forna",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie de fantasy d'inspiration ouest-africaine de Namina Forna (The Gilded Ones) chez De Saxus, suivant Deka, dont le sang doré révèle sa nature d'alaki.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Afrique de l'Ouest",
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Guerrières au sang doré",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "les-filles-de-la-deesse",
+      "titre": "Les Filles de la déesse",
+      "auteur": "Namina Forna",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie Les Guerrières au sang doré de Namina Forna (The Merciless Ones), publié chez De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Afrique de l'Ouest",
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Guerrières au sang doré",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "la-malediction-des-guerrieres",
+      "titre": "La Malédiction des guerrières",
+      "auteur": "Namina Forna",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie Les Guerrières au sang doré de Namina Forna (The Eternal Ones), publié chez De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Afrique de l'Ouest",
+        "Épique",
+        "Estivale"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Guerrières au sang doré",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "l-ascension-de-camelot",
+      "titre": "L'Ascension de Camelot",
+      "auteur": "Kiersten White",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie arthurienne de Kiersten White (The Guinevere Deception) chez De Saxus, dans lequel une jeune magicienne envoyée par Merlin prend la place de la princesse Guenièvre pour protéger le roi Arthur.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Medieval Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Contes",
+        "Magie"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Arranged Marriage",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Féerique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "La Saga de Camelot",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Sorcières & Mages",
+        "Dragons"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "la-trahison-de-camelot",
+      "titre": "La Trahison de Camelot",
+      "auteur": "Kiersten White",
+      "couverture": "",
+      "resume": "Deuxième tome de La Saga de Camelot de Kiersten White (The Camelot Betrayal), publié aux éditions De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Medieval Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Contes",
+        "Magie"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Féerique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "La Saga de Camelot",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Sorcières & Mages",
+        "Dragons"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "la-malediction-d-excalibur",
+      "titre": "La Malédiction d'Excalibur",
+      "auteur": "Kiersten White",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de La Saga de Camelot de Kiersten White (The Excalibur Curse), publié chez De Saxus.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Medieval Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Contes",
+        "Magie"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Féerique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "La Saga de Camelot",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Sorcières & Mages",
+        "Dragons"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "l-appel-de-la-lune",
+      "titre": "L'Appel de la lune",
+      "auteur": "Patricia Briggs",
+      "couverture": "",
+      "resume": "Premier tome de la saga d'urban fantasy Mercy Thompson de Patricia Briggs chez Milady, présentant Mercedes Thompson, mécanicienne et changeforme coyote élevée par des loups-garous.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Small Town",
+        "Friends to Lovers"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Mercy Thompson",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": true,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous",
+        "Vampires",
+        "Faes & Fées"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "les-liens-du-sang",
+      "titre": "Les Liens du sang",
+      "auteur": "Patricia Briggs",
+      "couverture": "",
+      "resume": "Deuxième tome de la saga d'urban fantasy Mercy Thompson de Patricia Briggs, publié chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Mercy Thompson",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous",
+        "Vampires"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "le-baiser-du-fer",
+      "titre": "Le Baiser du fer",
+      "auteur": "Patricia Briggs",
+      "couverture": "",
+      "resume": "Troisième tome de la saga d'urban fantasy Mercy Thompson de Patricia Briggs, publié aux éditions Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Humoristique"
+      ],
+      "infosComplementaires": {
+        "serie": "Mercy Thompson",
+        "tome": "Tome 3",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous",
+        "Faes & Fées"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-croix-d-ossements",
+      "titre": "La Croix d'ossements",
+      "auteur": "Patricia Briggs",
+      "couverture": "",
+      "resume": "Quatrième tome de la série d'urban fantasy Mercy Thompson de Patricia Briggs, publié chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Humoristique"
+      ],
+      "infosComplementaires": {
+        "serie": "Mercy Thompson",
+        "tome": "Tome 4",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous",
+        "Vampires"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "le-grimoire-d-argent",
+      "titre": "Le Grimoire d'argent",
+      "auteur": "Patricia Briggs",
+      "couverture": "",
+      "resume": "Cinquième tome de la saga Mercy Thompson de Patricia Briggs, publié aux éditions Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Humoristique"
+      ],
+      "infosComplementaires": {
+        "serie": "Mercy Thompson",
+        "tome": "Tome 5",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous",
+        "Faes & Fées"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-marque-du-fleuve",
+      "titre": "La Marque du fleuve",
+      "auteur": "Patricia Briggs",
+      "couverture": "",
+      "resume": "Sixième tome de la série Mercy Thompson de Patricia Briggs, publié en français chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Estivale",
+        "Humoristique"
+      ],
+      "infosComplementaires": {
+        "serie": "Mercy Thompson",
+        "tome": "Tome 6",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous",
+        "Monstres"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-morsure-du-givre",
+      "titre": "La Morsure du givre",
+      "auteur": "Patricia Briggs",
+      "couverture": "",
+      "resume": "Septième tome de la saga d'urban fantasy Mercy Thompson de Patricia Briggs, publié chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Humoristique"
+      ],
+      "infosComplementaires": {
+        "serie": "Mercy Thompson",
+        "tome": "Tome 7",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous",
+        "Faes & Fées",
+        "Vampires"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-faille-de-la-nuit",
+      "titre": "La Faille de la nuit",
+      "auteur": "Patricia Briggs",
+      "couverture": "",
+      "resume": "Huitième tome de la saga Mercy Thompson de Patricia Briggs, publié aux éditions Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Mythologie"
+      ],
+      "tropes": [
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Humoristique"
+      ],
+      "infosComplementaires": {
+        "serie": "Mercy Thompson",
+        "tome": "Tome 8",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "l-etreinte-des-flammes",
+      "titre": "L'Étreinte des flammes",
+      "auteur": "Patricia Briggs",
+      "couverture": "",
+      "resume": "Neuvième tome de la saga d'urban fantasy Mercy Thompson de Patricia Briggs, publié chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Humoristique"
+      ],
+      "infosComplementaires": {
+        "serie": "Mercy Thompson",
+        "tome": "Tome 9",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous",
+        "Faes & Fées"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "l-epreuve-du-silence",
+      "titre": "L'Épreuve du silence",
+      "auteur": "Patricia Briggs",
+      "couverture": "",
+      "resume": "Dixième tome de la série Mercy Thompson de Patricia Briggs, publié en français chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Found Family",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Humoristique"
+      ],
+      "infosComplementaires": {
+        "serie": "Mercy Thompson",
+        "tome": "Tome 10",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous",
+        "Vampires"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "le-souffle-du-mal",
+      "titre": "Le Souffle du mal",
+      "auteur": "Patricia Briggs",
+      "couverture": "",
+      "resume": "Onzième tome de la saga d'urban fantasy Mercy Thompson de Patricia Briggs, publié chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Gothique",
+        "Humoristique"
+      ],
+      "infosComplementaires": {
+        "serie": "Mercy Thompson",
+        "tome": "Tome 11",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous",
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "l-empreinte-de-la-fumee",
+      "titre": "L'Empreinte de la fumée",
+      "auteur": "Patricia Briggs",
+      "couverture": "",
+      "resume": "Douzième tome de la saga Mercy Thompson de Patricia Briggs, publié aux éditions Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Humoristique"
+      ],
+      "infosComplementaires": {
+        "serie": "Mercy Thompson",
+        "tome": "Tome 12",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous",
+        "Vampires",
+        "Faes & Fées"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-faucheuse-d-ames",
+      "titre": "La Faucheuse d'âmes",
+      "auteur": "Patricia Briggs",
+      "couverture": "",
+      "resume": "Treizième tome de la série d'urban fantasy Mercy Thompson de Patricia Briggs, publié chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Humoristique"
+      ],
+      "infosComplementaires": {
+        "serie": "Mercy Thompson",
+        "tome": "Tome 13",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous",
+        "Vampires",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "le-chant-de-l-hiver",
+      "titre": "Le Chant de l'hiver",
+      "auteur": "Patricia Briggs",
+      "couverture": "",
+      "resume": "Quatorzième tome de la saga d'urban fantasy Mercy Thompson de Patricia Briggs (Winter Lost), publié chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Faës"
+      ],
+      "tropes": [
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Féerique",
+        "Humoristique"
+      ],
+      "infosComplementaires": {
+        "serie": "Mercy Thompson",
+        "tome": "Tome 14",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous",
+        "Faes & Fées"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "ombres-mouvantes",
+      "titre": "Ombres mouvantes",
+      "auteur": "Patricia Briggs",
+      "couverture": "",
+      "resume": "Recueil de nouvelles officielles se déroulant dans l'univers de Mercy Thompson et Alpha & Oméga par Patricia Briggs (Shifting Shadows), publié chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy"
+      ],
+      "tropes": [
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Mercy Thompson",
+        "tome": "Recueil de nouvelles",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous",
+        "Faes & Fées",
+        "Vampires"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "magie-de-feu",
+      "titre": "Magie de feu",
+      "auteur": "Chloe Neill",
+      "couverture": "",
+      "resume": "Premier tome de la trilogie d'urban fantasy de Chloe Neill (Dark Elite / Firespell) publiée chez Milady, situé dans un pensionnat de Chicago où opèrent des chasseurs de créatures surnaturelles.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Magie",
+        "Sorcières"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Automnale",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Élus des ténèbres",
+        "tome": "Tome 1 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Sorcières & Mages",
+        "Démons & Anges"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "marque-de-l-ombre",
+      "titre": "Marque de l'ombre",
+      "auteur": "Chloe Neill",
+      "couverture": "",
+      "resume": "Deuxième tome de la trilogie d'urban fantasy Les Élus des ténèbres de Chloe Neill, publié aux éditions Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Magie",
+        "Sorcières"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Automnale",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Élus des ténèbres",
+        "tome": "Tome 2 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Sorcières & Mages",
+        "Démons & Anges"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "coup-du-sort",
+      "titre": "Coup du sort",
+      "auteur": "Chloe Neill",
+      "couverture": "",
+      "resume": "Troisième et dernier tome de la trilogie d'urban fantasy Les Élus des ténèbres de Chloe Neill, publié chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Magie",
+        "Sorcières"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Élus des ténèbres",
+        "tome": "Tome 3 (Trilogie terminée)",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Sorcières & Mages",
+        "Démons & Anges"
+      ],
+      "spicy": 1
+    },
+    {
+      "id": "mords-un-autre-jour",
+      "titre": "Mords un autre jour",
+      "auteur": "Chloe Neill",
+      "couverture": "",
+      "resume": "Huitième tome de la saga d'urban fantasy Les Vampires de Chicago de Chloe Neill, publié chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Vampires de Chicago",
+        "tome": "Tome 8",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Vampires",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "une-morsure-ne-suffit-pas",
+      "titre": "Une morsure ne suffit pas",
+      "auteur": "Chloe Neill",
+      "couverture": "",
+      "resume": "Neuvième tome de la série d'urban fantasy Les Vampires de Chicago de Chloe Neill, publié chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Vampires de Chicago",
+        "tome": "Tome 9",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Vampires",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-morsure-n-est-pas-une-fin",
+      "titre": "La Morsure n'est pas une fin",
+      "auteur": "Chloe Neill",
+      "couverture": "",
+      "resume": "Dixième tome de la saga Les Vampires de Chicago de Chloe Neill, publié aux éditions Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Vampires de Chicago",
+        "tome": "Tome 10",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Vampires",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "la-morsure-est-notre-affaire",
+      "titre": "La Morsure est notre affaire",
+      "auteur": "Chloe Neill",
+      "couverture": "",
+      "resume": "Onzième tome de la série Les Vampires de Chicago de Chloe Neill, publié chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Vampires de Chicago",
+        "tome": "Tome 11",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Vampires",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "demain-ne-mord-jamais",
+      "titre": "Demain ne mord jamais",
+      "auteur": "Chloe Neill",
+      "couverture": "",
+      "resume": "Douzième tome de la saga d'urban fantasy Les Vampires de Chicago de Chloe Neill, publié chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Vampires de Chicago",
+        "tome": "Tome 12",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "creatures": [
+        "Vampires",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "les-morsures-sont-eternelles",
+      "titre": "Les Morsures sont éternelles",
+      "auteur": "Chloe Neill",
+      "couverture": "",
+      "resume": "Treizième et dernier tome de la série principale Les Vampires de Chicago de Chloe Neill, publié aux éditions Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Vampires"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Gothique"
+      ],
+      "infosComplementaires": {
+        "serie": "Les Vampires de Chicago",
+        "tome": "Tome 13 (Final)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "creatures": [
+        "Vampires",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "lacrimosa",
+      "titre": "Lacrimosa",
+      "auteur": "Alice Scarling",
+      "couverture": "",
+      "resume": "Premier tome de la série de dark urban fantasy d'Alice Scarling, publié aux éditions Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Requiem",
+        "tome": "Tome 1",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle",
+      "creatures": [
+        "Vampires",
+        "Démons & Anges"
+      ],
+      "spicy": 2
+    },
+    {
+      "id": "dies-irae",
+      "titre": "Dies Irae",
+      "auteur": "Alice Scarling",
+      "couverture": "",
+      "resume": "Deuxième tome de la série de dark urban fantasy d'Alice Scarling, publié chez Milady.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-11",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Romantasy"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "infosComplementaires": {
+        "serie": "Requiem",
+        "tome": "Tome 2",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "creatures": [
+        "Vampires",
+        "Démons & Anges"
+      ],
+      "spicy": 2
     }
   ]
 }

@@ -230,29 +230,31 @@ function scoreGoogleBookMatch(
   const cleanedDesc = cleanHtmlDescription(info.description);
   if (!isValidSummary(cleanedDesc)) return -1;
 
-  let score = 0;
-
-  if (info.language === 'fr') score += 5;
+  let relevance = 0;
 
   const itemTitle = normalizeText(
     `${info.title ?? ''} ${info.subtitle ?? ''}`,
   );
   if (normTitle && itemTitle.includes(normTitle)) {
-    score += 10;
+    relevance += 10;
   } else if (normTitle) {
     const titleWords = normTitle.split(/\s+/).filter((w) => w.length >= 3);
     const matchingWords = titleWords.filter((w) => itemTitle.includes(w));
     if (titleWords.length > 0 && matchingWords.length / titleWords.length >= 0.5) {
-      score += 5;
+      relevance += 5;
     }
   }
 
   const authorsText = normalizeText((info.authors ?? []).join(' '));
   if (normAuthorLast && authorsText.includes(normAuthorLast)) {
-    score += 10;
+    relevance += 10;
   }
 
-  return score;
+  // Reject unrelated results that match neither the title nor the author
+  if (relevance === 0) return -1;
+
+  const langBonus = info.language === 'fr' ? 5 : 0;
+  return relevance + langBonus;
 }
 
 export function extractBestGoogleDescription(
@@ -279,7 +281,7 @@ export function extractBestGoogleDescription(
     }
   }
 
-  if (bestText && bestScore >= 5) {
+  if (bestText && bestScore >= 10) {
     return bestText;
   }
   return null;

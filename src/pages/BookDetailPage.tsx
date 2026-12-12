@@ -34,8 +34,10 @@ export function BookDetailPage() {
     return getSimilarBooks(livre, data.livres, 4);
   }, [livre, data.livres]);
 
+  const normalizedAuthor = livre ? formatPublicAuthor(livre.auteur) : '';
+
   const [officialSummary, setOfficialSummary] = useState<string | null>(() =>
-    livre ? getCachedOfficialSummary(livre.titre, livre.auteur) : null,
+    livre ? getCachedOfficialSummary(livre.titre, normalizedAuthor) : null,
   );
 
   useEffect(() => {
@@ -44,12 +46,12 @@ export function BookDetailPage() {
       return;
     }
 
-    const cached = getCachedOfficialSummary(livre.titre, livre.auteur);
+    const cached = getCachedOfficialSummary(livre.titre, normalizedAuthor);
     setOfficialSummary(cached);
     if (cached) return;
 
     let cancelled = false;
-    fetchOfficialBookSummary(livre.titre, livre.auteur).then((found) => {
+    fetchOfficialBookSummary(livre.titre, normalizedAuthor).then((found) => {
       if (!cancelled && found) {
         setOfficialSummary(found);
       }
@@ -58,7 +60,7 @@ export function BookDetailPage() {
     return () => {
       cancelled = true;
     };
-  }, [livre?.id, livre?.titre, livre?.auteur]);
+  }, [livre?.id, livre?.titre, normalizedAuthor]);
 
   if (!livre) {
     return (

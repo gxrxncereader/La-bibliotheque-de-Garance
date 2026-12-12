@@ -5,6 +5,7 @@ import {
   COVER_CACHE_KEY,
   fetchAutoBookCover,
   getCachedCoverUrl,
+  normalizeFullTitleForCoverSearch,
   removeCoverCacheEntry,
 } from '../utils/coverLookup';
 import {formatPublicAuthor, normalizeText} from '../utils/libraryEngine';
@@ -13,7 +14,11 @@ interface BookCoverProps {
   livre: Pick<
     Livre,
     'titre' | 'auteur' | 'couverture' | 'genrePrincipal' | 'exemple' | 'motifReliure'
-  > & {editeur?: string};
+  > & {
+    id?: string;
+    editeur?: string;
+    infosComplementaires?: Livre['infosComplementaires'];
+  };
   size?: 'sm' | 'md' | 'lg';
   className?: string;
 }
@@ -191,11 +196,13 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
   const containerRef = useRef<HTMLDivElement | null>(null);
   const grainId = useId();
   const cleanAuthor = formatPublicAuthor(livre.auteur);
+  const fullVolumeTitle = normalizeFullTitleForCoverSearch(livre.titre);
+  const volumeHint = livre.infosComplementaires?.tome;
   const explicitCover = (livre.couverture ?? '').trim();
 
   const [autoCoverUrl, setAutoCoverUrl] = useState<string | null>(() => {
     if (explicitCover) return null;
-    const cached = getCachedCoverUrl(livre.titre, cleanAuthor);
+    const cached = getCachedCoverUrl(fullVolumeTitle, cleanAuthor);
     return cached.hit ? cached.url : null;
   });
   const [imageError, setImageError] = useState(false);
@@ -234,16 +241,22 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
   useEffect(() => {
     if (explicitCover) {
       setAutoCoverUrl(null);
+      setImageError(false);
       return;
     }
 
-    const cached = getCachedCoverUrl(livre.titre, cleanAuthor);
+    const cached = getCachedCoverUrl(fullVolumeTitle, cleanAuthor);
     if (cached.hit && cached.url) {
+      setImageError(false);
       setAutoCoverUrl(cached.url);
       return;
     }
 
-    if (!livre.titre.trim() || livre.titre === 'Titre du livre') {
+    // Immediately clear any previous book's cover so navigating between volumes never shows a stale image
+    setAutoCoverUrl(null);
+    setImageError(false);
+
+    if (!fullVolumeTitle || fullVolumeTitle === 'Titre du livre') {
       return;
     }
 
@@ -253,8 +266,9 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
     const triggerLookup = () => {
       if (started || cancelled) return;
       started = true;
-      fetchAutoBookCover(livre.titre, cleanAuthor, {
+      fetchAutoBookCover(fullVolumeTitle, cleanAuthor, {
         editeur: livre.editeur,
+        tome: volumeHint,
       }).then((found) => {
         if (!cancelled && found) {
           setImageError(false);
@@ -294,7 +308,15 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
       cancelled = true;
       observer.disconnect();
     };
-  }, [explicitCover, livre.titre, cleanAuthor, livre.editeur, size, refreshNonce]);
+  }, [
+    explicitCover,
+    fullVolumeTitle,
+    cleanAuthor,
+    livre.editeur,
+    volumeHint,
+    size,
+    refreshNonce,
+  ]);
 
   const handleImageFailure = () => {
     // If an upgraded Google Books zoom=2 fails, step back to zoom=1 once before fallback
@@ -303,7 +325,7 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
       return;
     }
     if (!explicitCover) {
-      removeCoverCacheEntry(livre.titre, cleanAuthor);
+      removeCoverCacheEntry(fullVolumeTitle, cleanAuthor);
     }
     setImageError(true);
   };

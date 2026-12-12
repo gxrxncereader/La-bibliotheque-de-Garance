@@ -149,7 +149,7 @@ export function BookDetailPage() {
           {/* Left Column: Framed Book Cover & Archival Accession Sheet */}
           <div className="lg:col-span-4 space-y-6">
             <div className="mx-auto max-w-[300px] lg:max-w-none folio-frame-light bg-[#FCFBF7] p-3.5">
-              <BookCover livre={livre} size="lg" />
+              <BookCover key={livre.id} livre={livre} size="lg" />
             </div>
 
             {/* Archival Definition List */}

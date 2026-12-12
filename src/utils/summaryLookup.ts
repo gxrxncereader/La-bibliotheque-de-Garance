@@ -9,10 +9,12 @@ let memoryCache: SummaryCacheMap | null = null;
 const inFlight = new Map<string, Promise<string | null>>();
 
 export interface GoogleBooksItem {
+  id?: string;
   volumeInfo?: {
     title?: string;
     subtitle?: string;
     authors?: string[];
+    publisher?: string;
     description?: string;
     language?: string;
     imageLinks?: Record<string, string>;

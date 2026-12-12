@@ -321,6 +321,7 @@ export function BookFormModal({
     try {
       const found = await fetchAutoBookCover(titre.trim(), auteur.trim(), {
         editeur: editeur.trim(),
+        tome: tome.trim(),
         force: true,
       });
       if (found) {
@@ -586,6 +587,7 @@ export function BookFormModal({
                     genrePrincipal: genrePrincipal || 'Fantasy',
                     exemple,
                     motifReliure,
+                    infosComplementaires: tome.trim() ? {tome: tome.trim()} : undefined,
                   }}
                   size="md"
                 />

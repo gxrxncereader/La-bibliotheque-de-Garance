@@ -20327,7 +20327,9 @@
         "Féerique",
         "Épique"
       ],
-      "geographie": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
       "creatures": [
         "Dragons",
         "Sorcières & Mages"
@@ -21410,7 +21412,9 @@
       "ambiances": [
         "Estivale",
         "Botanique",
-        "Épique"
+        "Épique",
+        "Mythologie grecque",
+        "Antique"
       ],
       "geographie": [],
       "creatures": [
@@ -21554,7 +21558,8 @@
       "ambiances": [
         "Hivernale",
         "Gothique",
-        "Épique"
+        "Épique",
+        "Mythologie nordique"
       ],
       "geographie": [],
       "creatures": [
@@ -21594,7 +21599,8 @@
       "ambiances": [
         "Hivernale",
         "Gothique",
-        "Épique"
+        "Épique",
+        "Mythologie nordique"
       ],
       "geographie": [],
       "creatures": [
@@ -21634,7 +21640,8 @@
       "ambiances": [
         "Hivernale",
         "Gothique",
-        "Épique"
+        "Épique",
+        "Mythologie nordique"
       ],
       "geographie": [],
       "creatures": [
@@ -21985,9 +21992,12 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale"
+        "Estivale",
+        "Antique"
       ],
-      "geographie": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
@@ -22023,9 +22033,12 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale"
+        "Estivale",
+        "Antique"
       ],
-      "geographie": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
@@ -22061,9 +22074,12 @@
       ],
       "ambiances": [
         "Épique",
-        "Hivernale"
+        "Hivernale",
+        "Antique"
       ],
-      "geographie": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
       "creatures": [
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"

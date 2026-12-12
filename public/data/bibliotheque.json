@@ -1,5 +1,5 @@
 {
-  "version": "2.7",
+  "version": "2.10",
   "misAJourLe": "2026-12-11",
   "taxonomie": {
     "genres": [
@@ -6941,7 +6941,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "Dark Fantasy",
-        "High Fantasy"
+        "High Fantasy",
+        "Faës"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -6954,8 +6955,8 @@
         "Gothique"
       ],
       "infosComplementaires": {
-        "serie": "The Fallen",
-        "tome": "Tome 1",
+        "serie": "Gilded City",
+        "tome": "Tome 2",
         "langue": "Français",
         "publicCible": "New Adult"
       },
@@ -6963,8 +6964,9 @@
       "exemple": false,
       "motifReliure": "dragon",
       "creatures": [
-        "Sorcières & Mages",
-        "Monstres"
+        "Faes & Fées",
+        "Monstres",
+        "Fantômes & Esprits"
       ],
       "spicy": 2
     },
@@ -6979,7 +6981,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "Dark Fantasy",
-        "High Fantasy"
+        "High Fantasy",
+        "Faës"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -6992,8 +6995,8 @@
         "Gothique"
       ],
       "infosComplementaires": {
-        "serie": "The Fallen",
-        "tome": "Tome 2",
+        "serie": "Gilded City",
+        "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "New Adult"
       },
@@ -7001,8 +7004,9 @@
       "exemple": false,
       "motifReliure": "fleur",
       "creatures": [
-        "Sorcières & Mages",
-        "Monstres"
+        "Faes & Fées",
+        "Monstres",
+        "Fantômes & Esprits"
       ],
       "spicy": 2
     },
@@ -7190,8 +7194,7 @@
       "exemple": false,
       "motifReliure": "epee",
       "creatures": [
-        "Sorcières & Mages",
-        "Démons & Anges"
+        "Sorcières & Mages"
       ],
       "spicy": 2
     },
@@ -7331,11 +7334,10 @@
       ],
       "ambiances": [
         "Gothique",
-        "Dark Academia",
         "Automnale"
       ],
       "infosComplementaires": {
-        "serie": "Anathema",
+        "serie": "Les Bois Dévoreurs",
         "tome": "Tome 2",
         "langue": "Français",
         "publicCible": "New Adult"
@@ -7344,9 +7346,10 @@
       "exemple": false,
       "motifReliure": "epee",
       "creatures": [
-        "Démons & Anges",
+        "Sorcières & Mages",
         "Monstres",
-        "Sorcières & Mages"
+        "Fantômes & Esprits",
+        "Démons & Anges"
       ],
       "spicy": 3
     },
@@ -7361,7 +7364,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "Dark Fantasy",
-        "High Fantasy"
+        "High Fantasy",
+        "Vampires"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -7385,7 +7389,7 @@
       "exemple": false,
       "motifReliure": "grimoire",
       "creatures": [
-        "Loups-garous",
+        "Vampires",
         "Monstres"
       ],
       "spicy": 3
@@ -7401,7 +7405,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "Dark Fantasy",
-        "High Fantasy"
+        "High Fantasy",
+        "Vampires"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -7423,7 +7428,7 @@
       "exemple": false,
       "motifReliure": "dragon",
       "creatures": [
-        "Loups-garous",
+        "Vampires",
         "Monstres"
       ],
       "spicy": 3
@@ -8355,7 +8360,7 @@
       "exemple": false,
       "motifReliure": "couronne",
       "creatures": [],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "reckless",
@@ -8390,7 +8395,7 @@
       "exemple": false,
       "motifReliure": "cle",
       "creatures": [],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "fearless",
@@ -8424,7 +8429,7 @@
       "exemple": false,
       "motifReliure": "lanterne",
       "creatures": [],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "divines-rivalites",
@@ -8446,8 +8451,7 @@
       ],
       "ambiances": [
         "Automnale",
-        "Épique",
-        "Gothique"
+        "Épique"
       ],
       "infosComplementaires": {
         "serie": "Lettres d'enchantement",
@@ -8461,7 +8465,7 @@
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "ruthless-vows",
@@ -8483,8 +8487,7 @@
       ],
       "ambiances": [
         "Automnale",
-        "Épique",
-        "Gothique"
+        "Épique"
       ],
       "infosComplementaires": {
         "serie": "Lettres d'enchantement",
@@ -8498,7 +8501,7 @@
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "une-fenetre-sur-les-tenebres",
@@ -8800,7 +8803,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "la-traitresse-de-la-couronne",
@@ -8824,7 +8827,7 @@
       ],
       "ambiances": [
         "Épique",
-        "Gothique"
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "The Prison Healer",
@@ -8838,7 +8841,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "la-princesse-rebelle",
@@ -8876,7 +8879,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "le-sang-de-la-trahison",
@@ -8914,7 +8917,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "serpent-dove",
@@ -8939,8 +8942,7 @@
       ],
       "ambiances": [
         "Automnale",
-        "Gothique",
-        "Humoristique"
+        "Gothique"
       ],
       "infosComplementaires": {
         "serie": "Serpent & Dove",
@@ -8954,7 +8956,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 2
+      "spicy": 0
     },
     {
       "id": "blood-honey",
@@ -8993,7 +8995,7 @@
         "Sorcières & Mages",
         "Loups-garous"
       ],
-      "spicy": 2
+      "spicy": 0
     },
     {
       "id": "gods-monsters",
@@ -9033,7 +9035,7 @@
         "Vampires",
         "Loups-garous"
       ],
-      "spicy": 2
+      "spicy": 0
     },
     {
       "id": "le-voile-ecarlate",
@@ -9149,8 +9151,7 @@
       "motifReliure": "cle",
       "creatures": [
         "Faes & Fées",
-        "Métamorphes",
-        "Dragons"
+        "Métamorphes"
       ],
       "spicy": 2
     },
@@ -9225,8 +9226,7 @@
       "motifReliure": "astrolabe",
       "creatures": [
         "Faes & Fées",
-        "Métamorphes",
-        "Dragons"
+        "Métamorphes"
       ],
       "spicy": 3
     },
@@ -9853,7 +9853,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "les-serpents-argentes",
@@ -9890,7 +9890,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "les-creatures-de-bronze",
@@ -9927,7 +9927,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "la-cite-de-laiton",
@@ -10030,6 +10030,7 @@
       ],
       "ambiances": [
         "Monde arabe & Perse",
+        "Afrique du Nord",
         "Estivale",
         "Épique"
       ],
@@ -10081,7 +10082,7 @@
       "exemple": false,
       "motifReliure": "astrolabe",
       "creatures": [],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "le-trone-des-automae",
@@ -10115,7 +10116,7 @@
       "exemple": false,
       "motifReliure": "couronne",
       "creatures": [],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "gilded",
@@ -10155,7 +10156,7 @@
         "Monstres",
         "Faes & Fées"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "cursed",
@@ -10194,7 +10195,7 @@
         "Monstres",
         "Faes & Fées"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "les-guerrieres-au-sang-dore",
@@ -10231,7 +10232,7 @@
         "Dieux & Créatures mythiques",
         "Monstres"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "les-filles-de-la-deesse",
@@ -10268,7 +10269,7 @@
         "Dieux & Créatures mythiques",
         "Monstres"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "la-malediction-des-guerrieres",
@@ -10305,7 +10306,7 @@
         "Dieux & Créatures mythiques",
         "Monstres"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "l-ascension-de-camelot",
@@ -10345,7 +10346,7 @@
         "Sorcières & Mages",
         "Dragons"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "la-trahison-de-camelot",
@@ -10384,7 +10385,7 @@
         "Sorcières & Mages",
         "Dragons"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "la-malediction-d-excalibur",
@@ -10423,7 +10424,7 @@
         "Sorcières & Mages",
         "Dragons"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "l-appel-de-la-lune",
@@ -10484,7 +10485,7 @@
       ],
       "ambiances": [
         "Humoristique",
-        "Gothique"
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "Mercy Thompson",
@@ -10559,8 +10560,8 @@
         "Small Town"
       ],
       "ambiances": [
-        "Gothique",
-        "Humoristique"
+        "Humoristique",
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "Mercy Thompson",
@@ -10707,8 +10708,8 @@
         "Small Town"
       ],
       "ambiances": [
-        "Gothique",
-        "Humoristique"
+        "Humoristique",
+        "Épique"
       ],
       "infosComplementaires": {
         "serie": "Mercy Thompson",
@@ -10781,8 +10782,8 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Gothique",
-        "Humoristique"
+        "Humoristique",
+        "Hivernale"
       ],
       "infosComplementaires": {
         "serie": "Mercy Thompson",
@@ -10819,8 +10820,8 @@
       ],
       "ambiances": [
         "Féerique",
-        "Gothique",
-        "Humoristique"
+        "Humoristique",
+        "Épique"
       ],
       "infosComplementaires": {
         "serie": "Mercy Thompson",
@@ -10857,8 +10858,9 @@
         "Small Town"
       ],
       "ambiances": [
-        "Gothique",
-        "Humoristique"
+        "Féerique",
+        "Humoristique",
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "Mercy Thompson",
@@ -10895,8 +10897,9 @@
         "Small Town"
       ],
       "ambiances": [
-        "Gothique",
-        "Humoristique"
+        "Humoristique",
+        "Automnale",
+        "Épique"
       ],
       "infosComplementaires": {
         "serie": "Mercy Thompson",
@@ -11027,7 +11030,7 @@
         "Sorcières & Mages",
         "Démons & Anges"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "marque-de-l-ombre",
@@ -11066,7 +11069,7 @@
         "Sorcières & Mages",
         "Démons & Anges"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "coup-du-sort",
@@ -11103,7 +11106,7 @@
         "Sorcières & Mages",
         "Démons & Anges"
       ],
-      "spicy": 1
+      "spicy": 0
     },
     {
       "id": "mords-un-autre-jour",
@@ -11125,7 +11128,7 @@
       ],
       "ambiances": [
         "Humoristique",
-        "Gothique"
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "Les Vampires de Chicago",
@@ -11162,7 +11165,7 @@
       ],
       "ambiances": [
         "Humoristique",
-        "Gothique"
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "Les Vampires de Chicago",
@@ -11199,7 +11202,7 @@
       ],
       "ambiances": [
         "Humoristique",
-        "Gothique"
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "Les Vampires de Chicago",
@@ -11236,7 +11239,7 @@
       ],
       "ambiances": [
         "Humoristique",
-        "Gothique"
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "Les Vampires de Chicago",
@@ -11273,7 +11276,7 @@
       ],
       "ambiances": [
         "Humoristique",
-        "Gothique"
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "Les Vampires de Chicago",
@@ -11310,7 +11313,7 @@
       ],
       "ambiances": [
         "Humoristique",
-        "Gothique"
+        "Automnale"
       ],
       "infosComplementaires": {
         "serie": "Les Vampires de Chicago",
@@ -11793,16 +11796,14 @@
         "Found Family"
       ],
       "ambiances": [
-        "Afrique du Nord",
-        "Monde arabe & Perse",
+        "Estivale",
         "Féerique",
         "Épique"
       ],
       "creatures": [
-        "Sorcières & Mages",
-        "Dieux & Créatures mythiques"
+        "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "La Tisseuse de Mélodies",
         "tome": "Tome 1",
@@ -11832,15 +11833,13 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Afrique du Nord",
-        "Monde arabe & Perse",
+        "Estivale",
         "Épique"
       ],
       "creatures": [
-        "Sorcières & Mages",
-        "Dieux & Créatures mythiques"
+        "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "La Tisseuse de Mélodies",
         "tome": "Tome 2",
@@ -12025,7 +12024,7 @@
       ],
       "creatures": [
         "Sorcières & Mages",
-        "Démons & Anges"
+        "Dieux & Créatures mythiques"
       ],
       "spicy": 2,
       "infosComplementaires": {
@@ -12044,9 +12043,9 @@
       "resume": "Roman de romantasy sombre d'Ana Evernight publié chez Plumes du Web.",
       "editeur": "Plumes du Web",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "Romantasy",
+      "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "High Fantasy",
+        "Romantasy",
         "Dark Fantasy"
       ],
       "tropes": [
@@ -12057,16 +12056,17 @@
       ],
       "ambiances": [
         "Gothique",
-        "Épique"
+        "Estivale"
       ],
       "creatures": [
-        "Sorcières & Mages",
         "Démons & Anges"
       ],
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "serie": "Black Feathers",
+        "tome": "Tome 1"
       },
       "selection": false,
       "exemple": false,
@@ -12082,7 +12082,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "High Fantasy"
+        "High Fantasy",
+        "Intrigues politiques"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -12090,13 +12091,10 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Féerique",
-        "Épique"
+        "Épique",
+        "Automnale"
       ],
-      "creatures": [
-        "Faes & Fées",
-        "Sorcières & Mages"
-      ],
+      "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
@@ -12623,7 +12621,7 @@
         "Sorcières & Mages",
         "Démons & Anges"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Le Royaume des damnés",
         "tome": "Tome 1",
@@ -12733,7 +12731,7 @@
         "Épique"
       ],
       "creatures": [],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Défier la nuit",
         "tome": "Tome 1",
@@ -12769,7 +12767,7 @@
         "Épique"
       ],
       "creatures": [],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Défier la nuit",
         "tome": "Tome 2",
@@ -12803,7 +12801,7 @@
         "Épique"
       ],
       "creatures": [],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Défier la nuit",
         "tome": "Tome 3",
@@ -12842,7 +12840,7 @@
         "Sorcières & Mages",
         "Monstres"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "La Malédiction d'Emberfall",
         "tome": "Tome 1",
@@ -12879,7 +12877,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "La Malédiction d'Emberfall",
         "tome": "Tome 2",
@@ -12915,7 +12913,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "La Malédiction d'Emberfall",
         "tome": "Tome 3",
@@ -12944,13 +12942,14 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Féerique",
+        "Automnale",
         "Épique"
       ],
       "creatures": [
+        "Monstres",
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Young Adult"
@@ -12985,7 +12984,7 @@
         "Dragons",
         "Dieux & Créatures mythiques"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "The Divine Traitors",
         "tome": "Tome 1",
@@ -13643,7 +13642,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "Dark Fantasy",
-        "High Fantasy"
+        "High Fantasy",
+        "Medieval Fantasy"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -13657,8 +13657,7 @@
         "Épique"
       ],
       "creatures": [
-        "Sorcières & Mages",
-        "Démons & Anges"
+        "Sorcières & Mages"
       ],
       "spicy": 2,
       "infosComplementaires": {
@@ -13682,7 +13681,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "Dark Fantasy",
-        "High Fantasy"
+        "High Fantasy",
+        "Medieval Fantasy"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -13696,8 +13696,7 @@
         "Épique"
       ],
       "creatures": [
-        "Sorcières & Mages",
-        "Démons & Anges"
+        "Sorcières & Mages"
       ],
       "spicy": 3,
       "infosComplementaires": {
@@ -13939,15 +13938,15 @@
     {
       "id": "les-reines-infames-tome-1",
       "titre": "Les Reines infâmes, tome 1 : La Bibliothèque de la reine sorcière",
-      "auteur": "Sarah Rees Brennan",
+      "auteur": "Stephanie Burgis",
       "couverture": "",
-      "resume": "Premier tome de la série de fantasy Les Reines infâmes de Sarah Rees Brennan, publié aux éditions Korrigan.",
+      "resume": "Premier tome de la série de cozy romantasy Les Reines infâmes de Stephanie Burgis (publiée chez Korrigan), dans lequel la reine sorcière Saskia engage un mystérieux bibliothécaire qui s'avère être un archiduc impérial en cavale.",
       "editeur": "Korrigan",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Cozy Fantasy",
       "tags": [
         "Romantasy",
-        "Dark Fantasy"
+        "High Fantasy"
       ],
       "tropes": [
         "Morally Grey",
@@ -13956,12 +13955,11 @@
       ],
       "ambiances": [
         "Féerique",
-        "Gothique",
+        "Cozy",
         "Humoristique"
       ],
       "creatures": [
-        "Sorcières & Mages",
-        "Faes & Fées"
+        "Sorcières & Mages"
       ],
       "spicy": 1,
       "infosComplementaires": {
@@ -13977,15 +13975,15 @@
     {
       "id": "les-reines-infames-tome-2",
       "titre": "Les Reines infâmes, tome 2 : L'Enchantement de la Reine Faé",
-      "auteur": "Sarah Rees Brennan",
+      "auteur": "Stephanie Burgis",
       "couverture": "",
-      "resume": "Deuxième tome de la série de fantasy Les Reines infâmes de Sarah Rees Brennan, publié aux éditions Korrigan.",
+      "resume": "Deuxième tome de la série de cozy romantasy Les Reines infâmes de Stephanie Burgis (publiée chez Korrigan), mêlant humour, magie et intrigues royales dans le royaume voisin des Faés.",
       "editeur": "Korrigan",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Cozy Fantasy",
       "tags": [
         "Romantasy",
-        "Dark Fantasy"
+        "High Fantasy"
       ],
       "tropes": [
         "Morally Grey",
@@ -13994,7 +13992,7 @@
       ],
       "ambiances": [
         "Féerique",
-        "Gothique",
+        "Cozy",
         "Humoristique"
       ],
       "creatures": [
@@ -14020,9 +14018,8 @@
       "resume": "Premier tome de la série de dark fantasy satirique Le Temps de l'acier de Sarah Rees Brennan, publié aux éditions Korrigan.",
       "editeur": "Korrigan",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "Dark Fantasy",
+      "genrePrincipal": "High Fantasy",
       "tags": [
-        "High Fantasy",
         "Romantasy"
       ],
       "tropes": [
@@ -14032,8 +14029,8 @@
       ],
       "ambiances": [
         "Humoristique",
-        "Gothique",
-        "Épique"
+        "Épique",
+        "Féerique"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -14053,7 +14050,7 @@
     {
       "id": "les-fables-de-la-fileuse-tome-1",
       "titre": "Les Fables de la Fileuse, tome 1 : La Maison du Fléau",
-      "auteur": "Maxyme M. Martineau",
+      "auteur": "Maxym M. Martineau",
       "couverture": "",
       "resume": "Premier tome de la série de dark fantasy Les Fables de la Fileuse de Maxyme M. Martineau, publié aux éditions Korrigan.",
       "editeur": "Korrigan",
@@ -14072,11 +14069,11 @@
       "ambiances": [
         "Gothique",
         "Automnale",
-        "Épique"
+        "Féerique"
       ],
       "creatures": [
-        "Sorcières & Mages",
-        "Monstres"
+        "Faes & Fées",
+        "Sorcières & Mages"
       ],
       "spicy": 2,
       "infosComplementaires": {
@@ -14895,14 +14892,14 @@
     {
       "id": "heritiers-du-solstice-tome-1",
       "titre": "Héritiers du solstice, tome 1 : Au crépuscule de l'hiver",
-      "auteur": "Florie Marie F.",
+      "auteur": "Marie F. Florie",
       "couverture": "",
       "resume": "Premier tome de la série de romantasy Héritiers du solstice de Florie Marie F., publié aux Éditions Bookmark.",
       "editeur": "Éditions Bookmark",
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "High Fantasy"
+        "Urban Fantasy"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -14911,11 +14908,10 @@
       ],
       "ambiances": [
         "Hivernale",
-        "Féerique",
+        "Estivale",
         "Épique"
       ],
       "creatures": [
-        "Faes & Fées",
         "Sorcières & Mages"
       ],
       "spicy": 2,
@@ -14932,14 +14928,14 @@
     {
       "id": "heritiers-du-solstice-tome-2",
       "titre": "Héritiers du solstice, tome 2 : Le Cycle des saisons",
-      "auteur": "Florie Marie F.",
+      "auteur": "Marie F. Florie",
       "couverture": "",
       "resume": "Deuxième tome de la série de romantasy Héritiers du solstice de Florie Marie F., publié aux Éditions Bookmark.",
       "editeur": "Éditions Bookmark",
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "High Fantasy"
+        "Urban Fantasy"
       ],
       "tropes": [
         "Slow Burn",
@@ -14949,11 +14945,11 @@
       "ambiances": [
         "Hivernale",
         "Printanière",
-        "Féerique",
+        "Estivale",
+        "Automnale",
         "Épique"
       ],
       "creatures": [
-        "Faes & Fées",
         "Sorcières & Mages"
       ],
       "spicy": 2,
@@ -14987,11 +14983,10 @@
       ],
       "ambiances": [
         "Hivernale",
+        "Estivale",
         "Épique"
       ],
-      "creatures": [
-        "Sorcières & Mages"
-      ],
+      "creatures": [],
       "spicy": 1,
       "infosComplementaires": {
         "serie": "Accords corrompus",
@@ -15025,9 +15020,7 @@
         "Hivernale",
         "Épique"
       ],
-      "creatures": [
-        "Sorcières & Mages"
-      ],
+      "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
         "serie": "Accords corrompus",
@@ -15061,9 +15054,7 @@
         "Estivale",
         "Épique"
       ],
-      "creatures": [
-        "Sorcières & Mages"
-      ],
+      "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
         "serie": "Accords corrompus",
@@ -15093,11 +15084,11 @@
         "Morally Grey"
       ],
       "ambiances": [
+        "Hivernale",
+        "Estivale",
         "Épique"
       ],
-      "creatures": [
-        "Sorcières & Mages"
-      ],
+      "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
         "serie": "Accords corrompus",

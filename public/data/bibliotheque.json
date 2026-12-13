@@ -5468,222 +5468,6 @@
       "motifReliure": "fleur"
     },
     {
-      "id": "demigods-academy-annee-1-zeus",
-      "titre": "Demigods Academy, année 1 : Zeus",
-      "auteur": "Elisa S. Amore et Kiera Legend",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/ef/71/d6/ef71d67a-151e-3c09-2e60-b57c84b84b98/9782017241836-001-x.jpeg/600x900bb.jpg",
-      "resume": "Premier tome de la saga Demigods Academy d'Elisa S. Amore et Kiera Legend chez Hachette Romans, se déroulant dans une académie secrète formant les descendants des dieux grecs.",
-      "editeur": "Hachette Romans",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "Urban Fantasy",
-      "tags": [
-        "Low Fantasy",
-        "Romantasy",
-        "Young Adult",
-        "Mythologie"
-      ],
-      "tropes": [
-        "Enemies to Lovers",
-        "Slow Burn",
-        "Found Family",
-        "Forbidden Love"
-      ],
-      "ambiances": [
-        "Dark Academia",
-        "Épique",
-        "Mythologie grecque"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Dieux & Créatures mythiques",
-        "Monstres"
-      ],
-      "spicy": 0,
-      "infosComplementaires": {
-        "serie": "Demigods Academy",
-        "tome": "Année 1",
-        "langue": "Français",
-        "publicCible": "Young Adult"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "epee"
-    },
-    {
-      "id": "demigods-academy-annee-2-hades",
-      "titre": "Demigods Academy, année 2 : Hadès",
-      "auteur": "Elisa S. Amore et Kiera Legend",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/d3/e9/1f/d3e91fd9-60d8-1f3a-943c-053dce0e8c9e/9782017241911-001-x.jpeg/600x900bb.jpg",
-      "resume": "Deuxième tome de la série Demigods Academy d'Elisa S. Amore et Kiera Legend, publié chez Hachette Romans.",
-      "editeur": "Hachette Romans",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "Urban Fantasy",
-      "tags": [
-        "Low Fantasy",
-        "Romantasy",
-        "Young Adult",
-        "Mythologie"
-      ],
-      "tropes": [
-        "Enemies to Lovers",
-        "Slow Burn",
-        "Found Family",
-        "Forbidden Love"
-      ],
-      "ambiances": [
-        "Dark Academia",
-        "Épique",
-        "Mythologie grecque"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Dieux & Créatures mythiques",
-        "Monstres"
-      ],
-      "spicy": 0,
-      "infosComplementaires": {
-        "serie": "Demigods Academy",
-        "tome": "Année 2",
-        "langue": "Français",
-        "publicCible": "Young Adult"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "grimoire"
-    },
-    {
-      "id": "demigods-academy-annee-3-aphrodite",
-      "titre": "Demigods Academy, année 3 : Aphrodite",
-      "auteur": "Elisa S. Amore et Kiera Legend",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cb/b9/e9/cbb9e989-b1a8-8744-c08c-a2478d992c9f/9782017241928-001-x.jpeg/600x900bb.jpg",
-      "resume": "Troisième tome de la saga mythologique Demigods Academy d'Elisa S. Amore et Kiera Legend, publié chez Hachette Romans.",
-      "editeur": "Hachette Romans",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "Urban Fantasy",
-      "tags": [
-        "Low Fantasy",
-        "Romantasy",
-        "Young Adult",
-        "Mythologie"
-      ],
-      "tropes": [
-        "Slow Burn",
-        "Found Family",
-        "Forbidden Love",
-        "Enemies to Lovers"
-      ],
-      "ambiances": [
-        "Dark Academia",
-        "Épique",
-        "Printanière",
-        "Mythologie grecque"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Dieux & Créatures mythiques",
-        "Monstres"
-      ],
-      "spicy": 0,
-      "infosComplementaires": {
-        "serie": "Demigods Academy",
-        "tome": "Année 3",
-        "langue": "Français",
-        "publicCible": "Young Adult"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "dragon"
-    },
-    {
-      "id": "demigods-academy-tome-4-le-fil-de-la-vie",
-      "titre": "Demigods Academy, tome 4 : Le Fil de la vie",
-      "auteur": "Elisa S. Amore et Kiera Legend",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/75/2f/02/752f026d-55ff-c0bd-6760-3e44dc009848/9782017301950-001-x.jpeg/600x900bb.jpg",
-      "resume": "Quatrième tome de la série Demigods Academy d'Elisa S. Amore et Kiera Legend, publié en France aux éditions Hachette Romans.",
-      "editeur": "Hachette Romans",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "Urban Fantasy",
-      "tags": [
-        "Low Fantasy",
-        "Romantasy",
-        "Young Adult",
-        "Mythologie"
-      ],
-      "tropes": [
-        "Slow Burn",
-        "Found Family",
-        "Forbidden Love"
-      ],
-      "ambiances": [
-        "Dark Academia",
-        "Épique",
-        "Automnale",
-        "Mythologie grecque"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Dieux & Créatures mythiques",
-        "Monstres"
-      ],
-      "spicy": 0,
-      "infosComplementaires": {
-        "serie": "Demigods Academy",
-        "tome": "Tome 4",
-        "langue": "Français",
-        "publicCible": "Young Adult"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "fleur"
-    },
-    {
-      "id": "demigods-academy-tome-5-le-jour-funeste",
-      "titre": "Demigods Academy, tome 5 : Le Jour funeste",
-      "auteur": "Elisa S. Amore et Kiera Legend",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bc/d3/b0/bcd3b09e-77cc-9f0f-ee53-b41bcd6c800a/9782017301974-001-x.jpeg/600x900bb.jpg",
-      "resume": "Cinquième tome de la saga Demigods Academy d'Elisa S. Amore et Kiera Legend, publié chez Hachette Romans.",
-      "editeur": "Hachette Romans",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "Urban Fantasy",
-      "tags": [
-        "Low Fantasy",
-        "Romantasy",
-        "Epic Fantasy",
-        "Young Adult",
-        "Mythologie"
-      ],
-      "tropes": [
-        "Slow Burn",
-        "Found Family",
-        "Forbidden Love"
-      ],
-      "ambiances": [
-        "Dark Academia",
-        "Épique",
-        "Mythologie grecque"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Dieux & Créatures mythiques",
-        "Monstres"
-      ],
-      "spicy": 0,
-      "infosComplementaires": {
-        "serie": "Demigods Academy",
-        "tome": "Tome 5",
-        "langue": "Français",
-        "publicCible": "Young Adult"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "epee"
-    },
-    {
       "id": "havenfall-tome-1",
       "titre": "Havenfall, tome 1",
       "auteur": "Sara Holland",
@@ -6340,47 +6124,6 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
-    },
-    {
-      "id": "la-maison-aux-pattes-de-poulet",
-      "titre": "La Maison aux pattes de poulet",
-      "auteur": "GennaRose Nethercott",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/d5/d9/10/d5d910b8-9a7a-f888-7484-5c7eb841c5fb/9782226492395.jpg/600x900bb.jpg",
-      "resume": "Roman de GennaRose Nethercott (Thistlefoot) chez Albin Michel Imaginaire, dans lequel un frère et une sœur héritent de la légendaire maison sur pattes de poulet de Baba Yaga.",
-      "editeur": "Albin Michel Imaginaire",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "Urban Fantasy",
-      "tags": [
-        "Low Fantasy",
-        "Adulte",
-        "Contes"
-      ],
-      "tropes": [
-        "Réécriture de conte",
-        "Found Family"
-      ],
-      "ambiances": [
-        "Automnale",
-        "Féerique",
-        "Gothique"
-      ],
-      "geographie": [
-        "Europe de l'Est & Slave"
-      ],
-      "creatures": [
-        "Sorcières & Mages",
-        "Fantômes & Esprits"
-      ],
-      "spicy": 0,
-      "infosComplementaires": {
-        "tome": "One-shot",
-        "langue": "Français",
-        "publicCible": "Adulte"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "grimoire"
     },
     {
       "id": "la-dame-renard",
@@ -10783,7 +10526,7 @@
       "id": "la-cite-de-laiton",
       "titre": "La Cité de laiton",
       "auteur": "S.A. Chakraborty",
-      "couverture": "https://products-images.di-static.com/image/book/9782378760649-475x500-1.jpg",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/911pTsvLjFS._SL1500_.jpg",
       "resume": "Dans le Caire du XVIIIe siècle, Nahri, une jeune orpheline et escroc rusée, gagne sa vie grâce à de faux rituels de guérison tout en dissimulant un don bien réel qu'elle ne comprend pas. Lors d'une escroquerie qui tourne mal, elle invoque par accident Dara, un redoutable guerrier djinn surgi des légendes. Poursuivie par des créatures meurtrières, Nahri n'a d'autre choix que de fuir sa ville natale aux côtés de ce mystérieux protecteur pour rejoindre Daevabad, la légendaire cité de laiton. Derrière ses remparts enchantés, elle découvre un monde de faste et de haines ancestrales entre tribus rivales, où la vérité sur ses propres origines pourrait déclencher une guerre.",
       "editeur": "De Saxus",
       "dateAjout": "2026-12-11",
@@ -10814,12 +10557,14 @@
       "spicy": 1,
       "infosComplementaires": {
         "serie": "La Trilogie de Daevabad",
-        "tome": "Tome 1 (Trilogie terminée)",
+        "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "La Trilogie de Daevabad",
+      "tome": 1,
       "coupDeCoeur": false,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
     },
@@ -30589,87 +30334,6 @@
       },
       "serie": "La Trilogie de la Bibliothèque",
       "tome": 3,
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "grimoire"
-    },
-    {
-      "id": "wicked-la-veritable-histoire-de-la-mechante-sorciere-de-l-ouest",
-      "titre": "Wicked : la Véritable Histoire de la Méchante Sorcière de l’Ouest",
-      "auteur": "Gregory Maguire",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/55/6b/fe/556bfe63-4fc9-56ed-bbf3-4b1167db1368/9791028117498-001-x.jpeg/600x900bb.jpg",
-      "resume": "Dans Le Magicien d'Oz, Dorothy triomphe de la Méchante Sorcière de l'Ouest. Mais nous n'avions que cette version de l'histoire...\n\nQui est vraiment cette mystérieuse sorcière ? Est-elle donc si méchante ? Comment a-t-elle hérité de cette terrible réputation ?\nEt si c'était elle, la véritable héroïne du monde d'Oz ?\n\nOuvrez ce livre et vous découvrirez enfin la merveilleuse et terrible vérité. Quels que soient vos souvenirs de ce chef-d'œuvre qu'est Le Magicien d'Oz, vous serez passionné et touché par le destin incroyable de cette femme au courage exceptionnel.\n\nEntrez dans un monde fantastique si riche et si vivant que vous ne verrez plus jamais les contes de la même manière...",
-      "editeur": "Bragelonne",
-      "dateAjout": "2026-12-13",
-      "genrePrincipal": "High Fantasy",
-      "tags": [
-        "Dark Fantasy",
-        "Adulte"
-      ],
-      "tropes": [
-        "Réécriture de conte",
-        "Morally Grey",
-        "Forbidden Love"
-      ],
-      "ambiances": [
-        "Féerique",
-        "Gothique"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Sorcières & Mages"
-      ],
-      "spicy": 1,
-      "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
-        "serie": "Wicked",
-        "tome": "Tome 1",
-        "anneeParution": "2024"
-      },
-      "serie": "Wicked",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "grimoire"
-    },
-    {
-      "id": "son-of-a-witch-la-veritable-suite-de-wicked",
-      "titre": "Son of a Witch : la Véritable Suite de Wicked",
-      "auteur": "Gregory Maguire",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/bd/47/ce/bd47ce0e-c6a1-0a55-d29b-c4d65b5f7d1d/9791028113681-001-x.jpeg/600x900bb.jpg",
-      "resume": "Au pays d'Oz, le jeune adolescent, Liir, a été vu pour la dernière fois dissimulé dans un recoin poussiéreux de Kiamo Ko, le fameux jour où Dorothy a éliminé la Sorcière. Quelques années plus tard, meurtri et plongé dans le coma, il est soigné au Cloître de Sainte-Glinda par une novice prénommée Candèle qui use de ses talents musicaux pour le faire voyager dans ses souvenirs. Quelle puissance ténébreuse a laissé Liir dans cet état ? Est-il vraiment le fils d'Elphaba ? Il a le balai et la cape de la Sorcière, certes, mais qu'en est-il de ses pouvoirs ? Alors que le pays d'Oz, après le départ du Magicien, traverse une période d'instabilité politique ouvrant la voie à toutes sortes d'ambitions, Liir parviendra-t-il à survivre assez longtemps pour devenir adulte ?",
-      "editeur": "Bragelonne",
-      "dateAjout": "2026-12-13",
-      "genrePrincipal": "High Fantasy",
-      "tags": [
-        "Dark Fantasy",
-        "Adulte"
-      ],
-      "tropes": [
-        "Réécriture de conte",
-        "Morally Grey"
-      ],
-      "ambiances": [
-        "Féerique",
-        "Gothique"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Sorcières & Mages"
-      ],
-      "spicy": 1,
-      "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
-        "serie": "Wicked",
-        "tome": "Tome 2",
-        "anneeParution": "2025"
-      },
-      "serie": "Wicked",
-      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,

@@ -422,7 +422,7 @@
       "id": "cour-de-corbeaux-et-de-ruine",
       "titre": "Cour de Corbeaux et de Ruine",
       "auteur": "Eliza Raine",
-      "couverture": "https://cdn1.booknode.com/book_cover/5124/full/reine-de-lombre-tome-1-cour-de-corbeaux-et-de-ruine-5123842.jpg",
+      "couverture": "https://cdn.shopify.com/s/files/1/0086/0681/0159/files/9791038167599_3D_fdf622c7-367f-4573-a6a1-58166aa8b5e5.jpg?v=1764077293",
       "resume": "Reyna a toujours été la captive précieuse de la Cour d'Or. Lorsqu'une armée surgit pour renverser le palais, elle croit enfin toucher du doigt sa liberté — jusqu'à ce qu'elle soit enlevée par le sombre prince de la Cour d'Ombre, son pire cauchemar. Il la réclame, elle, une simple humaine marquée par une rune interdite. Liés contre leur gré par un pacte et une promesse de mariage qui pourraient bien précipiter la ruine de leur monde, ces deux ennemis jurés doivent affronter magie, complots et une attirance brûlante.",
       "editeur": "Éditions Bookmark",
       "dateAjout": "2026-12-04",
@@ -455,12 +455,10 @@
       "spicy": 2,
       "infosComplementaires": {
         "serie": "Cour de Corbeaux et de Ruine",
-        "tome": "Tome 1",
+        "tome": "Tome 1 (Série)",
         "langue": "Français",
         "publicCible": "Adulte"
       },
-      "serie": "Cour de Corbeaux et de Ruine",
-      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -470,7 +468,7 @@
       "id": "cour-d-avarice-et-d-or",
       "titre": "Cour d'avarice et d'or",
       "auteur": "Eliza Raine",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71o8hjz066L._SL1360_.jpg",
+      "couverture": "https://cdn.shopify.com/s/files/1/0086/0681/0159/files/9791038167612_3D_44b9707b-63bb-47b2-af12-278ea8d81880.jpg?v=1776429493",
       "resume": "À la Cour des Ombres, survivre est un art, mais aimer est un jeu encore plus dangereux. Alors que les menaces se multiplient autour de Reyna et du mystérieux prince des ombres qui l'a kidnappée — entre monstres morts-vivants, reine folle, malédictions magiques et secrets ancestraux —, tout semble ligué pour abréger leurs jours. Contrainte de collaborer avec celui qu'elle prenait pour un monstre, Reyna découvre un souverain bien différent des rumeurs, et comprend bientôt qu'elle n'est pas la seule à dissimuler sa véritable identité.",
       "editeur": "Éditions Bookmark",
       "dateAjout": "2026-12-03",
@@ -502,12 +500,10 @@
       "spicy": 2,
       "infosComplementaires": {
         "serie": "Cour de Corbeaux et de Ruine",
-        "tome": "Tome 2",
+        "tome": "Tome 2 (Série)",
         "langue": "Français",
         "publicCible": "Adulte"
       },
-      "serie": "Cour de Corbeaux et de Ruine",
-      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -897,17 +893,15 @@
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Le Retour de Sahin",
-        "tome": "Tome 1",
+        "tome": "Livre 1 (Duologie terminée)",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
-      "serie": "Le Retour de Sahin",
-      "tome": 1,
-      "coupDeCoeur": true,
-      "selection": true,
+      "coupDeCoeur": false,
+      "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
     },
@@ -2068,6 +2062,49 @@
       "motifReliure": "couronne"
     },
     {
+      "id": "bitten",
+      "titre": "Bitten",
+      "auteur": "Kelley Armstrong",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/13/34/eb/1334eba9-6b6e-9c1b-0bcc-0ab4fd843dcb/9780748108596.jpg/600x900bb.jpg",
+      "resume": "Elena Michaels est la seule femme loup-garou connue au monde, un secret qu'elle s'efforce de fuir en menant une vie ordinaire de journaliste à Toronto. Mais lorsque des loups renégats commettent une série de meurtres près du domaine ancestral de Stonehaven, le chef de sa meute la rappelle pour traquer les coupables. Revenir sur ses terres signifie affronter un danger mortel, mais aussi Clay, l'homme fascinant et imprévisible qui l'a mordue et qu'elle n'a jamais réussi à oublier.",
+      "editeur": "Rageot",
+      "dateAjout": "2026-10-27",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte",
+        "Magie"
+      ],
+      "tropes": [
+        "Second Chance",
+        "Forced Proximity",
+        "Morally Grey",
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Femmes de l'Autremonde",
+        "tome": "Tome 1 (Série terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
       "id": "la-petite-boutique-de-sortileges",
       "titre": "La Petite Boutique de sortilèges",
       "auteur": "Sarah Beth Durst",
@@ -2419,7 +2456,7 @@
       "id": "un-pacte-avec-le-roi-elfe",
       "titre": "Un pacte avec le roi elfe",
       "auteur": "Elise Kova",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5b/7f/a3/5b7fa3b6-be1e-2880-ad12-7f8d5975871b/9782362316470-001-x.jpeg/600x900bb.jpg",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/816qeYxHJJL._SL1500_.jpg",
       "resume": "Depuis trois mille ans, un pacte ancien oblige le village de Capton à offrir une jeune femme pour devenir la reine humaine des elfes de Midscape. Herboriste dévouée, Luella pensait échapper à ce destin, jusqu'à ce que le roi Eldas vienne la réclamer en personne et l'emporte dans un royaume splendide mais mourant. Face à un souverain aussi froid que mystérieux, Luella découvre que la survie de deux mondes dépend de sa magie et d'une alliance qui éveille peu à peu leur cœur.",
       "editeur": "Big Bang",
       "dateAjout": "2026-10-18",
@@ -2453,10 +2490,12 @@
       "spicy": 1,
       "infosComplementaires": {
         "serie": "Married to magic",
-        "tome": "Tome 1 (Série de romans indépendants)",
+        "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Young Adult"
       },
+      "serie": "Married to magic",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -2466,9 +2505,9 @@
       "id": "une-danse-avec-le-prince-fae",
       "titre": "Une danse avec le prince faé",
       "auteur": "Elise Kova",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/33/96/1b/33961bbd-99ef-eee8-0100-00cdc2026138/9782362314285-001-x.jpeg/600x900bb.jpg",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81oZmvxOrbL._SL1500_.jpg",
       "resume": "Traitée comme une servante par sa belle-mère depuis la mort de son père, Katria rêve de liberté jusqu'au jour où elle est vendue en mariage à Lord Fen, un prince faé entouré de rumeurs inquiétantes. Conduite dans un château enchanté de l'autre côté du Voile, elle découvre qu'un mystère pèse sur son époux et qu'elle devra survivre aux épreuves nocturnes d'un bal faé pour réclamer son propre destin. Cette réécriture sombre et féerique de Cendrillon mêle magie, intrigues et romance envoûtante.",
-      "editeur": "Milady",
+      "editeur": "Big Bang",
       "dateAjout": "2026-10-17",
       "genrePrincipal": "Romantasy",
       "tags": [
@@ -2497,10 +2536,12 @@
       "spicy": 1,
       "infosComplementaires": {
         "serie": "Married to Magic",
-        "tome": "Tome 2 (Série de romans indépendants)",
+        "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Young Adult"
       },
+      "serie": "Married to Magic",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -4439,6 +4480,7 @@
       "ambiances": [
         "Féerique",
         "Printanière",
+        "Automnale",
         "Épique"
       ],
       "geographie": [],
@@ -4448,12 +4490,10 @@
       "spicy": 1,
       "infosComplementaires": {
         "serie": "Univers Divines Rivalités",
-        "tome": "Prélude",
+        "tome": "Préquel (One-shot)",
         "langue": "Français",
         "publicCible": "Adulte"
       },
-      "serie": "Univers Divines Rivalités",
-      "tome": 0,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -5530,6 +5570,7 @@
       "ambiances": [
         "Dark Academia",
         "Épique",
+        "Printanière",
         "Mythologie grecque"
       ],
       "geographie": [],
@@ -5540,12 +5581,10 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Demigods Academy",
-        "tome": "Tome 3",
+        "tome": "Année 3",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
-      "serie": "Demigods Academy",
-      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -5723,126 +5762,6 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
-    },
-    {
-      "id": "chasseurs-d-eclairs-tome-1-le-capitaine-disparu",
-      "titre": "Chasseurs d'éclairs, tome 1 : Le Capitaine disparu",
-      "auteur": "Abigaëlle Michel",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/84/cc/fe/84ccfeb8-5d47-65e8-1a37-6df77460412e/9782017203100-001-x.jpeg/600x900bb.jpg",
-      "resume": "Premier tome de la trilogie d'aventure et de fantasy Chasseurs d'éclairs d'Abigaëlle Michel, publiée aux éditions Hachette Romans.",
-      "editeur": "Hachette Romans",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
-      "tags": [
-        "Steampunk",
-        "Epic Fantasy",
-        "Young Adult",
-        "Pirates"
-      ],
-      "tropes": [
-        "Found Family",
-        "Forced Proximity",
-        "Slow Burn"
-      ],
-      "ambiances": [
-        "Épique"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Dieux & Créatures mythiques",
-        "Sorcières & Mages"
-      ],
-      "spicy": 0,
-      "infosComplementaires": {
-        "serie": "Chasseurs d'éclairs",
-        "tome": "Tome 1 (Trilogie terminée)",
-        "langue": "Français",
-        "publicCible": "Young Adult"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "fleur"
-    },
-    {
-      "id": "chasseurs-d-eclairs-tome-2-les-joyaux-d-ellenis",
-      "titre": "Chasseurs d'éclairs, tome 2 : Les Joyaux d'Ellenis",
-      "auteur": "Abigaëlle Michel",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6f/1c/5a/6f1c5a48-2ced-c6a3-620f-67bfc215c57a/9782017203117-001-x.jpeg/600x900bb.jpg",
-      "resume": "Deuxième tome de la trilogie Chasseurs d'éclairs d'Abigaëlle Michel, édité chez Hachette Romans.",
-      "editeur": "Hachette Romans",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
-      "tags": [
-        "Steampunk",
-        "Epic Fantasy",
-        "Young Adult",
-        "Pirates"
-      ],
-      "tropes": [
-        "Found Family",
-        "Slow Burn",
-        "Forced Proximity"
-      ],
-      "ambiances": [
-        "Épique"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Dieux & Créatures mythiques",
-        "Sorcières & Mages"
-      ],
-      "spicy": 0,
-      "infosComplementaires": {
-        "serie": "Chasseurs d'éclairs",
-        "tome": "Tome 2 (Trilogie terminée)",
-        "langue": "Français",
-        "publicCible": "Young Adult"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "epee"
-    },
-    {
-      "id": "chasseurs-d-eclairs-tome-3-le-maitre-des-tempetes",
-      "titre": "Chasseurs d'éclairs, tome 3 : Le Maître des tempêtes",
-      "auteur": "Abigaëlle Michel",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/51/d3/c5/51d3c594-2931-77d8-a399-435cc46c3bbd/9782017203124-001-x.jpeg/600x900bb.jpg",
-      "resume": "Troisième et dernier tome de la trilogie de fantasy Chasseurs d'éclairs d'Abigaëlle Michel, publié chez Hachette Romans.",
-      "editeur": "Hachette Romans",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
-      "tags": [
-        "Steampunk",
-        "Epic Fantasy",
-        "Young Adult",
-        "Pirates"
-      ],
-      "tropes": [
-        "Found Family",
-        "Slow Burn"
-      ],
-      "ambiances": [
-        "Épique",
-        "Automnale"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Dieux & Créatures mythiques",
-        "Sorcières & Mages"
-      ],
-      "spicy": 0,
-      "infosComplementaires": {
-        "serie": "Chasseurs d'éclairs",
-        "tome": "Tome 3 (Trilogie terminée)",
-        "langue": "Français",
-        "publicCible": "Young Adult"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "grimoire"
     },
     {
       "id": "l-arche-ou-le-dernier-reve-d-iris",
@@ -6294,47 +6213,6 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
-    },
-    {
-      "id": "la-maison-aux-pattes-de-poulet",
-      "titre": "La Maison aux pattes de poulet",
-      "auteur": "GennaRose Nethercott",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/d5/d9/10/d5d910b8-9a7a-f888-7484-5c7eb841c5fb/9782226492395.jpg/600x900bb.jpg",
-      "resume": "Roman de GennaRose Nethercott (Thistlefoot) chez Albin Michel Imaginaire, dans lequel un frère et une sœur héritent de la légendaire maison sur pattes de poulet de Baba Yaga.",
-      "editeur": "Albin Michel Imaginaire",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "Urban Fantasy",
-      "tags": [
-        "Low Fantasy",
-        "Adulte",
-        "Contes"
-      ],
-      "tropes": [
-        "Réécriture de conte",
-        "Found Family"
-      ],
-      "ambiances": [
-        "Automnale",
-        "Féerique",
-        "Gothique"
-      ],
-      "geographie": [
-        "Europe de l'Est & Slave"
-      ],
-      "creatures": [
-        "Sorcières & Mages",
-        "Fantômes & Esprits"
-      ],
-      "spicy": 0,
-      "infosComplementaires": {
-        "tome": "One-shot",
-        "langue": "Français",
-        "publicCible": "Adulte"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "grimoire"
     },
     {
       "id": "la-dame-renard",
@@ -9454,13 +9332,17 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
+        "Romantasy",
+        "Cozy Fantasy",
         "Adulte",
         "Romance MM"
       ],
       "tropes": [
-        "Slow Burn"
+        "Slow Burn",
+        "Found Family"
       ],
       "ambiances": [
+        "Cozy",
         "Antique"
       ],
       "geographie": [],
@@ -9468,12 +9350,10 @@
       "spicy": 2,
       "infosComplementaires": {
         "serie": "Prince Captif",
-        "tome": "Tome 3.5",
+        "tome": "Tome 3.5 (Recueil de nouvelles)",
         "langue": "Français",
         "publicCible": "Adulte"
       },
-      "serie": "Prince Captif",
-      "tome": 3.5,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -10395,6 +10275,7 @@
       "ambiances": [
         "Gothique",
         "Botanique",
+        "Printanière",
         "Mythologie grecque"
       ],
       "geographie": [],
@@ -10404,12 +10285,10 @@
       "spicy": 3,
       "infosComplementaires": {
         "serie": "Hadès et Perséphone",
-        "tome": "Tome 1",
+        "tome": "Tome 1 (A Touch of Darkness)",
         "langue": "Français",
         "publicCible": "Adulte"
       },
-      "serie": "Hadès et Perséphone",
-      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -10714,7 +10593,7 @@
       "id": "la-cite-de-laiton",
       "titre": "La Cité de laiton",
       "auteur": "S.A. Chakraborty",
-      "couverture": "https://products-images.di-static.com/image/book/9782378760649-475x500-1.jpg",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/911pTsvLjFS._SL1500_.jpg",
       "resume": "Dans le Caire du XVIIIe siècle, Nahri, une jeune orpheline et escroc rusée, gagne sa vie grâce à de faux rituels de guérison tout en dissimulant un don bien réel qu'elle ne comprend pas. Lors d'une escroquerie qui tourne mal, elle invoque par accident Dara, un redoutable guerrier djinn surgi des légendes. Poursuivie par des créatures meurtrières, Nahri n'a d'autre choix que de fuir sa ville natale aux côtés de ce mystérieux protecteur pour rejoindre Daevabad, la légendaire cité de laiton. Derrière ses remparts enchantés, elle découvre un monde de faste et de haines ancestrales entre tribus rivales, où la vérité sur ses propres origines pourrait déclencher une guerre.",
       "editeur": "De Saxus",
       "dateAjout": "2026-12-11",
@@ -10745,10 +10624,12 @@
       "spicy": 1,
       "infosComplementaires": {
         "serie": "La Trilogie de Daevabad",
-        "tome": "Tome 1 (Trilogie terminée)",
+        "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "La Trilogie de Daevabad",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
@@ -10921,7 +10802,7 @@
       "id": "gilded",
       "titre": "Gilded",
       "auteur": "Marissa Meyer",
-      "couverture": "https://m.media-amazon.com/images/I/61Cwoy6ACxL._AC_UF1000,1000_QL80_.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9782378762711-475x500-1.jpg",
       "resume": "Marquée dès avant sa naissance par le dieu des histoires et des mensonges, Serilda, jeune fille de meunier aux yeux marqués de roues dorées, possède un don irrésistible pour inventer des récits fantastiques qui lui valent la méfiance de son village. Un soir de pleine lune, l'un de ses mensonges attire l'attention du cruel Roi des Aulnes, seigneur de la Chasse sauvage, qui la croit capable de filer la paille en or. Enfermée au château d'Adalheid et menacée de mort si elle échoue avant l'aube, Serilda invoque par désespoir Gild, un mystérieux garçon fantôme lié au château, qui accepte de l'aider en échange d'un prix. Au fil des nuits maudites, tandis qu'un lien profond se tisse entre eux, la jeune fille perce les sombres secrets du château et la véritable malice du roi.",
       "editeur": "De Saxus",
       "dateAjout": "2026-12-11",
@@ -10951,12 +10832,10 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Gilded",
-        "tome": "Tome 1",
+        "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
-      "serie": "Gilded",
-      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -10966,7 +10845,7 @@
       "id": "cursed",
       "titre": "Cursed",
       "auteur": "Marissa Meyer",
-      "couverture": "https://m.media-amazon.com/images/I/61f2querVdL._AC_UF1000,1000_QL80_.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9782378763503-475x500-1.jpg",
       "resume": "Prisonnière au cœur du château hanté d'Adalheid en tant que reine malgré elle du Roi des Aulnes, Serilda doit redoubler de ruse pour survivre et protéger les enfants enlevés à son village. Aux côtés de Gild, dont l'esprit reste enchaîné aux murs de la forteresse, elle s'efforce de lever le voile sur le passé humain oublié du jeune homme et sur les malédictions qui les emprisonnent. Mais le sinistre souverain prépare son ultime forfait : capturer les dieux lors de la Lune sans fin afin d'abattre le voile séparant le monde des mortels de celui des ténèbres. Serilda et Gild engagent alors une course contre la montre désespérée pour déjouer ses plans et sauver leur avenir.",
       "editeur": "De Saxus",
       "dateAjout": "2026-12-11",
@@ -10995,12 +10874,10 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Gilded",
-        "tome": "Tome 2",
+        "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
-      "serie": "Gilded",
-      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -11873,131 +11750,6 @@
       "motifReliure": "astrolabe"
     },
     {
-      "id": "magie-de-feu",
-      "titre": "Magie de feu",
-      "auteur": "Chloe Neill",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/03/c6/1a/03c61a62-58d0-0dd3-8c94-5174d3c20225/9782820504050-001-x.jpeg/600x900bb.jpg",
-      "resume": "À seize ans, Lily Parker est envoyée par ses parents dans le prestigieux pensionnat Sainte-Sophia de Chicago, où elle pensait simplement devoir affronter les moqueries des élèves les plus huppés. Elle découvre pourtant que sa nouvelle colocataire, l'énigmatique Scout, appartient à un monde secret peuplé de clans magiques, d'Adeptes et de redoutables Faucheurs. Lorsque Lily réalise qu'elle possède elle-même un puissant don lié au feu, son quotidien bascule au cœur de rivalités ancestrales. Entre les couloirs du lycée et les ruelles obscures de Chicago, elle devra apprendre à maîtriser sa magie pour survivre aux dangers qui la guettent.",
-      "editeur": "Milady",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "Urban Fantasy",
-      "tags": [
-        "Low Fantasy",
-        "Romantasy",
-        "Young Adult",
-        "Magie",
-        "Sorcières"
-      ],
-      "tropes": [
-        "Slow Burn",
-        "Found Family",
-        "Forced Proximity"
-      ],
-      "ambiances": [
-        "Dark Academia",
-        "Automnale"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Sorcières & Mages",
-        "Démons & Anges"
-      ],
-      "spicy": 0,
-      "infosComplementaires": {
-        "serie": "Les Élus des ténèbres",
-        "tome": "Tome 1 (Trilogie terminée)",
-        "langue": "Français",
-        "publicCible": "Young Adult"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "couronne"
-    },
-    {
-      "id": "marque-de-l-ombre",
-      "titre": "Marque de l'ombre",
-      "auteur": "Chloe Neill",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/0c/e8/f2/0ce8f26d-da35-084a-43d2-72a9a6295f9b/9782820504647-001-x.jpeg/600x900bb.jpg",
-      "resume": "Désormais initiée aux secrets magiques qui se cachent derrière les façades de Chicago, Lily Parker tente de mener de front sa vie de lycéenne à Sainte-Sophia et son apprentissage de la magie du feu. Mais l'équilibre entre les clans vacille alors que de sombres créatures refont surface et que des adversaires tapis dans l'ombre multiplient les attaques. Épaulée par Scout et ses alliés, Lily doit approfondir la maîtrise de ses pouvoirs tout en déjouant les pièges tendus au sein même de l'élite magique de la ville. À mesure que le danger se rapproche de ses proches, chaque erreur menace de lui coûter la vie.",
-      "editeur": "Milady",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "Urban Fantasy",
-      "tags": [
-        "Low Fantasy",
-        "Romantasy",
-        "Young Adult",
-        "Magie",
-        "Sorcières"
-      ],
-      "tropes": [
-        "Slow Burn",
-        "Found Family",
-        "Forbidden Love"
-      ],
-      "ambiances": [
-        "Dark Academia",
-        "Automnale"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Sorcières & Mages",
-        "Démons & Anges"
-      ],
-      "spicy": 0,
-      "infosComplementaires": {
-        "serie": "Les Élus des ténèbres",
-        "tome": "Tome 2 (Trilogie terminée)",
-        "langue": "Français",
-        "publicCible": "Young Adult"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "cle"
-    },
-    {
-      "id": "coup-du-sort",
-      "titre": "Coup du sort",
-      "auteur": "Chloe Neill",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/13/5c/6c/135c6ca6-f0bf-b527-e608-5f90e5490ec9/9782820505477-001-x.jpeg/600x900bb.jpg",
-      "resume": "Un phénomène inexplicable frappe soudain Chicago, privant tous les Adeptes — et une partie des Faucheurs — de leurs pouvoirs magiques. Soudain vulnérable dans une ville où les ennemis de l'ombre profitent du chaos pour frapper, Lily refuse de rester impuissante et décide de découvrir l'origine de cette crise. Aux côtés de Scout et de ses compagnons, elle prend tous les risques, quitte à s'infiltrer directement en territoire ennemi. Pour restaurer la magie et protéger ceux qu'elle aime, Lily devra affronter le véritable instigateur de ce coup du sort dans une ultime bataille.",
-      "editeur": "Milady",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "Urban Fantasy",
-      "tags": [
-        "Low Fantasy",
-        "Romantasy",
-        "Young Adult",
-        "Magie",
-        "Sorcières"
-      ],
-      "tropes": [
-        "Slow Burn",
-        "Found Family"
-      ],
-      "ambiances": [
-        "Dark Academia",
-        "Automnale"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Sorcières & Mages",
-        "Démons & Anges"
-      ],
-      "spicy": 0,
-      "infosComplementaires": {
-        "serie": "Les Élus des ténèbres",
-        "tome": "Tome 3 (Trilogie terminée)",
-        "langue": "Français",
-        "publicCible": "Young Adult"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "lanterne"
-    },
-    {
       "id": "mords-un-autre-jour",
       "titre": "Mords un autre jour",
       "auteur": "Chloe Neill",
@@ -12243,132 +11995,6 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
-    },
-    {
-      "id": "lacrimosa",
-      "titre": "Lacrimosa",
-      "auteur": "Alice Scarling",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/69/78/42/69784240-9c9c-13c5-3814-62ec82323696/9782820516251-001-x.jpeg/600x900bb.jpg",
-      "resume": "Orpheline, ancienne novice, chanteuse dans un groupe de métal et chasseuse de vampires dans l'ombre, Sascha dissimule à ses amis le lourd secret qui a brisé sa vie : le massacre des religieuses qui l'ont élevée par des créatures de la nuit. Dotée d'un pouvoir aussi rare que pesant lui permettant de prendre possession du corps d'autrui par simple contact, elle s'en sert pour traquer sans relâche les suceurs de sang. Son existence bascule lorsqu'elle croise la route de Raphaël, un inconnu dangereux, fascinant et totalement immunisé contre son don. En lui proposant de l'aider à accomplir sa vengeance, ce dernier l'entraîne dans un conflit surnaturel bien plus vaste qu'elle ne l'aurait cru.",
-      "editeur": "Milady",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "Dark Fantasy",
-      "tags": [
-        "Urban Fantasy",
-        "Low Fantasy",
-        "Romantasy",
-        "Adulte"
-      ],
-      "tropes": [
-        "Enemies to Lovers",
-        "Morally Grey",
-        "Forbidden Love",
-        "Slow Burn"
-      ],
-      "ambiances": [
-        "Gothique",
-        "Automnale"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Vampires",
-        "Démons & Anges"
-      ],
-      "spicy": 2,
-      "infosComplementaires": {
-        "serie": "Requiem",
-        "tome": "Tome 1",
-        "langue": "Français",
-        "publicCible": "Adulte"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "cle"
-    },
-    {
-      "id": "dies-irae",
-      "titre": "Dies Irae",
-      "auteur": "Alice Scarling",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/51/b9/c9/51b9c9db-9865-474a-6d1a-af42c8113eb4/9782820517326-001-x.jpeg/600x900bb.jpg",
-      "resume": "Alors que Sascha espérait trouver la paix en levant le voile sur ses origines, la vérité se révèle bien plus terrifiante : elle est la fille de Lucifer et le héraut annoncé de l'Apocalypse. Après les événements dramatiques qui ont failli lui coûter la vie comme celle de Raphaël, l'homme qu'elle aime, le redoutable général démon Zekiel surgit au nom du Diable. Pour épargner la mort à Raphaël, Sascha accepte de se rendre et de suivre Zekiel dans un voyage sans retour vers les Enfers. Déchirée entre ses sentiments, ses démons intérieurs et son héritage sanglant, elle devra affronter sa véritable nature.",
-      "editeur": "Milady",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "Dark Fantasy",
-      "tags": [
-        "Urban Fantasy",
-        "Low Fantasy",
-        "Romantasy",
-        "Adulte"
-      ],
-      "tropes": [
-        "Enemies to Lovers",
-        "Morally Grey",
-        "Forbidden Love",
-        "Slow Burn"
-      ],
-      "ambiances": [
-        "Gothique",
-        "Automnale"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Vampires",
-        "Démons & Anges"
-      ],
-      "spicy": 2,
-      "infosComplementaires": {
-        "serie": "Requiem",
-        "tome": "Tome 2",
-        "langue": "Français",
-        "publicCible": "Adulte"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "lanterne"
-    },
-    {
-      "id": "agnus-dei",
-      "titre": "Agnus Dei",
-      "auteur": "Alice Scarling",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/27/f4/d4/27f4d480-7237-9911-4983-9a0b96efcefe/9782820519771-001-x.jpeg/600x900bb.jpg",
-      "resume": "Convaincue par son père que le salut du monde reposait entre ses mains, Sascha a commis l'irréparable en ouvrant les Bouches de l'Enfer et en précipitant l'humanité au bord du chaos. Désormais fugitive et marquée par son destin d'Antéchrist, écorchée par la culpabilité et par ses sentiments, elle lutte pour survivre dans un monde au seuil de la fin des temps. Prise entre l'ombre de Zekiel et son lien indéfectible avec Raphaël, Sascha n'a plus le droit à l'erreur. L'heure des choix ultimes a sonné pour solder les comptes de son passé et décider du sort de l'humanité.",
-      "editeur": "Milady",
-      "dateAjout": "2026-12-11",
-      "genrePrincipal": "Dark Fantasy",
-      "tags": [
-        "Urban Fantasy",
-        "Low Fantasy",
-        "Romantasy",
-        "Adulte"
-      ],
-      "tropes": [
-        "Enemies to Lovers",
-        "Morally Grey",
-        "Forbidden Love",
-        "Slow Burn"
-      ],
-      "ambiances": [
-        "Gothique",
-        "Automnale"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Vampires",
-        "Démons & Anges"
-      ],
-      "spicy": 2,
-      "infosComplementaires": {
-        "serie": "Requiem",
-        "tome": "Tome 3",
-        "langue": "Français",
-        "publicCible": "Adulte"
-      },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "epee"
     },
     {
       "id": "les-epreuves-de-la-reine-soleil",
@@ -12660,7 +12286,7 @@
       "id": "le-fracas-des-envolees-tome-1-le-brise-tempete",
       "titre": "Le Fracas des Envolées, tome 1 : Le Brise-Tempête",
       "auteur": "Nell Pfeiffer",
-      "couverture": "https://products-images.di-static.com/image/book/9782383495536-475x500-1.jpg",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/8102lnfovlL._SL1500_.jpg",
       "resume": "Dans un monde où deux continents se font face de part et d'autre de l'Aquilon, une tempête titanesque qu'aucun vaisseau n'a jamais traversée, Mia Aérondel a grandi dans l'ombre d'un drame familial. Résolue à laver l'honneur des siens, à sauver sa cousine et à percer le secret de la mort de ses parents, elle s'infiltre clandestinement à bord du Galéone, un somptueux dirigeable équipé d'une mystérieuse arme baptisée le Brise-Tempête. Entre salons fastueux et entrailles secrètes du navire, la jeune fille doit déjouer les complots et affronter la redoutable sorcière Skylar Volbrume ainsi que son énigmatique apprenti Hevell. Au cœur de cette traversée périlleuse, Mia devra choisir entre la vengeance et la liberté avant que l'Aquilon n'emporte tout.",
       "editeur": "Gulf Stream",
       "dateAjout": "2026-12-11",
@@ -12690,6 +12316,8 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "serie": "Le Fracas des Envolées",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -13411,7 +13039,8 @@
       ],
       "ambiances": [
         "Féerique",
-        "Botanique"
+        "Botanique",
+        "Printanière"
       ],
       "geographie": [],
       "creatures": [
@@ -13424,8 +13053,6 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
-      "serie": "Peau d'âme",
-      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -14768,7 +14395,7 @@
       "id": "mauvais-augure-tome-1",
       "titre": "Mauvais augure, tome 1 : Le Prix de la haine",
       "auteur": "Liz E. Myers",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/26/c8/4b/26c84b5f-0eb1-2be3-c155-f126ca21e882/9782385161354-001-x.jpeg/600x900bb.jpg",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/818Jiht0u9L._SL1500_.jpg",
       "resume": "En Occitanie au XVIe siècle, sur les rives du Tarn, la jeune Azalaïs grandit éprise de liberté et de savoir auprès de sa grand-mère, jusqu’au jour où une accusation de sorcellerie déchaîne contre les siens une vague de haine impitoyable. Contrainte de fuir pour survivre, elle croise à Tolosa la route de Kan, un voleur charismatique qui l’introduit dans les rouages de la pègre. Tandis qu’elle apprend à se forger une nouvelle existence tout en cachant ses pouvoirs, Azalaïs découvre que des secrets bien plus sombres menacent son équilibre fragile.",
       "editeur": "Korrigan",
       "dateAjout": "2026-12-11",
@@ -14801,6 +14428,8 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "Mauvais augure",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -15222,7 +14851,7 @@
       "id": "les-fables-de-la-fileuse-tome-1",
       "titre": "Les Fables de la Fileuse, tome 1 : La Maison du Fléau",
       "auteur": "Maxym M. Martineau",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81DmwNCE5HL._SL1500_.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9782385161644-475x500-1.jpg",
       "resume": "Dotée du pouvoir rare de guérir instantanément les blessures au prix d’un fragment de sa propre vie, Edira Brillwyn dissimule ses dons depuis toujours. Lorsque son frère contracte le Fléau, une maladie incurable qu’elle ne peut soigner seule, elle se résout à conclure un pacte avec les redoutables Immortels Fernglove : leur chef Orin accepte de ralentir le mal en échange de son installation dans leur manoir isolé. Entre le taciturne Orin et le séduisant Rorik, Edira découvre peu à peu que les sombres secrets enfouis derrière les murs des Fernglove pourraient s’avérer plus mortels encore que la maladie qui menace les siens.",
       "editeur": "Korrigan",
       "dateAjout": "2026-12-11",
@@ -15255,8 +14884,6 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
-      "serie": "Les Fables de la Fileuse",
-      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -17134,7 +16761,7 @@
       "id": "les-sorts-de-la-vie-et-de-la-mort-tome-1-modern-divination",
       "titre": "Les Sorts de la vie et de la mort, tome 1 : Modern Divination",
       "auteur": "Isabel Agajanian",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81O3YMyYzXL._SL1500_.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9782385161293-475x500-1.jpg",
       "resume": "À vingt-trois ans, la sorcière verte Aurelia Schwartz maintient un équilibre rigoureux entre ses brillantes études à Cambridge et sa pratique occulte secrète en s’imposant des règles strictes pour ne jamais se trahir. Tout bascule lorsque sa magie commence mystérieusement à décliner et qu’une vague de meurtres frappe la communauté sorcière, dépouillant les victimes de leurs pouvoirs. Témoin d’un crime lors d’un dîner mondain, Aurelia n’a d’autre choix que de s’allier à son arrogant rival académique, le sorcier Theodore Ingram, et de briser tous ses principes pour survivre.",
       "editeur": "Korrigan",
       "dateAjout": "2026-12-11",
@@ -17166,8 +16793,6 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
-      "serie": "Les Sorts de la vie et de la mort",
-      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -20146,7 +19771,7 @@
       "id": "les-loups-du-millenaire-tome-1",
       "titre": "Les Loups du Millénaire, tome 1",
       "auteur": "Sapir A. Englard",
-      "couverture": "https://m.media-amazon.com/images/I/81A1e28-ZIL._AC_UF1000,1000_QL80_.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9782755663372-475x500-1.jpg",
       "resume": "À dix-neuf ans, Sienna vit au sein de la meute de loups-garous de la côte Est, marquée par un passé douloureux qui l’empêche de faire confiance aux hommes. À l’approche de la Frénésie, période rituelle annuelle où chaque loup choisit son partenaire pour la vie, elle est bien décidée à se préserver et à garder ses distances. Mais sa rencontre magnétique avec Aiden, le charismatique Alpha dont l’autorité est contestée au sein de la meute, fait voler toutes ses résolutions en éclats.",
       "editeur": "Hugo Roman",
       "dateAjout": "2026-12-11",
@@ -20177,8 +19802,6 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
-      "serie": "Les Loups du Millénaire",
-      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -20594,7 +20217,7 @@
       "auteur": "Elise Kova",
       "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/8d/01/2d/8d012dec-2e48-6293-2d92-a4db4a4ae7d0/9782362316135-001-x.jpeg/600x900bb.jpg",
       "resume": "Demoiselle de la forge de son village, Floriane consacre sa vie à façonner les armes destinées aux chasseurs chargés de protéger les humains contre les créatures de la nuit. Lors de la nuit fatidique de la Lune de Sang, elle se jette dans la bataille pour sauver son frère face au redoutable seigneur vampire Ruvan et à ses troupes. Mais au lieu de la tuer, Ruvan la lie à lui par un rituel de sang car il la croit capable de briser la malédiction qui frappe son peuple, plongeant Floriane dans un dilemme déchirant entre loyauté envers les siens et vérités troublantes sur son ennemi.",
-      "editeur": "Milady",
+      "editeur": "Big Bang",
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
@@ -20619,11 +20242,13 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
-        "serie": "Mariés à la magie",
+        "serie": "Married to magic",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Young Adult"
       },
+      "serie": "Married to magic",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -20635,7 +20260,7 @@
       "auteur": "Elise Kova",
       "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/06/d0/59/06d0595f-2424-da1e-c1da-0c353e99daed/9782362318528-001-x.jpeg/600x900bb.jpg",
       "resume": "Cinq ans après avoir conclu un pacte avec un mystérieux triton pour fuir un mariage toxique, Victoria est devenue une capitaine de navire respectée et redoutée sur toutes les mers. Mais lorsque son ancien mari menace sa famille, le peuple des abysses réclame sa dette et l’entraîne au cœur des Mers éternelles, où elle découvre que les sirènes comptent la sacrifier pour apaiser un dieu en colère. Déterminée à survivre et à protéger les siens, Victoria conclut un nouveau marché risqué avec le séduisant Duc des mers, au fil d’une alliance où le danger attise une passion inattendue.",
-      "editeur": "Milady",
+      "editeur": "Big Bang",
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
@@ -20660,11 +20285,13 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
-        "serie": "Mariés à la magie",
+        "serie": "Married to magic",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Young Adult"
       },
+      "serie": "Married to magic",
+      "tome": 4,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -21627,7 +21254,7 @@
       "id": "capture-par-le-roi-des-fees",
       "titre": "Capturé par le roi des fées",
       "auteur": "Dana Blue",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81GcSYSfrEL._SL1500_.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9791038138018-475x500-1.jpg",
       "resume": "Venu garder la maison de campagne de ses grands-parents, Ilyes enfreint par mégarde la mise en garde de sa grand-mère en franchissant un cercle de champignons et bascule dans le Sidh, le périlleux royaume des fées. Capturé par le redoutable et envoûtant souverain ailé Auban, il est accusé d’avoir dérobé une relique vitale alors que la guerre menace d’éclater. Ilyes doit tout faire pour prouver son innocence tout en résistant à l’attirance troublante qu’exerce sur lui son geôlier.",
       "editeur": "Éditions Bookmark",
       "dateAjout": "2026-12-11",
@@ -22311,7 +21938,7 @@
       "id": "la-voleuse-des-toits",
       "titre": "La Voleuse des toits",
       "auteur": "Laure Dargelos",
-      "couverture": "https://cdn1.booknode.com/book_cover/5207/full/la-voleuse-des-toits-5206637.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9782493897091-475x500-1.jpg",
       "resume": "Dans un royaume totalitaire où posséder un livre est un crime passible de mort et où la milice multiplie les exécutions, Éléonore Herrenstein mène une périlleuse double vie. Aristocrate irréprochable le jour, elle court les toits la nuit en voleuse insaisissable afin de saper le régime et d’intégrer la rébellion. Mais ses plans vacillent lorsqu’elle se voit soudain fiancée à l’un des hommes les plus puissants du royaume.",
       "editeur": "Rivka",
       "dateAjout": "2026-12-11",
@@ -22331,7 +21958,8 @@
       ],
       "ambiances": [
         "Automnale",
-        "Gothique"
+        "Gothique",
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -23008,6 +22636,7 @@
       ],
       "ambiances": [
         "Hivernale",
+        "Automnale",
         "Épique",
         "Féerique"
       ],
@@ -23023,8 +22652,6 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
-      "serie": "Chroniques des Cinq-Trônes",
-      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -23384,7 +23011,7 @@
       "id": "la-prophetie-de-lambre-tome-1-le-dernier-phenix",
       "titre": "La Prophétie de l'ambre, tome 1 : Le Dernier Phénix",
       "auteur": "Carina Rozenfeld",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/815JyGb+BcL._SL1500_.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9782383494881-475x500-1.jpg",
       "resume": "Dans l’Empire d’Iyastraïa, chacun reçoit dès la naissance un sceau magique qui trace sa destinée, tandis que les souverains de la lignée du Phénix se transmettent savoir et tourments de génération en génération. Unique rescapée des sœurs du Secret Fécond, massacrées sur ordre de l’empereur, Ashaïa ne vit plus que pour sa vengeance, qu’elle reporte sur l’héritier Zaa’hir lorsque le souverain s’éteint. Mais le jeune prince, qui n’a jamais voulu régner, entend à travers le sceau impérial les voix de ses ancêtres lui annoncer une funeste prophétie : il serait le dernier Phénix.",
       "editeur": "Gulf Stream",
       "dateAjout": "2026-12-11",
@@ -23414,8 +23041,6 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
-      "serie": "La Prophétie de l'ambre",
-      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -24376,15 +24001,16 @@
         "Grumpy / Sunshine"
       ],
       "ambiances": [
-        "Féerique"
+        "Féerique",
+        "Printanière"
       ],
       "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
-        "anneeParution": "2024",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "anneeParution": "2024"
       },
       "coupDeCoeur": false,
       "selection": false,
@@ -25511,6 +25137,7 @@
       "tags": [
         "High Fantasy",
         "Romantasy",
+        "Dystopie",
         "Adulte"
       ],
       "tropes": [
@@ -25530,11 +25157,11 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
         "serie": "Dragon Cursed",
         "tome": "Tome 1",
-        "anneeParution": "2026",
-        "langue": "Français",
-        "publicCible": "Adulte"
+        "anneeParution": "2026"
       },
       "serie": "Dragon Cursed",
       "tome": 1,
@@ -27524,7 +27151,8 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Féerique"
+        "Féerique",
+        "Printanière"
       ],
       "geographie": [],
       "creatures": [
@@ -27532,9 +27160,9 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
-        "anneeParution": "2025",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "anneeParution": "2025"
       },
       "coupDeCoeur": false,
       "selection": false,
@@ -27947,17 +27575,19 @@
       "ambiances": [
         "Épique"
       ],
-      "geographie": [],
+      "geographie": [
+        "Asie de l'Est"
+      ],
       "creatures": [
         "Dragons"
       ],
       "spicy": 0,
       "infosComplementaires": {
-        "serie": "Téméraire",
-        "tome": "Tome 1",
-        "anneeParution": "2026",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "serie": "Téméraire",
+        "tome": "Intégrale 1",
+        "anneeParution": "2026"
       },
       "serie": "Téméraire",
       "tome": 1,
@@ -28380,7 +28010,7 @@
       "id": "the-curse-of-saints-tome-1-the-curse-of-saints",
       "titre": "The Curse of Saints, tome 1 : The Curse of Saints",
       "auteur": "Kate Dramis",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/4f/73/5f/4f735f9b-1173-45d6-dd1f-f4bc70f2c7a1/9782080426956.jpg/600x900bb.jpg",
+      "couverture": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/5f/54/31/20010079/1507-1/tsp20260618081702/The-Curse-of-Saints.jpg",
       "resume": "En tant qu’espionne émérite et troisième commandant de la reine, Aya a voué sa vie au royaume, utilisant les capacités que les dieux lui ont données pour le protéger des dangers qui menacent. Son serment garantit qu’elle défendra toujours ceux aux côtés desquels elle se bat, y compris Will, son rival et Exécuteur de la souveraine. Forcés de travailler ensemble, Aya et Will s’évertuent à maintenir une trêve difficile pour accomplir leur devoir. Mais lorsque Aya libère un pouvoir que leur monde n’a pas connu depuis des siècles, ils vont devoir faire front pour découvrir qui… ou ce qu’elle est vraiment.",
       "editeur": "Calix",
       "dateAjout": "2026-12-13",
@@ -28408,11 +28038,11 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
         "serie": "The Curse of Saints",
         "tome": "Tome 1",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte"
       },
       "serie": "The Curse of Saints",
       "tome": 1,
@@ -28425,7 +28055,7 @@
       "id": "the-curse-of-saints-tome-2-the-curse-of-sins",
       "titre": "The Curse of Saints, tome 2 : The Curse of Sins",
       "auteur": "Kate Dramis",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/89/80/44/89804451-9916-a04a-02c1-83622bb7ef91/9782080427007.jpg/600x900bb.jpg",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/7111gng7XDL._SL1051_.jpg",
       "resume": "Will l’avait qualifiée de dangereuse. Et il avait raison. C’est une espionne, une guerrière, une arme. Aya est enfin rentrée chez elle, mais elle n’est plus celle qui a quitté Tala il y a quelques mois. Le royaume a changé, lui aussi. Sauront-ils empêcher la guerre qui menace ? Surtout, Aya saura-t-elle discerner le vrai danger, plus proche qu’elle ne l’imagine ?",
       "editeur": "Calix",
       "dateAjout": "2026-12-13",
@@ -28453,11 +28083,11 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
         "serie": "The Curse of Saints",
         "tome": "Tome 2",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte"
       },
       "serie": "The Curse of Saints",
       "tome": 2,
@@ -29442,6 +29072,52 @@
       },
       "serie": "Faebound",
       "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-princes-des-peches-tome-3-le-trone-des-cauchemars",
+      "titre": "Les Princes des péchés, tome 3 : Le Trône des cauchemars",
+      "auteur": "Kerri Maniscalco",
+      "couverture": "",
+      "resume": "",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Regency",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Féerique",
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Les Princes des péchés",
+        "tome": "Tome 3",
+        "anneeParution": "2027"
+      },
+      "serie": "Les Princes des péchés",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -30522,87 +30198,6 @@
       },
       "serie": "La Trilogie de la Bibliothèque",
       "tome": 3,
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "grimoire"
-    },
-    {
-      "id": "wicked-la-veritable-histoire-de-la-mechante-sorciere-de-l-ouest",
-      "titre": "Wicked : la Véritable Histoire de la Méchante Sorcière de l’Ouest",
-      "auteur": "Gregory Maguire",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/55/6b/fe/556bfe63-4fc9-56ed-bbf3-4b1167db1368/9791028117498-001-x.jpeg/600x900bb.jpg",
-      "resume": "Dans Le Magicien d'Oz, Dorothy triomphe de la Méchante Sorcière de l'Ouest. Mais nous n'avions que cette version de l'histoire...\n\nQui est vraiment cette mystérieuse sorcière ? Est-elle donc si méchante ? Comment a-t-elle hérité de cette terrible réputation ?\nEt si c'était elle, la véritable héroïne du monde d'Oz ?\n\nOuvrez ce livre et vous découvrirez enfin la merveilleuse et terrible vérité. Quels que soient vos souvenirs de ce chef-d'œuvre qu'est Le Magicien d'Oz, vous serez passionné et touché par le destin incroyable de cette femme au courage exceptionnel.\n\nEntrez dans un monde fantastique si riche et si vivant que vous ne verrez plus jamais les contes de la même manière...",
-      "editeur": "Bragelonne",
-      "dateAjout": "2026-12-13",
-      "genrePrincipal": "High Fantasy",
-      "tags": [
-        "Dark Fantasy",
-        "Adulte"
-      ],
-      "tropes": [
-        "Réécriture de conte",
-        "Morally Grey",
-        "Forbidden Love"
-      ],
-      "ambiances": [
-        "Féerique",
-        "Gothique"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Sorcières & Mages"
-      ],
-      "spicy": 1,
-      "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
-        "serie": "Wicked",
-        "tome": "Tome 1",
-        "anneeParution": "2024"
-      },
-      "serie": "Wicked",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "grimoire"
-    },
-    {
-      "id": "son-of-a-witch-la-veritable-suite-de-wicked",
-      "titre": "Son of a Witch : la Véritable Suite de Wicked",
-      "auteur": "Gregory Maguire",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/bd/47/ce/bd47ce0e-c6a1-0a55-d29b-c4d65b5f7d1d/9791028113681-001-x.jpeg/600x900bb.jpg",
-      "resume": "Au pays d'Oz, le jeune adolescent, Liir, a été vu pour la dernière fois dissimulé dans un recoin poussiéreux de Kiamo Ko, le fameux jour où Dorothy a éliminé la Sorcière. Quelques années plus tard, meurtri et plongé dans le coma, il est soigné au Cloître de Sainte-Glinda par une novice prénommée Candèle qui use de ses talents musicaux pour le faire voyager dans ses souvenirs. Quelle puissance ténébreuse a laissé Liir dans cet état ? Est-il vraiment le fils d'Elphaba ? Il a le balai et la cape de la Sorcière, certes, mais qu'en est-il de ses pouvoirs ? Alors que le pays d'Oz, après le départ du Magicien, traverse une période d'instabilité politique ouvrant la voie à toutes sortes d'ambitions, Liir parviendra-t-il à survivre assez longtemps pour devenir adulte ?",
-      "editeur": "Bragelonne",
-      "dateAjout": "2026-12-13",
-      "genrePrincipal": "High Fantasy",
-      "tags": [
-        "Dark Fantasy",
-        "Adulte"
-      ],
-      "tropes": [
-        "Réécriture de conte",
-        "Morally Grey"
-      ],
-      "ambiances": [
-        "Féerique",
-        "Gothique"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Sorcières & Mages"
-      ],
-      "spicy": 1,
-      "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
-        "serie": "Wicked",
-        "tome": "Tome 2",
-        "anneeParution": "2025"
-      },
-      "serie": "Wicked",
-      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -31938,49 +31533,6 @@
       },
       "serie": "Les Terres faes",
       "tome": 1,
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "couronne"
-    },
-    {
-      "id": "les-terres-faes-tome-2-les-chaines-du-pouvoir",
-      "titre": "Les Terres faes, tome 2 : Les Chaînes du pouvoir",
-      "auteur": "Lisette Marshall",
-      "couverture": "",
-      "resume": "",
-      "editeur": "Éditions Bookmark",
-      "dateAjout": "2026-12-13",
-      "genrePrincipal": "Romantasy",
-      "tags": [
-        "High Fantasy",
-        "Dark Fantasy",
-        "Adulte"
-      ],
-      "tropes": [
-        "Enemies to Lovers",
-        "Slow Burn",
-        "Morally Grey",
-        "Found Family"
-      ],
-      "ambiances": [
-        "Féerique",
-        "Gothique"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Faes & Fées"
-      ],
-      "spicy": 2,
-      "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
-        "serie": "Les Terres faes",
-        "tome": "Tome 2",
-        "anneeParution": "2027"
-      },
-      "serie": "Les Terres faes",
-      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,

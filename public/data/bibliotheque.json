@@ -2657,6 +2657,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Cozy Fantasy",
+        "Adulte",
         "Faës",
         "Magie"
       ],
@@ -2697,7 +2698,9 @@
       "dateAjout": "2026-10-11",
       "genrePrincipal": "Epic Fantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -2736,7 +2739,9 @@
       "dateAjout": "2026-10-10",
       "genrePrincipal": "Epic Fantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Démons"
       ],
       "tropes": [
@@ -2776,7 +2781,9 @@
       "dateAjout": "2026-10-09",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
+        "High Fantasy",
         "Romantasy",
+        "Adulte",
         "Magie",
         "Intrigues politiques"
       ],
@@ -2819,7 +2826,9 @@
       "dateAjout": "2026-10-08",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
+        "High Fantasy",
         "Romantasy",
+        "Adulte",
         "Magie",
         "Intrigues politiques"
       ],
@@ -2861,7 +2870,9 @@
       "dateAjout": "2026-10-07",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
+        "High Fantasy",
         "Romantasy",
+        "Adulte",
         "Magie",
         "Mythologie"
       ],
@@ -2903,7 +2914,9 @@
       "dateAjout": "2026-10-06",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
+        "High Fantasy",
         "Romantasy",
+        "Adulte",
         "Contes",
         "Magie"
       ],
@@ -2943,9 +2956,11 @@
       "resume": "Dans l'Angleterre édouardienne secrètement tissée de magie, Jack Alston, le cynique Lord Hawthorn, pensait tourner le dos aux intrigues occultes après un drame personnel. Mais lorsqu'une conspiration menace de s'emparer du Dernier Contrat, il est contraint de collaborer avec Alan Ross, un journaliste aussi audacieux que séduisant qui ne lui laisse aucun répit. Entre manoirs enchantés, mystères ésotériques et passion dévorante, ce tome final conclut brillamment la trilogie.",
       "editeur": "Bragelonne",
       "dateAjout": "2026-10-05",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Low Fantasy",
       "tags": [
         "Romantasy",
+        "Victorian",
+        "Adulte",
         "Romance MM",
         "Magie"
       ],
@@ -2958,8 +2973,7 @@
       ],
       "ambiances": [
         "Gothique",
-        "Automnale",
-        "Dark Academia"
+        "Automnale"
       ],
       "geographie": [],
       "creatures": [
@@ -2987,6 +3001,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Faës",
         "Magie"
       ],
@@ -3012,7 +3027,7 @@
         "serie": "Les Héritiers d'Ungardia",
         "tome": "Tome 1 (Saga en 6 tomes)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -3029,6 +3044,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Faës",
         "Intrigues politiques"
       ],
@@ -3054,7 +3070,7 @@
         "serie": "Les Héritiers d'Ungardia",
         "tome": "Tome 2 (Saga en 6 tomes)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -3071,6 +3087,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Faës",
         "Intrigues politiques"
       ],
@@ -3095,7 +3112,7 @@
         "serie": "Les Héritiers d'Ungardia",
         "tome": "Tome 3 (Saga en 6 tomes)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -3113,6 +3130,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
+        "Adulte",
         "Faës",
         "Intrigues politiques"
       ],
@@ -3137,7 +3155,7 @@
         "serie": "Les Héritiers d'Ungardia",
         "tome": "Tome 4 (Saga en 6 tomes)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -3155,6 +3173,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
+        "Adulte",
         "Faës",
         "Magie"
       ],
@@ -3179,7 +3198,7 @@
         "serie": "Les Héritiers d'Ungardia",
         "tome": "Tome 5 (Saga en 6 tomes)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -3197,6 +3216,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
+        "Adulte",
         "Faës",
         "Magie"
       ],
@@ -3222,7 +3242,7 @@
         "serie": "Les Héritiers d'Ungardia",
         "tome": "Tome 6 (Saga terminée)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -3240,6 +3260,7 @@
       "tags": [
         "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Intrigues politiques",
         "Magie"
       ],
@@ -3284,6 +3305,7 @@
       "tags": [
         "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Intrigues politiques",
         "Magie"
       ],
@@ -3328,6 +3350,7 @@
       "tags": [
         "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Intrigues politiques",
         "Magie"
       ],
@@ -3371,6 +3394,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
+        "Young Adult",
         "Magie",
         "Intrigues politiques"
       ],
@@ -3409,6 +3433,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
+        "Young Adult",
         "Magie",
         "Intrigues politiques"
       ],
@@ -3447,7 +3472,9 @@
       "dateAjout": "2026-09-23",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
+        "High Fantasy",
         "Romantasy",
+        "Young Adult",
         "Intrigues politiques",
         "Magie"
       ],
@@ -3488,7 +3515,9 @@
       "dateAjout": "2026-09-22",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
+        "High Fantasy",
         "Romantasy",
+        "Young Adult",
         "Intrigues politiques",
         "Magie"
       ],
@@ -3529,7 +3558,9 @@
       "dateAjout": "2026-09-21",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
+        "High Fantasy",
         "Romantasy",
+        "Young Adult",
         "Contes",
         "Faës"
       ],
@@ -3542,8 +3573,7 @@
       ],
       "ambiances": [
         "Dark Academia",
-        "Gothique",
-        "Maritime",
+        "Féerique",
         "Automnale"
       ],
       "geographie": [
@@ -3574,7 +3604,9 @@
       "dateAjout": "2026-09-20",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
+        "High Fantasy",
         "Romantasy",
+        "Young Adult",
         "Faës",
         "Magie"
       ],
@@ -3586,8 +3618,7 @@
       ],
       "ambiances": [
         "Dark Academia",
-        "Gothique",
-        "Maritime",
+        "Féerique",
         "Hivernale"
       ],
       "geographie": [
@@ -3618,7 +3649,10 @@
       "dateAjout": "2026-09-19",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
-        "Urban Fantasy",
+        "High Fantasy",
+        "Victorian",
+        "Romantasy",
+        "Young Adult",
         "Vampires"
       ],
       "tropes": [
@@ -3656,7 +3690,10 @@
       "dateAjout": "2026-09-18",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
-        "Urban Fantasy",
+        "High Fantasy",
+        "Victorian",
+        "Romantasy",
+        "Young Adult",
         "Vampires"
       ],
       "tropes": [
@@ -3696,6 +3733,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
+        "Adulte",
         "Intrigues politiques",
         "Magie"
       ],
@@ -3706,8 +3744,7 @@
         "Found Family"
       ],
       "ambiances": [
-        "Épique",
-        "Maritime"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -3735,6 +3772,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
+        "Adulte",
         "Intrigues politiques",
         "Magie"
       ],
@@ -3746,8 +3784,7 @@
       ],
       "ambiances": [
         "Épique",
-        "Gothique",
-        "Maritime"
+        "Gothique"
       ],
       "geographie": [],
       "creatures": [
@@ -3775,6 +3812,8 @@
       "genrePrincipal": "Epic Fantasy",
       "tags": [
         "High Fantasy",
+        "Dark Fantasy",
+        "Adulte",
         "Mythologie"
       ],
       "tropes": [
@@ -3814,7 +3853,9 @@
       "dateAjout": "2026-09-14",
       "genrePrincipal": "Epic Fantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Mythologie"
       ],
       "tropes": [
@@ -3853,7 +3894,9 @@
       "dateAjout": "2026-09-13",
       "genrePrincipal": "Epic Fantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Mythologie"
       ],
       "tropes": [
@@ -3893,6 +3936,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Young Adult",
         "Mythologie",
         "Intrigues politiques"
       ],
@@ -3935,6 +3979,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Young Adult",
         "Mythologie",
         "Intrigues politiques"
       ],
@@ -3978,6 +4023,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Young Adult",
         "Mythologie",
         "Intrigues politiques"
       ],
@@ -4020,7 +4066,9 @@
       "dateAjout": "2026-09-09",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
+        "High Fantasy",
         "Romantasy",
+        "Young Adult",
         "Démons"
       ],
       "tropes": [
@@ -4036,7 +4084,8 @@
       "geographie": [],
       "creatures": [
         "Monstres",
-        "Démons & Anges"
+        "Démons & Anges",
+        "Dieux & Créatures mythiques"
       ],
       "spicy": 0,
       "infosComplementaires": {
@@ -4059,7 +4108,10 @@
       "dateAjout": "2026-09-08",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Regency",
+        "Adulte",
         "Démons",
         "Faës"
       ],
@@ -4100,7 +4152,10 @@
       "dateAjout": "2026-09-07",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Regency",
+        "Adulte",
         "Démons",
         "Vampires"
       ],
@@ -4141,7 +4196,9 @@
       "dateAjout": "2026-09-06",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
+        "Young Adult",
         "Démons",
         "Magie"
       ],
@@ -4154,7 +4211,6 @@
       ],
       "ambiances": [
         "Gothique",
-        "Dark Academia",
         "Épique"
       ],
       "geographie": [],
@@ -4184,6 +4240,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Dragons",
         "Intrigues politiques"
       ],
@@ -4211,7 +4268,7 @@
         "serie": "Les Liens d'Erisocia",
         "tome": "Tome 1 (Série)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -4229,6 +4286,7 @@
       "tags": [
         "High Fantasy",
         "Medieval Fantasy",
+        "Young Adult",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -4267,6 +4325,7 @@
       "genrePrincipal": "Epic Fantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Dragons",
         "Intrigues politiques"
       ],
@@ -4305,6 +4364,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Mythologie"
       ],
       "tropes": [
@@ -4323,12 +4383,12 @@
       "creatures": [
         "Dieux & Créatures mythiques"
       ],
-      "spicy": 0,
+      "spicy": 1,
       "infosComplementaires": {
         "serie": "Univers Divines Rivalités",
         "tome": "Préquel (One-shot)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -4344,7 +4404,8 @@
       "dateAjout": "2026-09-01",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "High Fantasy",
+        "Low Fantasy",
+        "Young Adult",
         "Mythologie",
         "Magie"
       ],
@@ -4385,7 +4446,8 @@
       "dateAjout": "2026-08-31",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "High Fantasy",
+        "Low Fantasy",
+        "Young Adult",
         "Mythologie",
         "Magie"
       ],
@@ -4427,6 +4489,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Dark Fantasy",
+        "Dystopie",
+        "Young Adult",
         "Contes"
       ],
       "tropes": [
@@ -4466,7 +4530,9 @@
       "dateAjout": "2026-08-29",
       "genrePrincipal": "Cozy Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
+        "Adulte",
         "Faës"
       ],
       "tropes": [
@@ -4479,8 +4545,7 @@
       "ambiances": [
         "Hivernale",
         "Féerique",
-        "Cozy",
-        "Humoristique"
+        "Cozy"
       ],
       "geographie": [],
       "creatures": [
@@ -4507,7 +4572,9 @@
       "dateAjout": "2026-08-28",
       "genrePrincipal": "Cozy Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
+        "Adulte",
         "Faës"
       ],
       "tropes": [
@@ -4519,8 +4586,7 @@
       "ambiances": [
         "Féerique",
         "Cozy",
-        "Humoristique",
-        "Dark Academia"
+        "Hivernale"
       ],
       "geographie": [],
       "creatures": [
@@ -4547,7 +4613,10 @@
       "dateAjout": "2026-08-27",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
+        "Low Fantasy",
+        "Urban Fantasy",
         "Romantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -4555,17 +4624,17 @@
         "Forced Proximity",
         "Morally Grey",
         "Slow Burn",
-        "Forbidden Love"
+        "Forbidden Love",
+        "Small Town"
       ],
       "ambiances": [
         "Gothique",
-        "Automnale",
-        "Dark Academia"
+        "Automnale"
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages",
-        "Monstres"
+        "Fantômes & Esprits",
+        "Sorcières & Mages"
       ],
       "spicy": 0,
       "infosComplementaires": {
@@ -4588,7 +4657,10 @@
       "dateAjout": "2026-08-26",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
+        "Low Fantasy",
+        "Urban Fantasy",
         "Romantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -4596,7 +4668,8 @@
         "Morally Grey",
         "Forbidden Love",
         "Second Chance",
-        "Found Family"
+        "Found Family",
+        "Small Town"
       ],
       "ambiances": [
         "Gothique",
@@ -4605,8 +4678,8 @@
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages",
-        "Monstres"
+        "Fantômes & Esprits",
+        "Sorcières & Mages"
       ],
       "spicy": 0,
       "infosComplementaires": {
@@ -4629,7 +4702,8 @@
       "dateAjout": "2026-08-25",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
-        "Urban Fantasy",
+        "High Fantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -4640,8 +4714,7 @@
       ],
       "ambiances": [
         "Gothique",
-        "Automnale",
-        "Dark Academia"
+        "Automnale"
       ],
       "geographie": [],
       "creatures": [
@@ -4669,7 +4742,8 @@
       "dateAjout": "2026-08-24",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
-        "Urban Fantasy",
+        "High Fantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -4710,6 +4784,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
+        "Dystopie",
+        "Young Adult",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -4746,6 +4822,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
+        "Dystopie",
+        "Young Adult",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -4780,9 +4858,10 @@
       "resume": "Abandonnée à la naissance sur une montagne parce qu'elle était une fille, Atalante est recueillie par les forêts sauvages et élevée sous la protection d'Artémis pour devenir une chasseresse indomptable. Bien décidée à prouver que sa valeur dépasse celle de tous les héros de Grèce, elle défie les dieux, les monstres et les lois des hommes qui voudraient la soumettre. Une réécriture féministe, vibrante et lumineuse du célèbre mythe grec.",
       "editeur": "Hachette Romans",
       "dateAjout": "2026-08-21",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Low Fantasy",
       "tags": [
         "Epic Fantasy",
+        "Young Adult",
         "Mythologie",
         "Contes"
       ],
@@ -4825,6 +4904,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -4864,6 +4944,7 @@
       "tags": [
         "Romantasy",
         "Epic Fantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -4901,7 +4982,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
+        "Dystopie",
         "Medieval Fantasy",
+        "Young Adult",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -4936,8 +5019,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
+        "Dystopie",
         "Medieval Fantasy",
         "Epic Fantasy",
+        "Young Adult",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -4974,6 +5059,7 @@
       "tags": [
         "Epic Fantasy",
         "Romantasy",
+        "Young Adult",
         "Pirates"
       ],
       "tropes": [
@@ -5012,6 +5098,7 @@
       "tags": [
         "Epic Fantasy",
         "Romantasy",
+        "Young Adult",
         "Pirates"
       ],
       "tropes": [
@@ -5048,8 +5135,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
-        "Urban Fantasy",
+        "Low Fantasy",
+        "Victorian",
         "Romantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [

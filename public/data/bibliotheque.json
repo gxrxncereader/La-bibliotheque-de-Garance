@@ -22196,7 +22196,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -22207,7 +22208,8 @@
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Monstres"
       ],
       "spicy": 0,
       "infosComplementaires": {
@@ -22230,7 +22232,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -22242,7 +22245,8 @@
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Monstres"
       ],
       "spicy": 0,
       "infosComplementaires": {
@@ -22266,7 +22270,8 @@
       "genrePrincipal": "Dark Fantasy",
       "tags": [
         "High Fantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -22307,7 +22312,8 @@
       "genrePrincipal": "Dark Fantasy",
       "tags": [
         "High Fantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -22348,7 +22354,8 @@
       "genrePrincipal": "Dark Fantasy",
       "tags": [
         "High Fantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -22364,6 +22371,7 @@
       "geographie": [],
       "creatures": [
         "Dieux & Créatures mythiques",
+        "Métamorphes",
         "Monstres",
         "Sorcières & Mages"
       ],
@@ -22388,7 +22396,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -22427,7 +22436,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -22466,7 +22476,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -22503,25 +22514,26 @@
       "resume": "Pour contrer les menaces qui pèsent sur la paix de l’Autre-Monde, le prince vampire Báthory rappelle de sa retraite le général Soichiro, un oni héros de guerre amateur de chemises hawaïennes. Chargé de former une unité d’espions depuis la pension parisienne des Salicornes, il rassemble des recrues aussi atypiques qu’indisciplinées : un hobgobelin susceptible, une vampire séductrice, une elfe tireuse d’élite et un ange archiviste. Ces novices déjantés doivent apprendre à faire équipe pour déjouer une sombre machination internationale.",
       "editeur": "Gulf Stream",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "Dark Fantasy",
+      "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Urban Fantasy",
-        "High Fantasy"
+        "Low Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
         "Slow Burn"
       ],
       "ambiances": [
-        "Gothique",
-        "Automnale",
-        "Maritime"
+        "Humoristique",
+        "Automnale"
       ],
       "geographie": [],
       "creatures": [
         "Vampires",
+        "Faes & Fées",
+        "Démons & Anges",
         "Fantômes & Esprits",
-        "Faes & Fées"
+        "Monstres"
       ],
       "spicy": 0,
       "infosComplementaires": {
@@ -22542,25 +22554,26 @@
       "resume": "Tandis que la Terreur blême menée par les elfes pâles frappe aux portes de l’Autre-Monde, les dirigeants des Cinq Territoires se réunissent au royaume de Saba pour riposter. Informée qu’un attentat vise le sommet, la pension Salicornes envoie son équipe en mission de protection. Épaulés par une nouvelle recrue, Kylian, une banshee capable d’entrevoir l’avenir sans maîtriser son don, les agents doivent empêcher le fléau de déborder jusque dans le monde des humains.",
       "editeur": "Gulf Stream",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "Dark Fantasy",
+      "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Urban Fantasy",
-        "High Fantasy"
+        "Low Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
         "Slow Burn"
       ],
       "ambiances": [
-        "Gothique",
-        "Automnale",
-        "Maritime"
+        "Humoristique",
+        "Automnale"
       ],
       "geographie": [],
       "creatures": [
         "Vampires",
+        "Faes & Fées",
+        "Démons & Anges",
         "Fantômes & Esprits",
-        "Faes & Fées"
+        "Monstres"
       ],
       "spicy": 0,
       "infosComplementaires": {
@@ -22581,25 +22594,27 @@
       "resume": "Après la destruction de la pension Salicornes, le général dökkalfar Dalvík savoure son triomphe tandis que la Terreur blême menace d’engloutir l’Autre-Monde comme la Terre. Réfugiés dans la Crypto-bibliothèque, Soichiro et ses fidèles pensionnaires découvrent le fájdalom, une arme redoutable censée neutraliser les elfes pâles. Mais la maladie du sommeil se révèle incontrôlable, déclenchant de terribles épidémies qui pourraient s’avérer pires encore que l’ennemi qu’ils cherchaient à abattre.",
       "editeur": "Gulf Stream",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "Dark Fantasy",
+      "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Urban Fantasy",
-        "High Fantasy"
+        "Low Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
         "Slow Burn"
       ],
       "ambiances": [
-        "Gothique",
+        "Humoristique",
         "Automnale",
-        "Maritime"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
         "Vampires",
+        "Faes & Fées",
+        "Démons & Anges",
         "Fantômes & Esprits",
-        "Faes & Fées"
+        "Monstres"
       ],
       "spicy": 0,
       "infosComplementaires": {
@@ -22623,7 +22638,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
-        "Medieval Fantasy"
+        "Medieval Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -22631,6 +22647,7 @@
         "Slow Burn"
       ],
       "ambiances": [
+        "Hivernale",
         "Automnale",
         "Épique",
         "Féerique"
@@ -22662,7 +22679,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
-        "Medieval Fantasy"
+        "Medieval Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -22670,6 +22688,7 @@
         "Slow Burn"
       ],
       "ambiances": [
+        "Hivernale",
         "Automnale",
         "Épique",
         "Féerique"
@@ -22701,9 +22720,11 @@
       "genrePrincipal": "Epic Fantasy",
       "tags": [
         "High Fantasy",
-        "Medieval Fantasy"
+        "Medieval Fantasy",
+        "Young Adult"
       ],
       "tropes": [
+        "Enemies to Lovers",
         "Found Family",
         "Slow Burn",
         "Morally Grey"
@@ -22741,9 +22762,11 @@
       "genrePrincipal": "Epic Fantasy",
       "tags": [
         "High Fantasy",
-        "Medieval Fantasy"
+        "Medieval Fantasy",
+        "Young Adult"
       ],
       "tropes": [
+        "Arranged Marriage",
         "Found Family",
         "Slow Burn",
         "Morally Grey"
@@ -22781,7 +22804,8 @@
       "genrePrincipal": "Epic Fantasy",
       "tags": [
         "High Fantasy",
-        "Medieval Fantasy"
+        "Medieval Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -22821,7 +22845,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -22832,7 +22857,8 @@
       ],
       "geographie": [],
       "creatures": [
-        "Dieux & Créatures mythiques"
+        "Métamorphes",
+        "Sorcières & Mages"
       ],
       "spicy": 0,
       "infosComplementaires": {
@@ -22853,7 +22879,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Medieval Fantasy"
+        "Medieval Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -22866,7 +22893,8 @@
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Démons & Anges"
       ],
       "spicy": 0,
       "infosComplementaires": {
@@ -22887,7 +22915,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Slow Burn",
@@ -22901,6 +22930,7 @@
       ],
       "geographie": [],
       "creatures": [
+        "Dragons",
         "Sorcières & Mages"
       ],
       "spicy": 0,
@@ -22922,7 +22952,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -22955,17 +22986,21 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Medieval Fantasy",
-        "Romantasy"
+        "Romantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Slow Burn",
         "Forbidden Love"
       ],
       "ambiances": [
-        "Maritime"
+        "Féerique",
+        "Printanière",
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
+        "Dragons",
         "Sorcières & Mages"
       ],
       "spicy": 0,
@@ -22987,7 +23022,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Medieval Fantasy"
+        "Steampunk",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -22995,11 +23031,12 @@
       ],
       "ambiances": [
         "Automnale",
-        "Épique",
-        "Humoristique"
+        "Cozy",
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [
+        "Fantômes & Esprits",
         "Sorcières & Mages"
       ],
       "spicy": 0,
@@ -23023,7 +23060,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -23060,7 +23098,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -23098,10 +23137,12 @@
       "genrePrincipal": "Dark Fantasy",
       "tags": [
         "High Fantasy",
-        "Romantasy"
+        "Romantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Enemies to Lovers",
+        "Forbidden Love",
         "Morally Grey",
         "Slow Burn"
       ],
@@ -23133,13 +23174,15 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
         "Morally Grey"
       ],
       "ambiances": [
+        "Hivernale",
         "Automnale",
         "Gothique",
         "Épique"
@@ -23168,7 +23211,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Cozy Fantasy",
       "tags": [
-        "Romantasy"
+        "High Fantasy",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -23181,8 +23226,7 @@
         "Botanique",
         "Hivernale",
         "Printanière",
-        "Féerique",
-        "Humoristique"
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [
@@ -23208,7 +23252,8 @@
       "genrePrincipal": "Epic Fantasy",
       "tags": [
         "High Fantasy",
-        "Romantasy"
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -23249,7 +23294,8 @@
       "genrePrincipal": "Epic Fantasy",
       "tags": [
         "High Fantasy",
-        "Romantasy"
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -23290,7 +23336,8 @@
       "genrePrincipal": "Dark Fantasy",
       "tags": [
         "Medieval Fantasy",
-        "High Fantasy"
+        "High Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -23328,7 +23375,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
-        "High Fantasy"
+        "High Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Found Family",
@@ -23336,12 +23384,12 @@
       ],
       "ambiances": [
         "Dark Academia",
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
       ],
       "spicy": 0,
       "infosComplementaires": {
@@ -23365,7 +23413,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Dark Fantasy",
-        "Urban Fantasy"
+        "Adulte"
       ],
       "tropes": [
         "Morally Grey",
@@ -23373,6 +23421,7 @@
       ],
       "ambiances": [
         "Gothique",
+        "Hivernale",
         "Épique"
       ],
       "geographie": [
@@ -23401,9 +23450,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy"
+        "Adulte"
       ],
       "tropes": [
+        "Enemies to Lovers",
         "Found Family",
         "Slow Burn"
       ],
@@ -23414,12 +23464,13 @@
       ],
       "geographie": [],
       "creatures": [
+        "Métamorphes",
         "Sorcières & Mages"
       ],
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult / Adulte"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -23436,7 +23487,8 @@
       "genrePrincipal": "Epic Fantasy",
       "tags": [
         "Medieval Fantasy",
-        "High Fantasy"
+        "High Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Found Family"

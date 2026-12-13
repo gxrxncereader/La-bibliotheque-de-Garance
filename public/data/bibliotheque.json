@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "misAJourLe": "2026-12-12",
+  "misAJourLe": "2026-12-13",
   "taxonomie": {
     "genres": [
       "High Fantasy",
@@ -23309,6 +23309,1235 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
+    },
+    {
+      "id": "finsceal-le-chene-et-la-foudre",
+      "titre": "Finsceal : Le Chêne et la Foudre",
+      "auteur": "Sam Agaeli",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/32/7d/36/327d3656-e864-f6a9-f801-8c4923eede30/9791025759998-001-x.jpeg/600x900bb.jpg",
+      "resume": "Le royaume de Finsceal vit en paix depuis que le premier roi a uni les\ncontrées pour en chasser les magelins, des êtres maléfiques dotés\nde pouvoirs magiques. Cependant, le danger rôde toujours et, au\nnom du roi, les Assassins protègent le peuple des monstres envoyés\npar ces vils sorciers.\nLorsqu'Elyssandre, une jeune femme en quête d'aventure, croise le chemin de Keilen Bratt, l'un des plus puissants Assassins du royaume, elle espère trouver en lui le guide qui lui permettra de quitter sa contrée natale. Si Ely tombe peu à peu sous le charme de Bratt, ce dernier prend à coeur son rôle de protecteur de cette orpheline qu'il ne veut voir que comme une enfant. Mais bientôt, toutes ses convictions voleront en éclats...",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Age Gap",
+        "Forbidden Love",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Finsceal",
+        "tome": "Tome 1",
+        "anneeParution": "2024"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "serie": "Finsceal",
+      "tome": 1
+    },
+    {
+      "id": "le-chene-et-la-foudre-tome-2-l-heritage-du-temps",
+      "titre": "Le Chêne et la Foudre, tome 2 : L'Héritage du temps",
+      "auteur": "Sam Agaeli",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/41/85/93/41859366-c548-f32a-7650-2a35bf5e7a8b/9791025761717-001-x.jpeg/600x900bb.jpg",
+      "resume": "Ce qui fut conquis par amour doit maintenant être défendu par le sacrifice.\n\nCinq ans après la chute de l’Usurpateur, Elyssandre et Bratt vivent loin du monde, dans un fragile havre de paix. Ils croyaient avoir droit au bonheur, mais l’univers autour d’eux vacille : les honnis ravagent les villages, et les rancunes entre humains et magelins s’attisent à nouveau.\nTandis qu’une menace étend son emprise dans l’ombre, un doute insidieux s’immisce entre Ely et Bratt. Des silences s’installent, les regards s’évitent, comme si le destin, jaloux de leur bonheur, cherchait à les séparer. Et lorsque le passé revient frapper à leur porte, le danger grandit et leur amour, qu’ils croyaient indestructible, est mis à rude épreuve.\nMais parfois, aimer, c’est combattre jusqu’à la fin. Et cette fois, le sacrifice ne sera plus un choix.",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Second Chance",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Finsceal",
+        "tome": "Tome 2",
+        "anneeParution": "2026"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "serie": "Finsceal",
+      "tome": 2
+    },
+    {
+      "id": "finsceal-le-bronze-et-l-ambre",
+      "titre": "Finsceal : Le Bronze et l'Ambre",
+      "auteur": "Sam Agaeli",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/64/57/6d/64576dcf-13b0-a8ad-391b-b9ffeee8f931/9791025760888-001-x.jpeg/600x900bb.jpg",
+      "resume": "Si le destin se forge au prix des plus grands sacrifices...\n\nQuand Elyssandre, la reine de Finsceal, est attaquée par son propre\nmari, le roi Keilen Bratt, c'est tout le monde d'Éryos qui s'écroule.\nMais le prince héritier est déterminé à sauver sa mère à tout prix et\nà retrouver le roi. Son périple commence sur le Trolual - un navire\nde contrebande dirigé d'une main de fer par le capitaine Thorn -,\nsur lequel Thalia, une pirate, a justement décidé d'embarquer\nclandestinement afin de comprendre ce que trame le capitaine\nchaque fois qu'il met le cap sur l'étrange île de l'Oubli. Entre les\nsecrets de famille, les forces magiques qui les entourent et les\ncréatures qui peuplent l'île de l'Oubli, Thalia et Éryos n'auront d'autre\nchoix que de s'allier pour affronter bien plus que les périls de l'océan.\nCar, dans l'ombre, une force tapie menace non seulement leur\nmission, mais aussi l'équilibre même du royaume.\n\n... l'amour peut naître des pires tempêtes.",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Finsceal",
+        "tome": "Tome 3",
+        "anneeParution": "2025"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "serie": "Finsceal",
+      "tome": 3
+    },
+    {
+      "id": "l-empire-des-monstres-tome-1-l-arene",
+      "titre": "L'Empire des monstres, tome 1 : L'Arène",
+      "auteur": "Orlane Gray",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/50/df/d9/50dfd991-818f-918b-22a2-27523387da13/9791025760727-001-x.jpeg/600x900bb.jpg",
+      "resume": "Ryakhina, l'héritière présumée morte de l'empire d'Oska, a toujours vécu dans l'ombre. Réfugiée sous une fausse identité, elle s'est forgé une vie criminelle, déterminée à offrir un avenir aux siens, ces rares\nOskiens en quête de sécurité. Lorsqu'un vol audacieux dans la forteresse impériale de Nochi tourne mal, ses rêves de liberté s'effondrent. Elle est arrêtée et condamnée à choisir entre se battre dans l'arène de la Boyna ou devenir l'esclave sexuelle de l'empereur de Nochi. La princesse déchue se retrouve confrontée à un dilemme qui risque bien de la propulser au coeur d'un jeu mortel.",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forced Proximity",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Monstres"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "L'Empire des monstres",
+        "tome": "Tome 1",
+        "anneeParution": "2025"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "serie": "L'Empire des monstres",
+      "tome": 1
+    },
+    {
+      "id": "l-empire-des-monstres-tome-2-le-trone",
+      "titre": "L'Empire des monstres, tome 2 : Le Trône",
+      "auteur": "Orlane Gray",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f0/3d/f5/f03df501-4c53-2fb0-2796-df0d2a7f5246/9791025760864-001-x.jpeg/600x900bb.jpg",
+      "resume": "Alors que Rya s'élance vers son ancien royaume, traquée par Aleksander, dont la haine brûlante se transforme en obsession, chaque pas la rapproche d'un destin qu'elle n'est pas sûre de vouloir.\nAleksander, rongé par la colère et le désir, est prêt à tout pour laisser jaillir sa fureur, même à mettre Oska à feu et à sang.\nMais derrière les murs du palais oskien, une menace bien plus sombre et mortifère s'étend. Rya et Aleksander n'en ont pas encore conscience, mais la survie de leur monde pourrait bien dépendre de leur capacité à se retrouver sans s'entre-tuer...Lorsque les démons bravent la lumière, il faut puiser sa force dans les ténèbres.",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Romantasy",
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forced Proximity",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Monstres"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "L'Empire des monstres",
+        "tome": "Tome 2",
+        "anneeParution": "2025"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "serie": "L'Empire des monstres",
+      "tome": 2
+    },
+    {
+      "id": "villains-and-virtues-tome-1-throne-in-the-dark",
+      "titre": "Villains & Virtues, tome 1 : Throne in the Dark",
+      "auteur": "A. K. Caggiano",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/09/bc/4a/09bc4a19-6f4c-b8d0-8ed0-4ee3b88db374/9791025762011-001-x.jpeg/600x900bb.jpg",
+      "resume": "Son plan était parfait, jusqu’à ce qu’elle s’en mêle.\n\nDamien Maleficus Bloodthorne, enfant d’un démon, a son destin tout tracé : accomplir une prophétie destructrice et dominer le royaume grâce à un sortilège unique au monde. Mais tout change lorsqu’Amma, une voleuse audacieuse et insupportablement charmeuse, se retrouve accidentellement liée à lui par magie. Contraint de l’emmener dans sa quête, Damien découvre que sa présence est loin d’être un simple obstacle : la jeune femme éveille en lui des sentiments qu’il n’aurait jamais imaginés.\nTiraillé entre son héritage maléfique et les émotions qu’Amma fait naître en lui, Damien devra choisir : suivre sa nature destructrice… ou protéger celle qui est devenue sa plus dangereuse tentation.",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Forced Proximity",
+        "Enemies to Lovers",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Villains & Virtues",
+        "tome": "Tome 1",
+        "anneeParution": "2026"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire",
+      "serie": "Villains & Virtues",
+      "tome": 1
+    },
+    {
+      "id": "the-things-we-forget",
+      "titre": "The Things We Forget",
+      "auteur": "Breanne Randall",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5f/86/8b/5f868b98-39e5-2260-8b34-6c82d7adcc2d/9791025761625-001-x.jpeg/600x900bb.jpg",
+      "resume": "Chaque sort lui coûte un souvenir. Quand elle n'en aura plus, saura-t-elle encore qui protéger ?\n\nDans la petite ville de Gold Springs, Calliope Petridi et ses deux soeurs protègent jalousement le secret de leur magie – et du prix qu’elle exige : leurs souvenirs. Heureusement, Calliope ne souhaite qu’une chose : oublier. Oublier sa mère, disparue sans laisser de trace. Oublier ses soeurs, dont elle se sent de plus en plus éloignée. Et surtout, oublier la personne qu’elle a aimée et qui lui a brisé le coeur, deux ans plus tôt. Mais lorsqu’un mal mystérieux surgit, le lien fragile qui unit les trois soeurs se rompt. Tandis que leur magie commence lentement à s’éteindre, Calliope se lie par erreur au séduisant chef d’un coven rival, tristement célèbre pour sa quête impitoyable de pouvoir.\nTiraillée entre l’alchimie brûlante qui les attire et la méfiance qu’il lui inspire, Calliope va devoir affronter les souvenirs de son passé, les secrets de famille et une magie ancestrale pour protéger la ville et ceux qu’elle aime. Mais que restera-t-il d’elle une fois le combat terminé ?",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Urban Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Small Town",
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Second Chance",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Automnale",
+        "Botanique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Sisters of Light and Shadow",
+        "tome": "Tome 1",
+        "anneeParution": "2026"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "serie": "Sisters of Light and Shadow",
+      "tome": 1
+    },
+    {
+      "id": "queen-s-game-quand-la-reine-tombe-le-jeu-commence",
+      "titre": "Queen's Game : Quand la Reine tombe, le jeu commence",
+      "auteur": "Hallie Desbot",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9c/ac/d9/9cacd9ba-6491-b6fe-d92f-dc7e8e01d752/9791025761281-001-x.jpeg/600x900bb.jpg",
+      "resume": "Mentir pour survivre, trahir pour régner, aimer pour triompher.\nDans le Monde des Cartes, la Répartition détermine la destinée de chaque individu. Mais les Jokers, porteurs de dons uniques, n’ont jamais appartenu à ce système. Jugés dangereux, ils ont été bannis sur une île, condamnés à survivre comme ils le pouvaient.\nCependant, lorsque la Reine de Trèfle disparaît, un pacte est proposé aux Jokers : s’ils résolvent discrètement ce mystère, leur exil prendra fin. Et c’est Soanne Fleck, polymorphe audacieuse, qui se voit confier cette mission presque impossible. Elle doit prendre l’apparence de la souveraine et enquêter dans un univers hostile aux Jokers. Mais le temps presse. Le Grand Tarot, tournoi annuel qui remet en jeu couronnes et rangs, approche.\nFace à des épreuves impitoyables et des rivaux prêts à tout, Soanne devra déjouer les complots de la cour, gagner la confiance du redoutable Roi de Trèfle sans lui succomber et, surtout, découvrir qui, dans ce jeu mortel, a vraiment les cartes en main…\nQueen’s Game de Hallie Desbot, histoire intégrale.",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Métamorphes"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "anneeParution": "2025"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "the-blood-game",
+      "titre": "The Blood Game",
+      "auteur": "Blair Mayers",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2f/35/44/2f354424-a0b0-a933-8d24-64d9dc075cae/9791025762448-001-x.jpeg/600x900bb.jpg",
+      "resume": "Elle croyait l'avoir tué. Il veut la retrouver.\n\nAgria est une Poupée. Il lui suffit de goûter le sang de sa victime pour se lier à elle… et transformer son propre corps en arme. Chaque blessure qu’elle s’inflige, l’autre la subit. Et lorsqu’elle se donne la mort, l’autre la suit.\nAgria, elle, revient toujours.\nPas ceux qu’elle tue.\nJusqu’au jour où un homme échappe à cette règle.\nCinq ans plus tard, cet homme est devenu Lord Ravenscar. Ambitieux, dangereux, impossible à ignorer, il n’a jamais oublié celle qui a essayé de le tuer… ni le lien étrange qui\nles unit depuis.\nSon plan est clair : retrouver Agria et faire d’elle sa tricheuse pour le prochain tournoi. Car depuis la chute de la monarchie, le pouvoir ne se transmet plus : il se\nconquiert, et jamais de manière loyale.\nUn seul problème : l’attirance brûlante qu’ils éprouvent l’un pour l’autre.\nElle pourrait bien les mener à leur perte, dans les épreuves mortelles qui les attendent…\n\nAttention, ce roman contient des scènes difficiles pouvant heurter la sensibilité des lecteurs.",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forced Proximity",
+        "Second Chance"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "anneeParution": "2026"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "la-couronne-de-braise",
+      "titre": "La Couronne de braise",
+      "auteur": "Solenn Sakly",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b0/69/aa/b069aa8c-a513-7cc8-f6eb-563e33b92129/9791025761632-001-x.jpeg/600x900bb.jpg",
+      "resume": "Une danseuse aux yeux de braise, un harem imposé et une magie aussi puissante que dangereuse...\n\nRen, prince héritier au pouvoir légendaire, n’a jamais douté de son avenir : gouverner avec Edwige, son âme soeur désignée par le Zhuk. Mais lorsque la jeune princesse disparaît dans des circonstances tragiques, tout bascule.\nDix rotations plus tard, Ren refuse l’évidence. Pour lui, Edwige est vivante, quelque part. Il en est certain. Obsédé par sa quête, il sacrifie ses devoirs princiers et\ndéfie les volontés du roi, qui cherche désormais à lui imposer une épouse et un harem.\nAlors que le royaume de Nedris s’enlise dans les tensions politiques et les complots, une danseuse aux yeux d’ambre et à la langue acérée sème le trouble. Étrange, indomptable, envoûtante, elle ébranle les convictions du prince. Tentation insolente ou menace plus pernicieuse ?\nEntre magie noire, secrets anciens et attirance dangereuse, l’appel du Zhuk, ce lien sacré qui unit deux âmes, pourrait bien résonner à nouveau. Mais à quel prix ?",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forbidden Love",
+        "Arranged Marriage"
+      ],
+      "ambiances": [
+        "Épique",
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "anneeParution": "2026"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "l-orgueil-du-dragon",
+      "titre": "L'Orgueil du dragon",
+      "auteur": "Jeanne Arrow",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/cf/86/01/cf860140-9c21-e2f3-741b-73cc7095c268/9791025761670-001-x.jpeg/600x900bb.jpg",
+      "resume": "L'ennemi n'est pas toujours celui que l'on croit...\n\nTrois grandes familles dresseuses de dragons se partagent le pouvoir depuis la nuit des temps dans le royaume de Rød. Mais le meurtre des souverains des territoires d’Alba et de Sandhya vient ternir un ciel déjà bien sombre entre ces maisons qui se déchirent depuis des siècles. Kami et Naï, enfants de clans opposés, ont à remplir leurs devoirs d’héritiers : venger leurs parents lâchement assassinés, conquérir leur dragon et prouver qu’ils méritent leur trône.\nLeur répulsion réciproque est aussi redoutable que leur attraction. Entre l’amour et la haine, il n’y a qu’un pas. Un pas qui pourrait bien changer le cours de leur histoire et le destin de leur royaume. Parviendront-ils à se libérer de leur orgueil ? Ou succomberont-ils à l’appel de la vengeance ?",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dragons"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "anneeParution": "2026"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "le-treizieme-dieu",
+      "titre": "Le Treizième Dieu",
+      "auteur": "Jocabel Caballero",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7c/bd/f1/7cbdf1eb-abe4-6438-418a-b2c4bd47aacb/9791025760611-001-x.jpeg/600x900bb.jpg",
+      "resume": "L’Olympe et les Enfers tremblent devant la colère d’un dieu prêt à tout pour se venger de celle qu’il a aimée.\nLe treizième dieu, jadis honoré et respecté, a été banni de l’Olympe et jeté dans les abysses du Tartare. Pendant deux millénaires, son nom a sombré dans l’oubli, et la superstition du nombre 13 est née. Mais les chaînes des Enfers ne peuvent contenir éternellement une divinité assoiffée de vengeance.\nLe moment est venu pour Kratos de se libérer et se venger des dieux qui l’ont trahi. Sa première cible ? Celle qui l’a précipité dans l’obscurité : Artémis. Seulement, le monde a changé et les dieux avec lui. Certains Olympiens vivent aux côtés des hommes, les inventions humaines rythment la vie sur terre et les cités guerrières ne sont plus que des ruines.\nArtémis, elle-même, n’a plus rien de celle que Kratos a connue. Alors, quand le treizième dieu retrouve la déesse qui l’obsède, sa quête de réponse prend une tournure inattendue…",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Second Chance",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Mythologie grecque",
+        "Antique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "anneeParution": "2024"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "le-prince-de-l-autre-monde",
+      "titre": "Le Prince de l'autre monde",
+      "auteur": "Orlane Gray",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e2/fe/77/e2fe771b-9399-0593-29ef-794d576a389e/9791025760017-001-x.jpeg/600x900bb.jpg",
+      "resume": "\"Après avoir été heurtée par une voiture, je me suis réveillée\ndans un lit, un monde et un corps inconnus. Ici, dans ce royaume\nétrange, je porte un nom qui n'est pas le mien, Lucinia.\nÀ 19 ans à peine, me voilà au centre d'un tourbillon de prétendants,\ntous désireux de gagner mon coeur. Mais je n'ai qu'une\nidée en tête : trouver le moyen de rentrer chez moi. Alors quand\nAdrian, le Prince de Nérennes, futur héritier du trône, semble\ncharmé par mon impertinence malgré mes efforts pour le repousser,\nma vie se complique un peu plus. Le doute s'installe.\nPourrai-je un jour repartir d'ici ? Est-ce même ce que je souhaite ?\nEntre une rivale menaçante, la culpabilité de vivre dans un corps\nqui ne m'appartient pas et le désir de profiter de cette nouvelle\nvie, la peur grandit. Car, ici, chacun de mes choix semble décisif.\"",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forbidden Love",
+        "Grumpy / Sunshine"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Printanière"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "anneeParution": "2024"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "witch-and-wolf",
+      "titre": "Witch & Wolf",
+      "auteur": "Chloé Wilkox",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7e/0e/99/7e0e997d-b418-2a34-093d-7c2d4a58ff02/9791025760185-001-x.jpeg/600x900bb.jpg",
+      "resume": "Après le massacre brutal de sa famille par des chasseurs, Nikkie découvre qu'elle est une sorcière. Accusée à tort de meurtre et fuyant pour survivre, elle finit par s'installer à Riverside Creek, une petite ville en apparence paisible.\nFascinée par l'un de ses professeurs de fac, le séduisant Tyee, elle est loin de se douter qu'il est un loup-garou. Et pas n'importe lequel ! Tyee n'est autre que l'ancien Alpha de la meute de Riverside Creek, un loup puissant, exilé... et un tueur de sorcières.\nDe retour après des années d'errance, ce dernier retrouve peu à peu ses marques, mais la présence de la troublante Nikkie fait ressurgir ses pires souvenirs.\nDans une ville hantée par le passé et brisée par la haine entre sorcières et loups-garous, l'attirance de Nikkie et Tyee devient alors le catalyseur d'une menace qui les dépasse tous...\n\nCe roman est une réédition de Lune de Sang - La meute de Riverside Creek.",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Small Town",
+        "Age Gap",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Loups-garous"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "anneeParution": "2024"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "captive-de-l-impris",
+      "titre": "Captive de l'Impris",
+      "auteur": "Marjorie Burbaud",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8c/4f/ce/8c4fceec-15b6-6753-7881-1125265c6d5a/9791025760178-001-x.jpeg/600x900bb.jpg",
+      "resume": "Au coeur du royaume tourmenté d'Aonilon, les humains, les sorcières et les sirènes se déchirent. La Grande Insurrection est terminée et pourtant les tensions persistent, menaçant de tous les entraîner vers une nouvelle guerre.\nDans ce monde gangrené par la violence, Era parvient à s'en sortir tant bien que mal grâce à un don singulier : elle peut disparaître et réapparaître à sa guise en un clignement de paupières.\nMais les cartes sont rebattues lorsque Silas, un mystérieux homme masqué, l'enlève afin d'utiliser son pouvoir pour pénétrer dans l'imprenable forteresse royale. Era se retrouve alors prisonnière et entraînée malgré elle dans un jeu dangereux où la coopération avec son ravisseur est sa seule chance de survie.\nEntre magie, trahison, sentiments et pouvoir, chaque clignement de paupières pourrait bien changer le destin de tout un peuple...",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Sirènes & Tritons"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "anneeParution": "2024"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "les-heritiers-de-la-haine",
+      "titre": "Les Héritiers de la haine",
+      "auteur": "Élie Rineau",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4b/0d/8a/4b0d8a8d-b932-81dc-4084-387928967c10/9791025760420-001-x.jpeg/600x900bb.jpg",
+      "resume": "Le prince Zayron a été élevé dans la haine des Veliciens. Depuis\ntoujours, il n'a qu'un objectif : libérer son peuple du joug de ses\nennemis et venger la mort de sa mère.\nLeandra, princesse de Velicia, rêve d'influer sur le destin de son\nmonde. Mais lorsque la guerre éclate, elle doit prendre la fuite sous\nune nouvelle identité.\nLes deux héritiers risquent de se croiser au pire moment... Mais si\naucun d'eux ne savait à qui il avait affaire ? Pire encore : s'ils tombaient sous le charme l'un de l'autre ?\nLeur choix sera déterminant car, au coeur de la guerre qui ravage les\ncinq îles, une menace plus sombre les guette... Quand les masques\ntomberont, Leandra et Zayron seront-ils capables de mettre fin au\ncycle de la haine ?",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "anneeParution": "2024"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "le-roi-au-coeur-de-pierre",
+      "titre": "Le Roi au cœur de pierre",
+      "auteur": "Misa Miliko",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/40/ce/26/40ce2625-9413-3ab4-6cfd-bbe317d65c69/9791025760437-001-x.jpeg/600x900bb.jpg",
+      "resume": "À tout juste 20 ans, Lorgan de Rosépine accède au trône des Terres de la Clarté après le troublant décès de son père.\nLilith, une jeune femme aux origines mystérieuses, vit recluse sur les Îles de la Nuit. Un soir, elle est enlevée par les soldats du roi Lorgan.\nAccusée d'être la fille d'une puissante sorcière ayant jeté une malédiction sur la lignée des Rosépine, Lilith devra affronter la colère du souverain.\nDans un royaume en proie à la guerre et aux complots, ces deux êtres que tout oppose verront leurs destins s'imbriquer et prendre une tournure imprévue...\n\nS'il aime, il mourra.\nElle seule peut lever la malédiction !",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "anneeParution": "2024"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-cite-d-emeraude",
+      "titre": "La Cité d'émeraude",
+      "auteur": "Luna Sol",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/af/5f/e9/af5fe942-5df4-1bdf-4461-20b996d354ab/9791025760574-001-x.jpeg/600x900bb.jpg",
+      "resume": "Chani s'est préparée toute sa vie à entrer au prestigieux Institut de la Cité d'Émeraude et, malgré son appartenance à la classe des Sombres, elle compte bien s'illustrer au milieu des Élus.\nSon rêve ? Changer pacifiquement la société injuste dans laquelle\nelle a grandi. Mais sa rencontre avec le beau Hash, un Élu de la Cité d'Émeraude, fils du chef de la sécurité, va faire vaciller ses convictions. Ils se détestent autant qu'ils s'attirent.\nHash sera-t-il un allié ou celui qui jurera sa perte ?",
+      "editeur": "Addictasy",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Dystopie",
+      "tags": [
+        "Romantasy",
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "anneeParution": "2025"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "wilderwood-tome-1-for-the-wolf",
+      "titre": "Wilderwood, tome 1 : For the Wolf",
+      "auteur": "Hannah Whitten",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/27/cd/b5/27cdb508-24e9-6b00-b8d5-e9971993cc83/9782387031402-001-x.jpeg/600x900bb.jpg",
+      "resume": "La Première Fille appartient au trône.\n\nLa Seconde appartient au Loup.\n\nEn tant que Seconde Fille, Red n'a qu'une seule destinée : être sacrifiée au Loup du Bois Sauvage, dans l'espoir qu'il libère les dieux qu'il a fait prisonniers des siècles plus tôt.\n\nCependant, Red est presque soulagée de partir. Dotée d'un pouvoir dangereux qu'elle est incapable de contrôler, elle sait qu'au moins, dans le Bois Sauvage, elle ne risquera pas de faire du mal à ceux qu'elle aime. Une nouvelle fois.\n\nMais les légendes ont menti. Le Loup est un homme, pas un monstre. La magie de Red est un don, pas une malédiction. Et si elle n'apprend pas à s'en servir, les monstres que sont devenus les dieux ne feront qu'une bouchée du Bois Sauvage - et de son monde.\n\n« Si vous avez déjà regretté qu'il n'y ait pas plus de monstres de la forêt et de machinations politiques dans La Belle et la Bête, ce roman est fait pour vous. » Alix E. Harrow, autrice de Les dix mille portes de January.\n\n« Un roman à recommander à celles et ceux qui aiment les réécritures de contes, les atmosphères gothiques et les amours qui se construisent dans l'adversité. » Lesuricate.org",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Forbidden Love",
+        "Slow Burn",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Botanique",
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Monstres",
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Wilderwood",
+        "tome": "Tome 1",
+        "anneeParution": "2025"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur",
+      "serie": "Wilderwood",
+      "tome": 1
+    },
+    {
+      "id": "une-braise-sous-la-cendre-tome-1",
+      "titre": "Une braise sous la cendre, tome 1 : Une braise sous la cendre",
+      "auteur": "Sabaa Tahir",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5a/62/14/5a621423-3a1d-c880-e6b6-bde04a2562f9/9791028112530-001-x.jpeg/600x900bb.jpg",
+      "resume": "Laia est une esclave ; Elias, un soldat.\n\nAucun d'eux n'est libre.\n\nCar dans ce monde brutal rappelant la Rome antique, quiconque défie l'Empire risque l'exécution et la destruction de tout ce qui lui est cher.\n\nLaia le sait bien, car sa famille a déjà payé un lourd tribut. Mais le jour où son frère est arrêté pour trahison, elle n'a pas le choix : elle doit passer un dangereux marché avec les rebelles. En échange de leur aide pour faire libérer son frère, elle accepte de risquer sa vie en infiltrant la plus grande académie militaire de l'Empire.\n\nC'est là qu'elle rencontre Elias, le meilleur soldat de l'académie - et qui, pourtant, ne rêve que d'une chose : se libérer de la tyrannie dans laquelle il a été enrôlé de force. Laia et lui vont bientôt réaliser que leurs destins s'entrecroisent - et que leurs choix pourraient bien influer sur l'avenir de l'Empire lui-même.\n\n« Sabaa Tahir nous montre la lumière dans les ténèbres, l'espoir dans un monde dévasté, et durant les temps difficiles, l'éternelle quête de grandeur de l'humanité. » Brandon Sanderson\n\n« Une écriture fluide qui vous empêchera de reposer le livre bien après l'heure d'éteindre. » Robin Hobb\n\n« Parfait pour les fans de Sarah J. Maas ! » TeenVogue.com\n\n« Une braise sous la cendre est un mélange de Hunger Games et de Game of Thrones... avec une bonne touche de Roméo et Juliette. » The Hollywood Reporter\n\n« Une Fantasy épique qui brûle littéralement d'être racontée. » Hypable.com\n\n« Ce roman emporte ses lecteurs dans un monde marqué par la violence et l'oppression, mais avec une plume envoûtante par sa clarté. Cette profondeur fait d'Une braise sous la cendre une histoire qui compte, aussi courageuse que le sont ses héros. » The New York Times Book Review\n\nUne saga traduite dans plus de trente-cinq langues.\n\nUn premier tome élu dans les 100 meilleurs livres young adult de tous les temps du TIME.\n\nUn classique à (re)découvrir de toute urgence.",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Slow Burn",
+        "Enemies to Lovers",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Antique"
+      ],
+      "geographie": [
+        "Monde arabe & Perse"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Une braise sous la cendre",
+        "tome": "Tome 1",
+        "anneeParution": "2024"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "serie": "Une braise sous la cendre",
+      "tome": 1
+    },
+    {
+      "id": "une-braise-sous-la-cendre-tome-2-une-torche-dans-la-nuit",
+      "titre": "Une braise sous la cendre, tome 2 : Une torche dans la nuit",
+      "auteur": "Sabaa Tahir",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/40/3f/a5/403fa544-5ea1-0ee1-267c-f9d2d42ae3ce/9791028137045-001-x.jpeg/600x900bb.jpg",
+      "resume": "Elias et Laia fuient pour sauver leur vie.\n\nPoursuivis par les Martiaux, les deux fugitifs entreprennent un périlleux voyage en direction de Kauf, la prison la plus sécurisée de tout l'Empire. Car Laia est bien déterminée à sauver son frère, et Elias à l'y aider - même si pour lui cela signifie abandonner sa dernière chance de liberté.\n\nMais ils vont devoir faire face en chemin à des forces obscures, humaines ou mystiques... et se montrer plus malins que leurs ennemis : le cruel Marcus, devenu Empereur et, bien plus déchirant, Helene, l'ancienne compagne d'armes d'Elias, désormais Pie de sang.\n\nCar obligée d'obéir aux ordres de Marcus, Helene s'est vu attribuer une terrible mission qui pourrait bien la détruire : mettre la main sur le traître, Elias Veturius, et l'Érudite qui l'a aidé à s'enfuir... et les tuer tous les deux.\n\n« Sabaa Tahir nous montre la lumière dans les ténèbres, l'espoir dans un monde dévasté, et durant les temps difficiles, l'éternelle quête de grandeur de l'humanité. » Brandon Sanderson\n\nUne saga traduite dans plus de trente-cinq langues.\n\nUn premier tome élu dans les 100 meilleurs livres young adult de tous les temps du TIME.\n\nUn classique à (re)découvrir de toute urgence !",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forced Proximity",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique",
+        "Antique"
+      ],
+      "geographie": [
+        "Monde arabe & Perse"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Une braise sous la cendre",
+        "tome": "Tome 2",
+        "anneeParution": "2025"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne",
+      "serie": "Une braise sous la cendre",
+      "tome": 2
+    },
+    {
+      "id": "une-braise-sous-la-cendre-tome-3-un-faucheur-aux-portes",
+      "titre": "Une braise sous la cendre, tome 3 : Un faucheur aux portes",
+      "auteur": "Sabaa Tahir",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c8/03/40/c803406f-9e70-ed8c-bb9a-051b0c7a5c14/9791028132163-001-x.jpeg/600x900bb.jpg",
+      "resume": "Au sein de l'Empire martial et au-delà, la menace de la guerre plane, plus pressante que jamais.\n\nHelene Aquilla, la Pie de sang, ne renoncerait devant rien pour protéger la vie de sa soeur, et celle de tous les habitants de l'Empire. Mais elle sait que le danger rôde de tous côtés : l'empereur Marcus, hanté par son passé, est toujours plus instable et violent, tandis que Keris Veturia, l'impitoyable Commandante, profite de la situation pour accroître son influence.\n\nÀ l'est, Laia de Serra sait que le sort du monde ne dépend pas uniquement des machinations martiales, mais surtout de celles du Semeur de Nuit. Dans sa quête pour l'arrêter, elle va se retrouver entraînée dans une bataille qu'elle pensait ne jamais avoir à mener, face aux personnes même sur qui elle croyait pouvoir compter...\n\nEt quelque part entre le monde des vivants et celui des morts, Elias Venturis a tiré un trait sur sa liberté pour devenir l'Attrapeur d'Âmes. Mais ce pouvoir ancien exige qu'il y soit voué tout entier... quitte à abandonner la femme qu'il aime.\n\n« Sabaa Tahir nous montre la lumière dans les ténèbres, l'espoir dans un monde dévasté, et durant les temps difficiles, l'éternelle quête de grandeur de l'humanité. » Brandon Sanderson",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Morally Grey",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Antique"
+      ],
+      "geographie": [
+        "Monde arabe & Perse"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Une braise sous la cendre",
+        "tome": "Tome 3",
+        "anneeParution": "2025"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "serie": "Une braise sous la cendre",
+      "tome": 3
+    },
+    {
+      "id": "une-braise-sous-la-cendre-tome-4-un-ciel-apres-la-tempete",
+      "titre": "Une braise sous la cendre, tome 4 : Un ciel après la tempête",
+      "auteur": "Sabaa Tahir",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/bd/47/28/bd4728e9-d66c-2fd7-f117-e79217f86270/9782362316012-001-x.jpeg/600x900bb.jpg",
+      "resume": "Plongez-vous enfin dans l'ultime volet de la saga mythique Une braise sous la cendre et découvrez qui, parmi ses héros, survivra à la tempête...\n\nAprès des siècles d'emprisonnement, les djinns se lancent dans de furieuses attaques pour se venger des humains - et pour le Semeur de Nuit, ce n'est que le début. À ses côtés, l'impitoyable Keris Veturia, autoproclamée Impératrice, réclame la tête de tous ceux qui la défient, à commencer par la Pie de sang et ce qu'il reste de sa famille.\n\nQuant à Laia, qui a perdu les deux êtres qui lui étaient le plus chers, elle se lance dans une quête effrénée pour enrayer les machinations du Semeur de Nuit. En chemin, elle réveille un pouvoir millénaire qui pourrait autant lui assurer la victoire qu'entraîner une terrible catastrophe.\n\nTandis qu'au coeur du Lieu d'Attente, l'Attrapeur d'Âmes s'est engagé à oublier sa vie - et ses amours. Mais pour honorer son serment et protéger les humains contre les forces surnaturelles, il va devoir se lancer dans une mission qui pourrait sauver leur monde à tous... ou le détruire complètement.\n\n« Sabaa Tahir nous montre la lumière dans les ténèbres, l'espoir dans un monde dévasté, et durant les temps difficiles, l'éternelle quête de grandeur de l'humanité. » Brandon Sanderson\n\nUne saga traduite dans plus de trente-cinq langues.\n\nUn premier tome élu dans les 100 meilleurs livres young adult de tous les temps du TIME.\n\nUne série incontournable dont le quatrième et dernier tome est enfin disponible en France, après des années d'attente !",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Morally Grey",
+        "Found Family",
+        "Second Chance"
+      ],
+      "ambiances": [
+        "Épique",
+        "Antique"
+      ],
+      "geographie": [
+        "Monde arabe & Perse"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Une braise sous la cendre",
+        "tome": "Tome 4",
+        "anneeParution": "2025"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne",
+      "serie": "Une braise sous la cendre",
+      "tome": 4
+    },
+    {
+      "id": "curious-tides-tome-3-de-tenebres-et-d-etoiles",
+      "titre": "Curious Tides, tome 3 : De ténèbres et d'étoiles",
+      "auteur": "Pascale Lacelle",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7d/e5/cf/7de5cfe0-0681-a9e8-c74f-774753d841d6/9782387032157-001-x.jpeg/600x900bb.jpg",
+      "resume": "Le destin ne peut être brisé, pas même par les dieux qui le servent.\n\nEmory refuse de perdre encore Romie. Le monstrueux Clover projette de la sacrifier pour voler le pouvoir de la déesse Atheia. Afin de l'arrêter, Emory a besoin de l'aide du pendant ténébreux d'Atheia, Sidraeus. Mais Emory sait qu'elle ne peut se fier à cette divinité énigmatique...\n\nPendant ce temps, dans l'atelier divin du dieu de l'équilibre, Baz apprend qu'il a un rôle à jouer dans la bataille imminente pour sauver les mondes qui s'effondrent et leurs magies déclinantes. Mais il ne pense qu'à Kai et au sort effroyable qui l'attend au côté de Clover. Baz est bien décidé à le sauver, quitte à devoir réécrire les lois du temps.\n\nAlors que les marées d'une magie corrompue menacent de tout engloutir, Emory et Baz doivent affronter des dieux capricieux ou vengeurs et ceux qui ont juré d'éradiquer la magie de l'Éclipse. Pour sauver les personnes qu'ils aiment... et écrire une fin à leur histoire qui défie le destin.\n\nL'envoûtante conclusion de la saga Curious Tides, une Fantasy dark academia inoubliable qui fait voyager ses personnages à travers les mondes et le temps.",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Automnale",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Curious Tides",
+        "tome": "Tome 3",
+        "anneeParution": "2026"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "serie": "Curious Tides",
+      "tome": 3
+    },
+    {
+      "id": "dark-shores-tome-1-dark-shores",
+      "titre": "Dark Shores, tome 1 : Dark Shores",
+      "auteur": "Danielle L. Jensen",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1c/e3/c2/1ce3c22c-a964-ac95-8386-c5abc9e870d1/9782362315169-001-x.jpeg/600x900bb.jpg",
+      "resume": "Dans un monde divisé par des dieux capricieux et des océans redoutables, seuls les Maarins sont en mesure de traverser la mer Sans Fin. Leur règle d'or : l'Est ne doit pas connaître l'Ouest.\n\nTeriana est une Maarin, et son peuple est le gardien des secrets de la mer. Pour sauver sa meilleure amie d'un mariage forcé, elle brise la loi sacrée des siens et doit faire face aux conséquences dévastatrices de son choix.\n\nMarcus est le commandant d'une célèbre légion qui a permis à l'empire de Celendor de conquérir tous les territoires de l'Est. Les légionnaires sont ses frères, mais même eux ne savent rien de la terrible vérité qu'il dissimule depuis l'enfance.\n\nQuand l'un des sénateurs de l'Empire découvre l'existence des Sombres Rivages, il capture Teriana et force Marcus et elle à partir à la conquête de ce nouveau continent. Unis malgré eux pour protéger les leurs, ils doivent désormais décider jusqu'où ils sont prêts à aller... et ce qu'ils sont prêts à sacrifier.\n\n« Absolument impossible à reposer ! Dark Shores a tout ce que je recherche dans un roman de Fantasy : un monde original et nuancé, une galerie de personnages complexes et une intrigue pleine d'audace. J'en ai aimé chaque mot. » Sarah J. Maas",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique",
+        "Antique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Dark Shores",
+        "tome": "Tome 1",
+        "anneeParution": "2025"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "serie": "Dark Shores",
+      "tome": 1
+    },
+    {
+      "id": "dark-shores-tome-2-dark-skies",
+      "titre": "Dark Shores, tome 2 : Dark Skies",
+      "auteur": "Danielle L. Jensen",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/38/73/cf/3873cfdf-67f8-0773-25af-b2eb5c607d22/9791028121952-001-x.jpeg/600x900bb.jpg",
+      "resume": "Deux amies séparées.\n\nUne mer Sans Fin.\n\nUn océan de mensonges et d'aventures.\n\nLorsque Lydia décide de se mêler des intrigues de l'homme le plus puissant de Celendor, elle met au jour un complot qui cause sa perte. Pour échapper à son tragique destin, elle parvient à fuir de l'autre côté de la mer Sans Fin, où elle se découvre des pouvoirs très convoités...\n\nKillian a été marqué par le dieu de la guerre, mais il a échoué à repousser les armées du Corrupteur qui envahissent désormais son royaume. Tombé en disgrâce, il s'engage à protéger la princesse héritière de Mudamora et se retrouve empêtré dans des conspirations politiques qui mettront son serment - et son coeur - à rude épreuve.\n\nAlors que le royaume sombre peu à peu, Lydia et Killian scellent un pacte afin de sauver la vie de ceux qui leur sont chers. Mais une menace à laquelle rien ne les préparait plane sur le monde... et entre devoir et désir, il est parfois difficile de s'y retrouver.\n\n« Absolument impossible à reposer ! Dark Shores a tout ce que je recherche dans un roman de Fantasy : un monde original et nuancé, une galerie de personnages complexes et une intrigue pleine d'audace. J'en ai aimé chaque mot. » Sarah J. Maas\n\n« Danielle L. Jensen nous montre à quel point elle est une autrice avec une imagination folle. » Onirik",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forbidden Love",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique",
+        "Antique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Dark Shores",
+        "tome": "Tome 2",
+        "anneeParution": "2026"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe",
+      "serie": "Dark Shores",
+      "tome": 2
+    },
+    {
+      "id": "dark-shores-tome-3-gilded-serpent",
+      "titre": "Dark Shores, tome 3 : Gilded Serpent",
+      "auteur": "Danielle L. Jensen",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/da/9a/1c/da9a1ca7-ab17-516f-8f4d-b45a21680bbe/9791028129309-001-x.jpeg/600x900bb.jpg",
+      "resume": "Ils ont remporté de grandes victoires\n\nmais la guerre ne fait que commencer !\n\nLydia retourne à Mudaire pour commencer sa formation de guérisseuse au temple. Alors qu'elle se plonge dans l'histoire des divinités, elle découvre une vérité qui va changer sa vie pour toujours...\n\nLa place de commandant de l'Armée royale est enfin à la portée de Killian ! Mais le passé pèse lourd sur ses épaules, et s'il embrasse le côté le plus sombre de sa Marque, il pourrait bien faire éclater un nouveau conflit.\n\nMarcus a vaincu le tyran Urcon et cherche à former une alliance avec les Arinocos. Mais savoir qu'un traître se cache parmi ses amis le hante, et pourrait bien lui coûter tout ce pour quoi il s'est battu...\n\nDéchirée entre son allégeance grandissante pour la Trente-septième et la nécessité de sauver son peuple, Teriana se retrouve empêtrée dans une toile de secrets. Le chemin sur lequel elle s'engage pourrait sauver tous ceux qu'elle aime... ou les envoyer directement dans la tombe.\n\n« Absolument impossible à reposer ! Dark Shores a tout ce que je recherche dans un roman de Fantasy : un monde original et nuancé, une galerie de personnages complexes et une intrigue pleine d'audace. J'en ai aimé chaque mot. » Sarah J. Maas",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique",
+        "Antique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Dark Shores",
+        "tome": "Tome 3",
+        "anneeParution": "2026"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon",
+      "serie": "Dark Shores",
+      "tome": 3
+    },
+    {
+      "id": "dark-shores-tome-4-scorched-earth",
+      "titre": "Dark Shores, tome 4 : Scorched Earth",
+      "auteur": "Danielle L. Jensen",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/72/52/ff/7252ff52-353f-4213-ac33-c04000237c80/9782362319280-001-x.jpeg/600x900bb.jpg",
+      "resume": "Le grand final de Dark Shores, la saga de Fantasy romantique incontournable de Danielle L. Jensen !\n\nLydia et Killian ont échappé aux griffes de l'ennemi, et se lancent dans une course effrénée pour vaincre la bourbe. Alors que Lydia lutte contre elle-même et l'influence du Corrupteur, Killian doit retrouver la reine pour laquelle ils ont pris tous les risques et remporter une bataille qui ne se jouera pas par les armes.\n\nTeriana et Marcus ont évité de peu l'assassinat. Teriana, en quête d'alliés pour sauver les Maarins emprisonnés, se retrouve obligée de passer un dangereux marché avec l'Empire. Quant à Marcus, dévoré par la culpabilité de ses crimes, il s'embarque dans une campagne ambitieuse pour sauver ceux qu'il a condamnés.\n\nEntre la bourbe qui dévore tout sur son passage et un Empire toujours plus écrasant, Reath est au bord du gouffre. Pour libérer tous ses peuples opprimés, il faudra consentir aux sacrifices les plus cruels...\n\n« Absolument impossible à reposer ! Dark Shores a tout ce que je recherche dans un roman de Fantasy : un monde original et nuancé, une galerie de personnages complexes et une intrigue pleine d'audace. J'en ai aimé chaque mot. » Sarah J. Maas",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique",
+        "Antique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Dark Shores",
+        "tome": "Tome 4",
+        "anneeParution": "2026"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "serie": "Dark Shores",
+      "tome": 4
+    },
+    {
+      "id": "dark-rise-tome-1-dark-rise",
+      "titre": "Dark Rise, tome 1 : Dark Rise",
+      "auteur": "C. S. Pacat",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/15/da/06/15da0612-6d85-a7c1-c4e1-a5a7bb945016/9782362314759-001-x.jpeg/600x900bb.jpg",
+      "resume": "Une nouvelle ère de Ténèbres se profile...\n\nL'ancien monde et sa magie ne sont plus. Ses héros sont morts, ses châteaux en ruine, et la bataille épique entre l'ombre et la lumière a sombré dans l'oubli. Seuls les Stewards s'en souviennent, et veillent, siècle après siècle, pour protéger l'humanité du retour du Roi obscur.\n\nJeune docker de seize ans à Londres, Will est en fuite, pourchassé par les hommes qui ont tué sa mère. Lorsqu'il apprend que sa destinée est de rejoindre les Stewards, Will se retrouve brusquement plongé dans leur monde de légendes et de magie, où il commence un entraînement rigoureux en vue de jouer un rôle déterminant dans la bataille qui s'annonce contre l'Obscurité.\n\nLes jeunes descendants des combattants des deux camps n'ont d'autre choix que d'investir les rôles qui leur sont destinés. Celui de Will sera de se tenir au côté des derniers héros de la Lumière pour empêcher la destruction de son monde.\n\n« Si beau et délicieusement sombre. » Jay Kristoff, auteur de Nevernight et La Guerre du Lotus\n\n« Une Fantasy terriblement efficace. Je ne pouvais tout simplement pas reposer mon livre. » V.E. Schwab, autrice de La Vie invisible d'Addie Larue\n\n« Pacat est passée maîtresse dans l'art de dépeindre ses personnages, et vous allez tomber instantanément sous leur charme. » Tor.com\n\n« L'univers de Pacat est envoûtant et plein de personnages ambigus et fascinants. » Kirkus Reviews",
+      "editeur": "Big Bang",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Regency",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Slow Burn",
+        "Enemies to Lovers",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Dark Rise",
+        "tome": "Tome 1",
+        "anneeParution": "2022"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee",
+      "serie": "Dark Rise",
+      "tome": 1
     }
   ]
 }

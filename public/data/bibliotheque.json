@@ -7653,7 +7653,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Magie"
       ],
       "tropes": [
@@ -7674,7 +7676,7 @@
       "infosComplementaires": {
         "tome": "One-shot / Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7690,7 +7692,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "High Fantasy",
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte",
         "Mythologie"
       ],
       "tropes": [
@@ -7705,14 +7709,15 @@
       ],
       "geographie": [],
       "creatures": [
-        "Dieux & Créatures mythiques"
+        "Dieux & Créatures mythiques",
+        "Démons & Anges"
       ],
       "spicy": 2,
       "infosComplementaires": {
         "serie": "The Last Gods",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7729,6 +7734,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte",
         "Mythologie",
         "Sorcières"
       ],
@@ -7740,7 +7747,6 @@
       ],
       "ambiances": [
         "Épique",
-        "Humoristique",
         "Mythologie grecque"
       ],
       "geographie": [],
@@ -7753,7 +7759,7 @@
         "serie": "Witch and God",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7769,7 +7775,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Contes"
       ],
       "tropes": [
@@ -7779,7 +7787,8 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Féerique"
+        "Féerique",
+        "Gothique"
       ],
       "geographie": [
         "Monde arabe & Perse"
@@ -7792,7 +7801,7 @@
       "infosComplementaires": {
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7808,7 +7817,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
+        "High Fantasy",
         "Romantasy",
+        "Adulte",
         "Magie"
       ],
       "tropes": [
@@ -7833,7 +7844,7 @@
         "serie": "Les Bois Dévoreurs",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7849,8 +7860,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "Dark Fantasy",
         "High Fantasy",
+        "Dark Fantasy",
+        "Adulte",
         "Vampires"
       ],
       "tropes": [
@@ -7860,10 +7872,9 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
+        "Dark Academia",
         "Hivernale",
-        "Épique",
-        "Dark Academia"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -7875,7 +7886,7 @@
         "serie": "The Wolves of Ruin",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7891,8 +7902,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "Dark Fantasy",
         "High Fantasy",
+        "Dark Fantasy",
+        "Adulte",
         "Vampires"
       ],
       "tropes": [
@@ -7915,7 +7927,7 @@
         "serie": "The Wolves of Ruin",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7933,6 +7945,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
+        "Adulte",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -7953,7 +7966,7 @@
         "serie": "Le Pont des tempêtes",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": true,
       "exemple": false,
@@ -7971,6 +7984,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
+        "Adulte",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -7990,7 +8004,7 @@
         "serie": "Le Pont des tempêtes",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8008,6 +8022,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
+        "Adulte",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -8018,8 +8033,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Épique",
-        "Maritime"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -8028,7 +8042,7 @@
         "serie": "Le Pont des tempêtes",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8046,6 +8060,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
+        "Adulte",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -8055,8 +8070,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Épique",
-        "Maritime"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -8065,7 +8079,7 @@
         "serie": "Le Pont des tempêtes",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8083,6 +8097,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
+        "Adulte",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -8102,7 +8117,7 @@
         "serie": "Le Pont des tempêtes",
         "tome": "Tome 5",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8120,6 +8135,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
+        "Adulte",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -8138,7 +8154,7 @@
         "serie": "Le Pont des tempêtes",
         "tome": "Tome 6",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8156,6 +8172,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
+        "Adulte",
         "Mythologie"
       ],
       "tropes": [
@@ -8179,7 +8196,7 @@
         "serie": "La Saga des Sans-Destin",
         "tome": "Tome 1 (Duologie)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8197,6 +8214,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
+        "Adulte",
         "Mythologie"
       ],
       "tropes": [
@@ -8219,7 +8237,7 @@
         "serie": "La Saga des Sans-Destin",
         "tome": "Tome 2 (Duologie)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8236,6 +8254,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Faës",
         "Contes"
       ],
@@ -8262,7 +8281,7 @@
         "serie": "Un palais d'épines et de roses",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": true,
       "exemple": false,
@@ -8279,6 +8298,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Faës"
       ],
       "tropes": [
@@ -8290,8 +8310,7 @@
       ],
       "ambiances": [
         "Féerique",
-        "Épique",
-        "Gothique"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -8303,7 +8322,7 @@
         "serie": "Un palais d'épines et de roses",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8321,6 +8340,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
+        "Adulte",
         "Faës"
       ],
       "tropes": [
@@ -8342,7 +8362,7 @@
         "serie": "Un palais d'épines et de roses",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8360,6 +8380,7 @@
       "tags": [
         "High Fantasy",
         "Cozy Fantasy",
+        "Adulte",
         "Faës"
       ],
       "tropes": [
@@ -8380,7 +8401,7 @@
         "serie": "Un palais d'épines et de roses",
         "tome": "Tome 3.5 (Hors-série)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8397,6 +8418,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Faës"
       ],
       "tropes": [
@@ -8421,7 +8443,7 @@
         "serie": "Un palais d'épines et de roses",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8438,6 +8460,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Faës"
       ],
       "tropes": [
@@ -8451,14 +8474,15 @@
       ],
       "geographie": [],
       "creatures": [
-        "Faes & Fées"
+        "Faes & Fées",
+        "Monstres"
       ],
       "spicy": 3,
       "infosComplementaires": {
         "serie": "Un palais d'épines et de roses",
         "tome": "Tome 5",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8476,6 +8500,7 @@
       "tags": [
         "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Vampires"
       ],
       "tropes": [
@@ -8501,7 +8526,7 @@
         "serie": "Le Sang et la Cendre",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": true,
       "exemple": false,
@@ -8519,6 +8544,7 @@
       "tags": [
         "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Vampires"
       ],
       "tropes": [
@@ -8543,7 +8569,7 @@
         "serie": "Le Sang et la Cendre",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8561,6 +8587,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
+        "Adulte",
         "Vampires"
       ],
       "tropes": [
@@ -8584,7 +8611,7 @@
         "serie": "Le Sang et la Cendre",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8602,6 +8629,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
+        "Adulte",
         "Vampires"
       ],
       "tropes": [
@@ -8625,7 +8653,7 @@
         "serie": "Le Sang et la Cendre",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8643,6 +8671,7 @@
       "tags": [
         "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Vampires"
       ],
       "tropes": [
@@ -8666,7 +8695,7 @@
         "serie": "Le Sang et la Cendre",
         "tome": "Tome 5",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8684,6 +8713,7 @@
       "tags": [
         "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Mythologie"
       ],
       "tropes": [
@@ -8709,7 +8739,7 @@
         "serie": "La Chair et le Feu",
         "tome": "Tome 1 (Préquelle)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8727,6 +8757,7 @@
       "tags": [
         "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Mythologie"
       ],
       "tropes": [
@@ -8750,7 +8781,7 @@
         "serie": "La Chair et le Feu",
         "tome": "Tome 2 (Préquelle)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8768,6 +8799,7 @@
       "tags": [
         "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Mythologie"
       ],
       "tropes": [
@@ -8790,7 +8822,7 @@
         "serie": "La Chair et le Feu",
         "tome": "Tome 3 (Préquelle)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8808,6 +8840,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
+        "Adulte",
         "Mythologie"
       ],
       "tropes": [
@@ -8830,7 +8863,7 @@
         "serie": "La Chair et le Feu",
         "tome": "Tome 4 (Final)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -8847,6 +8880,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Dystopie",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -8882,6 +8917,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Dystopie",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -8917,6 +8954,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Dystopie",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -8951,6 +8990,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Young Adult",
         "Mythologie"
       ],
       "tropes": [
@@ -8988,6 +9028,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Young Adult",
         "Mythologie"
       ],
       "tropes": [
@@ -9026,6 +9067,7 @@
       "tags": [
         "Romantasy",
         "High Fantasy",
+        "Adulte",
         "Magie",
         "Tarot"
       ],
@@ -9069,6 +9111,7 @@
       "tags": [
         "Romantasy",
         "High Fantasy",
+        "Adulte",
         "Magie",
         "Tarot"
       ],
@@ -9112,6 +9155,7 @@
       "tags": [
         "Medieval Fantasy",
         "Romantasy",
+        "Adulte",
         "Intrigues politiques",
         "Romance MM"
       ],
@@ -9150,6 +9194,7 @@
       "tags": [
         "Medieval Fantasy",
         "Romantasy",
+        "Adulte",
         "Intrigues politiques",
         "Romance MM"
       ],
@@ -9188,6 +9233,7 @@
       "tags": [
         "Medieval Fantasy",
         "Romantasy",
+        "Adulte",
         "Intrigues politiques",
         "Romance MM"
       ],
@@ -9225,6 +9271,7 @@
       "tags": [
         "Romantasy",
         "Cozy Fantasy",
+        "Adulte",
         "Romance MM"
       ],
       "tropes": [
@@ -9259,6 +9306,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -9298,6 +9346,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -9335,6 +9384,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
+        "Young Adult",
         "Intrigues politiques",
         "Magie"
       ],
@@ -9374,6 +9424,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
+        "Young Adult",
         "Intrigues politiques",
         "Magie"
       ],
@@ -9414,6 +9465,7 @@
       "tags": [
         "Romantasy",
         "Epic Fantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -9452,6 +9504,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Young Adult",
         "Sorcières",
         "Magie"
       ],
@@ -9493,6 +9546,7 @@
       "tags": [
         "High Fantasy",
         "Dark Fantasy",
+        "Young Adult",
         "Sorcières"
       ],
       "tropes": [
@@ -9533,6 +9587,7 @@
       "tags": [
         "High Fantasy",
         "Dark Fantasy",
+        "Young Adult",
         "Sorcières"
       ],
       "tropes": [
@@ -9572,7 +9627,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Young Adult",
         "Vampires",
         "Sorcières"
       ],
@@ -9592,12 +9649,12 @@
         "Vampires",
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Le Voile écarlate",
         "tome": "Tome 1 (Duologie)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -9613,7 +9670,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Young Adult",
         "Vampires",
         "Sorcières"
       ],
@@ -9630,14 +9689,15 @@
       "geographie": [],
       "creatures": [
         "Vampires",
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Le Voile écarlate",
         "tome": "Tome 2 (Duologie)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -9654,6 +9714,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Faës"
       ],
       "tropes": [
@@ -9676,7 +9737,7 @@
         "serie": "Le Royaume des Corbeaux",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -9693,6 +9754,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Faës"
       ],
       "tropes": [
@@ -9715,7 +9777,7 @@
         "serie": "Le Royaume des Corbeaux",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -9732,6 +9794,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Faës"
       ],
       "tropes": [
@@ -9753,7 +9816,7 @@
         "serie": "Le Royaume des Corbeaux",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -9770,16 +9833,18 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Faës"
       ],
       "tropes": [
+        "Second Chance",
+        "Soulmates",
         "Enemies to Lovers",
         "Forced Proximity",
         "Slow Burn"
       ],
       "ambiances": [
         "Féerique",
-        "Maritime",
         "Épique"
       ],
       "geographie": [],
@@ -9792,7 +9857,7 @@
         "serie": "Le Royaume des Corbeaux",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -9808,7 +9873,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Contes",
         "Faës"
       ],
@@ -9848,7 +9915,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Contes",
         "Faës"
       ],
@@ -9890,7 +9959,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Contes",
         "Faës"
       ],
@@ -9931,7 +10002,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Contes",
         "Faës"
       ],
@@ -9972,7 +10045,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Contes",
         "Faës"
       ],

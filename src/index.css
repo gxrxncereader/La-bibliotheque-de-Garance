@@ -276,20 +276,28 @@ html.book-hover-active .vine-sparkle {
   animation: cardSparkleFloat 1.8s ease-in-out infinite;
 }
 
-/* Graceful top/bottom fade for full-height side botanical vines */
+/* Soft golden luminous halo behind the hero title */
+.hero-title-halo {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(223, 192, 122, 0.25) 0%,
+    rgba(200, 162, 82, 0.11) 42%,
+    transparent 74%
+  );
+}
+
+/* Graceful bottom fade for corner-draping botanical garlands */
 .botanical-vine-mask {
   -webkit-mask-image: linear-gradient(
     to bottom,
-    transparent 0%,
-    rgba(0, 0, 0, 0.9) 7%,
-    rgba(0, 0, 0, 0.9) 93%,
+    rgba(0, 0, 0, 0.98) 0%,
+    rgba(0, 0, 0, 0.95) 86%,
     transparent 100%
   );
   mask-image: linear-gradient(
     to bottom,
-    transparent 0%,
-    rgba(0, 0, 0, 0.9) 7%,
-    rgba(0, 0, 0, 0.9) 93%,
+    rgba(0, 0, 0, 0.98) 0%,
+    rgba(0, 0, 0, 0.95) 86%,
     transparent 100%
   );
 }

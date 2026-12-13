@@ -223,12 +223,19 @@ export function HomePage() {
               Catalogue littéraire personnel
             </p>
 
-            <h1 className="mt-3.5 font-display text-4xl sm:text-5xl lg:text-[4.15rem] font-medium leading-[1.08] tracking-[0.015em] text-[#F8F5EE]">
-              La Bibliothèque{' '}
-              <span className="block sm:inline italic font-normal text-[#DFC07A] tracking-[0.01em]">
-                de Garance
-              </span>
-            </h1>
+            <div className="relative mt-3.5">
+              {/* Soft diffused golden luminous halo behind the main hero title */}
+              <div
+                aria-hidden="true"
+                className="hero-title-halo pointer-events-none absolute left-1/2 top-1/2 -z-10 h-44 w-[min(92vw,34rem)] -translate-x-1/2 -translate-y-1/2 rounded-full blur-3xl"
+              />
+              <h1 className="relative font-display text-4xl sm:text-5xl lg:text-[4.15rem] font-medium leading-[1.08] tracking-[0.015em] text-[#F8F5EE] drop-shadow-[0_2px_22px_rgba(223,192,122,0.18)]">
+                La Bibliothèque{' '}
+                <span className="block sm:inline italic font-normal text-[#DFC07A] tracking-[0.01em]">
+                  de Garance
+                </span>
+              </h1>
+            </div>
 
             <HeroEditorialFlourishBottom />
 
@@ -323,7 +330,7 @@ export function HomePage() {
               <div>
                 <p className="inline-flex items-center gap-2 font-serif text-xs italic tracking-[0.14em] text-[#4E1D2B]">
                   <WaxSealHeartIcon className="h-4 w-4" />
-                  <span>Scellés à la cire bordeaux et or</span>
+                  <span>Mes ouvrages préférés</span>
                 </p>
                 <h2 className="mt-1.5 font-display text-3xl sm:text-4xl font-semibold text-[#141A24]">
                   Les Coups de cœur{' '}

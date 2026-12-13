@@ -82,50 +82,53 @@ export function WaxSealBadge({size = 'md', className = ''}: WaxSealBadgeProps) {
 
         {/* Small embossed golden star above lettering */}
         <path
-          d="M56 36L57.4 40.1L61.5 41.5L57.4 42.9L56 47L54.6 42.9L50.5 41.5L54.6 40.1L56 36Z"
+          d="M56 34.5L57.1 37.6L60.2 38.7L57.1 39.8L56 42.9L54.9 39.8L51.8 38.7L54.9 37.6L56 34.5Z"
           fill="#F2DCA2"
         />
 
-        {/* Stamped golden typography */}
+        {/* Stamped golden typography — centered comfortably inside the dotted filigree */}
         <text
           x="56"
-          y="56"
+          y="50.5"
           textAnchor="middle"
           fill="#F5E1A8"
-          fontSize="8.6"
+          fontSize="6.4"
           fontWeight="700"
-          letterSpacing="0.8"
+          letterSpacing="0.45"
           style={{fontFamily: '"Playfair Display", Georgia, serif'}}
         >
           COUP DE CŒUR
         </text>
         <line
-          x1="33"
-          y1="61"
-          x2="79"
-          y2="61"
+          x1="39"
+          y1="54.8"
+          x2="73"
+          y2="54.8"
           stroke="#DFC07A"
-          strokeWidth="0.7"
-          strokeOpacity="0.75"
+          strokeWidth="0.65"
+          strokeOpacity="0.78"
         />
         <text
           x="56"
-          y="72.5"
+          y="64.5"
           textAnchor="middle"
           fill="#F2DCA2"
-          fontSize="9.4"
+          fontSize="7.4"
           fontStyle="italic"
+          letterSpacing="0.15"
           style={{fontFamily: '"Playfair Display", Georgia, serif'}}
         >
           de Garance
         </text>
 
-        {/* Bottom tiny golden leaf dot */}
-        <circle cx="56" cy="81" r="1.6" fill="#DFC07A" />
+        {/* Bottom tiny golden wax pearl */}
+        <circle cx="56" cy="73.5" r="1.4" fill="#DFC07A" />
       </svg>
     </div>
   );
 }
+
+export const CoupDeCoeurBadge = WaxSealBadge;
 
 /**
  * Miniature burgundy & gold heart seal icon for filter buttons and editorial headings.

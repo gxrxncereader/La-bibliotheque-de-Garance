@@ -2,6 +2,7 @@ import React, {useEffect, useMemo, useState} from 'react';
 import {ArrowLeft} from 'lucide-react';
 import {BookCard} from '../components/BookCard';
 import {BookCover} from '../components/BookCover';
+import {WaxSealHeartIcon} from '../components/WaxSealBadge';
 import {getSpicyMeta, SpicyIndicator} from '../components/SpicyIndicator';
 import {
   CrownFolioDivider,
@@ -13,7 +14,10 @@ import {useRouter} from '../context/RouterContext';
 import {
   formatFrenchDate,
   formatPublicAuthor,
+  getBookExplicitSerie,
   getBookPublics,
+  getBookTomeNumber,
+  getSagaBooks,
   getSimilarBooks,
 } from '../utils/libraryEngine';
 import {
@@ -23,17 +27,24 @@ import {
 
 export function BookDetailPage() {
   const {data} = useLibrary();
-  const {route, navigate, openCatalogueWith, hrefFor} = useRouter();
+  const {route, navigate, openBook, openCatalogueWith, hrefFor} = useRouter();
 
   const livre = useMemo(() => {
     if (!route.bookId) return data.livres[0] ?? null;
     return data.livres.find((item) => item.id === route.bookId) ?? null;
   }, [data.livres, route.bookId]);
 
+  const sagaCollection = useMemo(() => {
+    if (!livre) return null;
+    return getSagaBooks(livre, data.livres);
+  }, [livre, data.livres]);
+
   const recommendations = useMemo(() => {
     if (!livre) return [];
-    return getSimilarBooks(livre, data.livres, 4);
-  }, [livre, data.livres]);
+    const sagaIds = new Set(sagaCollection?.volumes.map((v) => v.livre.id) ?? []);
+    const candidates = data.livres.filter((item) => !sagaIds.has(item.id));
+    return getSimilarBooks(livre, candidates, 4);
+  }, [livre, data.livres, sagaCollection]);
 
   const normalizedAuthor = livre ? formatPublicAuthor(livre.auteur) : '';
 
@@ -94,12 +105,21 @@ export function BookDetailPage() {
   const creatures = livre.creatures ?? [];
   const geographie = livre.geographie ?? [];
   const info = livre.infosComplementaires ?? {};
+  const displaySerie = getBookExplicitSerie(livre) ?? sagaCollection?.serieNom;
+  const displayTomeNum = getBookTomeNumber(livre);
+  const displayTome =
+    displayTomeNum !== undefined
+      ? displayTomeNum === 0
+        ? 'Prélude'
+        : `Tome ${displayTomeNum}`
+      : info.tome;
+
   const accessionRows: {label: string; value: string}[] = [
     {label: 'Maison d’édition', value: livre.editeur},
     {label: 'Niveau Spicy', value: spicyMeta.description},
     {label: 'Ajouté le', value: formatFrenchDate(livre.dateAjout)},
-    ...(info.serie ? [{label: 'Série / Saga', value: info.serie}] : []),
-    ...(info.tome ? [{label: 'Volume', value: info.tome}] : []),
+    ...(displaySerie ? [{label: 'Série / Saga', value: displaySerie}] : []),
+    ...(displayTome ? [{label: 'Volume', value: displayTome}] : []),
     ...(info.pages ? [{label: 'Pagination', value: `${info.pages} pages`}] : []),
     ...(info.anneeParution
       ? [{label: 'Parution', value: String(info.anneeParution)}]
@@ -111,7 +131,7 @@ export function BookDetailPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#F8F5EE] text-[#141A24]">
+    <div className="min-h-screen parchment-paper-surface text-[#141A24]">
       {/* Breadcrumb Bar in Midnight Blue */}
       <div className="border-b border-[#C8A252]/30 bg-[#152238] text-[#EAE3D2]">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center gap-2 font-serif text-xs">
@@ -217,6 +237,21 @@ export function BookDetailPage() {
                   showZero
                 />
               </button>
+              {livre.coupDeCoeur && (
+                <>
+                  <span aria-hidden="true" className="text-[#C8A252]">
+                    ·
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => openCatalogueWith({coupDeCoeurUniquement: true})}
+                    className="inline-flex items-center gap-1.5 font-semibold text-[#4E1D2B] hover:underline underline-offset-4 cursor-pointer"
+                  >
+                    <WaxSealHeartIcon className="h-3.5 w-3.5" />
+                    <span>Coup de cœur de Garance</span>
+                  </button>
+                </>
+              )}
               {livre.selection && (
                 <>
                   <span aria-hidden="true" className="text-[#C8A252]">
@@ -454,6 +489,113 @@ export function BookDetailPage() {
           </div>
         </div>
       </article>
+
+      {/* Ordered Saga Timeline Section: "Les autres tomes de la saga" */}
+      {sagaCollection && sagaCollection.volumes.length > 1 && (
+        <section
+          aria-label="Les autres tomes de la saga"
+          className="parchment-paper-surface border-t border-[#DFD6C3] py-14 sm:py-16"
+        >
+          <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+              <div>
+                <p className="font-serif text-xs italic tracking-[0.14em] text-[#4E1D2B]">
+                  Frise de la série · {sagaCollection.serieNom}
+                </p>
+                <h2 className="mt-1.5 font-display text-2xl sm:text-3xl font-semibold text-[#141A24]">
+                  Les autres tomes{' '}
+                  <span className="italic font-normal text-[#1B3B2B]">de la saga</span>
+                </h2>
+              </div>
+              <p className="font-serif text-xs text-[#4A5362] tabular-nums">
+                {sagaCollection.volumes.length} tomes présents dans la bibliothèque
+              </p>
+            </div>
+
+            {/* Ordered Timeline Ribbon */}
+            <div className="relative mt-9">
+              {/* Connecting golden horizontal line on larger viewports */}
+              <div
+                aria-hidden="true"
+                className="pointer-events-none hidden sm:block absolute left-6 right-6 top-5 h-px bg-gradient-to-r from-[#C8A252]/30 via-[#C8A252]/80 to-[#C8A252]/30"
+              />
+
+              <ol className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-5 sm:gap-6">
+                {sagaCollection.volumes.map((vol) => {
+                  const isCurrent = vol.livre.id === livre.id;
+                  const cardContent = (
+                    <>
+                      {/* Timeline Node */}
+                      <div className="relative z-10 mb-4 flex items-center justify-center">
+                        <span
+                          className={`inline-flex min-h-[34px] items-center gap-1.5 rounded-full border px-3.5 py-1 font-serif text-xs tabular-nums transition-colors ${
+                            isCurrent
+                              ? 'border-[#DFC07A] bg-[#0D1626] text-[#DFC07A] font-semibold shadow-sm'
+                              : 'border-[#C8A252]/70 bg-[#FCFBF7] text-[#141A24] group-hover:border-[#4E1D2B] group-hover:bg-[#4E1D2B] group-hover:text-[#F8F5EE]'
+                          }`}
+                        >
+                          <span>{vol.tomeLabel}</span>
+                          {isCurrent && (
+                            <span className="text-[10px] italic text-[#EAE3D2]/80">
+                              · actuel
+                            </span>
+                          )}
+                        </span>
+                      </div>
+
+                      {/* Miniature Book Cover & Title */}
+                      <div
+                        className={`flex flex-1 flex-col rounded-[12px] border p-3 transition-all duration-200 ${
+                          isCurrent
+                            ? 'border-[#C8A252] bg-[#FAF7F0] shadow-[0_12px_26px_-14px_rgba(200,162,82,0.45)]'
+                            : 'border-[#DFD6C3] bg-[#FCFBF7] group-hover:-translate-y-1 group-hover:border-[#C8A252] group-hover:shadow-[0_14px_26px_-16px_rgba(13,22,38,0.28)]'
+                        }`}
+                      >
+                        <div className="mx-auto w-full max-w-[132px]">
+                          <BookCover livre={vol.livre} size="sm" />
+                        </div>
+                        <h3
+                          className={`mt-3 text-center font-display text-sm font-semibold leading-snug line-clamp-2 ${
+                            isCurrent
+                              ? 'text-[#4E1D2B]'
+                              : 'text-[#141A24] group-hover:text-[#4E1D2B]'
+                          }`}
+                        >
+                          {vol.livre.titre}
+                        </h3>
+                      </div>
+                    </>
+                  );
+
+                  return (
+                    <li key={vol.livre.id} className="flex flex-col">
+                      {isCurrent ? (
+                        <div
+                          aria-current="page"
+                          className="flex flex-1 flex-col"
+                        >
+                          {cardContent}
+                        </div>
+                      ) : (
+                        <a
+                          href={hrefFor('livre', vol.livre.id)}
+                          onClick={(e) => {
+                            e.preventDefault();
+                            openBook(vol.livre.id);
+                          }}
+                          className="group flex flex-1 flex-col focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C8A252]"
+                        >
+                          {cardContent}
+                        </a>
+                      )}
+                    </li>
+                  );
+                })}
+              </ol>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Similar Books Recommendations */}
       {recommendations.length > 0 && (

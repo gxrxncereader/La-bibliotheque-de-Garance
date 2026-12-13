@@ -39,6 +39,7 @@ function parseInitialRoute(): RouteState {
       };
     }
     if (segments[0] === 'nouveautes') return {page: 'nouveautes'};
+    if (segments[0] === 'grimoire') return {page: 'grimoire'};
     if (segments[0] === 'a-propos') return {page: 'a-propos'};
     if (segments[0] === 'admin') return {page: 'admin'};
     return {page: 'accueil'};
@@ -65,6 +66,9 @@ function parseInitialRoute(): RouteState {
   if (pathname.endsWith('nouveautes.html') || dataPage === 'nouveautes') {
     return {page: 'nouveautes'};
   }
+  if (pathname.endsWith('grimoire.html') || dataPage === 'grimoire') {
+    return {page: 'grimoire'};
+  }
   if (pathname.endsWith('a-propos.html') || dataPage === 'a-propos') {
     return {page: 'a-propos'};
   }
@@ -84,6 +88,7 @@ function parseFiltersFromParams(params: URLSearchParams): Partial<CatalogueFilte
   const geographie = params.get('geographie');
   const creature = params.get('creature');
   const spicyRaw = params.get('spicy');
+  const coupsDeCoeurRaw = params.get('coupsdecoeur');
   const tag = params.get('tag');
 
   if (q) preset.recherche = q;
@@ -96,6 +101,9 @@ function parseFiltersFromParams(params: URLSearchParams): Partial<CatalogueFilte
   if (spicyRaw !== null && spicyRaw !== '') {
     const n = Number(spicyRaw);
     if (!Number.isNaN(n) && n >= 0 && n <= 3) preset.spicy = Math.round(n);
+  }
+  if (coupsDeCoeurRaw === '1' || coupsDeCoeurRaw === 'true') {
+    preset.coupDeCoeurUniquement = true;
   }
   if (tag) preset.tags = [tag];
   return preset;
@@ -117,6 +125,7 @@ function buildHash(page: PageId, options?: {bookId?: string; cataloguePreset?: P
     if (p?.geographie?.[0]) params.set('geographie', p.geographie[0]);
     if (p?.creatures?.[0]) params.set('creature', p.creatures[0]);
     if (p?.spicy !== undefined && p?.spicy !== null) params.set('spicy', String(p.spicy));
+    if (p?.coupDeCoeurUniquement) params.set('coupsdecoeur', '1');
     if (p?.tags?.[0]) params.set('tag', p.tags[0]);
     const qs = params.toString();
     return qs ? `#/catalogue?${qs}` : '#/catalogue';
@@ -142,6 +151,7 @@ export function RouterProvider({children}: {children: React.ReactNode}) {
       catalogue: 'Catalogue — La Bibliothèque de Garance',
       livre: 'Fiche livre — La Bibliothèque de Garance',
       nouveautes: 'Nouveautés — La Bibliothèque de Garance',
+      grimoire: 'Grimoire des genres — La Bibliothèque de Garance',
       'a-propos': 'À propos — La Bibliothèque de Garance',
       admin: 'Administration — La Bibliothèque de Garance',
     };

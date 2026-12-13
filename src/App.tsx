@@ -6,6 +6,7 @@ import {AboutPage} from './pages/AboutPage';
 import {AdminPage} from './pages/AdminPage';
 import {BookDetailPage} from './pages/BookDetailPage';
 import {CataloguePage} from './pages/CataloguePage';
+import {GrimoirePage} from './pages/GrimoirePage';
 import {HomePage} from './pages/HomePage';
 import {NewArrivalsPage} from './pages/NewArrivalsPage';
 
@@ -19,6 +20,8 @@ function PageView() {
       return <BookDetailPage />;
     case 'nouveautes':
       return <NewArrivalsPage />;
+    case 'grimoire':
+      return <GrimoirePage />;
     case 'a-propos':
       return <AboutPage />;
     case 'admin':

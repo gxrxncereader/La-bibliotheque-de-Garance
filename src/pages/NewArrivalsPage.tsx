@@ -4,6 +4,7 @@ import {
   DragonCrestDivider,
   KeyAndVinesDivider,
 } from '../components/ornaments/EngravedDividers';
+import {MidnightArchTransition} from '../components/ornaments/MidnightArchTransition';
 import {useLibrary} from '../context/LibraryContext';
 import {Livre} from '../types/library';
 import {formatMonthYear, normalizeText} from '../utils/libraryEngine';
@@ -42,10 +43,10 @@ export function NewArrivalsPage() {
   }, [chronologicalBooks]);
 
   return (
-    <div className="min-h-screen bg-[#F8F5EE] text-[#141A24]">
-      {/* Midnight Blue Header Band */}
-      <section className="midnight-header-surface border-b border-[#C8A252]/35 py-12 sm:py-16 text-[#F8F5EE]">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 text-center">
+    <div className="min-h-screen parchment-paper-surface text-[#141A24]">
+      {/* Midnight Blue Header Band with Sculpted Golden Arch */}
+      <section className="midnight-header-surface relative overflow-hidden pt-12 sm:pt-16 text-[#F8F5EE]">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pb-8 sm:pb-12 text-center">
           <p className="font-serif text-xs italic tracking-[0.16em] text-[#DFC07A]">
             Registre chronologique
           </p>
@@ -99,6 +100,7 @@ export function NewArrivalsPage() {
             })}
           </div>
         </div>
+        <MidnightArchTransition bottomFill="#F8F5EE" />
       </section>
 
       {/* Chronological Ledger on Light Parchment */}

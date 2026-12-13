@@ -9,6 +9,7 @@ import {
   removeCoverCacheEntry,
 } from '../utils/coverLookup';
 import {formatPublicAuthor, normalizeText} from '../utils/libraryEngine';
+import {WaxSealBadge} from './WaxSealBadge';
 
 interface BookCoverProps {
   livre: Pick<
@@ -17,9 +18,12 @@ interface BookCoverProps {
   > & {
     id?: string;
     editeur?: string;
+    coupDeCoeur?: boolean;
     infosComplementaires?: Livre['infosComplementaires'];
   };
   size?: 'sm' | 'md' | 'lg';
+  shape?: 'classic' | 'arch';
+  showWaxSeal?: boolean;
   className?: string;
 }
 
@@ -192,7 +196,13 @@ function BindingEmblem({motif}: {motif: BindingMotif}) {
   }
 }
 
-export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) {
+export function BookCover({
+  livre,
+  size = 'md',
+  shape = 'classic',
+  showWaxSeal = true,
+  className = '',
+}: BookCoverProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const grainId = useId();
   const cleanAuthor = formatPublicAuthor(livre.auteur);
@@ -344,10 +354,18 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
   const emblemSize =
     size === 'lg' ? 'w-26 h-26' : size === 'sm' ? 'w-11 h-11' : 'w-18 h-18';
 
-  return (
+  const isArch = shape === 'arch';
+  const showSeal = Boolean(showWaxSeal && livre.coupDeCoeur);
+  const sealSize = size === 'lg' ? 'lg' : size === 'sm' ? 'sm' : 'md';
+
+  const coverBody = (
     <div
       ref={containerRef}
-      className={`relative aspect-[2/3] w-full overflow-hidden rounded-[2px] border border-[#C8A252]/40 bg-[#0D1626] book-spine-shadow ${className}`}
+      className={`relative aspect-[2/3] w-full overflow-hidden bg-[#0D1626] ${
+        isArch
+          ? 'fairy-arch-inner book-spine-shadow'
+          : 'rounded-[6px] border border-[#C8A252]/45 book-spine-shadow'
+      } ${!isArch ? className : ''}`}
     >
       {hasRealCover ? (
         <>
@@ -367,6 +385,11 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
           />
           <div
             className="pointer-events-none absolute inset-y-0 left-0 w-4 bg-gradient-to-r from-black/45 via-white/10 to-transparent"
+            aria-hidden="true"
+          />
+          {/* Animated diagonal golden reflection sheen on hover */}
+          <div
+            className="book-gold-sheen pointer-events-none absolute inset-0 z-10"
             aria-hidden="true"
           />
         </>
@@ -461,6 +484,48 @@ export function BookCover({livre, size = 'md', className = ''}: BookCoverProps) 
           <div className="relative z-10 pl-2 pb-2">
             <div className="mx-auto h-px w-10 bg-[#C8A252]/55" />
           </div>
+
+          {/* Animated diagonal golden sheen on hover */}
+          <div
+            className="book-gold-sheen pointer-events-none absolute inset-0 z-20"
+            aria-hidden="true"
+          />
+        </div>
+      )}
+    </div>
+  );
+
+  return (
+    <div className={`relative ${isArch ? `fairy-arch-outer ${className}` : ''}`}>
+      {/* Delicate apex star ornament on fairy-arch frames */}
+      {isArch && (
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-2.5 left-1/2 z-20 -translate-x-1/2 flex h-5 w-5 items-center justify-center rounded-full border border-[#C8A252]/80 bg-[#F8F5EE] shadow-xs"
+        >
+          <svg viewBox="0 0 12 12" fill="none" className="h-3 w-3">
+            <path
+              d="M6 0.8L7.2 4.8L11.2 6L7.2 7.2L6 11.2L4.8 7.2L0.8 6L4.8 4.8L6 0.8Z"
+              fill="#C8A252"
+            />
+          </svg>
+        </span>
+      )}
+
+      {coverBody}
+
+      {/* Burgundy & Gold Heart Wax Seal for Coups de cœur de Garance */}
+      {showSeal && (
+        <div
+          className={`pointer-events-none absolute z-30 ${
+            isArch
+              ? 'right-0.5 top-2 sm:-right-2 sm:top-3'
+              : size === 'sm'
+                ? '-right-1.5 -top-1.5'
+                : '-right-2 -top-2 sm:-right-3 sm:-top-3'
+          }`}
+        >
+          <WaxSealBadge size={sealSize} />
         </div>
       )}
     </div>

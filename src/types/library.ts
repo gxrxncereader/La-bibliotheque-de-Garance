@@ -39,6 +39,9 @@ export interface Livre {
   creatures?: string[];
   spicy?: number;
   infosComplementaires: InfosComplementaires;
+  serie?: string;
+  tome?: number;
+  coupDeCoeur?: boolean;
   selection?: boolean;
   exemple?: boolean;
   motifReliure?: BindingMotif;
@@ -83,6 +86,7 @@ export interface CatalogueFilters {
   geographie: string[];
   creatures: string[];
   spicy: number | null;
+  coupDeCoeurUniquement?: boolean;
   tags: string[];
   tri: 'recent' | 'ancien' | 'titre' | 'auteur';
 }
@@ -101,5 +105,6 @@ export type PageId =
   | 'catalogue'
   | 'livre'
   | 'nouveautes'
+  | 'grimoire'
   | 'a-propos'
   | 'admin';

@@ -1,13 +1,16 @@
 import React, {useEffect, useMemo, useState} from 'react';
 import {RotateCcw, Search, SlidersHorizontal, X} from 'lucide-react';
 import {BookCard} from '../components/BookCard';
+import {WaxSealHeartIcon} from '../components/WaxSealBadge';
 import {GrimoireAstrolabeDivider} from '../components/ornaments/EngravedDividers';
+import {MidnightArchTransition} from '../components/ornaments/MidnightArchTransition';
 import {getSpicyMeta, SpicyIndicator} from '../components/SpicyIndicator';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
 import {SPICY_LEVELS} from '../data/defaultLibrary';
 import {CatalogueFilters} from '../types/library';
 import {
+  countCoupDeCoeurOption,
   countFacetOption,
   countSpicyOption,
   EMPTY_FILTERS,
@@ -56,6 +59,7 @@ export function CataloguePage() {
       filters.geographie.length > 0 ||
       filters.creatures.length > 0 ||
       filters.spicy !== null ||
+      filters.coupDeCoeurUniquement ||
       filters.tags.length > 0,
   );
 
@@ -67,8 +71,14 @@ export function CataloguePage() {
     filters.geographie.length +
     filters.creatures.length +
     (filters.spicy !== null ? 1 : 0) +
+    (filters.coupDeCoeurUniquement ? 1 : 0) +
     filters.tags.length +
     (filters.recherche.trim() ? 1 : 0);
+
+  const coupDeCoeurCount = useMemo(
+    () => countCoupDeCoeurOption(data.livres, filters),
+    [data.livres, filters],
+  );
 
   const toggleMultiFacet = (key: MultiFacetKey, value: string) => {
     setFilters((prev) => {
@@ -88,6 +98,13 @@ export function CataloguePage() {
     setFilters((prev) => ({
       ...prev,
       spicy: prev.spicy === level ? null : level,
+    }));
+  };
+
+  const toggleCoupDeCoeur = () => {
+    setFilters((prev) => ({
+      ...prev,
+      coupDeCoeurUniquement: !prev.coupDeCoeurUniquement,
     }));
   };
 
@@ -170,6 +187,32 @@ export function CataloguePage() {
         )}
       </div>
 
+      {/* Filtre rapide Coups de cœur de Garance */}
+      <div className="border-b border-[#DFD6C3] pb-5">
+        <button
+          type="button"
+          onClick={toggleCoupDeCoeur}
+          aria-pressed={Boolean(filters.coupDeCoeurUniquement)}
+          className={`flex w-full min-h-[42px] items-center justify-between gap-2 rounded-full border px-3.5 py-2 text-left font-serif text-sm transition-colors cursor-pointer ${
+            filters.coupDeCoeurUniquement
+              ? 'border-[#C8A252] bg-[#4E1D2B] text-[#F8F5EE] font-medium shadow-xs'
+              : 'border-[#C8A252]/65 bg-[#F8F5EE] text-[#4E1D2B] hover:border-[#4E1D2B] hover:bg-[#F1ECE1]'
+          }`}
+        >
+          <span className="inline-flex items-center gap-2 min-w-0">
+            <WaxSealHeartIcon className="h-4 w-4 shrink-0" />
+            <span className="truncate">Coups de cœur uniquement</span>
+          </span>
+          <span
+            className={`text-xs tabular-nums shrink-0 ${
+              filters.coupDeCoeurUniquement ? 'text-[#DFC07A]' : 'text-[#7A6B4F]'
+            }`}
+          >
+            {coupDeCoeurCount}
+          </span>
+        </button>
+      </div>
+
       {renderMultiFacetSection('Genres', 'genres', taxonomy.genres, 'burgundy', true)}
       {renderMultiFacetSection('Public', 'publics', taxonomy.publics, 'midnight')}
 
@@ -229,10 +272,10 @@ export function CataloguePage() {
   );
 
   return (
-    <div className="min-h-screen bg-[#F8F5EE] text-[#141A24]">
-      {/* Midnight Blue Header Band */}
-      <section className="midnight-header-surface border-b border-[#C8A252]/35 py-12 sm:py-16 text-[#F8F5EE]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen parchment-paper-surface text-[#141A24]">
+      {/* Midnight Blue Header Band with Sculpted Golden Arch */}
+      <section className="midnight-header-surface relative overflow-hidden pt-12 sm:pt-16 text-[#F8F5EE]">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-8 sm:pb-12">
           <div className="text-center max-w-3xl mx-auto">
             <p className="font-serif text-xs italic tracking-[0.16em] text-[#DFC07A]">
               Index complet des ouvrages
@@ -324,6 +367,7 @@ export function CataloguePage() {
             </div>
           </div>
         </div>
+        <MidnightArchTransition bottomFill="#F8F5EE" />
       </section>
 
       {/* Main Catalog Workspace on Light Parchment */}
@@ -350,16 +394,39 @@ export function CataloguePage() {
                   <span>{data.livres.length}</span>
                 </p>
 
-                {hasActiveFilters && (
+                <div className="flex flex-wrap items-center gap-2.5">
                   <button
                     type="button"
-                    onClick={resetFilters}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-[#4E1D2B]/40 bg-[#FAF7F0] px-3.5 py-1.5 font-serif text-xs font-medium text-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer whitespace-nowrap"
+                    onClick={toggleCoupDeCoeur}
+                    aria-pressed={Boolean(filters.coupDeCoeurUniquement)}
+                    className={`inline-flex min-h-[36px] items-center gap-2 rounded-full border px-3.5 py-1.5 font-serif text-xs font-medium transition-colors cursor-pointer whitespace-nowrap ${
+                      filters.coupDeCoeurUniquement
+                        ? 'border-[#C8A252] bg-[#4E1D2B] text-[#F8F5EE]'
+                        : 'border-[#C8A252]/65 bg-[#FAF7F0] text-[#4E1D2B] hover:border-[#4E1D2B] hover:bg-[#4E1D2B]/10'
+                    }`}
                   >
-                    <RotateCcw className="h-3 w-3" aria-hidden="true" />
-                    <span>Tout réinitialiser</span>
+                    <WaxSealHeartIcon className="h-3.5 w-3.5 shrink-0" />
+                    <span>Coups de cœur uniquement</span>
+                    <span
+                      className={`tabular-nums ${
+                        filters.coupDeCoeurUniquement ? 'text-[#DFC07A]' : 'text-[#7A6B4F]'
+                      }`}
+                    >
+                      ({coupDeCoeurCount})
+                    </span>
                   </button>
-                )}
+
+                  {hasActiveFilters && (
+                    <button
+                      type="button"
+                      onClick={resetFilters}
+                      className="inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-[#4E1D2B]/40 bg-[#FAF7F0] px-3.5 py-1.5 font-serif text-xs font-medium text-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer whitespace-nowrap"
+                    >
+                      <RotateCcw className="h-3 w-3" aria-hidden="true" />
+                      <span>Tout réinitialiser</span>
+                    </button>
+                  )}
+                </div>
               </div>
 
               {hasActiveFilters && (
@@ -367,6 +434,18 @@ export function CataloguePage() {
                   className="flex flex-wrap items-center gap-2"
                   aria-label="Filtres actifs"
                 >
+                  {filters.coupDeCoeurUniquement && (
+                    <button
+                      type="button"
+                      onClick={toggleCoupDeCoeur}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-[#C8A252] bg-[#4E1D2B] px-3 py-1 font-serif text-xs text-[#F8F5EE] hover:bg-[#612536] cursor-pointer"
+                    >
+                      <WaxSealHeartIcon className="h-3.5 w-3.5" />
+                      <span>Coups de cœur de Garance</span>
+                      <X className="h-3 w-3 text-[#DFC07A]" aria-hidden="true" />
+                    </button>
+                  )}
+
                   {filters.recherche.trim() && (
                     <button
                       type="button"

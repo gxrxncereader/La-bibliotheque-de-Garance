@@ -10,6 +10,7 @@ const NAV_ITEMS: {id: PageId; label: string}[] = [
   {id: 'accueil', label: 'Accueil'},
   {id: 'catalogue', label: 'Catalogue'},
   {id: 'nouveautes', label: 'Nouveautés'},
+  {id: 'grimoire', label: 'Grimoire'},
   {id: 'a-propos', label: 'À propos'},
 ];
 

@@ -5,6 +5,7 @@ import {
   KeyAndVinesDivider,
 } from '../components/ornaments/EngravedDividers';
 import {IlluminatedDropCap} from '../components/ornaments/IlluminatedDropCap';
+import {MidnightArchTransition} from '../components/ornaments/MidnightArchTransition';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
 
@@ -17,10 +18,10 @@ export function AboutPage() {
   const hasPortrait = Boolean(apropos.portraitUrl?.trim()) && !portraitFailed;
 
   return (
-    <div className="min-h-screen bg-[#F8F5EE] text-[#141A24]">
-      {/* Midnight Blue Header Band */}
-      <section className="midnight-header-surface border-b border-[#C8A252]/35 py-12 sm:py-16 text-[#F8F5EE]">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
+    <div className="min-h-screen parchment-paper-surface text-[#141A24]">
+      {/* Midnight Blue Header Band with Sculpted Golden Arch */}
+      <section className="midnight-header-surface relative overflow-hidden pt-12 sm:pt-16 text-[#F8F5EE]">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 pb-8 sm:pb-12 text-center">
           <p className="font-serif text-xs italic tracking-[0.16em] text-[#DFC07A]">
             L’histoire du lieu
           </p>
@@ -33,31 +34,46 @@ export function AboutPage() {
           </p>
           <CrownFolioDivider tone="gold" className="mt-7" />
         </div>
+        <MidnightArchTransition bottomFill="#F8F5EE" />
       </section>
 
       {/* Main Content on Light Parchment */}
       <section className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          {/* Left Column: Engraved Portrait Medallion Slot + Instagram */}
+          {/* Left Column: Fairy-Arch Portrait Medallion Slot + Instagram */}
           <div className="lg:col-span-4 space-y-6">
-            <div className="folio-frame-light bg-[#FAF7F0] p-6 text-center">
-              <div className="relative mx-auto aspect-[3/4] w-full max-w-[280px] overflow-hidden border border-[#C8A252]/60 bg-[#0D1626] text-[#F8F5EE]">
-                {hasPortrait ? (
-                  <img
-                    src={apropos.portraitUrl}
-                    alt="Portrait de la créatrice de La Bibliothèque de Garance"
-                    referrerPolicy="no-referrer"
-                    onError={() => setPortraitFailed(true)}
-                    className="h-full w-full object-cover"
-                  />
-                ) : (
-                  <div className="flex h-full w-full flex-col items-center justify-center p-6 text-center">
-                    <svg
-                      viewBox="0 0 180 220"
-                      fill="none"
-                      className="w-36 h-auto mb-4"
-                      aria-hidden="true"
-                    >
+            <div className="folio-frame-light bg-[#FAF7F0] p-6 pt-8 text-center">
+              <div className="relative mx-auto w-full max-w-[276px]">
+                {/* Delicate apex star ornament */}
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -top-2.5 left-1/2 z-20 -translate-x-1/2 flex h-6 w-6 items-center justify-center rounded-full border border-[#C8A252]/85 bg-[#FAF7F0] shadow-xs"
+                >
+                  <svg viewBox="0 0 12 12" fill="none" className="h-3.5 w-3.5">
+                    <path
+                      d="M6 0.8L7.2 4.8L11.2 6L7.2 7.2L6 11.2L4.8 7.2L0.8 6L4.8 4.8L6 0.8Z"
+                      fill="#C8A252"
+                    />
+                  </svg>
+                </span>
+                <div className="fairy-arch-outer">
+                  <div className="fairy-arch-inner relative aspect-[3/4] w-full bg-[#0D1626] text-[#F8F5EE]">
+                    {hasPortrait ? (
+                      <img
+                        src={apropos.portraitUrl}
+                        alt="Portrait de la créatrice de La Bibliothèque de Garance"
+                        referrerPolicy="no-referrer"
+                        onError={() => setPortraitFailed(true)}
+                        className="h-full w-full object-cover"
+                      />
+                    ) : (
+                      <div className="flex h-full w-full flex-col items-center justify-center p-6 text-center">
+                        <svg
+                          viewBox="0 0 180 220"
+                          fill="none"
+                          className="w-36 h-auto mb-4"
+                          aria-hidden="true"
+                        >
                       <ellipse
                         cx="90"
                         cy="108"
@@ -105,12 +121,14 @@ export function AboutPage() {
                     <p className="font-display text-sm italic text-[#DFC07A]">
                       Emplacement portrait
                     </p>
-                    <p className="mt-2 font-serif text-xs leading-relaxed text-[#EAE3D2]/75">
-                      Ajoutez ultérieurement votre photo depuis l’onglet « Page À propos
-                      » de l’Administration.
-                    </p>
+                      <p className="mt-2 font-serif text-xs leading-relaxed text-[#EAE3D2]/75">
+                          Ajoutez ultérieurement votre photo depuis l’onglet « Page À propos
+                          » de l’Administration.
+                        </p>
+                      </div>
+                    )}
                   </div>
-                )}
+                </div>
               </div>
 
               {apropos.portraitLegende && (

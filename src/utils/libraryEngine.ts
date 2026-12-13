@@ -30,6 +30,7 @@ export const EMPTY_FILTERS: CatalogueFilters = {
   geographie: [],
   creatures: [],
   spicy: null,
+  coupDeCoeurUniquement: false,
   tags: [],
   tri: 'recent',
 };
@@ -234,6 +235,7 @@ export function matchesSearch(livre: Livre, recherche: string): boolean {
       ...livre.ambiances,
       ...(livre.geographie ?? []),
       ...(livre.creatures ?? []),
+      livre.serie ?? '',
       livre.infosComplementaires?.serie ?? '',
     ].join(' '),
   );
@@ -266,6 +268,7 @@ export function filterBooks(livres: Livre[], filters: CatalogueFilters): Livre[]
     if (filters.spicy !== null) {
       if (normalizeSpicyLevel(livre.spicy ?? 0) !== filters.spicy) return false;
     }
+    if (filters.coupDeCoeurUniquement && !livre.coupDeCoeur) return false;
     if (!hasAllValues(livre.tags, filters.tags)) return false;
     return true;
   });
@@ -317,6 +320,268 @@ export function countSpicyOption(
     spicy: level,
   };
   return filterBooks(livres, probe).length;
+}
+
+export function countCoupDeCoeurOption(
+  livres: Livre[],
+  filters: CatalogueFilters,
+): number {
+  const probe: CatalogueFilters = {
+    ...filters,
+    coupDeCoeurUniquement: true,
+  };
+  return filterBooks(livres, probe).length;
+}
+
+/* ============================================================
+   SAGA / SÉRIE & TOME DETECTION ENGINE
+   ============================================================ */
+
+const NON_SERIES_LABELS = new Set([
+  'roman independant',
+  'independant',
+  'one-shot',
+  'oneshot',
+  'one shot',
+  'standalone',
+  'unique',
+  'hors serie',
+  'hors-serie',
+  'aucune',
+  'non',
+]);
+
+const ROMAN_NUMERALS: Record<string, number> = {
+  i: 1,
+  ii: 2,
+  iii: 3,
+  iv: 4,
+  v: 5,
+  vi: 6,
+  vii: 7,
+  viii: 8,
+  ix: 9,
+  x: 10,
+  xi: 11,
+  xii: 12,
+};
+
+export function parseTomeNumber(raw?: string | number | null): number | undefined {
+  if (raw === null || raw === undefined || raw === '') return undefined;
+  if (typeof raw === 'number') {
+    return Number.isFinite(raw) && raw >= 0 ? raw : undefined;
+  }
+  const str = String(raw).trim();
+  if (!str) return undefined;
+  const norm = normalizeText(str);
+  if (norm.includes('prequel') || norm.includes('prelude') || norm.includes('prologue')) {
+    return 0;
+  }
+  const numMatch = str.match(/(\d+(?:[.,]\d+)?)/);
+  if (numMatch) {
+    const parsed = Number(numMatch[1].replace(',', '.'));
+    if (Number.isFinite(parsed)) return parsed;
+  }
+  const romanMatch = norm.match(/\b(xii|xi|x|ix|viii|vii|vi|v|iv|iii|ii|i)\b/);
+  if (romanMatch && ROMAN_NUMERALS[romanMatch[1]] !== undefined) {
+    return ROMAN_NUMERALS[romanMatch[1]];
+  }
+  return undefined;
+}
+
+function cleanSerieLabel(raw?: string): string | undefined {
+  if (!raw) return undefined;
+  const cleaned = raw
+    .trim()
+    .replace(/[\s,–—-]+$/g, '')
+    .trim();
+  if (!cleaned || cleaned.length < 2) return undefined;
+  if (NON_SERIES_LABELS.has(normalizeText(cleaned))) return undefined;
+  return cleaned;
+}
+
+/**
+ * Extracts a series prefix and optional volume number from standard French book titles:
+ * e.g. "Salicornia, tome 1 : L'Ordre du Vampire", "Runbørn, T.3", "Caraval - Tome 2",
+ * "Le Serment des Sept Miroirs #2", "La Passe-Miroir, livre 1 : Les Fiancés de l'hiver".
+ */
+export function extractSeriesFromTitle(titre: string): {
+  serie: string;
+  tome?: number;
+  hasExplicitTomeMarker: boolean;
+} | null {
+  const trimmed = titre.trim();
+  if (!trimmed) return null;
+
+  // 1. Explicit "tome / livre / volume / vol. / T. / #" marker
+  const explicitRegex =
+    /^(.+?)(?:[\s,(–—-]+)(?:tome|livre|volume|vol\.?|t\.?|#)\s*(\d+(?:[.,]\d+)?|xii|xi|x|ix|viii|vii|vi|v|iv|iii|ii|i)(?:\b|[\s):,–—-]|$)/i;
+  const explicitMatch = trimmed.match(explicitRegex);
+  if (explicitMatch) {
+    const serie = cleanSerieLabel(explicitMatch[1]);
+    const tome = parseTomeNumber(explicitMatch[2]);
+    if (serie) {
+      return {serie, tome, hasExplicitTomeMarker: true};
+    }
+  }
+
+  // 2. Trailing number before colon or end, e.g. "Série 2 : Sous-titre" or "Série 3"
+  const trailingNumRegex = /^(.+?)\s+(\d+(?:\.\d+)?)(?:\s*[:–—-]\s*.+)?$/;
+  const trailingMatch = trimmed.match(trailingNumRegex);
+  if (trailingMatch) {
+    const candidateSerie = cleanSerieLabel(trailingMatch[1]);
+    const tome = parseTomeNumber(trailingMatch[2]);
+    // Avoid mistaking standalone years like "1984" or very short prefixes
+    if (candidateSerie && candidateSerie.length >= 3 && tome !== undefined && tome <= 30) {
+      return {serie: candidateSerie, tome, hasExplicitTomeMarker: true};
+    }
+  }
+
+  // 3. Colon prefix fallback ("Nom de saga : Sous-titre") — only used if another book by same author shares prefix
+  const colonIdx = trimmed.indexOf(':');
+  if (colonIdx >= 4) {
+    const serie = cleanSerieLabel(trimmed.slice(0, colonIdx));
+    if (serie && serie.length >= 4) {
+      return {serie, tome: undefined, hasExplicitTomeMarker: false};
+    }
+  }
+
+  return null;
+}
+
+export function getBookExplicitSerie(livre: Livre): string | undefined {
+  return (
+    cleanSerieLabel(livre.serie) ||
+    cleanSerieLabel(livre.infosComplementaires?.serie)
+  );
+}
+
+export function getBookTomeNumber(livre: Livre): number | undefined {
+  if (typeof livre.tome === 'number' && Number.isFinite(livre.tome)) {
+    return livre.tome;
+  }
+  const fromInfo = parseTomeNumber(livre.infosComplementaires?.tome);
+  if (fromInfo !== undefined) return fromInfo;
+  const fromTitle = extractSeriesFromTitle(livre.titre);
+  return fromTitle?.tome;
+}
+
+export interface SagaVolume {
+  livre: Livre;
+  tome?: number;
+  tomeLabel: string;
+}
+
+export interface SagaCollection {
+  serieNom: string;
+  volumes: SagaVolume[];
+}
+
+/**
+ * Automatically groups volumes belonging to the same saga/series:
+ * 1) Explicit `livre.serie` or `livre.infosComplementaires.serie`
+ * 2) Inferred title series prefix (e.g. "Nom, tome 1 : ..." or shared prefix + same author)
+ * Returns null if fewer than 2 volumes of the saga exist in the library.
+ */
+export function getSagaBooks(target: Livre, allBooks: Livre[]): SagaCollection | null {
+  const targetAuthorNorm = normalizeText(formatPublicAuthor(target.auteur));
+  const targetExplicitSerie = getBookExplicitSerie(target);
+  const targetTitleExtracted = extractSeriesFromTitle(target.titre);
+
+  // Determine the candidate series key for the target book
+  const primarySerieName =
+    targetExplicitSerie ||
+    targetTitleExtracted?.serie ||
+    cleanSerieLabel(target.titre);
+
+  if (!primarySerieName) return null;
+  const targetKey = normalizeText(primarySerieName);
+  if (targetKey.length < 3) return null;
+
+  const matched: Livre[] = [];
+  let displaySerieName = targetExplicitSerie || targetTitleExtracted?.serie || primarySerieName;
+
+  for (const candidate of allBooks) {
+    const candAuthorNorm = normalizeText(formatPublicAuthor(candidate.auteur));
+    const candExplicit = getBookExplicitSerie(candidate);
+    const candExtracted = extractSeriesFromTitle(candidate.titre);
+    const candTitleNorm = normalizeText(candidate.titre);
+
+    // Match 1: Both explicitly declare the same series
+    if (candExplicit && normalizeText(candExplicit) === targetKey) {
+      matched.push(candidate);
+      continue;
+    }
+
+    // Match 2: Same author + matching extracted series prefix (or title equals the series name, e.g. Book 1 without ", tome 1")
+    const sameAuthor =
+      candAuthorNorm === targetAuthorNorm ||
+      (targetAuthorNorm.length >= 4 &&
+        (candAuthorNorm.includes(targetAuthorNorm) ||
+          targetAuthorNorm.includes(candAuthorNorm)));
+
+    if (!sameAuthor) continue;
+
+    if (candExtracted && normalizeText(candExtracted.serie) === targetKey) {
+      matched.push(candidate);
+      if (!targetExplicitSerie && candExtracted.hasExplicitTomeMarker) {
+        displaySerieName = candExtracted.serie;
+      }
+      continue;
+    }
+
+    if (candTitleNorm === targetKey) {
+      matched.push(candidate);
+      continue;
+    }
+
+    // Match 3: Target is Book 1 titled "Série" (no tome marker) and candidate is "Série, tome 2 : ..."
+    if (
+      !targetExplicitSerie &&
+      !targetTitleExtracted &&
+      candExtracted &&
+      candExtracted.hasExplicitTomeMarker &&
+      normalizeText(candExtracted.serie) === normalizeText(target.titre)
+    ) {
+      matched.push(candidate);
+      displaySerieName = candExtracted.serie;
+    }
+  }
+
+  // Ensure target itself is included
+  if (!matched.some((b) => b.id === target.id)) {
+    matched.push(target);
+  }
+
+  if (matched.length < 2) return null;
+
+  const volumes: SagaVolume[] = matched.map((livre) => {
+    let tome = getBookTomeNumber(livre);
+    // If a book's exact title equals the series name with no tome marker while other books have tome >= 2, treat as Tome 1
+    if (tome === undefined && normalizeText(livre.titre) === normalizeText(displaySerieName)) {
+      tome = 1;
+    }
+    const rawInfoTome = livre.infosComplementaires?.tome?.trim();
+    const tomeLabel =
+      tome !== undefined
+        ? tome === 0
+          ? 'Prélude'
+          : `Tome ${tome}`
+        : rawInfoTome || 'Volume';
+    return {livre, tome, tomeLabel};
+  });
+
+  volumes.sort((a, b) => {
+    const ta = a.tome ?? Number.POSITIVE_INFINITY;
+    const tb = b.tome ?? Number.POSITIVE_INFINITY;
+    if (ta !== tb) return ta - tb;
+    return a.livre.titre.localeCompare(b.livre.titre, 'fr', {sensitivity: 'base'});
+  });
+
+  return {
+    serieNom: displaySerieName,
+    volumes,
+  };
 }
 
 export interface BookRecommendation {
@@ -436,6 +701,7 @@ const CSV_HEADERS = [
   'tags',
   'resume',
   'couverture',
+  'coupDeCoeur',
   'selection',
   'exemple',
   'serie',
@@ -478,10 +744,11 @@ export function exportBooksToCsv(livres: Livre[]): string {
       livre.tags.join(' | '),
       livre.resume,
       livre.couverture,
+      livre.coupDeCoeur ? 'oui' : 'non',
       livre.selection ? 'oui' : 'non',
       livre.exemple ? 'oui' : 'non',
-      info.serie ?? '',
-      info.tome ?? '',
+      livre.serie ?? info.serie ?? '',
+      livre.tome !== undefined ? String(livre.tome) : (info.tome ?? ''),
       info.pages !== undefined ? String(info.pages) : '',
       info.anneeParution ?? '',
       info.langue ?? '',
@@ -513,8 +780,11 @@ export function createCsvTemplate(): string {
     tags: ['Magie', 'Saga'],
     resume: 'Résumé du livre ici...',
     couverture: './covers/mon-premier-livre.jpg',
+    coupDeCoeur: false,
     selection: false,
     exemple: false,
+    serie: 'Nom de la saga',
+    tome: 1,
     infosComplementaires: {
       serie: 'Nom de la saga',
       tome: 'Tome 1',
@@ -692,8 +962,11 @@ export function importBooksFromCsv(
       tags: splitMultiValue(getCell(row, 'tags', 'motscles')),
       resume: getCell(row, 'resume', 'synopsis', 'description') || '',
       couverture: getCell(row, 'couverture', 'image', 'cover') || '',
-      selection: parseBooleanCell(getCell(row, 'selection', 'coupdecoeur')),
+      coupDeCoeur: parseBooleanCell(getCell(row, 'coupdecoeur', 'favori')),
+      selection: parseBooleanCell(getCell(row, 'selection')),
       exemple: parseBooleanCell(getCell(row, 'exemple')),
+      serie: getCell(row, 'serie', 'saga') || undefined,
+      tome: parseTomeNumber(getCell(row, 'tome', 'volume')),
       motifReliure: MOTIFS[imported.length % MOTIFS.length],
       infosComplementaires: {
         serie: getCell(row, 'serie', 'saga'),
@@ -822,6 +1095,17 @@ export function sanitizeBook(raw: Partial<Livre>, idx = 0): Livre {
       raw.infosComplementaires && typeof raw.infosComplementaires === 'object'
         ? raw.infosComplementaires
         : {},
+    serie:
+      typeof raw.serie === 'string' && raw.serie.trim()
+        ? raw.serie.trim()
+        : undefined,
+    tome:
+      typeof raw.tome === 'number' && Number.isFinite(raw.tome)
+        ? raw.tome
+        : raw.tome !== undefined
+          ? parseTomeNumber(raw.tome)
+          : undefined,
+    coupDeCoeur: Boolean(raw.coupDeCoeur),
     selection: Boolean(raw.selection),
     exemple: Boolean(raw.exemple),
     motifReliure: raw.motifReliure ?? MOTIFS[idx % MOTIFS.length],

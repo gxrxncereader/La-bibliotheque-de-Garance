@@ -283,7 +283,17 @@ function BotanicalVineSvg({mirrored = false}: {mirrored?: boolean}) {
           strokeWidth="0.8"
         />
         <circle cx="72" cy="806" r="2.2" fill="#DFC07A" fillOpacity="0.68" stroke="#B89143" strokeWidth="0.7" />
-        <circle cx="48" cy="924" r="1.7" fill="#C8A252" fillOpacity="0.58" />
+        {/* Subtle golden fairy firefly motes nestled along the vine */}
+        <g className="vine-sparkle">
+          <path d="M56 122L57.5 126.5L62 128L57.5 129.5L56 134L54.5 129.5L50 128L54.5 126.5L56 122Z" fill="#F2DCA2" fillOpacity="0.82" />
+          <path d="M62 296L63.3 300L67.3 301.3L63.3 302.6L62 306.6L60.7 302.6L56.7 301.3L60.7 300L62 296Z" fill="#F2DCA2" fillOpacity="0.82" />
+          <path d="M52 528L53.5 532.5L58 534L53.5 535.5L52 540L50.5 535.5L46 534L50.5 532.5L52 528Z" fill="#F2DCA2" fillOpacity="0.82" />
+          <path d="M64 768L65.4 772.2L69.6 773.6L65.4 775L64 779.2L62.6 775L58.4 773.6L62.6 772.2L64 768Z" fill="#F2DCA2" fillOpacity="0.82" />
+          <circle cx="78" cy="145" r="2.6" fill="#F2DCA2" fillOpacity="0.72" />
+          <circle cx="73" cy="330" r="2.6" fill="#F2DCA2" fillOpacity="0.72" />
+          <circle cx="79" cy="469" r="2.6" fill="#F2DCA2" fillOpacity="0.72" />
+          <circle cx="78" cy="703" r="2.6" fill="#F2DCA2" fillOpacity="0.72" />
+        </g>
       </g>
     </svg>
   );
@@ -298,13 +308,13 @@ export function BotanicalSideVines() {
     <>
       <div
         aria-hidden="true"
-        className="botanical-vine-mask pointer-events-none fixed left-0 top-16 bottom-0 z-30 hidden xl:block w-[52px] min-[1400px]:w-[84px] 2xl:w-[112px] opacity-45 min-[1400px]:opacity-70 2xl:opacity-80 select-none"
+        className="botanical-vine-wrap botanical-vine-mask pointer-events-none fixed left-0 top-16 bottom-0 z-30 hidden xl:block w-[52px] min-[1400px]:w-[84px] 2xl:w-[112px] opacity-45 min-[1400px]:opacity-70 2xl:opacity-80 select-none"
       >
         <BotanicalVineSvg />
       </div>
       <div
         aria-hidden="true"
-        className="botanical-vine-mask pointer-events-none fixed right-0 top-16 bottom-0 z-30 hidden xl:block w-[52px] min-[1400px]:w-[84px] 2xl:w-[112px] opacity-45 min-[1400px]:opacity-70 2xl:opacity-80 select-none"
+        className="botanical-vine-wrap botanical-vine-mask pointer-events-none fixed right-0 top-16 bottom-0 z-30 hidden xl:block w-[52px] min-[1400px]:w-[84px] 2xl:w-[112px] opacity-45 min-[1400px]:opacity-70 2xl:opacity-80 select-none"
       >
         <BotanicalVineSvg mirrored />
       </div>

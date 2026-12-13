@@ -2,6 +2,7 @@ import React, {useState} from 'react';
 import {BookOpen, Lock, Plus, Search, Upload, X} from 'lucide-react';
 import {BookCover} from '../BookCover';
 import {SpicyIndicator} from '../SpicyIndicator';
+import {WaxSealHeartIcon} from '../WaxSealBadge';
 import {
   OFFICIAL_AMBIANCES,
   OFFICIAL_CREATURES,
@@ -20,10 +21,13 @@ import {fetchAutoBookCover} from '../../utils/coverLookup';
 import {fetchOfficialBookSummary} from '../../utils/summaryLookup';
 import {
   filterToOfficialList,
+  getBookExplicitSerie,
   getBookPublics,
+  getBookTomeNumber,
   normalizeOfficialGenre,
   normalizeSpicyLevel,
   normalizeText,
+  parseTomeNumber,
 } from '../../utils/libraryEngine';
 
 interface BookFormModalProps {
@@ -262,12 +266,22 @@ export function BookFormModal({
     normalizeSpicyLevel(initialBook?.spicy ?? 0),
   );
   const [tags, setTags] = useState<string[]>(initialBook?.tags ?? []);
+  const [coupDeCoeur, setCoupDeCoeur] = useState<boolean>(
+    initialBook?.coupDeCoeur ?? false,
+  );
   const [selection, setSelection] = useState<boolean>(initialBook?.selection ?? false);
   const [exemple, setExemple] = useState<boolean>(initialBook?.exemple ?? false);
 
   const info = initialBook?.infosComplementaires ?? {};
-  const [serie, setSerie] = useState(info.serie ?? '');
-  const [tome, setTome] = useState(info.tome ?? '');
+  const [serie, setSerie] = useState(
+    initialBook ? (getBookExplicitSerie(initialBook) ?? '') : '',
+  );
+  const [tome, setTome] = useState(() => {
+    if (!initialBook) return '';
+    const num = getBookTomeNumber(initialBook);
+    if (num !== undefined) return String(num);
+    return info.tome ?? '';
+  });
   const [pages, setPages] = useState(info.pages !== undefined ? String(info.pages) : '');
   const [anneeParution, setAnneeParution] = useState(info.anneeParution ?? '');
   const [langue, setLangue] = useState(info.langue ?? 'Français');
@@ -384,6 +398,15 @@ export function BookFormModal({
       return;
     }
 
+    const parsedTome = parseTomeNumber(tome);
+    const cleanSerie = serie.trim() || undefined;
+    const formattedInfoTome =
+      parsedTome !== undefined
+        ? parsedTome === 0
+          ? 'Prélude'
+          : `Tome ${parsedTome}`
+        : tome.trim() || undefined;
+
     onSave({
       id: initialBook?.id,
       titre: titre.trim(),
@@ -400,11 +423,14 @@ export function BookFormModal({
       creatures: filterToOfficialList(creatures, OFFICIAL_CREATURES),
       spicy: normalizeSpicyLevel(spicy),
       tags,
+      serie: cleanSerie,
+      tome: parsedTome,
+      coupDeCoeur,
       selection,
       exemple,
       infosComplementaires: {
-        serie: serie.trim() || undefined,
-        tome: tome.trim() || undefined,
+        serie: cleanSerie,
+        tome: formattedInfoTome,
         pages: pages.trim()
           ? !Number.isNaN(Number(pages))
             ? Number(pages)
@@ -609,6 +635,7 @@ export function BookFormModal({
                     editeur: editeur.trim(),
                     couverture,
                     genrePrincipal: genrePrincipal || 'Fantasy',
+                    coupDeCoeur,
                     exemple,
                     motifReliure,
                     infosComplementaires: tome.trim() ? {tome: tome.trim()} : undefined,
@@ -636,7 +663,18 @@ export function BookFormModal({
                 </div>
               )}
 
-              <div className="space-y-2 pt-2">
+              <div className="space-y-2.5 pt-2">
+                <label className="flex items-center gap-2.5 rounded-[8px] border border-[#C8A252]/55 bg-[#FAF7F0] px-3 py-2 font-serif text-xs font-medium text-[#4E1D2B] cursor-pointer hover:border-[#4E1D2B] transition-colors">
+                  <input
+                    type="checkbox"
+                    checked={coupDeCoeur}
+                    onChange={(e) => setCoupDeCoeur(e.target.checked)}
+                    className="h-4 w-4 accent-[#4E1D2B]"
+                  />
+                  <WaxSealHeartIcon className="h-4 w-4 shrink-0" />
+                  <span>Coup de cœur de Garance</span>
+                </label>
+
                 <label className="flex items-center gap-2.5 font-serif text-xs text-[#141A24] cursor-pointer">
                   <input
                     type="checkbox"
@@ -817,26 +855,28 @@ export function BookFormModal({
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <div>
                 <label className="block font-serif text-xs text-[#4A5362]">
-                  Série / Saga
+                  Série / Saga (relie automatiquement les tomes)
                 </label>
                 <input
                   type="text"
                   value={serie}
                   onChange={(e) => setSerie(e.target.value)}
-                  placeholder="Ex. : Roman indépendant"
+                  placeholder="Ex. : Le Serment des Sept Miroirs"
                   className="mt-1 h-10 w-full border border-[#DFD6C3] bg-white px-3 font-serif text-sm text-[#141A24]"
                 />
               </div>
               <div>
                 <label className="block font-serif text-xs text-[#4A5362]">
-                  Tome
+                  Numéro de tome (ex. 1, 2, 3)
                 </label>
                 <input
-                  type="text"
+                  type="number"
+                  min="0"
+                  step="0.5"
                   value={tome}
                   onChange={(e) => setTome(e.target.value)}
-                  placeholder="Ex. : Tome 1, One-shot"
-                  className="mt-1 h-10 w-full border border-[#DFD6C3] bg-white px-3 font-serif text-sm text-[#141A24]"
+                  placeholder="Ex. : 1"
+                  className="mt-1 h-10 w-full border border-[#DFD6C3] bg-white px-3 font-serif text-sm text-[#141A24] tabular-nums"
                 />
               </div>
               <div>

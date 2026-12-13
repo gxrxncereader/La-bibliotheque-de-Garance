@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import {BookCover} from '../components/BookCover';
 import {SpicyIndicator} from '../components/SpicyIndicator';
+import {WaxSealHeartIcon} from '../components/WaxSealBadge';
 import {BookFormModal} from '../components/admin/BookFormModal';
 import {KeyAndVinesDivider} from '../components/ornaments/EngravedDividers';
 import {useLibrary} from '../context/LibraryContext';
@@ -456,6 +457,15 @@ export function AdminPage() {
                           <>
                             <span aria-hidden="true" className="text-[#C8A252]">·</span>
                             <SpicyIndicator level={livre.spicy} size="xs" />
+                          </>
+                        )}
+                        {livre.coupDeCoeur && (
+                          <>
+                            <span aria-hidden="true" className="text-[#C8A252]">·</span>
+                            <span className="inline-flex items-center gap-1 text-[#4E1D2B] font-semibold">
+                              <WaxSealHeartIcon className="h-3.5 w-3.5" />
+                              <span>Coup de cœur</span>
+                            </span>
                           </>
                         )}
                         {livre.selection && (

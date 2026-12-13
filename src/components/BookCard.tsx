@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {useEffect, useRef} from 'react';
 import {useRouter} from '../context/RouterContext';
 import {Livre} from '../types/library';
 import {formatFrenchDate, formatPublicAuthor} from '../utils/libraryEngine';
@@ -9,12 +9,56 @@ interface BookCardProps {
   livre: Livre;
   subtitleNote?: string;
   showDate?: boolean;
+  shape?: 'classic' | 'arch';
 }
 
-export function BookCard({livre, subtitleNote, showDate = false}: BookCardProps) {
+let activeHoveredBookCount = 0;
+
+function incrementBookHover() {
+  activeHoveredBookCount += 1;
+  document.documentElement.classList.add('book-hover-active');
+}
+
+function decrementBookHover() {
+  activeHoveredBookCount = Math.max(0, activeHoveredBookCount - 1);
+  if (activeHoveredBookCount === 0) {
+    document.documentElement.classList.remove('book-hover-active');
+  }
+}
+
+export function BookCard({
+  livre,
+  subtitleNote,
+  showDate = false,
+  shape = 'classic',
+}: BookCardProps) {
   const {openBook, hrefFor} = useRouter();
+  const isHoveredRef = useRef(false);
   const publicAuthor = formatPublicAuthor(livre.auteur);
   const spicyLevel = livre.spicy ?? 0;
+
+  useEffect(() => {
+    return () => {
+      if (isHoveredRef.current) {
+        isHoveredRef.current = false;
+        decrementBookHover();
+      }
+    };
+  }, []);
+
+  const handleMouseEnter = () => {
+    if (!isHoveredRef.current) {
+      isHoveredRef.current = true;
+      incrementBookHover();
+    }
+  };
+
+  const handleMouseLeave = () => {
+    if (isHoveredRef.current) {
+      isHoveredRef.current = false;
+      decrementBookHover();
+    }
+  };
 
   // Limit displayed descriptive tags under each card to 2–3 max for airy editorial balance
   const conciseHighlights = [
@@ -29,14 +73,45 @@ export function BookCard({livre, subtitleNote, showDate = false}: BookCardProps)
   };
 
   return (
-    <article className="group flex flex-col">
+    <article
+      className="group flex flex-col"
+      onMouseEnter={handleMouseEnter}
+      onMouseLeave={handleMouseLeave}
+    >
       <a
         href={hrefFor('livre', livre.id)}
         onClick={handleClick}
         className="flex flex-1 flex-col focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C8A252]"
       >
-        <div className="relative transition-transform duration-200 ease-out group-hover:-translate-y-1.5">
-          <BookCover livre={livre} size="md" />
+        <div className="book-stage-3d relative">
+          {/* Local fairy twinkle sparkles appearing softly around the cover on hover */}
+          <svg
+            viewBox="0 0 16 16"
+            fill="none"
+            aria-hidden="true"
+            className="card-sparkle pointer-events-none absolute -left-2.5 top-6 z-20 h-3.5 w-3.5 drop-shadow-[0_0_5px_rgba(200,162,82,0.8)]"
+          >
+            <path
+              d="M8 0.5L9.5 6.5L15.5 8L9.5 9.5L8 15.5L6.5 9.5L0.5 8L6.5 6.5L8 0.5Z"
+              fill="#DFC07A"
+            />
+          </svg>
+          <svg
+            viewBox="0 0 16 16"
+            fill="none"
+            aria-hidden="true"
+            className="card-sparkle pointer-events-none absolute -right-2 bottom-10 z-20 h-3 w-3 drop-shadow-[0_0_5px_rgba(200,162,82,0.8)]"
+            style={{animationDelay: '0.45s'}}
+          >
+            <path
+              d="M8 0.5L9.5 6.5L15.5 8L9.5 9.5L8 15.5L6.5 9.5L0.5 8L6.5 6.5L8 0.5Z"
+              fill="#C8A252"
+            />
+          </svg>
+
+          <div className="book-tilt-3d rounded-[8px]">
+            <BookCover livre={livre} size="md" shape={shape} />
+          </div>
         </div>
 
         {/* Clean editorial metadata on parchment ground */}

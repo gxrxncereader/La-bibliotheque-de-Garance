@@ -48,42 +48,112 @@
   background-color: #0D1626;
   background-image:
     radial-gradient(ellipse 75% 60% at 50% 0%, rgba(21, 34, 56, 0.92) 0%, rgba(13, 22, 38, 0.98) 68%),
-    radial-gradient(ellipse 45% 40% at 85% 100%, rgba(78, 29, 43, 0.22) 0%, transparent 70%),
-    radial-gradient(ellipse 45% 40% at 15% 100%, rgba(27, 59, 43, 0.24) 0%, transparent 70%);
+    radial-gradient(ellipse 45% 40% at 85% 100%, rgba(78, 29, 43, 0.24) 0%, transparent 70%),
+    radial-gradient(ellipse 45% 40% at 15% 100%, rgba(27, 59, 43, 0.26) 0%, transparent 70%);
 }
 
-/* Warm archival parchment section surface */
+/* Warm archival parchment section surface with delicate tactile paper grain */
 .parchment-paper-surface {
   background-color: #F8F5EE;
+  background-image:
+    radial-gradient(ellipse 80% 55% at 50% 0%, rgba(255, 252, 244, 0.72) 0%, transparent 72%),
+    radial-gradient(ellipse 65% 45% at 15% 85%, rgba(223, 214, 195, 0.28) 0%, transparent 65%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)' opacity='0.042'/%3E%3C/svg%3E");
+  background-size: auto, auto, 220px 220px;
 }
 
 .parchment-warm-surface {
   background-color: #F1ECE1;
+  background-image:
+    radial-gradient(ellipse 75% 50% at 80% 10%, rgba(248, 245, 238, 0.55) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 50% at 12% 90%, rgba(200, 162, 82, 0.08) 0%, transparent 70%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='p2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p2)' opacity='0.05'/%3E%3C/svg%3E");
+  background-size: auto, auto, 220px 220px;
 }
 
-/* Editorial illuminated double-rule frames */
+/* Editorial illuminated double-rule frames (softened organic corners) */
 .folio-frame-dark {
   position: relative;
-  border: 1px solid rgba(200, 162, 82, 0.45);
+  border-radius: 10px;
+  border: 1px solid rgba(200, 162, 82, 0.48);
   box-shadow:
-    inset 0 0 0 5px rgba(13, 22, 38, 0.55),
-    inset 0 0 0 6px rgba(200, 162, 82, 0.2);
+    inset 0 0 0 5px rgba(13, 22, 38, 0.58),
+    inset 0 0 0 6px rgba(200, 162, 82, 0.22);
 }
 
 .folio-frame-light {
   position: relative;
-  border: 1px solid rgba(200, 162, 82, 0.45);
+  border-radius: 10px;
+  border: 1px solid rgba(200, 162, 82, 0.48);
   box-shadow:
-    inset 0 0 0 4px rgba(248, 245, 238, 0.85),
-    inset 0 0 0 5px rgba(20, 26, 36, 0.08);
+    inset 0 0 0 4px rgba(248, 245, 238, 0.88),
+    inset 0 0 0 5px rgba(200, 162, 82, 0.22);
+}
+
+/* Fairy-tale arched / gentle ogive frame with double aged-gold hairline */
+.fairy-arch-outer {
+  border-radius: 48% 48% 10px 10px / 22% 22% 10px 10px;
+  border: 1.5px solid rgba(200, 162, 82, 0.78);
+  padding: 5px;
+  background: linear-gradient(165deg, rgba(252, 250, 245, 0.96) 0%, rgba(241, 236, 225, 0.92) 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(223, 192, 122, 0.42),
+    0 14px 28px -16px rgba(13, 22, 38, 0.34),
+    0 4px 12px -4px rgba(200, 162, 82, 0.2);
+}
+
+.fairy-arch-inner {
+  border-radius: 46% 46% 6px 6px / 20.5% 20.5% 6px 6px;
+  border: 1px solid rgba(200, 162, 82, 0.52);
+  overflow: hidden;
 }
 
 .book-spine-shadow {
   box-shadow:
-    inset 12px 0 18px -10px rgba(0, 0, 0, 0.58),
+    inset 12px 0 18px -10px rgba(0, 0, 0, 0.56),
     inset 2px 0 2px rgba(255, 255, 255, 0.16),
     0 14px 28px -14px rgba(13, 22, 38, 0.36),
     0 4px 10px -4px rgba(13, 22, 38, 0.18);
+}
+
+/* 3D interactive relief & warm golden sheen on hovered book covers */
+.book-stage-3d {
+  perspective: 980px;
+}
+
+.book-tilt-3d {
+  transform-style: preserve-3d;
+  transition:
+    transform 260ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.group:hover .book-tilt-3d,
+.group:focus-visible .book-tilt-3d {
+  transform: translateY(-7px) rotateY(-5.5deg) rotateX(2.5deg) scale(1.015);
+  box-shadow:
+    0 24px 36px -14px rgba(78, 29, 43, 0.34),
+    0 12px 22px -8px rgba(200, 162, 82, 0.36);
+}
+
+.book-gold-sheen {
+  background: linear-gradient(
+    115deg,
+    transparent 24%,
+    rgba(245, 225, 168, 0.08) 38%,
+    rgba(245, 225, 168, 0.34) 50%,
+    rgba(245, 225, 168, 0.08) 62%,
+    transparent 76%
+  );
+  transform: translateX(-135%) skewX(-14deg);
+  transition: transform 650ms cubic-bezier(0.16, 1, 0.3, 1), opacity 220ms ease;
+  opacity: 0;
+}
+
+.group:hover .book-gold-sheen {
+  transform: translateX(135%) skewX(-14deg);
+  opacity: 1;
 }
 
 /* Scrollbar styled in midnight & brass */
@@ -99,33 +169,55 @@
 ::-webkit-scrollbar-thumb {
   background: #152238;
   border: 2px solid #EFE9DC;
-  border-radius: 2px;
+  border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
   background: #C8A252;
 }
 
-/* Soft golden fairy twinkle lights for the midnight hero banner */
+/* Soft golden fairy twinkle lights */
 @keyframes fairyTwinkle {
   0%, 100% {
-    opacity: 0.16;
-    transform: scale(0.75);
+    opacity: 0.2;
+    transform: scale(0.76);
   }
   50% {
-    opacity: 0.92;
-    transform: scale(1.18);
+    opacity: 0.94;
+    transform: scale(1.2);
   }
 }
 
 @keyframes fairyHalo {
   0%, 100% {
-    opacity: 0.12;
+    opacity: 0.14;
     transform: scale(0.82);
   }
   50% {
+    opacity: 0.65;
+    transform: scale(1.24);
+  }
+}
+
+@keyframes vineShimmer {
+  0%, 100% {
     opacity: 0.62;
-    transform: scale(1.22);
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.18);
+  }
+}
+
+@keyframes cardSparkleFloat {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.75) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25) rotate(18deg);
   }
 }
 
@@ -134,6 +226,7 @@
   animation-timing-function: ease-in-out;
   animation-iteration-count: infinite;
   will-change: transform, opacity;
+  transition: filter 220ms ease;
 }
 
 .fairy-halo {
@@ -141,6 +234,46 @@
   animation-timing-function: ease-in-out;
   animation-iteration-count: infinite;
   will-change: transform, opacity;
+  transition: filter 220ms ease;
+}
+
+/* Scintillation boost on twinkle lights & botanical side vines while hovering any book */
+html.book-hover-active .fairy-twinkle {
+  filter: drop-shadow(0 0 6px rgba(245, 225, 168, 0.95)) brightness(1.3);
+}
+
+html.book-hover-active .fairy-halo {
+  filter: blur(4px) brightness(1.45);
+}
+
+.botanical-vine-wrap {
+  transition: opacity 280ms ease, filter 280ms ease;
+}
+
+html.book-hover-active .botanical-vine-wrap {
+  opacity: 0.94;
+  filter: drop-shadow(0 0 8px rgba(200, 162, 82, 0.42));
+}
+
+.vine-sparkle {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: opacity 240ms ease, filter 240ms ease;
+}
+
+html.book-hover-active .vine-sparkle {
+  animation: vineShimmer 1.35s ease-in-out infinite;
+  filter: drop-shadow(0 0 5px rgba(242, 220, 162, 0.95));
+}
+
+.card-sparkle {
+  opacity: 0;
+  transition: opacity 220ms ease;
+}
+
+.group:hover .card-sparkle {
+  opacity: 1;
+  animation: cardSparkleFloat 1.8s ease-in-out infinite;
 }
 
 /* Graceful top/bottom fade for full-height side botanical vines */
@@ -169,4 +302,3 @@
     scroll-behavior: auto !important;
   }
 }
-

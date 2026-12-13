@@ -19826,10 +19826,10 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Romance MM",
-        "Intrigues politiques"
+        "Adulte"
       ],
       "tropes": [
+        "Arranged Marriage",
         "Slow Burn",
         "Morally Grey",
         "Forbidden Love",
@@ -19863,7 +19863,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Soulmates",
@@ -19900,7 +19902,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Soulmates",
@@ -19914,7 +19918,8 @@
       "geographie": [],
       "creatures": [
         "Loups-garous",
-        "Métamorphes"
+        "Métamorphes",
+        "Vampires"
       ],
       "spicy": 3,
       "infosComplementaires": {
@@ -19937,7 +19942,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Soulmates",
@@ -19974,7 +19981,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Soulmates",
@@ -19988,7 +19997,8 @@
       "geographie": [],
       "creatures": [
         "Loups-garous",
-        "Métamorphes"
+        "Métamorphes",
+        "Vampires"
       ],
       "spicy": 3,
       "infosComplementaires": {
@@ -20011,7 +20021,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Soulmates",
@@ -20048,7 +20060,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Soulmates",
@@ -20085,7 +20099,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Soulmates",
@@ -20121,7 +20137,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "Dark Fantasy"
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -20131,11 +20149,14 @@
       ],
       "ambiances": [
         "Gothique",
-        "Hivernale"
+        "Hivernale",
+        "Mythologie nordique"
       ],
       "geographie": [],
       "creatures": [
-        "Vampires"
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
       ],
       "spicy": 3,
       "infosComplementaires": {
@@ -20157,7 +20178,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Dark Fantasy",
-        "Romantasy"
+        "Romantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -20174,11 +20196,11 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "serie": "Les Royaumes de Zelmya"
       },
       "selection": false,
@@ -20196,7 +20218,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Dark Fantasy",
-        "Romantasy"
+        "Romantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Slow Burn",
@@ -20213,11 +20236,11 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "serie": "Les Royaumes de Zelmya"
       },
       "selection": false,
@@ -20235,7 +20258,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Dark Fantasy",
-        "Romantasy"
+        "Romantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -20251,11 +20275,11 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "serie": "Les Royaumes de Zelmya"
       },
       "selection": false,
@@ -20273,7 +20297,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -20311,7 +20336,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "High Fantasy"
+        "High Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -20326,6 +20352,7 @@
       "geographie": [],
       "creatures": [
         "Sirènes & Tritons",
+        "Dieux & Créatures mythiques",
         "Sorcières & Mages"
       ],
       "spicy": 2,
@@ -20349,7 +20376,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Victorian",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Slow Burn",
@@ -20387,12 +20417,15 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Victorian",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Slow Burn",
         "Forced Proximity",
-        "Enemies to Lovers",
+        "Second Chance",
         "Found Family"
       ],
       "ambiances": [
@@ -20425,7 +20458,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Victorian",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Slow Burn",
@@ -20463,7 +20499,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Victorian",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Slow Burn",
@@ -20500,7 +20539,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy"
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Forced Proximity",
@@ -20536,7 +20576,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -20578,7 +20619,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -20620,7 +20662,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -20661,7 +20704,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -20701,7 +20745,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -20741,7 +20786,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Slow Burn",
@@ -20781,7 +20827,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Found Family",
@@ -20819,7 +20866,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Romantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Slow Burn",
@@ -20827,21 +20876,23 @@
         "Enemies to Lovers"
       ],
       "ambiances": [
-        "Automnale",
         "Dark Academia",
-        "Gothique"
+        "Automnale"
       ],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages",
-        "Démons & Anges"
+        "Vampires",
+        "Faes & Fées",
+        "Loups-garous",
+        "Fantômes & Esprits"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "La Confrérie magique",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -20857,7 +20908,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Romantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Slow Burn",
@@ -20865,21 +20918,23 @@
         "Enemies to Lovers"
       ],
       "ambiances": [
-        "Automnale",
         "Dark Academia",
-        "Gothique"
+        "Automnale"
       ],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages",
-        "Démons & Anges"
+        "Vampires",
+        "Faes & Fées",
+        "Loups-garous",
+        "Fantômes & Esprits"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "La Confrérie magique",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -20895,29 +20950,33 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Romantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
         "Slow Burn"
       ],
       "ambiances": [
-        "Automnale",
-        "Dark Academia",
         "Gothique",
+        "Automnale",
         "Épique"
       ],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages",
-        "Démons & Anges"
+        "Vampires",
+        "Faes & Fées",
+        "Loups-garous",
+        "Fantômes & Esprits"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "La Confrérie magique",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -20931,9 +20990,11 @@
       "resume": "En Bretagne, au cœur d’une terre imprégnée de mythologie celtique et de légendes arthuriennes, Uriell Corbel est la seule de sa lignée à posséder le pouvoir des Mystics. Lorsqu’elle hérite du sanctuaire de son grand-père, elle n’a qu’une obsession : venger l’homme qu’elle aimait en terrassant le dragon responsable de sa mort. Mais l’appel de sa destinée et sa rencontre avec Ronan, un voisin métamorphe au charme troublant, viennent bouleverser toutes ses certitudes.",
       "editeur": "Éditions Bookmark",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -20941,8 +21002,8 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Humoristique",
         "Féerique",
+        "Automnale",
         "Épique"
       ],
       "geographie": [
@@ -20950,6 +21011,7 @@
       ],
       "creatures": [
         "Dragons",
+        "Métamorphes",
         "Sorcières & Mages"
       ],
       "spicy": 1,
@@ -20971,8 +21033,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
-        "Romance MM"
+        "Adulte"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -20980,14 +21043,13 @@
         "Found Family"
       ],
       "ambiances": [
-        "Humoristique",
         "Automnale"
       ],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Vampires",
-        "Démons & Anges"
+        "Loups-garous"
       ],
       "spicy": 2,
       "infosComplementaires": {
@@ -21010,8 +21072,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
-        "Romance MM"
+        "Adulte"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -21019,14 +21082,13 @@
         "Found Family"
       ],
       "ambiances": [
-        "Humoristique",
         "Automnale"
       ],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Vampires",
-        "Démons & Anges"
+        "Loups-garous"
       ],
       "spicy": 2,
       "infosComplementaires": {
@@ -21049,8 +21111,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
-        "Romance MM"
+        "Adulte"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -21058,14 +21121,13 @@
         "Found Family"
       ],
       "ambiances": [
-        "Humoristique",
         "Automnale"
       ],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages",
         "Vampires",
-        "Démons & Anges"
+        "Loups-garous"
       ],
       "spicy": 2,
       "infosComplementaires": {
@@ -21088,7 +21150,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "High Fantasy"
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Found Family",
@@ -21101,8 +21165,9 @@
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages",
-        "Dieux & Créatures mythiques",
+        "Faes & Fées",
+        "Vampires",
+        "Dragons",
         "Monstres"
       ],
       "spicy": 1,
@@ -21125,7 +21190,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "Dark Fantasy",
-        "High Fantasy"
+        "High Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -21139,9 +21205,7 @@
       ],
       "geographie": [],
       "creatures": [
-        "Faes & Fées",
-        "Vampires",
-        "Sorcières & Mages"
+        "Vampires"
       ],
       "spicy": 2,
       "infosComplementaires": {
@@ -21162,21 +21226,25 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "High Fantasy"
+        "Dark Fantasy",
+        "High Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
         "Forbidden Love",
         "Slow Burn",
-        "Forced Proximity"
+        "Forced Proximity",
+        "Morally Grey"
       ],
       "ambiances": [
-        "Féerique",
+        "Gothique",
+        "Hivernale",
         "Épique"
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages"
+        "Vampires"
       ],
       "spicy": 2,
       "infosComplementaires": {
@@ -21197,7 +21265,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Cozy Fantasy",
       "tags": [
-        "Romantasy"
+        "High Fantasy",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -21207,13 +21277,15 @@
       ],
       "ambiances": [
         "Cozy",
-        "Humoristique",
-        "Automnale"
+        "Automnale",
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [
         "Dragons",
-        "Sorcières & Mages"
+        "Métamorphes",
+        "Faes & Fées",
+        "Monstres"
       ],
       "spicy": 1,
       "infosComplementaires": {
@@ -21234,7 +21306,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "High Fantasy"
+        "High Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -21246,7 +21319,9 @@
         "Féerique",
         "Automnale"
       ],
-      "geographie": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
       "creatures": [
         "Faes & Fées"
       ],
@@ -21270,7 +21345,9 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Dark Fantasy",
-        "Medieval Fantasy"
+        "Medieval Fantasy",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Found Family",
@@ -21306,7 +21383,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Medieval Fantasy",
-        "Romantasy"
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Slow Burn",
@@ -21319,6 +21397,7 @@
       ],
       "geographie": [],
       "creatures": [
+        "Dragons",
         "Sorcières & Mages"
       ],
       "spicy": 1,
@@ -21341,7 +21420,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -21362,7 +21442,7 @@
         "Démons & Anges",
         "Monstres"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "La Légende de Shen Li",
         "tome": "Tome 1",
@@ -21384,7 +21464,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -21405,7 +21486,7 @@
         "Démons & Anges",
         "Monstres"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "La Légende de Shen Li",
         "tome": "Tome 2",
@@ -21424,11 +21505,13 @@
       "resume": "Avril 1918 : après quatre années de guerre qui saignent l’Europe, une unité d’élite italienne est mystérieusement décimée. Seul le pouvoir de lord Strangford pourrait élucider ce massacre, mais à un prix terrifiant qui menace sa vie comme son âme. Pour sauver l’homme qu’elle aime et empêcher les ténèbres de triompher, Lily doit affronter un don destructeur dans une ultime quête qui la mène des rues de Paris aux sommets enneigés des Alpes.",
       "editeur": "Rivka",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
+        "Victorian",
         "Romantasy",
         "Dark Fantasy",
-        "Urban Fantasy"
+        "Adulte"
       ],
       "tropes": [
         "Slow Burn",
@@ -21438,13 +21521,12 @@
       ],
       "ambiances": [
         "Gothique",
-        "Automnale",
+        "Hivernale",
         "Épique"
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages",
-        "Fantômes & Esprits"
+        "Sorcières & Mages"
       ],
       "spicy": 1,
       "infosComplementaires": {
@@ -21465,11 +21547,13 @@
       "resume": "Décembre 1914 : la guerre a éloigné plusieurs proches de Lily tandis que son don prophétique devient chaque jour plus instable et difficile à contenir. Lorsqu’un meurtre inexplicable est commis et que tous les indices accusent lord Strangford, dépourvu du moindre alibi, la jeune femme refuse de croire à sa culpabilité. Déterminée à le sauver, Lily s’engage dans une enquête périlleuse où les faux-semblants menacent autant sa vie que son cœur.",
       "editeur": "Rivka",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
+        "Victorian",
         "Romantasy",
         "Dark Fantasy",
-        "Urban Fantasy"
+        "Adulte"
       ],
       "tropes": [
         "Slow Burn",
@@ -21479,13 +21563,12 @@
       ],
       "ambiances": [
         "Gothique",
-        "Automnale",
+        "Hivernale",
         "Épique"
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages",
-        "Fantômes & Esprits"
+        "Sorcières & Mages"
       ],
       "spicy": 1,
       "infosComplementaires": {
@@ -21506,11 +21589,13 @@
       "resume": "Cinq mois après son arrivée au Refuge, alors que l’ombre de la Première Guerre mondiale s’étend sur Londres, Lily s’efforce de maîtriser ses facultés. Mais une nouvelle vision prophétique d’une gravité alarmante vient bouleverser ce fragile équilibre. Pour infléchir le cours de l’avenir et protéger ses alliés, elle doit tout risquer aux côtés de lord Strangford, dont le don de lire dans son âme trouble profondément leurs certitudes.",
       "editeur": "Rivka",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
+        "Victorian",
         "Romantasy",
         "Dark Fantasy",
-        "Urban Fantasy"
+        "Adulte"
       ],
       "tropes": [
         "Slow Burn",
@@ -21519,15 +21604,13 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Maritime",
         "Gothique",
         "Automnale",
         "Épique"
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages",
-        "Fantômes & Esprits"
+        "Sorcières & Mages"
       ],
       "spicy": 1,
       "infosComplementaires": {
@@ -21548,11 +21631,13 @@
       "resume": "Février 1914, à Londres : hantée par des visions involontaires de l’avenir qui ne lui ont valu que misère et tourments, Lily Albright trouve asile parmi les « charismatiques », une communauté secrète dotée de dons paranormaux. Alors que des meurtres et des complots menacent ses nouveaux alliés, elle comprend que son pouvoir pourrait être la clé de leur survie. Pour l’apprivoiser, elle doit faire confiance à l’énigmatique lord Strangford.",
       "editeur": "Rivka",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
+        "Victorian",
         "Romantasy",
         "Dark Fantasy",
-        "Urban Fantasy"
+        "Adulte"
       ],
       "tropes": [
         "Slow Burn",
@@ -21567,8 +21652,7 @@
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages",
-        "Fantômes & Esprits"
+        "Sorcières & Mages"
       ],
       "spicy": 1,
       "infosComplementaires": {
@@ -21592,7 +21676,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
-        "Medieval Fantasy"
+        "Steampunk",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -21605,12 +21690,13 @@
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
       ],
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -21627,25 +21713,28 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
-        "Medieval Fantasy"
+        "Steampunk",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
         "Slow Burn"
       ],
       "ambiances": [
+        "Dark Academia",
         "Automnale",
         "Féerique",
         "Épique"
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
       ],
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -21662,7 +21751,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
-        "Medieval Fantasy"
+        "Steampunk",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -21680,7 +21770,7 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -21697,7 +21787,9 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
-        "Dark Fantasy"
+        "Steampunk",
+        "Dark Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -21716,7 +21808,7 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -21733,7 +21825,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
-        "Medieval Fantasy"
+        "Steampunk",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -21750,7 +21843,7 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -21767,7 +21860,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Dark Fantasy",
-        "Romantasy"
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -21805,7 +21899,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy"
+        "Romantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",
@@ -21816,15 +21911,18 @@
         "Épique",
         "Féerique"
       ],
-      "geographie": [],
+      "geographie": [
+        "Asie de l'Est"
+      ],
       "creatures": [
+        "Dieux & Créatures mythiques",
         "Sorcières & Mages",
         "Monstres"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -21838,9 +21936,11 @@
       "resume": "Dans un monde où chaque habitant naît avec un oiseau en guise de cœur niché au creux de sa poitrine, Orion Gershwin mène une existence paisible et solitaire à Bourg-Soufflé. Tout bascule lorsqu’il croise Florence, promise au redoutable prince Talon, et tombe éperdument amoureux d’elle. Son cœur-oiseau, Moineau, s’envole alors à sa suite, laissant Orion vide et condamné à périr s’il ne parvient pas à rejoindre la mystérieuse cité de Nidargent à temps.",
       "editeur": "Rivka",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Cozy Fantasy",
       "tags": [
-        "Romantasy"
+        "High Fantasy",
+        "Romantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Slow Burn",
@@ -21848,18 +21948,16 @@
         "Forbidden Love"
       ],
       "ambiances": [
+        "Cozy",
         "Féerique",
-        "Printanière",
-        "Épique"
+        "Printanière"
       ],
       "geographie": [],
-      "creatures": [
-        "Sorcières & Mages"
-      ],
-      "spicy": 1,
+      "creatures": [],
+      "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -21875,9 +21973,13 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy"
+        "Dystopie",
+        "Victorian",
+        "Romantasy",
+        "Young Adult"
       ],
       "tropes": [
+        "Arranged Marriage",
         "Enemies to Lovers",
         "Slow Burn",
         "Found Family",
@@ -21889,13 +21991,11 @@
         "Épique"
       ],
       "geographie": [],
-      "creatures": [
-        "Sorcières & Mages"
-      ],
+      "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult / Adulte"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -21911,15 +22011,14 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Young Adult"
       ],
       "tropes": [
-        "Found Family",
-        "Slow Burn"
+        "Found Family"
       ],
       "ambiances": [
         "Dark Academia",
-        "Gothique",
         "Automnale",
         "Épique"
       ],
@@ -21948,15 +22047,14 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Young Adult"
       ],
       "tropes": [
-        "Found Family",
-        "Slow Burn"
+        "Found Family"
       ],
       "ambiances": [
         "Dark Academia",
-        "Gothique",
         "Automnale",
         "Épique"
       ],
@@ -21985,7 +22083,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
-        "High Fantasy"
+        "High Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Slow Burn",
@@ -21994,12 +22093,13 @@
       ],
       "ambiances": [
         "Gothique",
-        "Automnale"
+        "Automnale",
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
-        "Fantômes & Esprits",
-        "Sorcières & Mages"
+        "Dieux & Créatures mythiques",
+        "Fantômes & Esprits"
       ],
       "spicy": 0,
       "infosComplementaires": {
@@ -22020,7 +22120,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy"
+        "Romantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -22059,7 +22160,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Found Family",

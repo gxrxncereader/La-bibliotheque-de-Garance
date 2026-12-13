@@ -5177,7 +5177,9 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Intrigues politiques"
+        "Young Adult",
+        "Intrigues politiques",
+        "Magie"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -5187,8 +5189,7 @@
       ],
       "ambiances": [
         "Botanique",
-        "Printanière",
-        "Cozy"
+        "Printanière"
       ],
       "geographie": [],
       "creatures": [
@@ -5216,6 +5217,7 @@
       "tags": [
         "Epic Fantasy",
         "Romantasy",
+        "Young Adult",
         "Mythologie"
       ],
       "tropes": [
@@ -5233,8 +5235,7 @@
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
-        "Dragons",
-        "Fantômes & Esprits"
+        "Dragons"
       ],
       "spicy": 0,
       "infosComplementaires": {
@@ -5259,6 +5260,7 @@
       "tags": [
         "Epic Fantasy",
         "Romantasy",
+        "Young Adult",
         "Mythologie"
       ],
       "tropes": [
@@ -5275,8 +5277,7 @@
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
-        "Dragons",
-        "Fantômes & Esprits"
+        "Dragons"
       ],
       "spicy": 0,
       "infosComplementaires": {
@@ -5301,6 +5302,7 @@
       "tags": [
         "Epic Fantasy",
         "Romantasy",
+        "Young Adult",
         "Mythologie"
       ],
       "tropes": [
@@ -5317,8 +5319,7 @@
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
-        "Dragons",
-        "Fantômes & Esprits"
+        "Dragons"
       ],
       "spicy": 0,
       "infosComplementaires": {
@@ -5341,7 +5342,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
+        "Young Adult",
         "Mythologie"
       ],
       "tropes": [
@@ -5381,7 +5384,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
+        "Young Adult",
         "Mythologie"
       ],
       "tropes": [
@@ -5392,7 +5397,6 @@
       ],
       "ambiances": [
         "Dark Academia",
-        "Gothique",
         "Épique",
         "Mythologie grecque"
       ],
@@ -5422,7 +5426,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
+        "Young Adult",
         "Mythologie"
       ],
       "tropes": [
@@ -5463,7 +5469,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
+        "Young Adult",
         "Mythologie"
       ],
       "tropes": [
@@ -5503,8 +5511,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
         "Epic Fantasy",
+        "Young Adult",
         "Mythologie"
       ],
       "tropes": [
@@ -5515,7 +5525,6 @@
       "ambiances": [
         "Dark Academia",
         "Épique",
-        "Gothique",
         "Mythologie grecque"
       ],
       "geographie": [],
@@ -5542,10 +5551,11 @@
       "resume": "Premier tome de la duologie de Sara Holland chez Hachette Romans, situé dans l'auberge sanctuaire de Havenfall, carrefour magique reliant d'anciens royaumes.",
       "editeur": "Hachette Romans",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Low Fantasy",
       "tags": [
         "Urban Fantasy",
         "Romantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -5583,10 +5593,11 @@
       "resume": "Second et dernier tome de la duologie Havenfall de Sara Holland, publié en français chez Hachette Romans.",
       "editeur": "Hachette Romans",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Low Fantasy",
       "tags": [
         "Urban Fantasy",
         "Romantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -5627,7 +5638,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
+        "Steampunk",
         "Epic Fantasy",
+        "Young Adult",
         "Pirates"
       ],
       "tropes": [
@@ -5636,11 +5649,11 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Épique",
-        "Maritime"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
+        "Dieux & Créatures mythiques",
         "Sorcières & Mages"
       ],
       "spicy": 0,
@@ -5664,7 +5677,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
+        "Steampunk",
         "Epic Fantasy",
+        "Young Adult",
         "Pirates"
       ],
       "tropes": [
@@ -5673,11 +5688,11 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Épique",
-        "Maritime"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
+        "Dieux & Créatures mythiques",
         "Sorcières & Mages"
       ],
       "spicy": 0,
@@ -5701,7 +5716,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
+        "Steampunk",
         "Epic Fantasy",
+        "Young Adult",
         "Pirates"
       ],
       "tropes": [
@@ -5710,11 +5727,11 @@
       ],
       "ambiances": [
         "Épique",
-        "Maritime",
         "Automnale"
       ],
       "geographie": [],
       "creatures": [
+        "Dieux & Créatures mythiques",
         "Sorcières & Mages"
       ],
       "spicy": 0,
@@ -5736,10 +5753,11 @@
       "resume": "Roman de fantasy francophone d'Élodie Chardon, publié aux éditions Hachette Romans.",
       "editeur": "Hachette Romans",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Dystopie",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
-        "Intrigues politiques"
+        "Young Adult"
       ],
       "tropes": [
         "Slow Burn",
@@ -5747,9 +5765,8 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Maritime",
-        "Dark Academia",
-        "Épique"
+        "Épique",
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [],
@@ -5774,6 +5791,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
+        "Young Adult",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -5809,7 +5827,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Epic Fantasy",
       "tags": [
-        "High Fantasy",
+        "Low Fantasy",
+        "Steampunk",
+        "Adulte",
         "Mythologie",
         "Pirates"
       ],
@@ -5830,12 +5850,12 @@
         "Dieux & Créatures mythiques",
         "Monstres"
       ],
-      "spicy": 0,
+      "spicy": 1,
       "infosComplementaires": {
         "serie": "Chroniques de l'Argo",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -5853,6 +5873,7 @@
       "tags": [
         "High Fantasy",
         "Dark Fantasy",
+        "Young Adult",
         "Intrigues politiques"
       ],
       "tropes": [
@@ -5894,6 +5915,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
+        "Dystopie",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -5913,7 +5936,7 @@
       "infosComplementaires": {
         "tome": "One-shot / Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Young Adult"
       },
       "selection": false,
       "exemple": false,
@@ -5931,6 +5954,7 @@
       "tags": [
         "High Fantasy",
         "Romantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -5940,8 +5964,6 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Maritime",
-        "Gothique",
         "Dark Academia",
         "Automnale"
       ],
@@ -5973,6 +5995,7 @@
       "tags": [
         "High Fantasy",
         "Romantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -5982,10 +6005,9 @@
         "Found Family"
       ],
       "ambiances": [
-        "Maritime",
-        "Gothique",
         "Dark Academia",
-        "Automnale"
+        "Automnale",
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -6013,7 +6035,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
+        "Steampunk",
         "Epic Fantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -6021,8 +6045,7 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Épique",
-        "Maritime"
+        "Épique"
       ],
       "geographie": [
         "Asie de l'Est"
@@ -6052,7 +6075,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
+        "Steampunk",
         "Epic Fantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -6090,7 +6115,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
+        "Steampunk",
         "Epic Fantasy",
+        "Young Adult",
         "Magie"
       ],
       "tropes": [
@@ -6128,7 +6155,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Dark Fantasy",
+        "Young Adult",
         "Contes"
       ],
       "tropes": [
@@ -6166,7 +6195,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Cozy Fantasy",
+        "Low Fantasy",
+        "Adulte",
         "Contes"
       ],
       "tropes": [
@@ -6176,7 +6206,7 @@
       "ambiances": [
         "Automnale",
         "Féerique",
-        "Humoristique"
+        "Gothique"
       ],
       "geographie": [
         "Europe de l'Est & Slave"
@@ -6203,9 +6233,10 @@
       "resume": "Roman historique et fantastique de Yangsze Choo (The Fox Wife) chez Hachette Heroes, situé en Mandchourie au début du XXe siècle sur les traces d'une renarde métamorphe en quête de vengeance et d'un détective.",
       "editeur": "Hachette Heroes",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "High Fantasy",
+      "genrePrincipal": "Low Fantasy",
       "tags": [
         "Dark Fantasy",
+        "Adulte",
         "Mythologie",
         "Contes"
       ],
@@ -6248,6 +6279,7 @@
       "genrePrincipal": "Epic Fantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Mythologie"
       ],
       "tropes": [
@@ -6287,6 +6319,7 @@
       "genrePrincipal": "Epic Fantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Mythologie"
       ],
       "tropes": [
@@ -6324,8 +6357,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Dark Fantasy",
-        "High Fantasy"
+        "Young Adult"
       ],
       "tropes": [
         "Small Town",
@@ -6364,9 +6398,11 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Contes",
-        "Faës"
+        "Dragons"
       ],
       "tropes": [
         "Réécriture de conte",
@@ -6383,16 +6419,17 @@
       ],
       "geographie": [],
       "creatures": [
-        "Faes & Fées",
+        "Dragons",
         "Métamorphes",
-        "Sorcières & Mages"
+        "Démons & Anges",
+        "Faes & Fées"
       ],
       "spicy": 3,
       "infosComplementaires": {
         "serie": "Délicieusement Sombre",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -6408,9 +6445,11 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Contes",
-        "Faës"
+        "Dragons"
       ],
       "tropes": [
         "Réécriture de conte",
@@ -6426,16 +6465,17 @@
       ],
       "geographie": [],
       "creatures": [
-        "Faes & Fées",
+        "Dragons",
         "Métamorphes",
-        "Sorcières & Mages"
+        "Démons & Anges",
+        "Faes & Fées"
       ],
       "spicy": 3,
       "infosComplementaires": {
         "serie": "Délicieusement Sombre",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -6453,6 +6493,7 @@
       "tags": [
         "High Fantasy",
         "Romantasy",
+        "Adulte",
         "Intrigues politiques",
         "Romance MM"
       ],
@@ -6497,6 +6538,7 @@
       "tags": [
         "Dark Fantasy",
         "Urban Fantasy",
+        "Adulte",
         "Démons"
       ],
       "tropes": [
@@ -6520,7 +6562,7 @@
         "serie": "Les Dieux et les Monstres",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -6537,6 +6579,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Faës",
         "Magie"
       ],
@@ -6561,7 +6604,7 @@
         "serie": "Les Secrets du givre et de la neige",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -6577,7 +6620,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Pirates",
         "Magie"
       ],
@@ -6596,13 +6641,14 @@
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
       ],
       "spicy": 2,
       "infosComplementaires": {
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult",
+        "publicCible": "Adulte",
         "serie": "Les Pillards des marées"
       },
       "selection": false,
@@ -6621,6 +6667,8 @@
       "tags": [
         "High Fantasy",
         "Dark Fantasy",
+        "Dystopie",
+        "Adulte",
         "Magie"
       ],
       "tropes": [
@@ -6642,7 +6690,7 @@
         "serie": "Les Célestes d'Arcadia",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -6659,6 +6707,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Vampires",
         "Magie"
       ],
@@ -6684,7 +6733,7 @@
         "serie": "Alliances éternelles",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -6700,7 +6749,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte",
         "Mythologie",
         "Romance MM"
       ],
@@ -6727,7 +6777,7 @@
         "serie": "Les Héritiers",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -6743,7 +6793,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte",
         "Mythologie",
         "Romance MM"
       ],
@@ -6769,7 +6820,7 @@
         "serie": "Les Héritiers",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -6785,7 +6836,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Cozy Fantasy",
       "tags": [
-        "High Fantasy",
+        "Low Fantasy",
+        "Regency",
+        "Adulte",
         "Dragons"
       ],
       "tropes": [
@@ -6825,7 +6878,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Cozy Fantasy",
       "tags": [
-        "High Fantasy",
+        "Low Fantasy",
+        "Regency",
+        "Adulte",
         "Dragons"
       ],
       "tropes": [
@@ -6836,7 +6891,7 @@
       "ambiances": [
         "Cozy",
         "Humoristique",
-        "Maritime"
+        "Automnale"
       ],
       "geographie": [],
       "creatures": [
@@ -6863,7 +6918,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Cozy Fantasy",
       "tags": [
-        "High Fantasy",
+        "Low Fantasy",
+        "Regency",
+        "Adulte",
         "Dragons"
       ],
       "tropes": [
@@ -6901,7 +6958,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Vampires"
       ],
       "tropes": [
@@ -6923,7 +6982,7 @@
         "serie": "Les Étoiles et les Ombres",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -6939,8 +6998,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Cozy Fantasy",
       "tags": [
+        "High Fantasy",
         "Romantasy",
-        "Urban Fantasy"
+        "Adulte"
       ],
       "tropes": [
         "Friends to Lovers",
@@ -6980,8 +7040,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Cozy Fantasy",
       "tags": [
+        "High Fantasy",
         "Romantasy",
-        "Urban Fantasy"
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -7023,6 +7084,7 @@
       "tags": [
         "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Faës",
         "Intrigues politiques"
       ],
@@ -7046,7 +7108,7 @@
       "infosComplementaires": {
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult",
+        "publicCible": "Adulte",
         "serie": "Fae de sel et de sang"
       },
       "selection": false,
@@ -7065,6 +7127,7 @@
       "tags": [
         "High Fantasy",
         "Dark Fantasy",
+        "Adulte",
         "Faës"
       ],
       "tropes": [
@@ -7087,7 +7150,7 @@
       "infosComplementaires": {
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult",
+        "publicCible": "Adulte",
         "serie": "Fae de sel et de sang"
       },
       "selection": false,
@@ -7105,6 +7168,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Magie"
       ],
       "tropes": [
@@ -7114,7 +7178,6 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Maritime",
         "Épique",
         "Automnale"
       ],
@@ -7127,7 +7190,7 @@
         "serie": "Les Sources de pouvoir",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7144,6 +7207,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Magie"
       ],
       "tropes": [
@@ -7153,7 +7217,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Maritime",
         "Épique",
         "Automnale"
       ],
@@ -7166,7 +7229,7 @@
         "serie": "Les Sources de pouvoir",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7182,8 +7245,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
         "Dark Fantasy",
-        "High Fantasy",
+        "Adulte",
         "Démons"
       ],
       "tropes": [
@@ -7199,14 +7264,14 @@
       "geographie": [],
       "creatures": [
         "Démons & Anges",
-        "Dieux & Créatures mythiques"
+        "Fantômes & Esprits"
       ],
       "spicy": 2,
       "infosComplementaires": {
         "serie": "Plumes de Chaos",
         "tome": "Tome 1 (Duologie)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7222,8 +7287,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
         "Dark Fantasy",
-        "High Fantasy",
+        "Adulte",
         "Démons"
       ],
       "tropes": [
@@ -7239,14 +7306,14 @@
       "geographie": [],
       "creatures": [
         "Démons & Anges",
-        "Dieux & Créatures mythiques"
+        "Fantômes & Esprits"
       ],
       "spicy": 2,
       "infosComplementaires": {
         "serie": "Plumes de Chaos",
         "tome": "Tome 2 (Duologie)",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7263,6 +7330,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Dragons"
       ],
       "tropes": [
@@ -7277,14 +7345,14 @@
       "geographie": [],
       "creatures": [
         "Dragons",
-        "Métamorphes"
+        "Sorcières & Mages"
       ],
       "spicy": 3,
       "infosComplementaires": {
         "serie": "Le Roi des Flammes",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7301,6 +7369,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Dragons"
       ],
       "tropes": [
@@ -7314,14 +7383,14 @@
       "geographie": [],
       "creatures": [
         "Dragons",
-        "Métamorphes"
+        "Sorcières & Mages"
       ],
       "spicy": 3,
       "infosComplementaires": {
         "serie": "Le Roi des Flammes",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7337,8 +7406,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "Dark Fantasy",
         "High Fantasy",
+        "Dark Fantasy",
+        "Adulte",
         "Faës"
       ],
       "tropes": [
@@ -7355,14 +7425,14 @@
       "creatures": [
         "Faes & Fées",
         "Monstres",
-        "Fantômes & Esprits"
+        "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 1,
       "infosComplementaires": {
         "serie": "Gilded City",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7378,8 +7448,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "Dark Fantasy",
         "High Fantasy",
+        "Dark Fantasy",
+        "Adulte",
         "Faës"
       ],
       "tropes": [
@@ -7396,14 +7467,14 @@
       "creatures": [
         "Faes & Fées",
         "Monstres",
-        "Fantômes & Esprits"
+        "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 1,
       "infosComplementaires": {
         "serie": "Gilded City",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7420,6 +7491,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Dragons"
       ],
       "tropes": [
@@ -7437,12 +7509,12 @@
         "Dragons",
         "Métamorphes"
       ],
-      "spicy": 2,
+      "spicy": 1,
       "infosComplementaires": {
         "serie": "Kings of Avalier",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7459,9 +7531,11 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Elfes"
       ],
       "tropes": [
+        "Fake Dating",
         "Enemies to Lovers",
         "Forced Proximity",
         "Slow Burn",
@@ -7477,12 +7551,12 @@
         "Faes & Fées",
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 1,
       "infosComplementaires": {
         "serie": "Kings of Avalier",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7499,9 +7573,11 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Faës"
       ],
       "tropes": [
+        "Arranged Marriage",
         "Enemies to Lovers",
         "Forced Proximity",
         "Morally Grey"
@@ -7515,12 +7591,12 @@
       "creatures": [
         "Faes & Fées"
       ],
-      "spicy": 2,
+      "spicy": 1,
       "infosComplementaires": {
         "serie": "Kings of Avalier",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,
@@ -7537,9 +7613,11 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Magie"
       ],
       "tropes": [
+        "Second Chance",
         "Forbidden Love",
         "Enemies to Lovers",
         "Forced Proximity",
@@ -7554,12 +7632,12 @@
         "Loups-garous",
         "Métamorphes"
       ],
-      "spicy": 2,
+      "spicy": 1,
       "infosComplementaires": {
         "serie": "Kings of Avalier",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "New Adult"
+        "publicCible": "Adulte"
       },
       "selection": false,
       "exemple": false,

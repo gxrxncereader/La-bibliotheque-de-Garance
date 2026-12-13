@@ -78,6 +78,7 @@ function parseFiltersFromParams(params: URLSearchParams): Partial<CatalogueFilte
   const preset: Partial<CatalogueFilters> = {};
   const q = params.get('q');
   const genre = params.get('genre');
+  const pub = params.get('public');
   const trope = params.get('trope');
   const ambiance = params.get('ambiance');
   const geographie = params.get('geographie');
@@ -87,6 +88,7 @@ function parseFiltersFromParams(params: URLSearchParams): Partial<CatalogueFilte
 
   if (q) preset.recherche = q;
   if (genre) preset.genres = [genre];
+  if (pub) preset.publics = [pub];
   if (trope) preset.tropes = [trope];
   if (ambiance) preset.ambiances = [ambiance];
   if (geographie) preset.geographie = [geographie];
@@ -109,6 +111,7 @@ function buildHash(page: PageId, options?: {bookId?: string; cataloguePreset?: P
     const p = options?.cataloguePreset;
     if (p?.recherche) params.set('q', p.recherche);
     if (p?.genres?.[0]) params.set('genre', p.genres[0]);
+    if (p?.publics?.[0]) params.set('public', p.publics[0]);
     if (p?.tropes?.[0]) params.set('trope', p.tropes[0]);
     if (p?.ambiances?.[0]) params.set('ambiance', p.ambiances[0]);
     if (p?.geographie?.[0]) params.set('geographie', p.geographie[0]);

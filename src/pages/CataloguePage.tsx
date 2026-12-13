@@ -15,7 +15,14 @@ import {
   normalizeText,
 } from '../utils/libraryEngine';
 
-type MultiFacetKey = 'genres' | 'tropes' | 'ambiances' | 'geographie' | 'creatures' | 'tags';
+type MultiFacetKey =
+  | 'genres'
+  | 'publics'
+  | 'tropes'
+  | 'ambiances'
+  | 'geographie'
+  | 'creatures'
+  | 'tags';
 
 export function CataloguePage() {
   const {data, taxonomy} = useLibrary();
@@ -43,6 +50,7 @@ export function CataloguePage() {
   const hasActiveFilters = Boolean(
     filters.recherche.trim() ||
       filters.genres.length > 0 ||
+      filters.publics.length > 0 ||
       filters.tropes.length > 0 ||
       filters.ambiances.length > 0 ||
       filters.geographie.length > 0 ||
@@ -53,6 +61,7 @@ export function CataloguePage() {
 
   const activeFilterCount =
     filters.genres.length +
+    filters.publics.length +
     filters.tropes.length +
     filters.ambiances.length +
     filters.geographie.length +
@@ -162,6 +171,7 @@ export function CataloguePage() {
       </div>
 
       {renderMultiFacetSection('Genres', 'genres', taxonomy.genres, 'burgundy', true)}
+      {renderMultiFacetSection('Public', 'publics', taxonomy.publics, 'midnight')}
 
       {/* Niveau Spicy */}
       <fieldset className="border-t border-[#DFD6C3] pt-5">
@@ -231,8 +241,8 @@ export function CataloguePage() {
               Le <span className="italic font-normal text-[#DFC07A]">Catalogue</span>
             </h1>
             <p className="mt-3 font-serif text-sm sm:text-base text-[#EAE3D2]/85">
-              Combinez librement plusieurs genres, tropes, ambiances, régions géographiques,
-              créatures et niveaux spicy pour affiner votre recherche.
+              Combinez librement plusieurs genres, publics, tropes, ambiances, régions
+              géographiques, créatures et niveaux spicy pour affiner votre recherche.
             </p>
           </div>
 
@@ -376,6 +386,18 @@ export function CataloguePage() {
                       className="inline-flex items-center gap-1.5 rounded-full border border-[#4E1D2B] bg-[#4E1D2B] px-3 py-1 font-serif text-xs text-[#F8F5EE] hover:bg-[#612536] cursor-pointer"
                     >
                       <span>Genre : {item}</span>
+                      <X className="h-3 w-3 text-[#DFC07A]" aria-hidden="true" />
+                    </button>
+                  ))}
+
+                  {filters.publics.map((item) => (
+                    <button
+                      key={`p-${item}`}
+                      type="button"
+                      onClick={() => toggleMultiFacet('publics', item)}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-[#152238] bg-[#152238] px-3 py-1 font-serif text-xs text-[#F8F5EE] hover:bg-[#1F3150] cursor-pointer"
+                    >
+                      <span>Public : {item}</span>
                       <X className="h-3 w-3 text-[#DFC07A]" aria-hidden="true" />
                     </button>
                   ))}

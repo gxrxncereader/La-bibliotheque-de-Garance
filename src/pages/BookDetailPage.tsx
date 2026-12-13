@@ -13,6 +13,7 @@ import {useRouter} from '../context/RouterContext';
 import {
   formatFrenchDate,
   formatPublicAuthor,
+  getBookPublics,
   getSimilarBooks,
 } from '../utils/libraryEngine';
 import {
@@ -89,6 +90,7 @@ export function BookDetailPage() {
   const publicAuthor = formatPublicAuthor(livre.auteur);
   const spicyLevel = livre.spicy ?? 0;
   const spicyMeta = getSpicyMeta(spicyLevel);
+  const bookPublics = getBookPublics(livre);
   const creatures = livre.creatures ?? [];
   const geographie = livre.geographie ?? [];
   const info = livre.infosComplementaires ?? {};
@@ -185,6 +187,20 @@ export function BookDetailPage() {
               >
                 {livre.genrePrincipal}
               </button>
+              {bookPublics.map((pub) => (
+                <React.Fragment key={pub}>
+                  <span aria-hidden="true" className="text-[#C8A252]">
+                    ·
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => openCatalogueWith({publics: [pub]})}
+                    className="border border-[#152238]/30 bg-[#FCFBF7] px-2.5 py-0.5 text-[#152238] hover:border-[#152238] hover:bg-[#152238] hover:text-[#F8F5EE] transition-colors cursor-pointer"
+                  >
+                    {pub}
+                  </button>
+                </React.Fragment>
+              ))}
               <span aria-hidden="true" className="text-[#C8A252]">
                 ·
               </span>

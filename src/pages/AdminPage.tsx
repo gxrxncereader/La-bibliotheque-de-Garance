@@ -30,6 +30,7 @@ import {
   createCsvTemplate,
   exportBooksToCsv,
   getBookGenres,
+  getBookPublics,
   importBooksFromCsv,
   matchesSearch,
   normalizeText,
@@ -41,6 +42,7 @@ type AdminTab = 'livres' | 'categories' | 'import-export' | 'a-propos';
 
 const TAXONOMY_META: {key: TaxonomyKey; label: string; singular: string}[] = [
   {key: 'genres', label: 'Genres', singular: 'un genre'},
+  {key: 'publics', label: 'Public', singular: 'un public'},
   {key: 'tropes', label: 'Tropes', singular: 'un trope'},
   {key: 'ambiances', label: 'Ambiances', singular: 'une ambiance'},
   {key: 'geographie', label: 'Géographie', singular: 'une géographie'},
@@ -110,6 +112,11 @@ export function AdminPage() {
     if (category === 'genres') {
       return data.livres.filter((b) =>
         getBookGenres(b).some((g) => normalizeText(g) === norm),
+      ).length;
+    }
+    if (category === 'publics') {
+      return data.livres.filter((b) =>
+        getBookPublics(b).some((p) => normalizeText(p) === norm),
       ).length;
     }
     if (category === 'geographie') {
@@ -558,6 +565,7 @@ export function AdminPage() {
               {(() => {
                 const isLockedCategory =
                   selectedTax === 'genres' ||
+                  selectedTax === 'publics' ||
                   selectedTax === 'tropes' ||
                   selectedTax === 'ambiances' ||
                   selectedTax === 'geographie' ||

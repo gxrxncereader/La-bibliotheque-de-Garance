@@ -3,6 +3,7 @@ import {
   OFFICIAL_CREATURES,
   OFFICIAL_GENRES,
   OFFICIAL_GEOGRAPHIE,
+  OFFICIAL_PUBLICS,
   OFFICIAL_TROPES,
 } from '../data/defaultLibrary';
 import {
@@ -120,6 +121,7 @@ export function normalizePublishedData(raw: BibliothequeData): BibliothequeData 
     ...base,
     taxonomie: {
       genres: [...OFFICIAL_GENRES],
+      publics: [...OFFICIAL_PUBLICS],
       tropes: [...OFFICIAL_TROPES],
       ambiances: [...OFFICIAL_AMBIANCES],
       geographie: [...OFFICIAL_GEOGRAPHIE],
@@ -141,6 +143,7 @@ export function computeLibrarySignature(published: BibliothequeData): string {
     misAJourLe: normalized.misAJourLe,
     official: {
       genres: OFFICIAL_GENRES,
+      publics: OFFICIAL_PUBLICS,
       tropes: OFFICIAL_TROPES,
       ambiances: OFFICIAL_AMBIANCES,
       geographie: OFFICIAL_GEOGRAPHIE,
@@ -512,6 +515,7 @@ export function reconcileWithPublished(
         : normPublished.misAJourLe,
     taxonomie: {
       genres: [...OFFICIAL_GENRES],
+      publics: [...OFFICIAL_PUBLICS],
       tropes: [...OFFICIAL_TROPES],
       ambiances: [...OFFICIAL_AMBIANCES],
       geographie: [...OFFICIAL_GEOGRAPHIE],

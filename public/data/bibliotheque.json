@@ -9,7 +9,17 @@
       "Urban Fantasy",
       "Romantasy",
       "Medieval Fantasy",
-      "Epic Fantasy"
+      "Epic Fantasy",
+      "Low Fantasy",
+      "Steampunk",
+      "Dystopie",
+      "Regency",
+      "Victorian",
+      "Young Adult"
+    ],
+    "publics": [
+      "Adulte",
+      "Young Adult"
     ],
     "tropes": [
       "Enemies to Lovers",
@@ -32,7 +42,6 @@
     "ambiances": [
       "Hivernale",
       "Automnale",
-      "Estivale",
       "Printanière",
       "Botanique",
       "Cozy",
@@ -46,6 +55,18 @@
       "Mythologie nordique",
       "Mythologie égyptienne",
       "Antique"
+    ],
+    "geographie": [
+      "Monde arabe & Perse",
+      "Afrique de l'Ouest",
+      "Afrique du Nord",
+      "Afrique de l'Est",
+      "Asie de l'Est",
+      "Asie du Sud",
+      "Asie du Sud-Est",
+      "Amérique du Sud",
+      "Celte & Arthurienne",
+      "Europe de l'Est & Slave"
     ],
     "creatures": [
       "Dragons",
@@ -82,18 +103,6 @@
       "Elfes",
       "Tarot",
       "Romance MM"
-    ],
-    "geographie": [
-      "Monde arabe & Perse",
-      "Afrique de l'Ouest",
-      "Afrique du Nord",
-      "Afrique de l'Est",
-      "Asie de l'Est",
-      "Asie du Sud",
-      "Asie du Sud-Est",
-      "Amérique du Sud",
-      "Celte & Arthurienne",
-      "Europe de l'Est & Slave"
     ]
   },
   "aPropos": {
@@ -755,8 +764,7 @@
       ],
       "ambiances": [
         "Cozy",
-        "Humoristique",
-        "Estivale"
+        "Humoristique"
       ],
       "geographie": [],
       "creatures": [
@@ -1328,7 +1336,6 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale",
         "Automnale",
         "Antique"
       ],
@@ -1368,7 +1375,6 @@
       ],
       "ambiances": [
         "Maritime",
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -1404,7 +1410,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Estivale",
         "Maritime"
       ],
       "geographie": [
@@ -1520,7 +1525,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Estivale",
         "Maritime",
         "Épique"
       ],
@@ -1677,8 +1681,7 @@
         "Enemies to Lovers"
       ],
       "ambiances": [
-        "Gothique",
-        "Estivale"
+        "Gothique"
       ],
       "geographie": [],
       "creatures": [
@@ -2125,7 +2128,6 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale",
         "Antique"
       ],
       "geographie": [
@@ -2545,7 +2547,6 @@
       ],
       "ambiances": [
         "Botanique",
-        "Estivale",
         "Féerique",
         "Épique"
       ],
@@ -2662,8 +2663,7 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [
         "Monde arabe & Perse"
@@ -3298,7 +3298,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Estivale",
         "Automnale"
       ],
       "geographie": [],
@@ -3625,8 +3624,7 @@
       ],
       "ambiances": [
         "Épique",
-        "Maritime",
-        "Estivale"
+        "Maritime"
       ],
       "geographie": [],
       "creatures": [
@@ -3744,7 +3742,6 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale",
         "Gothique"
       ],
       "geographie": [],
@@ -4196,7 +4193,6 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Estivale",
         "Épique",
         "Botanique"
       ],
@@ -4278,7 +4274,6 @@
       "ambiances": [
         "Botanique",
         "Gothique",
-        "Estivale",
         "Mythologie grecque"
       ],
       "geographie": [],
@@ -4642,7 +4637,6 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale",
         "Antique"
       ],
       "geographie": [],
@@ -4718,7 +4712,6 @@
       "ambiances": [
         "Épique",
         "Botanique",
-        "Estivale",
         "Mythologie grecque",
         "Antique"
       ],
@@ -4758,7 +4751,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Estivale",
         "Épique",
         "Antique"
       ],
@@ -4798,7 +4790,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Estivale",
         "Épique",
         "Antique"
       ],
@@ -4837,8 +4828,7 @@
         "Found Family"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -4874,8 +4864,7 @@
         "Enemies to Lovers"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -4913,7 +4902,6 @@
       ],
       "ambiances": [
         "Maritime",
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -4952,7 +4940,6 @@
       ],
       "ambiances": [
         "Maritime",
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -5109,8 +5096,7 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [
         "Asie de l'Est"
@@ -5195,7 +5181,6 @@
       "ambiances": [
         "Dark Academia",
         "Épique",
-        "Estivale",
         "Mythologie grecque"
       ],
       "geographie": [],
@@ -5480,8 +5465,7 @@
       ],
       "ambiances": [
         "Épique",
-        "Maritime",
-        "Estivale"
+        "Maritime"
       ],
       "geographie": [],
       "creatures": [
@@ -5518,8 +5502,7 @@
       ],
       "ambiances": [
         "Épique",
-        "Maritime",
-        "Estivale"
+        "Maritime"
       ],
       "geographie": [],
       "creatures": [
@@ -5667,7 +5650,6 @@
       "ambiances": [
         "Maritime",
         "Épique",
-        "Estivale",
         "Mythologie grecque",
         "Antique"
       ],
@@ -5709,7 +5691,6 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale",
         "Antique"
       ],
       "geographie": [
@@ -6558,7 +6539,6 @@
         "Soulmates"
       ],
       "ambiances": [
-        "Estivale",
         "Gothique",
         "Mythologie égyptienne",
         "Antique"
@@ -6603,7 +6583,6 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale",
         "Mythologie grecque",
         "Mythologie égyptienne",
         "Antique"
@@ -6685,7 +6664,6 @@
       "ambiances": [
         "Cozy",
         "Humoristique",
-        "Estivale",
         "Maritime"
       ],
       "geographie": [],
@@ -7122,8 +7100,7 @@
         "Soulmates"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -7160,8 +7137,7 @@
         "Enemies to Lovers"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -7513,7 +7489,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Estivale",
         "Épique",
         "Humoristique",
         "Mythologie grecque"
@@ -7554,7 +7529,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Estivale",
         "Féerique"
       ],
       "geographie": [
@@ -7720,8 +7694,7 @@
       ],
       "ambiances": [
         "Maritime",
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -7758,8 +7731,7 @@
       ],
       "ambiances": [
         "Maritime",
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -7797,7 +7769,6 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale",
         "Maritime"
       ],
       "geographie": [],
@@ -7835,7 +7806,6 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale",
         "Maritime"
       ],
       "geographie": [],
@@ -8636,8 +8606,7 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -8672,8 +8641,7 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -8707,8 +8675,7 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -8905,7 +8872,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Estivale",
         "Épique",
         "Antique"
       ],
@@ -8944,7 +8910,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Estivale",
         "Épique",
         "Antique"
       ],
@@ -8982,7 +8947,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Estivale",
         "Épique",
         "Antique"
       ],
@@ -9018,7 +8982,6 @@
         "Found Family"
       ],
       "ambiances": [
-        "Estivale",
         "Cozy",
         "Antique"
       ],
@@ -9451,7 +9414,6 @@
       ],
       "ambiances": [
         "Féerique",
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -10291,7 +10253,6 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Estivale",
         "Épique"
       ],
       "geographie": [
@@ -10333,7 +10294,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Estivale",
         "Épique"
       ],
       "geographie": [
@@ -10374,7 +10334,6 @@
         "Found Family"
       ],
       "ambiances": [
-        "Estivale",
         "Épique"
       ],
       "geographie": [
@@ -10416,8 +10375,7 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -10451,8 +10409,7 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -10566,8 +10523,7 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [
         "Afrique de l'Ouest"
@@ -10605,8 +10561,7 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [
         "Afrique de l'Ouest"
@@ -10644,8 +10599,7 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [
         "Afrique de l'Ouest"
@@ -11005,7 +10959,6 @@
         "Small Town"
       ],
       "ambiances": [
-        "Estivale",
         "Humoristique"
       ],
       "geographie": [],
@@ -11858,7 +11811,6 @@
       ],
       "ambiances": [
         "Féerique",
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -11938,7 +11890,6 @@
       ],
       "ambiances": [
         "Féerique",
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -12198,7 +12149,6 @@
         "Found Family"
       ],
       "ambiances": [
-        "Estivale",
         "Féerique",
         "Épique"
       ],
@@ -12236,7 +12186,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -12465,8 +12414,7 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Gothique",
-        "Estivale"
+        "Gothique"
       ],
       "geographie": [],
       "creatures": [
@@ -12931,8 +12879,7 @@
         "Age Gap"
       ],
       "ambiances": [
-        "Gothique",
-        "Estivale"
+        "Gothique"
       ],
       "geographie": [],
       "creatures": [
@@ -13043,7 +12990,6 @@
       ],
       "ambiances": [
         "Gothique",
-        "Estivale",
         "Automnale"
       ],
       "geographie": [],
@@ -13415,7 +13361,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Estivale",
         "Maritime",
         "Épique"
       ],
@@ -14580,7 +14525,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Estivale",
         "Épique"
       ],
       "geographie": [
@@ -14621,7 +14565,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Estivale",
         "Épique"
       ],
       "geographie": [
@@ -14734,7 +14677,6 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Estivale",
         "Épique",
         "Humoristique",
         "Mythologie grecque",
@@ -14776,7 +14718,6 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Estivale",
         "Maritime",
         "Épique",
         "Mythologie grecque",
@@ -14817,7 +14758,6 @@
         "Soulmates"
       ],
       "ambiances": [
-        "Estivale",
         "Épique",
         "Mythologie grecque",
         "Antique"
@@ -14856,7 +14796,6 @@
         "Soulmates"
       ],
       "ambiances": [
-        "Estivale",
         "Épique",
         "Mythologie grecque",
         "Antique"
@@ -14897,7 +14836,6 @@
         "Grumpy / Sunshine"
       ],
       "ambiances": [
-        "Estivale",
         "Épique",
         "Mythologie grecque",
         "Antique"
@@ -14938,7 +14876,6 @@
       ],
       "ambiances": [
         "Maritime",
-        "Estivale",
         "Épique",
         "Mythologie grecque",
         "Antique"
@@ -15139,8 +15076,7 @@
         "Soulmates"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -15417,7 +15353,6 @@
       ],
       "ambiances": [
         "Hivernale",
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -15455,7 +15390,6 @@
       "ambiances": [
         "Hivernale",
         "Printanière",
-        "Estivale",
         "Automnale",
         "Épique"
       ],
@@ -15494,7 +15428,6 @@
       ],
       "ambiances": [
         "Hivernale",
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -15564,7 +15497,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -15599,7 +15531,6 @@
       ],
       "ambiances": [
         "Hivernale",
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -16303,7 +16234,6 @@
       ],
       "ambiances": [
         "Féerique",
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -16491,7 +16421,6 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale",
         "Féerique"
       ],
       "geographie": [],
@@ -16528,8 +16457,7 @@
         "Grumpy / Sunshine"
       ],
       "ambiances": [
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -17041,8 +16969,7 @@
       ],
       "ambiances": [
         "Maritime",
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -17081,8 +17008,7 @@
       ],
       "ambiances": [
         "Maritime",
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -17120,8 +17046,7 @@
       ],
       "ambiances": [
         "Maritime",
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -17158,8 +17083,7 @@
       ],
       "ambiances": [
         "Maritime",
-        "Épique",
-        "Estivale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -17507,7 +17431,6 @@
       ],
       "ambiances": [
         "Maritime",
-        "Estivale",
         "Humoristique"
       ],
       "geographie": [],
@@ -17545,7 +17468,6 @@
       ],
       "ambiances": [
         "Maritime",
-        "Estivale",
         "Humoristique"
       ],
       "geographie": [],
@@ -17886,7 +17808,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Estivale",
         "Épique",
         "Antique"
       ],
@@ -18242,7 +18163,6 @@
       ],
       "ambiances": [
         "Hivernale",
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -19217,7 +19137,6 @@
         "Found Family"
       ],
       "ambiances": [
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -21410,7 +21329,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Estivale",
         "Botanique",
         "Épique",
         "Mythologie grecque",
@@ -21484,7 +21402,6 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -21992,7 +21909,6 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale",
         "Antique"
       ],
       "geographie": [
@@ -22033,7 +21949,6 @@
       ],
       "ambiances": [
         "Épique",
-        "Estivale",
         "Antique"
       ],
       "geographie": [
@@ -22112,7 +22027,6 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Estivale",
         "Épique"
       ],
       "geographie": [],
@@ -22214,7 +22128,6 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Estivale",
         "Épique"
       ],
       "geographie": [
@@ -22248,7 +22161,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Estivale",
         "Maritime"
       ],
       "geographie": [],

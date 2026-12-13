@@ -80,19 +80,19 @@ const FALLBACK_THEME_KEYS = [
 
 function pickBindingTheme(genre: string, titre: string): BindingTheme {
   const g = normalizeText(genre);
-  if (g.includes('romantasy') || g.includes('romance')) {
+  if (g.includes('romantasy') || g.includes('romance') || g.includes('regency')) {
     return GENRE_BINDING_THEMES.burgundy;
   }
-  if (g.includes('dark') || g.includes('sombre')) {
+  if (g.includes('dark') || g.includes('sombre') || g.includes('dystopie')) {
     return GENRE_BINDING_THEMES.plum;
   }
-  if (g.includes('cozy') || g.includes('botanique')) {
+  if (g.includes('cozy') || g.includes('botanique') || g.includes('low')) {
     return GENRE_BINDING_THEMES.emerald;
   }
-  if (g.includes('medieval')) {
+  if (g.includes('medieval') || g.includes('steampunk') || g.includes('victorian')) {
     return GENRE_BINDING_THEMES.leather;
   }
-  if (g.includes('high') || g.includes('epic') || g.includes('urban')) {
+  if (g.includes('high') || g.includes('epic') || g.includes('urban') || g.includes('young adult')) {
     return GENRE_BINDING_THEMES.midnight;
   }
 

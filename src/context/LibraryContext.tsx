@@ -27,6 +27,7 @@ import {
 
 const LOCKED_TAXONOMIES: ReadonlySet<TaxonomyKey> = new Set([
   'genres',
+  'publics',
   'tropes',
   'ambiances',
   'geographie',

@@ -20,7 +20,7 @@ import {
 } from '../components/ornaments/TaxonomyEngravings';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
-import {getBookGenres, normalizeText} from '../utils/libraryEngine';
+import {getBookGenres, getBookPublics, normalizeText} from '../utils/libraryEngine';
 
 export function HomePage() {
   const {data, taxonomy} = useLibrary();
@@ -40,6 +40,7 @@ export function HomePage() {
 
   const countBy = useMemo(() => {
     const genreCounts = new Map<string, number>();
+    const publicCounts = new Map<string, number>();
     const tropeCounts = new Map<string, number>();
     const ambianceCounts = new Map<string, number>();
     const geographieCounts = new Map<string, number>();
@@ -49,6 +50,10 @@ export function HomePage() {
       for (const genre of getBookGenres(livre)) {
         const g = normalizeText(genre);
         genreCounts.set(g, (genreCounts.get(g) ?? 0) + 1);
+      }
+      for (const pub of getBookPublics(livre)) {
+        const p = normalizeText(pub);
+        publicCounts.set(p, (publicCounts.get(p) ?? 0) + 1);
       }
       for (const t of livre.tropes) {
         const k = normalizeText(t);
@@ -68,7 +73,14 @@ export function HomePage() {
       }
     }
 
-    return {genreCounts, tropeCounts, ambianceCounts, geographieCounts, creatureCounts};
+    return {
+      genreCounts,
+      publicCounts,
+      tropeCounts,
+      ambianceCounts,
+      geographieCounts,
+      creatureCounts,
+    };
   }, [data.livres]);
 
   const handleSearchSubmit = (e: React.FormEvent) => {
@@ -218,7 +230,27 @@ export function HomePage() {
             </p>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <span className="font-serif text-xs italic tracking-[0.1em] text-[#4A5362]">
+              Filtrer par public :
+            </span>
+            {taxonomy.publics.map((pub) => {
+              const count = countBy.publicCounts.get(normalizeText(pub)) ?? 0;
+              return (
+                <button
+                  key={pub}
+                  type="button"
+                  onClick={() => openCatalogueWith({publics: [pub]})}
+                  className="inline-flex min-h-[38px] items-center gap-2 border border-[#C8A252]/65 bg-[#FAF7F0] px-4 py-1.5 font-serif text-sm text-[#141A24] hover:border-[#152238] hover:bg-[#152238] hover:text-[#F8F5EE] transition-colors cursor-pointer"
+                >
+                  <span className="font-medium">{pub}</span>
+                  <span className="text-xs text-[#7A6B4F] tabular-nums">{count}</span>
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {/* Genres */}
             <div className="folio-frame-light bg-[#FAF7F0] p-5 flex flex-col">
               <div className="flex items-center gap-3 border-b border-[#DFD6C3] pb-4">

@@ -7,6 +7,7 @@ import {
   OFFICIAL_CREATURES,
   OFFICIAL_GENRES,
   OFFICIAL_GEOGRAPHIE,
+  OFFICIAL_PUBLICS,
   OFFICIAL_TROPES,
   SPICY_LEVELS,
 } from '../../data/defaultLibrary';
@@ -19,6 +20,7 @@ import {fetchAutoBookCover} from '../../utils/coverLookup';
 import {fetchOfficialBookSummary} from '../../utils/summaryLookup';
 import {
   filterToOfficialList,
+  getBookPublics,
   normalizeOfficialGenre,
   normalizeSpicyLevel,
   normalizeText,
@@ -271,9 +273,31 @@ export function BookFormModal({
   const [langue, setLangue] = useState(info.langue ?? 'Français');
   const [format, setFormat] = useState(info.format ?? '');
   const [publicCible, setPublicCible] = useState(info.publicCible ?? '');
+  const [selectedPublics, setSelectedPublics] = useState<string[]>(() =>
+    initialBook ? getBookPublics(initialBook) : [],
+  );
   const [avertissements, setAvertissements] = useState(info.avertissements ?? '');
   const [notePersonnelle, setNotePersonnelle] = useState(info.notePersonnelle ?? '');
   const [isbn, setIsbn] = useState(info.isbn ?? '');
+
+  const toggleOfficialPublic = (value: string) => {
+    setSelectedPublics((prev) => {
+      const exists = prev.some((item) => normalizeText(item) === normalizeText(value));
+      const next = exists
+        ? prev.filter((item) => normalizeText(item) !== normalizeText(value))
+        : OFFICIAL_PUBLICS.filter(
+            (p) => prev.includes(p) || normalizeText(p) === normalizeText(value),
+          );
+      if (next.length === 2) {
+        setPublicCible('Young Adult / Adulte');
+      } else if (next.length === 1) {
+        setPublicCible(next[0]);
+      } else {
+        setPublicCible('');
+      }
+      return next;
+    });
+  };
 
   const [uploadError, setUploadError] = useState('');
   const [coverLookupStatus, setCoverLookupStatus] = useState<string>('');
@@ -735,6 +759,45 @@ export function BookFormModal({
               </div>
             </div>
 
+            {/* Public (Tranche d'âge officielle) */}
+            <div className="space-y-2.5">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <label className="block font-display text-sm font-semibold text-[#141A24]">
+                  Public / Tranche d’âge
+                </label>
+                <span className="inline-flex items-center gap-1 font-serif text-[11px] text-[#4E1D2B]">
+                  <Lock className="h-3 w-3" aria-hidden="true" />
+                  <span>Liste officielle</span>
+                </span>
+              </div>
+              <div className="grid grid-cols-2 gap-2">
+                {OFFICIAL_PUBLICS.map((pub) => {
+                  const active = selectedPublics.some(
+                    (item) => normalizeText(item) === normalizeText(pub),
+                  );
+                  return (
+                    <button
+                      key={pub}
+                      type="button"
+                      onClick={() => toggleOfficialPublic(pub)}
+                      aria-pressed={active}
+                      className={`flex min-h-[42px] items-center justify-center border px-3 py-2 font-serif text-xs font-medium transition-colors cursor-pointer ${
+                        active
+                          ? 'border-[#152238] bg-[#152238] text-[#F8F5EE]'
+                          : 'border-[#DFD6C3] bg-white text-[#141A24] hover:border-[#C8A252]'
+                      }`}
+                    >
+                      {pub}
+                    </button>
+                  );
+                })}
+              </div>
+              <p className="font-serif text-[11px] text-[#4A5362]">
+                Permet de distinguer clairement les romans Young Adult des romans Adultes
+                dans les filtres du catalogue.
+              </p>
+            </div>
+
             <div className="md:col-span-2">
               <MultiSelectField
                 label="Tags / Mots-clés"
@@ -826,12 +889,29 @@ export function BookFormModal({
               </div>
               <div>
                 <label className="block font-serif text-xs text-[#4A5362]">
-                  Public cible
+                  Public cible (précision)
                 </label>
                 <input
                   type="text"
                   value={publicCible}
-                  onChange={(e) => setPublicCible(e.target.value)}
+                  onChange={(e) => {
+                    const nextVal = e.target.value;
+                    setPublicCible(nextVal);
+                    const norm = normalizeText(nextVal);
+                    const synced: string[] = [];
+                    const withoutYa = norm.replace(/young\s+adult/g, '').trim();
+                    if (
+                      withoutYa.includes('adulte') ||
+                      withoutYa.includes('adult') ||
+                      norm.includes('new adult')
+                    ) {
+                      synced.push('Adulte');
+                    }
+                    if (norm.includes('young adult') || norm === 'ya') {
+                      synced.push('Young Adult');
+                    }
+                    setSelectedPublics(synced);
+                  }}
                   placeholder="Ex. : Adulte, Young Adult"
                   className="mt-1 h-10 w-full border border-[#DFD6C3] bg-white px-3 font-serif text-sm text-[#141A24]"
                 />

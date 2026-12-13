@@ -46,6 +46,7 @@ export interface Livre {
 
 export interface TaxonomiePersonnalisee {
   genres: string[];
+  publics: string[];
   tropes: string[];
   ambiances: string[];
   geographie: string[];
@@ -76,6 +77,7 @@ export interface BibliothequeData {
 export interface CatalogueFilters {
   recherche: string;
   genres: string[];
+  publics: string[];
   tropes: string[];
   ambiances: string[];
   geographie: string[];
@@ -85,7 +87,14 @@ export interface CatalogueFilters {
   tri: 'recent' | 'ancien' | 'titre' | 'auteur';
 }
 
-export type TaxonomyKey = 'genres' | 'tropes' | 'ambiances' | 'geographie' | 'creatures' | 'tags';
+export type TaxonomyKey =
+  | 'genres'
+  | 'publics'
+  | 'tropes'
+  | 'ambiances'
+  | 'geographie'
+  | 'creatures'
+  | 'tags';
 
 export type PageId =
   | 'accueil'

@@ -3,6 +3,7 @@ import {
   OFFICIAL_CREATURES,
   OFFICIAL_GENRES,
   OFFICIAL_GEOGRAPHIE,
+  OFFICIAL_PUBLICS,
   OFFICIAL_TROPES,
 } from '../data/defaultLibrary';
 import {
@@ -14,6 +15,7 @@ import {
 } from '../types/library';
 
 export const DEFAULT_GENRES: string[] = [...OFFICIAL_GENRES];
+export const DEFAULT_PUBLICS: string[] = [...OFFICIAL_PUBLICS];
 export const DEFAULT_TROPES: string[] = [...OFFICIAL_TROPES];
 export const DEFAULT_AMBIANCES: string[] = [...OFFICIAL_AMBIANCES];
 export const DEFAULT_GEOGRAPHIE: string[] = [...OFFICIAL_GEOGRAPHIE];
@@ -22,6 +24,7 @@ export const DEFAULT_CREATURES: string[] = [...OFFICIAL_CREATURES];
 export const EMPTY_FILTERS: CatalogueFilters = {
   recherche: '',
   genres: [],
+  publics: [],
   tropes: [],
   ambiances: [],
   geographie: [],
@@ -109,10 +112,20 @@ const LEGACY_GENRE_MAP: Record<string, string> = {
   'fantasy medievale': 'Medieval Fantasy',
   'epic fantasy': 'Epic Fantasy',
   'fantasy epique': 'Epic Fantasy',
+  'low fantasy': 'Low Fantasy',
+  steampunk: 'Steampunk',
+  dystopie: 'Dystopie',
+  dystopian: 'Dystopie',
+  regency: 'Regency',
+  regence: 'Regency',
+  victorian: 'Victorian',
+  victorien: 'Victorian',
+  victorienne: 'Victorian',
+  'young adult': 'Young Adult',
+  ya: 'Young Adult',
   'fantasy gothique': 'Dark Fantasy',
   'fantasy botanique': 'Cozy Fantasy',
   'new adult': 'Romantasy',
-  'young adult': 'High Fantasy',
 };
 
 export function normalizeOfficialGenre(raw?: string): string {
@@ -130,8 +143,39 @@ export function normalizeSpicyLevel(raw: unknown): number {
 const OFFICIAL_GENRE_NORM_SET = new Set(OFFICIAL_GENRES.map(normalizeText));
 
 /**
- * Returns all official genres associated with a book: its primary genre
- * plus any official sub-genres listed in its tags.
+ * Returns the canonical target audience(s) ('Adulte' and/or 'Young Adult')
+ * derived from infosComplementaires.publicCible, genrePrincipal, and tags.
+ */
+export function getBookPublics(livre: Livre): string[] {
+  const result: string[] = [];
+  const rawPublic = normalizeText(livre.infosComplementaires?.publicCible ?? '');
+  const genreNorm = normalizeText(livre.genrePrincipal ?? '');
+  const tagNorms = new Set((livre.tags ?? []).map(normalizeText));
+
+  const isYoungAdult =
+    rawPublic.includes('young adult') ||
+    rawPublic === 'ya' ||
+    genreNorm === 'young adult' ||
+    tagNorms.has('young adult') ||
+    tagNorms.has('ya');
+
+  const withoutYoungAdult = rawPublic.replace(/young\s+adult/g, '').trim();
+  const isAdulte =
+    withoutYoungAdult.includes('adulte') ||
+    withoutYoungAdult.includes('adult') ||
+    rawPublic.includes('new adult') ||
+    tagNorms.has('adulte') ||
+    tagNorms.has('new adult');
+
+  if (isAdulte) result.push('Adulte');
+  if (isYoungAdult) result.push('Young Adult');
+  return result;
+}
+
+/**
+ * Returns all official genres associated with a book: its primary genre,
+ * any official sub-genres listed in its tags, and 'Young Adult' when the book
+ * targets a Young Adult readership.
  */
 export function getBookGenres(livre: Livre): string[] {
   const list: string[] = [normalizeOfficialGenre(livre.genrePrincipal)];
@@ -144,12 +188,15 @@ export function getBookGenres(livre: Livre): string[] {
       }
     }
   }
+  if (getBookPublics(livre).includes('Young Adult') && !list.includes('Young Adult')) {
+    list.push('Young Adult');
+  }
   return list;
 }
 
 /**
- * Generates taxonomy lists while keeping Genres, Tropes, Ambiances, and Créatures
- * strictly locked to the official closed lists.
+ * Generates taxonomy lists while keeping Genres, Public, Tropes, Ambiances,
+ * Géographie, and Créatures strictly locked to the official closed lists.
  */
 export function buildTaxonomy(
   livres: Livre[],
@@ -157,6 +204,7 @@ export function buildTaxonomy(
 ): TaxonomiePersonnalisee {
   return {
     genres: [...OFFICIAL_GENRES],
+    publics: [...OFFICIAL_PUBLICS],
     tropes: [...OFFICIAL_TROPES],
     ambiances: [...OFFICIAL_AMBIANCES],
     geographie: [...OFFICIAL_GEOGRAPHIE],
@@ -178,6 +226,8 @@ export function matchesSearch(livre: Livre, recherche: string): boolean {
       livre.auteur,
       livre.editeur,
       livre.genrePrincipal,
+      ...getBookPublics(livre),
+      livre.infosComplementaires?.publicCible ?? '',
       livre.resume,
       ...livre.tags,
       ...livre.tropes,
@@ -197,14 +247,17 @@ function hasAllValues(bookList: string[], required: string[]): boolean {
 }
 
 /**
- * Strict combinable AND filtering across search, genres, tropes, ambiances,
- * geographie, creatures, spicy level, and tags.
+ * Strict combinable AND filtering across search, genres, public, tropes,
+ * ambiances, geographie, creatures, spicy level, and tags.
  */
 export function filterBooks(livres: Livre[], filters: CatalogueFilters): Livre[] {
   const filtered = livres.filter((livre) => {
     if (!matchesSearch(livre, filters.recherche)) return false;
     if (filters.genres.length > 0) {
       if (!hasAllValues(getBookGenres(livre), filters.genres)) return false;
+    }
+    if (filters.publics.length > 0) {
+      if (!hasAllValues(getBookPublics(livre), filters.publics)) return false;
     }
     if (!hasAllValues(livre.tropes, filters.tropes)) return false;
     if (!hasAllValues(livre.ambiances, filters.ambiances)) return false;
@@ -240,7 +293,7 @@ export function filterBooks(livres: Livre[], filters: CatalogueFilters): Livre[]
 export function countFacetOption(
   livres: Livre[],
   filters: CatalogueFilters,
-  facet: 'genres' | 'tropes' | 'ambiances' | 'geographie' | 'creatures' | 'tags',
+  facet: 'genres' | 'publics' | 'tropes' | 'ambiances' | 'geographie' | 'creatures' | 'tags',
   value: string,
 ): number {
   const currentValues = filters[facet];
@@ -676,6 +729,7 @@ export function validateImportedJson(raw: unknown): BibliothequeData | null {
       misAJourLe: new Date().toISOString().slice(0, 10),
       taxonomie: {
         genres: [...OFFICIAL_GENRES],
+        publics: [...OFFICIAL_PUBLICS],
         tropes: [...OFFICIAL_TROPES],
         ambiances: [...OFFICIAL_AMBIANCES],
         geographie: [...OFFICIAL_GEOGRAPHIE],
@@ -708,6 +762,7 @@ export function validateImportedJson(raw: unknown): BibliothequeData | null {
         : new Date().toISOString().slice(0, 10),
     taxonomie: {
       genres: [...OFFICIAL_GENRES],
+      publics: [...OFFICIAL_PUBLICS],
       tropes: [...OFFICIAL_TROPES],
       ambiances: [...OFFICIAL_AMBIANCES],
       geographie: [...OFFICIAL_GEOGRAPHIE],

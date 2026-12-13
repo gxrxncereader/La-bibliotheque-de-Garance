@@ -9,6 +9,17 @@ export const OFFICIAL_GENRES: readonly string[] = [
   'Romantasy',
   'Medieval Fantasy',
   'Epic Fantasy',
+  'Low Fantasy',
+  'Steampunk',
+  'Dystopie',
+  'Regency',
+  'Victorian',
+  'Young Adult',
+] as const;
+
+export const OFFICIAL_PUBLICS: readonly string[] = [
+  'Adulte',
+  'Young Adult',
 ] as const;
 
 export const OFFICIAL_TROPES: readonly string[] = [
@@ -33,7 +44,6 @@ export const OFFICIAL_TROPES: readonly string[] = [
 export const OFFICIAL_AMBIANCES: readonly string[] = [
   'Hivernale',
   'Automnale',
-  'Estivale',
   'Printanière',
   'Botanique',
   'Cozy',
@@ -111,6 +121,7 @@ export const DEFAULT_LIBRARY_DATA: BibliothequeData = {
   taxonomie: {
     ...parsed.taxonomie,
     genres: [...OFFICIAL_GENRES],
+    publics: [...OFFICIAL_PUBLICS],
     tropes: [...OFFICIAL_TROPES],
     ambiances: [...OFFICIAL_AMBIANCES],
     geographie: [...OFFICIAL_GEOGRAPHIE],

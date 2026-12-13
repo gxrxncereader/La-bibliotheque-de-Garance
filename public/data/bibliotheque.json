@@ -155,6 +155,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "couronne"
@@ -196,6 +197,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -237,6 +239,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -282,6 +285,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -324,6 +328,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -366,6 +371,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -407,6 +413,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -415,7 +422,7 @@
       "id": "cour-de-corbeaux-et-de-ruine",
       "titre": "Cour de Corbeaux et de Ruine",
       "auteur": "Eliza Raine",
-      "couverture": "https://cdn.shopify.com/s/files/1/0086/0681/0159/files/9791038167599_3D_fdf622c7-367f-4573-a6a1-58166aa8b5e5.jpg?v=1764077293",
+      "couverture": "https://cdn1.booknode.com/book_cover/5124/full/reine-de-lombre-tome-1-cour-de-corbeaux-et-de-ruine-5123842.jpg",
       "resume": "Reyna a toujours été la captive précieuse de la Cour d'Or. Lorsqu'une armée surgit pour renverser le palais, elle croit enfin toucher du doigt sa liberté — jusqu'à ce qu'elle soit enlevée par le sombre prince de la Cour d'Ombre, son pire cauchemar. Il la réclame, elle, une simple humaine marquée par une rune interdite. Liés contre leur gré par un pacte et une promesse de mariage qui pourraient bien précipiter la ruine de leur monde, ces deux ennemis jurés doivent affronter magie, complots et une attirance brûlante.",
       "editeur": "Éditions Bookmark",
       "dateAjout": "2026-12-04",
@@ -448,10 +455,13 @@
       "spicy": 2,
       "infosComplementaires": {
         "serie": "Cour de Corbeaux et de Ruine",
-        "tome": "Tome 1 (Série)",
+        "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "Cour de Corbeaux et de Ruine",
+      "tome": 1,
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -460,7 +470,7 @@
       "id": "cour-d-avarice-et-d-or",
       "titre": "Cour d'avarice et d'or",
       "auteur": "Eliza Raine",
-      "couverture": "https://cdn.shopify.com/s/files/1/0086/0681/0159/files/9791038167612_3D_44b9707b-63bb-47b2-af12-278ea8d81880.jpg?v=1776429493",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71o8hjz066L._SL1360_.jpg",
       "resume": "À la Cour des Ombres, survivre est un art, mais aimer est un jeu encore plus dangereux. Alors que les menaces se multiplient autour de Reyna et du mystérieux prince des ombres qui l'a kidnappée — entre monstres morts-vivants, reine folle, malédictions magiques et secrets ancestraux —, tout semble ligué pour abréger leurs jours. Contrainte de collaborer avec celui qu'elle prenait pour un monstre, Reyna découvre un souverain bien différent des rumeurs, et comprend bientôt qu'elle n'est pas la seule à dissimuler sa véritable identité.",
       "editeur": "Éditions Bookmark",
       "dateAjout": "2026-12-03",
@@ -492,10 +502,13 @@
       "spicy": 2,
       "infosComplementaires": {
         "serie": "Cour de Corbeaux et de Ruine",
-        "tome": "Tome 2 (Série)",
+        "tome": "Tome 2",
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "Cour de Corbeaux et de Ruine",
+      "tome": 2,
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -541,6 +554,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -587,6 +601,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -629,6 +644,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -672,6 +688,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -714,6 +731,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -756,6 +774,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -799,6 +818,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -841,6 +861,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -876,14 +897,17 @@
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
       ],
-      "spicy": 0,
+      "spicy": 1,
       "infosComplementaires": {
         "serie": "Le Retour de Sahin",
-        "tome": "Livre 1 (Duologie terminée)",
+        "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
-      "selection": false,
+      "serie": "Le Retour de Sahin",
+      "tome": 1,
+      "coupDeCoeur": true,
+      "selection": true,
       "exemple": false,
       "motifReliure": "astrolabe"
     },
@@ -924,6 +948,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -965,6 +990,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -1006,6 +1032,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -1048,6 +1075,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -1091,6 +1119,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -1131,6 +1160,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -1172,6 +1202,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -1216,6 +1247,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -1261,6 +1293,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -1307,6 +1340,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "couronne"
@@ -1351,6 +1385,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -1390,6 +1425,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -1428,6 +1464,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -1469,6 +1506,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -1511,6 +1549,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -1550,6 +1589,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -1590,6 +1630,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -1632,6 +1673,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -1674,6 +1716,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -1716,6 +1759,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -1756,6 +1800,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -1800,6 +1845,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -1843,6 +1889,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -1888,6 +1935,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -1929,6 +1977,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -1970,6 +2019,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -2012,51 +2062,10 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
-    },
-    {
-      "id": "bitten",
-      "titre": "Bitten",
-      "auteur": "Kelley Armstrong",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/13/34/eb/1334eba9-6b6e-9c1b-0bcc-0ab4fd843dcb/9780748108596.jpg/600x900bb.jpg",
-      "resume": "Elena Michaels est la seule femme loup-garou connue au monde, un secret qu'elle s'efforce de fuir en menant une vie ordinaire de journaliste à Toronto. Mais lorsque des loups renégats commettent une série de meurtres près du domaine ancestral de Stonehaven, le chef de sa meute la rappelle pour traquer les coupables. Revenir sur ses terres signifie affronter un danger mortel, mais aussi Clay, l'homme fascinant et imprévisible qui l'a mordue et qu'elle n'a jamais réussi à oublier.",
-      "editeur": "Rageot",
-      "dateAjout": "2026-10-27",
-      "genrePrincipal": "Urban Fantasy",
-      "tags": [
-        "Low Fantasy",
-        "Romantasy",
-        "Adulte",
-        "Magie"
-      ],
-      "tropes": [
-        "Second Chance",
-        "Forced Proximity",
-        "Morally Grey",
-        "Found Family",
-        "Small Town"
-      ],
-      "ambiances": [
-        "Automnale",
-        "Gothique"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Loups-garous",
-        "Métamorphes"
-      ],
-      "spicy": 2,
-      "infosComplementaires": {
-        "serie": "Les Femmes de l'Autremonde",
-        "tome": "Tome 1 (Série terminée)",
-        "langue": "Français",
-        "publicCible": "Adulte"
-      },
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "lanterne"
     },
     {
       "id": "la-petite-boutique-de-sortileges",
@@ -2097,6 +2106,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "fleur"
@@ -2140,6 +2150,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -2181,6 +2192,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -2225,6 +2237,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -2267,6 +2280,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -2310,6 +2324,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -2353,6 +2368,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -2394,6 +2410,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -2440,6 +2457,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -2483,6 +2501,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -2524,6 +2543,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -2565,6 +2585,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -2606,6 +2627,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -2642,6 +2664,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -2684,6 +2707,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -2725,6 +2749,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -2767,6 +2792,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -2812,6 +2838,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -2856,6 +2883,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -2900,6 +2928,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -2944,6 +2973,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -2986,6 +3016,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -3029,6 +3060,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -3072,6 +3104,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -3114,6 +3147,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -3157,6 +3191,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -3200,6 +3235,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -3244,6 +3280,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -3289,6 +3326,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -3334,6 +3372,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -3379,6 +3418,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -3418,6 +3458,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -3458,6 +3499,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -3501,6 +3543,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -3544,6 +3587,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -3590,6 +3634,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -3635,6 +3680,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -3676,6 +3722,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -3718,6 +3765,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -3757,6 +3805,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -3797,6 +3846,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -3839,6 +3889,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -3880,6 +3931,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -3921,6 +3973,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -3964,6 +4017,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -4008,6 +4062,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -4052,6 +4107,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -4094,6 +4150,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -4138,6 +4195,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -4182,6 +4240,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -4225,6 +4284,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -4270,6 +4330,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -4310,6 +4371,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -4349,6 +4411,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -4376,7 +4439,6 @@
       "ambiances": [
         "Féerique",
         "Printanière",
-        "Automnale",
         "Épique"
       ],
       "geographie": [],
@@ -4386,10 +4448,13 @@
       "spicy": 1,
       "infosComplementaires": {
         "serie": "Univers Divines Rivalités",
-        "tome": "Préquel (One-shot)",
+        "tome": "Prélude",
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "Univers Divines Rivalités",
+      "tome": 0,
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -4432,6 +4497,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -4474,6 +4540,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -4516,6 +4583,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -4558,6 +4626,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -4599,6 +4668,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -4643,6 +4713,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -4688,6 +4759,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -4728,6 +4800,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -4769,6 +4842,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -4807,6 +4881,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -4846,6 +4921,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -4889,6 +4965,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -4928,6 +5005,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -4968,6 +5046,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -5005,6 +5084,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -5043,6 +5123,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -5082,6 +5163,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -5121,6 +5203,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -5162,6 +5245,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -5201,6 +5285,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -5244,6 +5329,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -5286,6 +5372,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -5328,6 +5415,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -5370,6 +5458,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -5412,6 +5501,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -5440,7 +5530,6 @@
       "ambiances": [
         "Dark Academia",
         "Épique",
-        "Printanière",
         "Mythologie grecque"
       ],
       "geographie": [],
@@ -5451,10 +5540,13 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Demigods Academy",
-        "tome": "Année 3",
+        "tome": "Tome 3",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "serie": "Demigods Academy",
+      "tome": 3,
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -5497,6 +5589,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -5539,6 +5632,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -5581,6 +5675,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -5624,6 +5719,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -5663,6 +5759,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -5702,6 +5799,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -5741,6 +5839,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -5776,6 +5875,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -5813,6 +5913,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -5857,6 +5958,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -5900,6 +6002,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -5938,6 +6041,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -5979,6 +6083,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -6021,6 +6126,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -6061,6 +6167,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -6101,6 +6208,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -6141,6 +6249,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -6181,6 +6290,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -6221,6 +6331,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -6264,6 +6375,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "dragon"
@@ -6304,6 +6416,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -6343,6 +6456,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -6384,6 +6498,7 @@
         "publicCible": "Young Adult",
         "serie": "The Luminaries"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -6431,6 +6546,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -6477,6 +6593,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -6522,6 +6639,7 @@
         "publicCible": "Adulte",
         "serie": "La Couronne maudite"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -6564,6 +6682,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -6606,6 +6725,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -6651,6 +6771,7 @@
         "publicCible": "Adulte",
         "serie": "Les Pillards des marées"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -6692,6 +6813,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -6735,6 +6857,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -6779,6 +6902,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -6822,6 +6946,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -6864,6 +6989,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "epee"
@@ -6904,6 +7030,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -6944,6 +7071,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -6984,6 +7112,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -7026,6 +7155,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -7068,6 +7198,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -7111,6 +7242,7 @@
         "publicCible": "Adulte",
         "serie": "Fae de sel et de sang"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -7153,6 +7285,7 @@
         "publicCible": "Adulte",
         "serie": "Fae de sel et de sang"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -7192,6 +7325,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -7231,6 +7365,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -7273,6 +7408,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -7315,6 +7451,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -7354,6 +7491,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -7392,6 +7530,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -7434,6 +7573,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -7476,6 +7616,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -7516,6 +7657,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -7558,6 +7700,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -7598,6 +7741,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -7639,6 +7783,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -7678,6 +7823,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -7719,6 +7865,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -7761,6 +7908,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -7803,6 +7951,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -7846,6 +7995,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -7888,6 +8038,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -7929,6 +8080,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -7968,6 +8120,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "cle"
@@ -8006,6 +8159,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -8044,6 +8198,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -8081,6 +8236,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -8119,6 +8275,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -8156,6 +8313,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -8198,6 +8356,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -8239,6 +8398,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -8283,6 +8443,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "cle"
@@ -8324,6 +8485,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -8364,6 +8526,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -8403,6 +8566,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -8445,6 +8609,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -8484,6 +8649,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -8528,6 +8694,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -8571,6 +8738,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -8613,6 +8781,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -8655,6 +8824,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -8697,6 +8867,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -8741,6 +8912,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -8783,6 +8955,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -8824,6 +8997,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -8865,6 +9039,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -8902,6 +9077,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "couronne"
@@ -8939,6 +9115,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -8975,6 +9152,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -9013,6 +9191,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -9051,6 +9230,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -9095,6 +9275,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "cle"
@@ -9139,6 +9320,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -9178,6 +9360,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -9217,6 +9400,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -9255,6 +9439,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -9269,17 +9454,13 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy",
-        "Cozy Fantasy",
         "Adulte",
         "Romance MM"
       ],
       "tropes": [
-        "Slow Burn",
-        "Found Family"
+        "Slow Burn"
       ],
       "ambiances": [
-        "Cozy",
         "Antique"
       ],
       "geographie": [],
@@ -9287,10 +9468,13 @@
       "spicy": 2,
       "infosComplementaires": {
         "serie": "Prince Captif",
-        "tome": "Tome 3.5 (Recueil de nouvelles)",
+        "tome": "Tome 3.5",
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "Prince Captif",
+      "tome": 3.5,
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -9331,6 +9515,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -9371,6 +9556,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -9411,6 +9597,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -9452,6 +9639,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -9493,6 +9681,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -9535,6 +9724,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -9578,6 +9768,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -9621,6 +9812,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -9661,6 +9853,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -9701,6 +9894,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -9740,6 +9934,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -9781,6 +9976,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -9823,6 +10019,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -9867,6 +10064,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -9910,6 +10108,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -9953,6 +10152,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -9996,6 +10196,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -10039,6 +10240,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -10081,6 +10283,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "cle"
@@ -10122,6 +10325,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -10161,6 +10365,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -10190,7 +10395,6 @@
       "ambiances": [
         "Gothique",
         "Botanique",
-        "Printanière",
         "Mythologie grecque"
       ],
       "geographie": [],
@@ -10200,10 +10404,13 @@
       "spicy": 3,
       "infosComplementaires": {
         "serie": "Hadès et Perséphone",
-        "tome": "Tome 1 (A Touch of Darkness)",
+        "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "Hadès et Perséphone",
+      "tome": 1,
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -10246,6 +10453,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -10288,6 +10496,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -10330,6 +10539,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -10374,6 +10584,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -10414,6 +10625,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -10453,6 +10665,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -10492,6 +10705,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -10535,6 +10749,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "couronne"
@@ -10577,6 +10792,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -10619,6 +10835,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -10657,6 +10874,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -10694,6 +10912,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -10702,7 +10921,7 @@
       "id": "gilded",
       "titre": "Gilded",
       "auteur": "Marissa Meyer",
-      "couverture": "https://products-images.di-static.com/image/book/9782378762711-475x500-1.jpg",
+      "couverture": "https://m.media-amazon.com/images/I/61Cwoy6ACxL._AC_UF1000,1000_QL80_.jpg",
       "resume": "Marquée dès avant sa naissance par le dieu des histoires et des mensonges, Serilda, jeune fille de meunier aux yeux marqués de roues dorées, possède un don irrésistible pour inventer des récits fantastiques qui lui valent la méfiance de son village. Un soir de pleine lune, l'un de ses mensonges attire l'attention du cruel Roi des Aulnes, seigneur de la Chasse sauvage, qui la croit capable de filer la paille en or. Enfermée au château d'Adalheid et menacée de mort si elle échoue avant l'aube, Serilda invoque par désespoir Gild, un mystérieux garçon fantôme lié au château, qui accepte de l'aider en échange d'un prix. Au fil des nuits maudites, tandis qu'un lien profond se tisse entre eux, la jeune fille perce les sombres secrets du château et la véritable malice du roi.",
       "editeur": "De Saxus",
       "dateAjout": "2026-12-11",
@@ -10732,10 +10951,13 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Gilded",
-        "tome": "Tome 1 (Duologie terminée)",
+        "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "serie": "Gilded",
+      "tome": 1,
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -10744,7 +10966,7 @@
       "id": "cursed",
       "titre": "Cursed",
       "auteur": "Marissa Meyer",
-      "couverture": "https://products-images.di-static.com/image/book/9782378763503-475x500-1.jpg",
+      "couverture": "https://m.media-amazon.com/images/I/61f2querVdL._AC_UF1000,1000_QL80_.jpg",
       "resume": "Prisonnière au cœur du château hanté d'Adalheid en tant que reine malgré elle du Roi des Aulnes, Serilda doit redoubler de ruse pour survivre et protéger les enfants enlevés à son village. Aux côtés de Gild, dont l'esprit reste enchaîné aux murs de la forteresse, elle s'efforce de lever le voile sur le passé humain oublié du jeune homme et sur les malédictions qui les emprisonnent. Mais le sinistre souverain prépare son ultime forfait : capturer les dieux lors de la Lune sans fin afin d'abattre le voile séparant le monde des mortels de celui des ténèbres. Serilda et Gild engagent alors une course contre la montre désespérée pour déjouer ses plans et sauver leur avenir.",
       "editeur": "De Saxus",
       "dateAjout": "2026-12-11",
@@ -10773,10 +10995,13 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Gilded",
-        "tome": "Tome 2 (Duologie terminée)",
+        "tome": "Tome 2",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "serie": "Gilded",
+      "tome": 2,
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -10816,6 +11041,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -10855,6 +11081,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -10894,6 +11121,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -10938,6 +11166,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -10981,6 +11210,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -11024,6 +11254,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -11065,6 +11296,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": true,
       "exemple": false,
       "motifReliure": "cle"
@@ -11105,6 +11337,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -11145,6 +11378,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -11185,6 +11419,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -11224,6 +11459,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -11264,6 +11500,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -11303,6 +11540,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -11342,6 +11580,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -11381,6 +11620,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -11420,6 +11660,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -11461,6 +11702,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -11502,6 +11744,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -11543,6 +11786,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -11583,6 +11827,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -11622,6 +11867,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -11663,6 +11909,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -11704,6 +11951,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -11744,6 +11992,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -11785,6 +12034,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -11825,6 +12075,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -11865,6 +12116,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -11905,6 +12157,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -11945,6 +12198,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -11985,6 +12239,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -12026,6 +12281,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -12067,6 +12323,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -12108,6 +12365,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -12147,6 +12405,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -12188,6 +12447,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -12228,6 +12488,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -12268,6 +12529,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -12308,6 +12570,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -12348,6 +12611,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -12387,6 +12651,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -12425,6 +12690,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -12462,6 +12728,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -12499,6 +12766,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -12536,6 +12804,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -12576,6 +12845,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -12617,6 +12887,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -12659,6 +12930,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -12701,6 +12973,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -12739,6 +13012,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -12778,6 +13052,7 @@
         "serie": "Black Feathers",
         "tome": "Tome 1"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -12814,6 +13089,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -12855,6 +13131,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -12895,6 +13172,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -12936,6 +13214,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -12978,6 +13257,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -13020,6 +13300,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -13061,6 +13342,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -13103,6 +13385,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -13128,8 +13411,7 @@
       ],
       "ambiances": [
         "Féerique",
-        "Botanique",
-        "Printanière"
+        "Botanique"
       ],
       "geographie": [],
       "creatures": [
@@ -13142,6 +13424,9 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "serie": "Peau d'âme",
+      "tome": 1,
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -13181,6 +13466,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -13225,6 +13511,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -13261,6 +13548,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -13302,6 +13590,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -13343,6 +13632,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -13384,6 +13674,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -13426,6 +13717,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -13466,6 +13758,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -13504,6 +13797,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -13542,6 +13836,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -13578,6 +13873,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -13619,6 +13915,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -13658,6 +13955,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -13696,6 +13994,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -13732,6 +14031,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -13769,6 +14069,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -13812,6 +14113,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -13853,6 +14155,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -13893,6 +14196,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -13933,6 +14237,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -13976,6 +14281,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -14019,6 +14325,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -14061,6 +14368,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -14106,6 +14414,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -14151,6 +14460,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -14195,6 +14505,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -14238,6 +14549,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -14281,6 +14593,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -14323,6 +14636,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -14363,6 +14677,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -14403,6 +14718,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -14443,6 +14759,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -14484,6 +14801,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -14525,6 +14843,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -14567,6 +14886,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -14608,6 +14928,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -14648,6 +14969,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -14689,6 +15011,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -14728,6 +15051,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -14767,6 +15091,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -14807,6 +15132,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -14847,6 +15173,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -14886,6 +15213,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -14894,7 +15222,7 @@
       "id": "les-fables-de-la-fileuse-tome-1",
       "titre": "Les Fables de la Fileuse, tome 1 : La Maison du Fléau",
       "auteur": "Maxym M. Martineau",
-      "couverture": "https://products-images.di-static.com/image/book/9782385161644-475x500-1.jpg",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81DmwNCE5HL._SL1500_.jpg",
       "resume": "Dotée du pouvoir rare de guérir instantanément les blessures au prix d’un fragment de sa propre vie, Edira Brillwyn dissimule ses dons depuis toujours. Lorsque son frère contracte le Fléau, une maladie incurable qu’elle ne peut soigner seule, elle se résout à conclure un pacte avec les redoutables Immortels Fernglove : leur chef Orin accepte de ralentir le mal en échange de son installation dans leur manoir isolé. Entre le taciturne Orin et le séduisant Rorik, Edira découvre peu à peu que les sombres secrets enfouis derrière les murs des Fernglove pourraient s’avérer plus mortels encore que la maladie qui menace les siens.",
       "editeur": "Korrigan",
       "dateAjout": "2026-12-11",
@@ -14927,6 +15255,9 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "Les Fables de la Fileuse",
+      "tome": 1,
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -14968,6 +15299,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -15009,6 +15341,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -15047,6 +15380,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -15083,6 +15417,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -15125,6 +15460,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -15166,6 +15502,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -15206,6 +15543,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -15246,6 +15584,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -15287,6 +15626,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -15329,6 +15669,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -15370,6 +15711,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -15411,6 +15753,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -15453,6 +15796,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -15494,6 +15838,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -15533,6 +15878,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -15572,6 +15918,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -15615,6 +15962,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -15658,6 +16006,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -15701,6 +16050,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -15743,6 +16093,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -15785,6 +16136,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -15824,6 +16176,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -15864,6 +16217,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -15901,6 +16255,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -15938,6 +16293,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -15974,6 +16330,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -16009,6 +16366,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -16051,6 +16409,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -16092,6 +16451,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -16134,6 +16494,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -16175,6 +16536,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -16216,6 +16578,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -16257,6 +16620,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -16298,6 +16662,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -16340,6 +16705,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -16381,6 +16747,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -16422,6 +16789,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -16464,6 +16832,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -16508,6 +16877,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -16548,6 +16918,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -16588,6 +16959,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -16632,6 +17004,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -16671,6 +17044,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -16709,6 +17083,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -16750,6 +17125,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -16758,7 +17134,7 @@
       "id": "les-sorts-de-la-vie-et-de-la-mort-tome-1-modern-divination",
       "titre": "Les Sorts de la vie et de la mort, tome 1 : Modern Divination",
       "auteur": "Isabel Agajanian",
-      "couverture": "https://products-images.di-static.com/image/book/9782385161293-475x500-1.jpg",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81O3YMyYzXL._SL1500_.jpg",
       "resume": "À vingt-trois ans, la sorcière verte Aurelia Schwartz maintient un équilibre rigoureux entre ses brillantes études à Cambridge et sa pratique occulte secrète en s’imposant des règles strictes pour ne jamais se trahir. Tout bascule lorsque sa magie commence mystérieusement à décliner et qu’une vague de meurtres frappe la communauté sorcière, dépouillant les victimes de leurs pouvoirs. Témoin d’un crime lors d’un dîner mondain, Aurelia n’a d’autre choix que de s’allier à son arrogant rival académique, le sorcier Theodore Ingram, et de briser tous ses principes pour survivre.",
       "editeur": "Korrigan",
       "dateAjout": "2026-12-11",
@@ -16790,6 +17166,9 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "Les Sorts de la vie et de la mort",
+      "tome": 1,
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -16834,6 +17213,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -16874,6 +17254,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -16916,6 +17297,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -16958,6 +17340,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -16996,6 +17379,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -17033,6 +17417,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -17078,6 +17463,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -17123,6 +17509,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -17168,6 +17555,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -17213,6 +17601,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -17257,6 +17646,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -17301,6 +17691,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -17345,6 +17736,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -17389,6 +17781,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -17433,6 +17826,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -17477,6 +17871,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -17517,6 +17912,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -17557,6 +17953,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -17596,6 +17993,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -17634,6 +18032,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -17676,6 +18075,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -17718,6 +18118,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -17759,6 +18160,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -17800,6 +18202,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -17844,6 +18247,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -17884,6 +18288,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -17924,6 +18329,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -17963,6 +18369,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -18000,6 +18407,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -18040,6 +18448,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -18078,6 +18487,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -18115,6 +18525,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -18151,6 +18562,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -18190,6 +18602,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -18229,6 +18642,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -18268,6 +18682,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -18311,6 +18726,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -18353,6 +18769,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -18390,6 +18807,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -18431,6 +18849,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -18474,6 +18893,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -18517,6 +18937,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -18557,6 +18978,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -18597,6 +19019,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -18638,6 +19061,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -18678,6 +19102,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -18716,6 +19141,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -18755,6 +19181,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -18800,6 +19227,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -18845,6 +19273,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -18887,6 +19316,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -18929,6 +19359,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -18967,6 +19398,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -19005,6 +19437,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -19045,6 +19478,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -19085,6 +19519,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -19125,6 +19560,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -19165,6 +19601,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -19205,6 +19642,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -19246,6 +19684,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -19285,6 +19724,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -19328,6 +19768,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -19368,6 +19809,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -19408,6 +19850,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -19452,6 +19895,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -19495,6 +19939,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -19537,6 +19982,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -19575,6 +20021,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -19613,6 +20060,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -19650,6 +20098,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -19688,6 +20137,7 @@
         "serie": "Le Pavillon des chimères",
         "tome": "Tome 1"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -19696,7 +20146,7 @@
       "id": "les-loups-du-millenaire-tome-1",
       "titre": "Les Loups du Millénaire, tome 1",
       "auteur": "Sapir A. Englard",
-      "couverture": "https://products-images.di-static.com/image/book/9782755663372-475x500-1.jpg",
+      "couverture": "https://m.media-amazon.com/images/I/81A1e28-ZIL._AC_UF1000,1000_QL80_.jpg",
       "resume": "À dix-neuf ans, Sienna vit au sein de la meute de loups-garous de la côte Est, marquée par un passé douloureux qui l’empêche de faire confiance aux hommes. À l’approche de la Frénésie, période rituelle annuelle où chaque loup choisit son partenaire pour la vie, elle est bien décidée à se préserver et à garder ses distances. Mais sa rencontre magnétique avec Aiden, le charismatique Alpha dont l’autorité est contestée au sein de la meute, fait voler toutes ses résolutions en éclats.",
       "editeur": "Hugo Roman",
       "dateAjout": "2026-12-11",
@@ -19727,6 +20177,9 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "Les Loups du Millénaire",
+      "tome": 1,
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -19767,6 +20220,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -19806,6 +20260,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -19846,6 +20301,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -19885,6 +20341,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -19924,6 +20381,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -19962,6 +20420,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -20002,6 +20461,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -20042,6 +20502,7 @@
         "publicCible": "Young Adult",
         "serie": "Les Royaumes de Zelmya"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -20082,6 +20543,7 @@
         "publicCible": "Young Adult",
         "serie": "Les Royaumes de Zelmya"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -20121,6 +20583,7 @@
         "publicCible": "Young Adult",
         "serie": "Les Royaumes de Zelmya"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -20161,6 +20624,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -20201,6 +20665,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -20242,6 +20707,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -20283,6 +20749,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -20324,6 +20791,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -20364,6 +20832,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -20400,6 +20869,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -20443,6 +20913,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -20486,6 +20957,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -20528,6 +21000,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -20569,6 +21042,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -20610,6 +21084,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -20651,6 +21126,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -20691,6 +21167,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -20733,6 +21210,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -20775,6 +21253,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -20817,6 +21296,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -20858,6 +21338,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -20897,6 +21378,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -20936,6 +21418,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -20975,6 +21458,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -21014,6 +21498,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -21051,6 +21536,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -21090,6 +21576,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -21131,6 +21618,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -21139,7 +21627,7 @@
       "id": "capture-par-le-roi-des-fees",
       "titre": "Capturé par le roi des fées",
       "auteur": "Dana Blue",
-      "couverture": "https://products-images.di-static.com/image/book/9791038138018-475x500-1.jpg",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81GcSYSfrEL._SL1500_.jpg",
       "resume": "Venu garder la maison de campagne de ses grands-parents, Ilyes enfreint par mégarde la mise en garde de sa grand-mère en franchissant un cercle de champignons et bascule dans le Sidh, le périlleux royaume des fées. Capturé par le redoutable et envoûtant souverain ailé Auban, il est accusé d’avoir dérobé une relique vitale alors que la guerre menace d’éclater. Ilyes doit tout faire pour prouver son innocence tout en résistant à l’attirance troublante qu’exerce sur lui son geôlier.",
       "editeur": "Éditions Bookmark",
       "dateAjout": "2026-12-11",
@@ -21169,6 +21657,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -21207,6 +21696,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -21244,6 +21734,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -21288,6 +21779,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -21332,6 +21824,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -21374,6 +21867,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -21416,6 +21910,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -21458,6 +21953,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -21500,6 +21996,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -21537,6 +22034,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -21575,6 +22073,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -21611,6 +22110,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -21649,6 +22149,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -21684,6 +22185,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -21724,6 +22226,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -21763,6 +22266,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -21798,6 +22302,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -21806,7 +22311,7 @@
       "id": "la-voleuse-des-toits",
       "titre": "La Voleuse des toits",
       "auteur": "Laure Dargelos",
-      "couverture": "https://products-images.di-static.com/image/book/9782493897091-475x500-1.jpg",
+      "couverture": "https://cdn1.booknode.com/book_cover/5207/full/la-voleuse-des-toits-5206637.jpg",
       "resume": "Dans un royaume totalitaire où posséder un livre est un crime passible de mort et où la milice multiplie les exécutions, Éléonore Herrenstein mène une périlleuse double vie. Aristocrate irréprochable le jour, elle court les toits la nuit en voleuse insaisissable afin de saper le régime et d’intégrer la rébellion. Mais ses plans vacillent lorsqu’elle se voit soudain fiancée à l’un des hommes les plus puissants du royaume.",
       "editeur": "Rivka",
       "dateAjout": "2026-12-11",
@@ -21826,8 +22331,7 @@
       ],
       "ambiances": [
         "Automnale",
-        "Gothique",
-        "Épique"
+        "Gothique"
       ],
       "geographie": [],
       "creatures": [],
@@ -21836,6 +22340,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -21872,6 +22377,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -21908,6 +22414,7 @@
         "serie": "La Brume sous les Tours",
         "tome": "Tome 2"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -21945,6 +22452,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -21985,6 +22493,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -22021,6 +22530,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -22057,6 +22567,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -22094,6 +22605,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -22136,6 +22648,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -22178,6 +22691,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -22221,6 +22735,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -22261,6 +22776,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -22301,6 +22817,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -22341,6 +22858,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -22381,6 +22899,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -22421,6 +22940,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -22462,6 +22982,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -22487,7 +23008,6 @@
       ],
       "ambiances": [
         "Hivernale",
-        "Automnale",
         "Épique",
         "Féerique"
       ],
@@ -22503,6 +23023,9 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "serie": "Chroniques des Cinq-Trônes",
+      "tome": 1,
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -22545,6 +23068,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -22587,6 +23111,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -22629,6 +23154,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -22663,6 +23189,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -22699,6 +23226,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -22736,6 +23264,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -22769,6 +23298,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -22806,6 +23336,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -22844,6 +23375,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -22852,7 +23384,7 @@
       "id": "la-prophetie-de-lambre-tome-1-le-dernier-phenix",
       "titre": "La Prophétie de l'ambre, tome 1 : Le Dernier Phénix",
       "auteur": "Carina Rozenfeld",
-      "couverture": "https://products-images.di-static.com/image/book/9782383494881-475x500-1.jpg",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/815JyGb+BcL._SL1500_.jpg",
       "resume": "Dans l’Empire d’Iyastraïa, chacun reçoit dès la naissance un sceau magique qui trace sa destinée, tandis que les souverains de la lignée du Phénix se transmettent savoir et tourments de génération en génération. Unique rescapée des sœurs du Secret Fécond, massacrées sur ordre de l’empereur, Ashaïa ne vit plus que pour sa vengeance, qu’elle reporte sur l’héritier Zaa’hir lorsque le souverain s’éteint. Mais le jeune prince, qui n’a jamais voulu régner, entend à travers le sceau impérial les voix de ses ancêtres lui annoncer une funeste prophétie : il serait le dernier Phénix.",
       "editeur": "Gulf Stream",
       "dateAjout": "2026-12-11",
@@ -22882,6 +23414,9 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "serie": "La Prophétie de l'ambre",
+      "tome": 1,
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -22920,6 +23455,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -22958,6 +23494,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -22995,6 +23532,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -23035,6 +23573,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -23077,6 +23616,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -23119,6 +23659,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
@@ -23159,6 +23700,7 @@
         "serie": "Une marée de sang",
         "tome": "Tome 1"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -23196,6 +23738,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -23234,6 +23777,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -23270,6 +23814,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -23306,6 +23851,7 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -23348,12 +23894,12 @@
         "tome": "Tome 1",
         "anneeParution": "2024"
       },
+      "serie": "Finsceal",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "Finsceal",
-      "tome": 1
+      "motifReliure": "epee"
     },
     {
       "id": "le-chene-et-la-foudre-tome-2-l-heritage-du-temps",
@@ -23391,12 +23937,12 @@
         "tome": "Tome 2",
         "anneeParution": "2026"
       },
+      "serie": "Finsceal",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "Finsceal",
-      "tome": 2
+      "motifReliure": "epee"
     },
     {
       "id": "finsceal-le-bronze-et-l-ambre",
@@ -23434,12 +23980,12 @@
         "tome": "Tome 3",
         "anneeParution": "2025"
       },
+      "serie": "Finsceal",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "astrolabe",
-      "serie": "Finsceal",
-      "tome": 3
+      "motifReliure": "astrolabe"
     },
     {
       "id": "l-empire-des-monstres-tome-1-l-arene",
@@ -23478,12 +24024,12 @@
         "tome": "Tome 1",
         "anneeParution": "2025"
       },
+      "serie": "L'Empire des monstres",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "L'Empire des monstres",
-      "tome": 1
+      "motifReliure": "couronne"
     },
     {
       "id": "l-empire-des-monstres-tome-2-le-trone",
@@ -23522,12 +24068,12 @@
         "tome": "Tome 2",
         "anneeParution": "2025"
       },
+      "serie": "L'Empire des monstres",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "L'Empire des monstres",
-      "tome": 2
+      "motifReliure": "couronne"
     },
     {
       "id": "villains-and-virtues-tome-1-throne-in-the-dark",
@@ -23566,12 +24112,12 @@
         "tome": "Tome 1",
         "anneeParution": "2026"
       },
+      "serie": "Villains & Virtues",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "grimoire",
-      "serie": "Villains & Virtues",
-      "tome": 1
+      "motifReliure": "grimoire"
     },
     {
       "id": "the-things-we-forget",
@@ -23612,12 +24158,12 @@
         "tome": "Tome 1",
         "anneeParution": "2026"
       },
+      "serie": "Sisters of Light and Shadow",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "fleur",
-      "serie": "Sisters of Light and Shadow",
-      "tome": 1
+      "motifReliure": "fleur"
     },
     {
       "id": "queen-s-game-quand-la-reine-tombe-le-jeu-commence",
@@ -23830,16 +24376,15 @@
         "Grumpy / Sunshine"
       ],
       "ambiances": [
-        "Féerique",
-        "Printanière"
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [],
       "spicy": 2,
       "infosComplementaires": {
+        "anneeParution": "2024",
         "langue": "Français",
-        "publicCible": "Adulte",
-        "anneeParution": "2024"
+        "publicCible": "Adulte"
       },
       "coupDeCoeur": false,
       "selection": false,
@@ -24075,12 +24620,12 @@
         "tome": "Tome 1",
         "anneeParution": "2025"
       },
+      "serie": "Wilderwood",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "fleur",
-      "serie": "Wilderwood",
-      "tome": 1
+      "motifReliure": "fleur"
     },
     {
       "id": "une-braise-sous-la-cendre-tome-1",
@@ -24121,12 +24666,12 @@
         "tome": "Tome 1",
         "anneeParution": "2024"
       },
+      "serie": "Une braise sous la cendre",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "Une braise sous la cendre",
-      "tome": 1
+      "motifReliure": "epee"
     },
     {
       "id": "une-braise-sous-la-cendre-tome-2-une-torche-dans-la-nuit",
@@ -24168,12 +24713,12 @@
         "tome": "Tome 2",
         "anneeParution": "2025"
       },
+      "serie": "Une braise sous la cendre",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "lanterne",
-      "serie": "Une braise sous la cendre",
-      "tome": 2
+      "motifReliure": "lanterne"
     },
     {
       "id": "une-braise-sous-la-cendre-tome-3-un-faucheur-aux-portes",
@@ -24215,12 +24760,12 @@
         "tome": "Tome 3",
         "anneeParution": "2025"
       },
+      "serie": "Une braise sous la cendre",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "Une braise sous la cendre",
-      "tome": 3
+      "motifReliure": "epee"
     },
     {
       "id": "une-braise-sous-la-cendre-tome-4-un-ciel-apres-la-tempete",
@@ -24262,12 +24807,12 @@
         "tome": "Tome 4",
         "anneeParution": "2025"
       },
+      "serie": "Une braise sous la cendre",
+      "tome": 4,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "Une braise sous la cendre",
-      "tome": 4
+      "motifReliure": "couronne"
     },
     {
       "id": "curious-tides-tome-3-de-tenebres-et-d-etoiles",
@@ -24308,12 +24853,12 @@
         "tome": "Tome 3",
         "anneeParution": "2026"
       },
+      "serie": "Curious Tides",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "astrolabe",
-      "serie": "Curious Tides",
-      "tome": 3
+      "motifReliure": "astrolabe"
     },
     {
       "id": "dark-shores-tome-1-dark-shores",
@@ -24353,12 +24898,12 @@
         "tome": "Tome 1",
         "anneeParution": "2025"
       },
+      "serie": "Dark Shores",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "astrolabe",
-      "serie": "Dark Shores",
-      "tome": 1
+      "motifReliure": "astrolabe"
     },
     {
       "id": "dark-shores-tome-2-dark-skies",
@@ -24398,12 +24943,12 @@
         "tome": "Tome 2",
         "anneeParution": "2026"
       },
+      "serie": "Dark Shores",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "astrolabe",
-      "serie": "Dark Shores",
-      "tome": 2
+      "motifReliure": "astrolabe"
     },
     {
       "id": "dark-shores-tome-3-gilded-serpent",
@@ -24443,12 +24988,12 @@
         "tome": "Tome 3",
         "anneeParution": "2026"
       },
+      "serie": "Dark Shores",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon",
-      "serie": "Dark Shores",
-      "tome": 3
+      "motifReliure": "dragon"
     },
     {
       "id": "dark-shores-tome-4-scorched-earth",
@@ -24488,12 +25033,12 @@
         "tome": "Tome 4",
         "anneeParution": "2026"
       },
+      "serie": "Dark Shores",
+      "tome": 4,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "Dark Shores",
-      "tome": 4
+      "motifReliure": "epee"
     },
     {
       "id": "dark-rise-tome-1-dark-rise",
@@ -24532,12 +25077,12 @@
         "tome": "Tome 1",
         "anneeParution": "2022"
       },
+      "serie": "Dark Rise",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "Dark Rise",
-      "tome": 1
+      "motifReliure": "epee"
     },
     {
       "id": "dark-rise-tome-2-dark-heir",
@@ -24577,12 +25122,12 @@
         "tome": "Tome 2",
         "anneeParution": "2024"
       },
+      "serie": "Dark Rise",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "Dark Rise",
-      "tome": 2
+      "motifReliure": "epee"
     },
     {
       "id": "sorcery-of-thorns",
@@ -24622,12 +25167,12 @@
         "tome": "Tome 1",
         "anneeParution": "2020"
       },
+      "serie": "Sorcery of Thorns",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "grimoire",
-      "serie": "Sorcery of Thorns",
-      "tome": 1
+      "motifReliure": "grimoire"
     },
     {
       "id": "mysteries-of-thorn-manor",
@@ -24666,12 +25211,12 @@
         "tome": "Tome 1.5",
         "anneeParution": "2023"
       },
+      "serie": "Sorcery of Thorns",
+      "tome": 1.5,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "lanterne",
-      "serie": "Sorcery of Thorns",
-      "tome": 1.5
+      "motifReliure": "lanterne"
     },
     {
       "id": "enchantment-of-ravens",
@@ -24906,12 +25451,12 @@
         "tome": "Tome 1",
         "anneeParution": "2025"
       },
+      "serie": "A Language of Dragons",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon",
-      "serie": "A Language of Dragons",
-      "tome": 1
+      "motifReliure": "dragon"
     },
     {
       "id": "a-language-of-dragons-tome-2-a-war-of-wyverns",
@@ -24947,12 +25492,12 @@
         "tome": "Tome 2",
         "anneeParution": "2026"
       },
+      "serie": "A Language of Dragons",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon",
-      "serie": "A Language of Dragons",
-      "tome": 2
+      "motifReliure": "dragon"
     },
     {
       "id": "dragon-cursed-tome-1",
@@ -24966,7 +25511,6 @@
       "tags": [
         "High Fantasy",
         "Romantasy",
-        "Dystopie",
         "Adulte"
       ],
       "tropes": [
@@ -24986,18 +25530,18 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
         "serie": "Dragon Cursed",
         "tome": "Tome 1",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
       },
+      "serie": "Dragon Cursed",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon",
-      "serie": "Dragon Cursed",
-      "tome": 1
+      "motifReliure": "dragon"
     },
     {
       "id": "le-pari-des-ombres-tome-1",
@@ -25034,12 +25578,12 @@
         "tome": "Tome 1",
         "anneeParution": "2026"
       },
+      "serie": "Le Pari des ombres",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "cle",
-      "serie": "Le Pari des ombres",
-      "tome": 1
+      "motifReliure": "cle"
     },
     {
       "id": "dans-l-ombre-des-racines-tome-1-la-marque-des-maudites",
@@ -25079,12 +25623,12 @@
         "tome": "Tome 1",
         "anneeParution": "2025"
       },
+      "serie": "Dans l'ombre des Racines",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "fleur",
-      "serie": "Dans l'ombre des Racines",
-      "tome": 1
+      "motifReliure": "fleur"
     },
     {
       "id": "la-scene-des-immortels",
@@ -25204,12 +25748,12 @@
         "tome": "Tome 1",
         "anneeParution": "2023"
       },
+      "serie": "Middlemist",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "Middlemist",
-      "tome": 1
+      "motifReliure": "couronne"
     },
     {
       "id": "middlemist-tome-2-une-melodie-de-cendre-et-de-lune",
@@ -25250,12 +25794,12 @@
         "tome": "Tome 2",
         "anneeParution": "2025"
       },
+      "serie": "Middlemist",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "fleur",
-      "serie": "Middlemist",
-      "tome": 2
+      "motifReliure": "fleur"
     },
     {
       "id": "defier-les-dieux-cruels",
@@ -25332,12 +25876,12 @@
         "tome": "Tome 1.5",
         "anneeParution": "2025"
       },
+      "serie": "Powerless",
+      "tome": 1.5,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "Powerless",
-      "tome": 1.5
+      "motifReliure": "couronne"
     },
     {
       "id": "fearful",
@@ -25374,12 +25918,12 @@
         "tome": "Tome 2.5",
         "anneeParution": "2026"
       },
+      "serie": "Powerless",
+      "tome": 2.5,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "Powerless",
-      "tome": 2.5
+      "motifReliure": "couronne"
     },
     {
       "id": "the-broken-blades-tome-1-five-broken-blades",
@@ -25421,12 +25965,12 @@
         "tome": "Tome 1",
         "anneeParution": "2025"
       },
+      "serie": "The Broken Blades",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "The Broken Blades",
-      "tome": 1
+      "motifReliure": "epee"
     },
     {
       "id": "the-broken-blades-tome-2-four-ruined-realms",
@@ -25469,12 +26013,12 @@
         "tome": "Tome 2",
         "anneeParution": "2026"
       },
+      "serie": "The Broken Blades",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "The Broken Blades",
-      "tome": 2
+      "motifReliure": "epee"
     },
     {
       "id": "les-pierres-sacrees-tome-1-a-dawn-of-onyx",
@@ -25514,12 +26058,12 @@
         "tome": "Tome 1",
         "anneeParution": "2024"
       },
+      "serie": "Les Pierres sacrées",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon",
-      "serie": "Les Pierres sacrées",
-      "tome": 1
+      "motifReliure": "dragon"
     },
     {
       "id": "les-pierres-sacrees-tome-2-a-promise-of-peridot",
@@ -25559,12 +26103,12 @@
         "tome": "Tome 2",
         "anneeParution": "2025"
       },
+      "serie": "Les Pierres sacrées",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "Les Pierres sacrées",
-      "tome": 2
+      "motifReliure": "epee"
     },
     {
       "id": "les-pierres-sacrees-tome-3-a-reign-of-rose",
@@ -25603,12 +26147,12 @@
         "tome": "Tome 3",
         "anneeParution": "2026"
       },
+      "serie": "Les Pierres sacrées",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "Les Pierres sacrées",
-      "tome": 3
+      "motifReliure": "couronne"
     },
     {
       "id": "house-of-marionne-tome-1",
@@ -25646,12 +26190,12 @@
         "tome": "Tome 1",
         "anneeParution": "2024"
       },
+      "serie": "House of Marionne",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "grimoire",
-      "serie": "House of Marionne",
-      "tome": 1
+      "motifReliure": "grimoire"
     },
     {
       "id": "house-of-marionne-tome-2-shadows-of-perl",
@@ -25689,12 +26233,12 @@
         "tome": "Tome 2",
         "anneeParution": "2025"
       },
+      "serie": "House of Marionne",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "grimoire",
-      "serie": "House of Marionne",
-      "tome": 2
+      "motifReliure": "grimoire"
     },
     {
       "id": "house-of-marionne-tome-3-fortress-of-ambrose",
@@ -25732,12 +26276,12 @@
         "tome": "Tome 3",
         "anneeParution": "2026"
       },
+      "serie": "House of Marionne",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "grimoire",
-      "serie": "House of Marionne",
-      "tome": 3
+      "motifReliure": "grimoire"
     },
     {
       "id": "la-trilogie-des-glaces-tome-1-glace",
@@ -25775,12 +26319,12 @@
         "tome": "Tome 1",
         "anneeParution": "2024"
       },
+      "serie": "La Trilogie des glaces",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "La Trilogie des glaces",
-      "tome": 1
+      "motifReliure": "epee"
     },
     {
       "id": "la-trilogie-des-glaces-tome-2-gouffre",
@@ -25818,12 +26362,12 @@
         "tome": "Tome 2",
         "anneeParution": "2025"
       },
+      "serie": "La Trilogie des glaces",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "La Trilogie des glaces",
-      "tome": 2
+      "motifReliure": "epee"
     },
     {
       "id": "la-trilogie-des-glaces-tome-3-vallee",
@@ -25861,12 +26405,12 @@
         "tome": "Tome 3",
         "anneeParution": "2026"
       },
+      "serie": "La Trilogie des glaces",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "La Trilogie des glaces",
-      "tome": 3
+      "motifReliure": "epee"
     },
     {
       "id": "lore-of-the-wilds-tome-1-lore-of-the-wilds",
@@ -25905,12 +26449,12 @@
         "tome": "Tome 1",
         "anneeParution": "2025"
       },
+      "serie": "Lore of the Wilds",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "grimoire",
-      "serie": "Lore of the Wilds",
-      "tome": 1
+      "motifReliure": "grimoire"
     },
     {
       "id": "lore-of-the-wilds-tome-2-lore-of-the-tides",
@@ -25949,12 +26493,12 @@
         "tome": "Tome 2",
         "anneeParution": "2026"
       },
+      "serie": "Lore of the Wilds",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "grimoire",
-      "serie": "Lore of the Wilds",
-      "tome": 2
+      "motifReliure": "grimoire"
     },
     {
       "id": "terre-des-ombres-tome-1-la-nation-des-bulles",
@@ -25992,12 +26536,12 @@
         "tome": "Tome 1",
         "anneeParution": "2026"
       },
+      "serie": "Terre des ombres",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "lanterne",
-      "serie": "Terre des ombres",
-      "tome": 1
+      "motifReliure": "lanterne"
     },
     {
       "id": "terre-des-ombres-tome-2-l-univers-des-chuchoteuses",
@@ -26035,12 +26579,12 @@
         "tome": "Tome 2",
         "anneeParution": "2026"
       },
+      "serie": "Terre des ombres",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "lanterne",
-      "serie": "Terre des ombres",
-      "tome": 2
+      "motifReliure": "lanterne"
     },
     {
       "id": "terre-des-ombres-tome-3-la-dynastie-puyvallee",
@@ -26079,12 +26623,12 @@
         "tome": "Tome 3",
         "anneeParution": "2026"
       },
+      "serie": "Terre des ombres",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "lanterne",
-      "serie": "Terre des ombres",
-      "tome": 3
+      "motifReliure": "lanterne"
     },
     {
       "id": "moonfall-tome-1-the-moonfall",
@@ -26125,12 +26669,12 @@
         "tome": "Tome 1",
         "anneeParution": "2026"
       },
+      "serie": "Moonfall",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon",
-      "serie": "Moonfall",
-      "tome": 1
+      "motifReliure": "dragon"
     },
     {
       "id": "the-poet-empress",
@@ -26212,12 +26756,12 @@
         "tome": "Tome 1",
         "anneeParution": "2026"
       },
+      "serie": "La Trilogie des Artisans",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "cle",
-      "serie": "La Trilogie des Artisans",
-      "tome": 1
+      "motifReliure": "cle"
     },
     {
       "id": "porcelaine-sous-les-ruines",
@@ -26291,12 +26835,12 @@
         "tome": "Tome 2",
         "anneeParution": "2023"
       },
+      "serie": "Fable",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "astrolabe",
-      "serie": "Fable",
-      "tome": 2
+      "motifReliure": "astrolabe"
     },
     {
       "id": "paj-et-auster",
@@ -26328,12 +26872,12 @@
         "tome": "Tome 2.5",
         "anneeParution": "2023"
       },
+      "serie": "Fable",
+      "tome": 2.5,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "astrolabe",
-      "serie": "Fable",
-      "tome": 2.5
+      "motifReliure": "astrolabe"
     },
     {
       "id": "saint-adrienne-young",
@@ -26367,12 +26911,12 @@
         "tome": "Tome 0.5",
         "anneeParution": "2024"
       },
+      "serie": "Fable",
+      "tome": 0.5,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "astrolabe",
-      "serie": "Fable",
-      "tome": 0.5
+      "motifReliure": "astrolabe"
     },
     {
       "id": "les-filles-de-freya",
@@ -26489,12 +27033,12 @@
         "tome": "Tome 1",
         "anneeParution": "2025"
       },
+      "serie": "The Blood of Stars",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "astrolabe",
-      "serie": "The Blood of Stars",
-      "tome": 1
+      "motifReliure": "astrolabe"
     },
     {
       "id": "the-blood-of-stars-tome-2-les-larmes-de-la-lune",
@@ -26534,12 +27078,12 @@
         "tome": "Tome 2",
         "anneeParution": "2026"
       },
+      "serie": "The Blood of Stars",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "astrolabe",
-      "serie": "The Blood of Stars",
-      "tome": 2
+      "motifReliure": "astrolabe"
     },
     {
       "id": "warrior-princess-assassin-tome-1-warrior-princess-assassin",
@@ -26578,12 +27122,12 @@
         "tome": "Tome 1",
         "anneeParution": "2026"
       },
+      "serie": "Warrior Princess Assassin",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "Warrior Princess Assassin",
-      "tome": 1
+      "motifReliure": "couronne"
     },
     {
       "id": "ce-don-perfide",
@@ -26621,12 +27165,12 @@
         "tome": "Tome 1",
         "anneeParution": "2024"
       },
+      "serie": "Ce don perfide",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "cle",
-      "serie": "Ce don perfide",
-      "tome": 1
+      "motifReliure": "cle"
     },
     {
       "id": "le-peuple-de-l-air-tome-1-le-prince-cruel",
@@ -26665,12 +27209,12 @@
         "tome": "Tome 1",
         "anneeParution": "2020"
       },
+      "serie": "Le Peuple de l'air",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "Le Peuple de l'air",
-      "tome": 1
+      "motifReliure": "couronne"
     },
     {
       "id": "le-peuple-de-l-air-tome-2-le-roi-malefique",
@@ -26710,12 +27254,12 @@
         "tome": "Tome 2",
         "anneeParution": "2021"
       },
+      "serie": "Le Peuple de l'air",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "Le Peuple de l'air",
-      "tome": 2
+      "motifReliure": "couronne"
     },
     {
       "id": "le-peuple-de-l-air-tome-3-la-reine-sans-royaume",
@@ -26755,12 +27299,12 @@
         "tome": "Tome 3",
         "anneeParution": "2022"
       },
+      "serie": "Le Peuple de l'air",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "Le Peuple de l'air",
-      "tome": 3
+      "motifReliure": "couronne"
     },
     {
       "id": "le-charme-secret-des-monstres",
@@ -26837,12 +27381,12 @@
         "tome": "Tome 1",
         "anneeParution": "2026"
       },
+      "serie": "Infiltrée dans la Cupidon Squad",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "fleur",
-      "serie": "Infiltrée dans la Cupidon Squad",
-      "tome": 1
+      "motifReliure": "fleur"
     },
     {
       "id": "le-palace",
@@ -26980,8 +27524,7 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Féerique",
-        "Printanière"
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [
@@ -26989,9 +27532,9 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
+        "anneeParution": "2025",
         "langue": "Français",
-        "publicCible": "Adulte",
-        "anneeParution": "2025"
+        "publicCible": "Adulte"
       },
       "coupDeCoeur": false,
       "selection": false,
@@ -27075,12 +27618,12 @@
         "tome": "Tome 1",
         "anneeParution": "2023"
       },
+      "serie": "Les Voleurs de fumée",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "lanterne",
-      "serie": "Les Voleurs de fumée",
-      "tome": 1
+      "motifReliure": "lanterne"
     },
     {
       "id": "les-voleurs-de-fumee-tome-2-le-monde-des-demons",
@@ -27117,12 +27660,12 @@
         "tome": "Tome 2",
         "anneeParution": "2023"
       },
+      "serie": "Les Voleurs de fumée",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "lanterne",
-      "serie": "Les Voleurs de fumée",
-      "tome": 2
+      "motifReliure": "lanterne"
     },
     {
       "id": "les-voleurs-de-fumee-tome-3-a-feu-et-a-sang",
@@ -27159,12 +27702,12 @@
         "tome": "Tome 3",
         "anneeParution": "2023"
       },
+      "serie": "Les Voleurs de fumée",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "lanterne",
-      "serie": "Les Voleurs de fumée",
-      "tome": 3
+      "motifReliure": "lanterne"
     },
     {
       "id": "deracinee",
@@ -27288,12 +27831,12 @@
         "tome": "Tome 1",
         "anneeParution": "2022"
       },
+      "serie": "Scholomance",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "grimoire",
-      "serie": "Scholomance",
-      "tome": 1
+      "motifReliure": "grimoire"
     },
     {
       "id": "scholomance-tome-2-promotion-funeste",
@@ -27333,12 +27876,12 @@
         "tome": "Tome 2",
         "anneeParution": "2023"
       },
+      "serie": "Scholomance",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "grimoire",
-      "serie": "Scholomance",
-      "tome": 2
+      "motifReliure": "grimoire"
     },
     {
       "id": "scholomance-tome-3-les-enclaves-dorees",
@@ -27377,12 +27920,12 @@
         "tome": "Tome 3",
         "anneeParution": "2024"
       },
+      "serie": "Scholomance",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "grimoire",
-      "serie": "Scholomance",
-      "tome": 3
+      "motifReliure": "grimoire"
     },
     {
       "id": "temeraire-integrale-1",
@@ -27404,26 +27947,24 @@
       "ambiances": [
         "Épique"
       ],
-      "geographie": [
-        "Asie de l'Est"
-      ],
+      "geographie": [],
       "creatures": [
         "Dragons"
       ],
       "spicy": 0,
       "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
         "serie": "Téméraire",
-        "tome": "Intégrale 1",
-        "anneeParution": "2026"
+        "tome": "Tome 1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
       },
+      "serie": "Téméraire",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon",
-      "serie": "Téméraire",
-      "tome": 1
+      "motifReliure": "dragon"
     },
     {
       "id": "temeraire-integrale-2",
@@ -27457,12 +27998,12 @@
         "tome": "Intégrale 2",
         "anneeParution": "2026"
       },
+      "serie": "Téméraire",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon",
-      "serie": "Téméraire",
-      "tome": 2
+      "motifReliure": "dragon"
     },
     {
       "id": "temeraire-integrale-3",
@@ -27498,12 +28039,12 @@
         "tome": "Intégrale 3",
         "anneeParution": "2026"
       },
+      "serie": "Téméraire",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon",
-      "serie": "Téméraire",
-      "tome": 3
+      "motifReliure": "dragon"
     },
     {
       "id": "the-sword-of-kaigen",
@@ -27694,12 +28235,12 @@
         "tome": "Tome 1",
         "anneeParution": "2026"
       },
+      "serie": "The Crimson Curtain",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "cle",
-      "serie": "The Crimson Curtain",
-      "tome": 1
+      "motifReliure": "cle"
     },
     {
       "id": "the-half-king",
@@ -27738,12 +28279,12 @@
         "tome": "Tome 1",
         "anneeParution": "2025"
       },
+      "serie": "The Half King",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "The Half King",
-      "tome": 1
+      "motifReliure": "couronne"
     },
     {
       "id": "the-hurricane-wars-tome-1-the-hurricane-wars",
@@ -27783,12 +28324,12 @@
         "tome": "Tome 1",
         "anneeParution": "2024"
       },
+      "serie": "The Hurricane Wars",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "The Hurricane Wars",
-      "tome": 1
+      "motifReliure": "epee"
     },
     {
       "id": "the-hurricane-wars-tome-2-a-monsoon-rising",
@@ -27828,12 +28369,12 @@
         "tome": "Tome 2",
         "anneeParution": "2025"
       },
+      "serie": "The Hurricane Wars",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "The Hurricane Wars",
-      "tome": 2
+      "motifReliure": "epee"
     },
     {
       "id": "the-curse-of-saints-tome-1-the-curse-of-saints",
@@ -27873,12 +28414,12 @@
         "tome": "Tome 1",
         "anneeParution": "2024"
       },
+      "serie": "The Curse of Saints",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "The Curse of Saints",
-      "tome": 1
+      "motifReliure": "epee"
     },
     {
       "id": "the-curse-of-saints-tome-2-the-curse-of-sins",
@@ -27918,12 +28459,12 @@
         "tome": "Tome 2",
         "anneeParution": "2024"
       },
+      "serie": "The Curse of Saints",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "The Curse of Saints",
-      "tome": 2
+      "motifReliure": "epee"
     },
     {
       "id": "the-curse-of-saints-tome-3-the-curse-of-gods",
@@ -27963,12 +28504,12 @@
         "tome": "Tome 3",
         "anneeParution": "2026"
       },
+      "serie": "The Curse of Saints",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "The Curse of Saints",
-      "tome": 3
+      "motifReliure": "epee"
     },
     {
       "id": "the-kindred-s-curse-tome-1-spark-of-the-everflame",
@@ -28007,12 +28548,12 @@
         "tome": "Tome 1",
         "anneeParution": "2024"
       },
+      "serie": "The Kindred’s Curse",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "The Kindred’s Curse",
-      "tome": 1
+      "motifReliure": "couronne"
     },
     {
       "id": "the-kindred-s-curse-tome-2-glow-of-the-everflame",
@@ -28051,12 +28592,12 @@
         "tome": "Tome 2",
         "anneeParution": "2025"
       },
+      "serie": "The Kindred’s Curse",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "The Kindred’s Curse",
-      "tome": 2
+      "motifReliure": "couronne"
     },
     {
       "id": "the-kindred-s-curse-tome-3-heat-of-the-everflame",
@@ -28095,12 +28636,12 @@
         "tome": "Tome 3",
         "anneeParution": "2025"
       },
+      "serie": "The Kindred’s Curse",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "The Kindred’s Curse",
-      "tome": 3
+      "motifReliure": "couronne"
     },
     {
       "id": "the-royal-coven-tome-1-the-royal-coven",
@@ -28137,12 +28678,12 @@
         "tome": "Tome 1",
         "anneeParution": "2026"
       },
+      "serie": "The Royal Coven",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "grimoire",
-      "serie": "The Royal Coven",
-      "tome": 1
+      "motifReliure": "grimoire"
     },
     {
       "id": "the-royal-coven-tome-2-the-shadow-cabinet",
@@ -28179,12 +28720,12 @@
         "tome": "Tome 2",
         "anneeParution": "2026"
       },
+      "serie": "The Royal Coven",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "grimoire",
-      "serie": "The Royal Coven",
-      "tome": 2
+      "motifReliure": "grimoire"
     },
     {
       "id": "the-royal-coven-tome-3-human-rites",
@@ -28222,12 +28763,12 @@
         "tome": "Tome 3",
         "anneeParution": "2026"
       },
+      "serie": "The Royal Coven",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "grimoire",
-      "serie": "The Royal Coven",
-      "tome": 3
+      "motifReliure": "grimoire"
     },
     {
       "id": "assistant-to-the-villain-tome-1-assistant-to-the-villain",
@@ -28268,12 +28809,12 @@
         "tome": "Tome 1",
         "anneeParution": "2024"
       },
+      "serie": "Assistant to the Villain",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "cle",
-      "serie": "Assistant to the Villain",
-      "tome": 1
+      "motifReliure": "cle"
     },
     {
       "id": "assistant-to-the-villain-tome-2-apprentice-to-the-villain",
@@ -28314,12 +28855,12 @@
         "tome": "Tome 2",
         "anneeParution": "2025"
       },
+      "serie": "Assistant to the Villain",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "cle",
-      "serie": "Assistant to the Villain",
-      "tome": 2
+      "motifReliure": "cle"
     },
     {
       "id": "l-eveil-tome-1-un-champ-de-ruines-et-de-rage",
@@ -28359,12 +28900,12 @@
         "tome": "Tome 1",
         "anneeParution": "2026"
       },
+      "serie": "L'Éveil",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "L'Éveil",
-      "tome": 1
+      "motifReliure": "epee"
     },
     {
       "id": "crescent-city-tome-1-maison-de-la-terre-et-du-sang",
@@ -28408,12 +28949,12 @@
         "tome": "Tome 1",
         "anneeParution": "2021"
       },
+      "serie": "Crescent City",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "astrolabe",
-      "serie": "Crescent City",
-      "tome": 1
+      "motifReliure": "astrolabe"
     },
     {
       "id": "crescent-city-tome-2-maison-du-ciel-et-du-souffle",
@@ -28455,12 +28996,12 @@
         "tome": "Tome 2",
         "anneeParution": "2022"
       },
+      "serie": "Crescent City",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "astrolabe",
-      "serie": "Crescent City",
-      "tome": 2
+      "motifReliure": "astrolabe"
     },
     {
       "id": "crescent-city-tome-3-maison-de-la-flamme-et-de-l-ombre",
@@ -28502,12 +29043,12 @@
         "tome": "Tome 3",
         "anneeParution": "2024"
       },
+      "serie": "Crescent City",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "astrolabe",
-      "serie": "Crescent City",
-      "tome": 3
+      "motifReliure": "astrolabe"
     },
     {
       "id": "il-etait-une-fois-un-coeur-brise-tome-1-il-etait-une-fois-un-coeur-brise",
@@ -28548,12 +29089,12 @@
         "tome": "Tome 1",
         "anneeParution": "2023"
       },
+      "serie": "Il était une fois un cœur brisé",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "fleur",
-      "serie": "Il était une fois un cœur brisé",
-      "tome": 1
+      "motifReliure": "fleur"
     },
     {
       "id": "il-etait-une-fois-un-coeur-brise-tome-2-et-ils-vecurent-malheureux-a-jamais",
@@ -28594,12 +29135,12 @@
         "tome": "Tome 2",
         "anneeParution": "2023"
       },
+      "serie": "Il était une fois un cœur brisé",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "fleur",
-      "serie": "Il était une fois un cœur brisé",
-      "tome": 2
+      "motifReliure": "fleur"
     },
     {
       "id": "il-etait-une-fois-un-coeur-brise-tome-3-un-baiser-d-amour-maudit",
@@ -28640,12 +29181,12 @@
         "tome": "Tome 3",
         "anneeParution": "2024"
       },
+      "serie": "Il était une fois un cœur brisé",
+      "tome": 3,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "fleur",
-      "serie": "Il était une fois un cœur brisé",
-      "tome": 3
+      "motifReliure": "fleur"
     },
     {
       "id": "ces-promesses-maudites-tome-1-ces-promesses-maudites",
@@ -28682,12 +29223,12 @@
         "tome": "Tome 1",
         "anneeParution": "2023"
       },
+      "serie": "Ces promesses maudites",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "Ces promesses maudites",
-      "tome": 1
+      "motifReliure": "couronne"
     },
     {
       "id": "ces-promesses-maudites-tome-2-ces-trahisons-obscures",
@@ -28724,12 +29265,12 @@
         "tome": "Tome 2",
         "anneeParution": "2024"
       },
+      "serie": "Ces promesses maudites",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "Ces promesses maudites",
-      "tome": 2
+      "motifReliure": "couronne"
     },
     {
       "id": "l-academie-du-sang-aile-tome-1-par-les-ailes-de-sang",
@@ -28769,12 +29310,12 @@
         "tome": "Tome 1",
         "anneeParution": "2025"
       },
+      "serie": "L'Académie du sang ailé",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon",
-      "serie": "L'Académie du sang ailé",
-      "tome": 1
+      "motifReliure": "dragon"
     },
     {
       "id": "l-academie-du-sang-aile-tome-2-le-lien-de-feu",
@@ -28814,12 +29355,12 @@
         "tome": "Tome 2",
         "anneeParution": "2026"
       },
+      "serie": "L'Académie du sang ailé",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon",
-      "serie": "L'Académie du sang ailé",
-      "tome": 2
+      "motifReliure": "dragon"
     },
     {
       "id": "chroniques-d-alaha-tome-1-metal-slinger-le-tisseur-de-metal",
@@ -28856,12 +29397,12 @@
         "tome": "Tome 1",
         "anneeParution": "2025"
       },
+      "serie": "Chroniques d'Alaha",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "Chroniques d'Alaha",
-      "tome": 1
+      "motifReliure": "epee"
     },
     {
       "id": "faebound-tome-1-l-heritage-des-faes",
@@ -28899,58 +29440,12 @@
         "tome": "Tome 1",
         "anneeParution": "2025"
       },
-      "coupDeCoeur": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "couronne",
       "serie": "Faebound",
-      "tome": 1
-    },
-    {
-      "id": "les-princes-des-peches-tome-3-le-trone-des-cauchemars",
-      "titre": "Les Princes des péchés, tome 3 : Le Trône des cauchemars",
-      "auteur": "Kerri Maniscalco",
-      "couverture": "",
-      "resume": "",
-      "editeur": "De Saxus",
-      "dateAjout": "2026-12-13",
-      "genrePrincipal": "Romantasy",
-      "tags": [
-        "High Fantasy",
-        "Dark Fantasy",
-        "Regency",
-        "Adulte"
-      ],
-      "tropes": [
-        "Enemies to Lovers",
-        "Forced Proximity",
-        "Grumpy / Sunshine",
-        "Morally Grey"
-      ],
-      "ambiances": [
-        "Gothique",
-        "Féerique",
-        "Automnale"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Démons & Anges",
-        "Dieux & Créatures mythiques"
-      ],
-      "spicy": 3,
-      "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
-        "serie": "Les Princes des péchés",
-        "tome": "Tome 3",
-        "anneeParution": "2027"
-      },
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "Les Princes des péchés",
-      "tome": 3
+      "motifReliure": "couronne"
     },
     {
       "id": "les-sables-d-arawiya-tome-1-chasseurs-de-flamme",
@@ -28992,12 +29487,12 @@
         "tome": "Tome 1",
         "anneeParution": "2022"
       },
+      "serie": "Les Sables d'Arawiya",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "astrolabe",
-      "serie": "Les Sables d'Arawiya",
-      "tome": 1
+      "motifReliure": "astrolabe"
     },
     {
       "id": "les-sables-d-arawiya-tome-2-liberons-les-etoiles",
@@ -29038,12 +29533,12 @@
         "tome": "Tome 2",
         "anneeParution": "2023"
       },
+      "serie": "Les Sables d'Arawiya",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "astrolabe",
-      "serie": "Les Sables d'Arawiya",
-      "tome": 2
+      "motifReliure": "astrolabe"
     },
     {
       "id": "le-chant-des-sans-repos-tome-1-le-chant-des-sans-repos",
@@ -29082,12 +29577,12 @@
         "tome": "Tome 1",
         "anneeParution": "2021"
       },
+      "serie": "Le Chant des sans repos",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "lanterne",
-      "serie": "Le Chant des sans repos",
-      "tome": 1
+      "motifReliure": "lanterne"
     },
     {
       "id": "le-chant-des-sans-repos-tome-2-saison-d-orages-et-de-silence",
@@ -29128,12 +29623,12 @@
         "tome": "Tome 2",
         "anneeParution": "2022"
       },
+      "serie": "Le Chant des sans repos",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "lanterne",
-      "serie": "Le Chant des sans repos",
-      "tome": 2
+      "motifReliure": "lanterne"
     },
     {
       "id": "la-seconde-mort-de-locke",
@@ -29213,12 +29708,12 @@
         "tome": "Tome 1",
         "anneeParution": "2023"
       },
+      "serie": "La Malédiction des os d'argent",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "cle",
-      "serie": "La Malédiction des os d'argent",
-      "tome": 1
+      "motifReliure": "cle"
     },
     {
       "id": "la-malediction-des-os-d-argent-tome-2-le-miroir-des-betes",
@@ -29260,12 +29755,12 @@
         "tome": "Tome 2",
         "anneeParution": "2025"
       },
+      "serie": "La Malédiction des os d'argent",
+      "tome": 2,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "cle",
-      "serie": "La Malédiction des os d'argent",
-      "tome": 2
+      "motifReliure": "cle"
     },
     {
       "id": "le-pantheon-du-chaos-tome-1-la-fille-du-chaos",
@@ -29302,12 +29797,12 @@
         "tome": "Tome 1",
         "anneeParution": "2026"
       },
+      "serie": "Le Panthéon du chaos",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "epee",
-      "serie": "Le Panthéon du chaos",
-      "tome": 1
+      "motifReliure": "epee"
     },
     {
       "id": "de-rage-et-de-fureur-tome-1-l-heritage-de-la-fureur",
@@ -29341,12 +29836,12 @@
         "tome": "Tome 1",
         "anneeParution": "2026"
       },
+      "serie": "De rage et de fureur",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "De rage et de fureur",
-      "tome": 1
+      "motifReliure": "couronne"
     },
     {
       "id": "daevabad-tome-3-5-le-fleuve-d-argent",
@@ -29384,12 +29879,12 @@
         "tome": "Tome 3.5",
         "anneeParution": "2023"
       },
+      "serie": "La Trilogie de Daevabad",
+      "tome": 3.5,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "lanterne",
-      "serie": "La Trilogie de Daevabad",
-      "tome": 3.5
+      "motifReliure": "lanterne"
     },
     {
       "id": "les-aventures-d-amina-al-sirafi-tome-1-les-aventures-d-amina-al-sirafi",
@@ -29429,12 +29924,12 @@
         "tome": "Tome 1",
         "anneeParution": "2025"
       },
+      "serie": "Les Aventures d'Amina al-Sirafi",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "astrolabe",
-      "serie": "Les Aventures d'Amina al-Sirafi",
-      "tome": 1
+      "motifReliure": "astrolabe"
     },
     {
       "id": "la-trilogie-de-la-mer-de-sable-tome-1-le-voleur-d-etoiles",
@@ -29473,12 +29968,12 @@
         "tome": "Tome 1",
         "anneeParution": "2025"
       },
+      "serie": "La Trilogie de la mer de sable",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "lanterne",
-      "serie": "La Trilogie de la mer de sable",
-      "tome": 1
+      "motifReliure": "lanterne"
     },
     {
       "id": "les-racines-du-chaos-tome-0-un-jour-de-nuit-tombee",

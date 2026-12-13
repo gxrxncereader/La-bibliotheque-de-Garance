@@ -2149,13 +2149,12 @@
       ],
       "spicy": 1,
       "infosComplementaires": {
-        "serie": "Roman indépendant",
         "tome": "One-shot",
         "langue": "Français",
         "publicCible": "Adulte"
       },
       "coupDeCoeur": false,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
     },
@@ -11106,8 +11105,10 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "Mercy Thompson",
+      "tome": 1,
       "coupDeCoeur": false,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "cle"
     },

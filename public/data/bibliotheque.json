@@ -151,12 +151,14 @@
       "spicy": 2,
       "infosComplementaires": {
         "serie": "La Cité aux Épines",
-        "tome": "Tome 1 (Trilogie terminée)",
+        "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "La Cité aux Épines",
+      "tome": 1,
       "coupDeCoeur": false,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
     },
@@ -1113,12 +1115,14 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Immortal Dark",
-        "tome": "Tome 1 (Trilogie en cours)",
+        "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "serie": "Immortal Dark",
+      "tome": 1,
       "coupDeCoeur": false,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
     },
@@ -1334,12 +1338,14 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Six Couronnes écarlates",
-        "tome": "Tome 1 (Duologie terminée)",
+        "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "serie": "Six Couronnes écarlates",
+      "tome": 1,
       "coupDeCoeur": false,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
     },
@@ -1493,17 +1499,18 @@
         "Mythologie égyptienne"
       ],
       "geographie": [
-        "Afrique du Nord",
-        "Amérique du Sud"
+        "Afrique du Nord"
       ],
       "creatures": [],
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Secrets of the Nile",
-        "tome": "Tome 1 (Duologie terminée)",
+        "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "serie": "Secrets of the Nile",
+      "tome": 1,
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
@@ -6415,7 +6422,7 @@
         "publicCible": "Adulte"
       },
       "coupDeCoeur": false,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "dragon"
     },
@@ -7024,12 +7031,14 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Les Guides de Miss Percy",
-        "tome": "Tome 1 (Trilogie terminée)",
+        "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "Les Guides de Miss Percy",
+      "tome": 1,
       "coupDeCoeur": false,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "epee"
     },
@@ -7237,8 +7246,10 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "La Ballade de Hart et Mercy",
+      "tome": 1,
       "coupDeCoeur": false,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
     },
@@ -8162,7 +8173,7 @@
       "serie": "Le Pont des tempêtes",
       "tome": 1,
       "coupDeCoeur": true,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "cle"
     },
@@ -8484,8 +8495,10 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "Un palais d'épines et de roses",
+      "tome": 1,
       "coupDeCoeur": false,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "cle"
     },
@@ -8737,8 +8750,10 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "Le Sang et la Cendre",
+      "tome": 1,
       "coupDeCoeur": false,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
     },
@@ -9093,7 +9108,7 @@
       "id": "powerless",
       "titre": "Powerless",
       "auteur": "Lauren Roberts",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/54/2a/e4/542ae442-aa9a-837a-aa56-c4bdd8f92c52/9782073141453.jpg/600x900bb.jpg",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91DaXYQwGuL._SL1500_.jpg",
       "resume": "Dans le royaume d'Ilya, seuls les Élites dotés de pouvoirs extraordinaires ont le droit de vivre, tandis que les Ordinaires sont bannis ou traqués sans pitié. Privée de tout don, Paedyn Gray survit dans les bas-fonds en se faisant passer pour une Médium grâce à son sens aigu de l'observation et à ses talents de voleuse. Après avoir sauvé par hasard la vie du prince Kai Azer, le futur Exécuteur du royaume, elle se retrouve malgré elle sélectionnée pour les Épreuves de la Purge, une compétition mortelle destinée à glorifier la puissance des Élites. Pour en réchapper sans trahir son secret, Paedyn devra redoubler de ruse tout en résistant à l'attirance dangereuse qui la lie au prince.",
       "editeur": "Olympe",
       "dateAjout": "2026-12-11",
@@ -9118,12 +9133,14 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Powerless",
-        "tome": "Tome 1 (Trilogie)",
+        "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "serie": "Powerless",
+      "tome": 1,
       "coupDeCoeur": false,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
     },
@@ -9232,12 +9249,14 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Lettres d'enchantement",
-        "tome": "Tome 1 (Duologie terminée)",
+        "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "serie": "Lettres d'enchantement",
+      "tome": 1,
       "coupDeCoeur": false,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
     },
@@ -9316,12 +9335,14 @@
       "spicy": 1,
       "infosComplementaires": {
         "serie": "The Shepherd King",
-        "tome": "Tome 1 (Duologie terminée)",
+        "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "The Shepherd King",
+      "tome": 1,
       "coupDeCoeur": false,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "cle"
     },
@@ -10330,8 +10351,10 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
+      "serie": "The Empyrean",
+      "tome": 1,
       "coupDeCoeur": false,
-      "selection": true,
+      "selection": false,
       "exemple": false,
       "motifReliure": "cle"
     },
@@ -13465,8 +13488,10 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "serie": "Peau d'âme",
+      "tome": 2,
       "coupDeCoeur": false,
-      "selection": false,
+      "selection": true,
       "exemple": false,
       "motifReliure": "couronne"
     },
@@ -27707,7 +27732,7 @@
       "id": "deracinee",
       "titre": "Déracinée",
       "auteur": "Naomi Novik",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/8a/e1/38/8ae138a9-629b-5168-b7af-2356e42b20f8/9782756419091.jpg/600x900bb.jpg",
+      "couverture": "https://www.jailu.com/media/cache/couverture_medium/flammarion_img/Couvertures/9782290154892.jpg",
       "resume": "Patiente et intrépide, Agnieszka parvient toujours à glaner dans la forêt les baies les plus recherchées, mais chacun à Dvernik sait qu’il est impossible de rivaliser avec Kasia. Intelligente et pleine de grâce, son amie brille d’un éclat sans pareil. Malheureusement, la perfection peut servir de monnaie d’échange dans cette vallée menacée par la corruption.\nCar si les villageois demeurent dans la région, c’est uniquement grâce aux pouvoirs du « Dragon ». Jour après jour, ce sorcier protège la vallée des assauts du Bois, lieu sombre où rôdent créatures maléfiques et forces malfaisantes. En échange, tous les dix ans, le magicien choisit une jeune femme de dix-sept ans qui l’accompagne dans sa tour pour le servir.\nL’heure de la sélection approche et tout le monde s’est préparé au départ de la perle rare.\nPourtant, quand le Dragon leur rend visite, rien ne se passe comme prévu...",
       "editeur": "J’ai Lu",
       "dateAjout": "2026-12-13",
@@ -27737,9 +27762,9 @@
       ],
       "spicy": 1,
       "infosComplementaires": {
+        "anneeParution": "2017",
         "langue": "Français",
-        "publicCible": "Adulte",
-        "anneeParution": "2017"
+        "publicCible": "Adulte"
       },
       "coupDeCoeur": false,
       "selection": false,
@@ -27750,7 +27775,7 @@
       "id": "la-fileuse-d-argent",
       "titre": "La Fileuse d'argent",
       "auteur": "Naomi Novik",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/0c/60/fe/0c60fe64-a3c8-2334-041a-c8df3942c302/9782756430089.jpg/600x900bb.jpg",
+      "couverture": "https://www.jailu.com/media/cache/couverture_medium/flammarion_img/Couvertures/9782290232705.jpg",
       "resume": "Petite-fille et fille de prêteur, Miryem ne peut que constater l’échec de son père. Généreux avec ses clients mais réticent à leur réclamer son dû, il a dilapidé la dot de sa femme et mis la famille au bord de la faillite... jusqu’à ce que Miryem reprenne les choses en main. Endurcissant son cœur, elle parvient à récupérer leur capital et acquiert rapidement la réputation de pouvoir transformer l’argent en or.\nMais, lorsque son talent attire l’attention du roi des Staryk - un peuple redoutable voisin de leur village -, le destin de la jeune femme bascule. Obligée de relever les défis du roi, elle découvre bientôt un secret qui pourrait tous les mettre en péril...",
       "editeur": "J’ai Lu",
       "dateAjout": "2026-12-13",
@@ -27778,9 +27803,9 @@
       ],
       "spicy": 0,
       "infosComplementaires": {
+        "anneeParution": "2020",
         "langue": "Français",
-        "publicCible": "Adulte",
-        "anneeParution": "2020"
+        "publicCible": "Adulte"
       },
       "coupDeCoeur": false,
       "selection": false,
@@ -27791,7 +27816,7 @@
       "id": "scholomance-tome-1-education-meurtriere",
       "titre": "Scholomance, tome 1 : Éducation meurtrière",
       "auteur": "Naomi Novik",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/db/b1/44/dbb14466-f2d9-91ba-fed3-eabc902bd265/9782756434346.jpg/600x900bb.jpg",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61e4nvywRnL._SL1051_.jpg",
       "resume": "Bienvenue à la Scholomance, une école pour les surdoués de la magie où l’échec signifie la mort... au sens propre. Dans cet établissement, il n’y a pas de professeurs, pas de vacances et pas d’amitiés, sauf celles qui sont stratégiques. El Higgins est particulièrement bien préparée pour sa première année. Elle n’a peut-être pas d’alliés, mais elle possède un pouvoir assez puissant pour raser des montagnes. Elle semble donc de taille à affronter cette scolarité hors normes. Le problème ? Sa magie pourrait aussi tuer tous les autres élèves.",
       "editeur": "J’ai Lu",
       "dateAjout": "2026-12-13",
@@ -27819,16 +27844,16 @@
       ],
       "spicy": 1,
       "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
         "serie": "Scholomance",
         "tome": "Tome 1",
-        "anneeParution": "2022"
+        "anneeParution": "2022",
+        "langue": "Français",
+        "publicCible": "Adulte"
       },
       "serie": "Scholomance",
       "tome": 1,
       "coupDeCoeur": false,
-      "selection": false,
+      "selection": true,
       "exemple": false,
       "motifReliure": "grimoire"
     },
@@ -27836,7 +27861,7 @@
       "id": "scholomance-tome-2-promotion-funeste",
       "titre": "Scholomance, tome 2 : Promotion funeste",
       "auteur": "Naomi Novik",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/40/1d/51/401d5172-1144-78fd-fab0-a0f968d5c95b/9782756434384.jpg/600x900bb.jpg",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61ufGFYUoWL._SL1051_.jpg",
       "resume": "À la Scholomance, El, Orion et leurs camarades sont enfin en terminale, année sur laquelle plane le spectre de la remise des diplômes, rite de passage mortel... au sens propre. El est déterminée : ses amis et elle survivront. Pourtant, ce but paraît de plus en plus difficile à atteindre à mesure que la violence de l’école s’intensifie. Jusqu’à ce qu’El se rende compte que, parfois, pour gagner la partie, il faut changer les règles du jeu.",
       "editeur": "J’ai Lu",
       "dateAjout": "2026-12-13",
@@ -27864,11 +27889,11 @@
       ],
       "spicy": 1,
       "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
         "serie": "Scholomance",
         "tome": "Tome 2",
-        "anneeParution": "2023"
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Adulte"
       },
       "serie": "Scholomance",
       "tome": 2,
@@ -27881,7 +27906,7 @@
       "id": "scholomance-tome-3-les-enclaves-dorees",
       "titre": "Scholomance, tome 3 : Les Enclaves dorées",
       "auteur": "Naomi Novik",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/a2/a3/a3/a2a3a3c8-0dab-5c4c-2e3d-7f95b2638bc3/9782756434421.jpg/600x900bb.jpg",
+      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/7164Fp7XoEL._SL1051_.jpg",
       "resume": "La seule chose dont on ne parle jamais quand on est à Scholomance, c’est de ce qu’on fera quand on en sortira. Même le plus riche des enclavés ne tenterait pas le destin de cette façon. Mais c’est tout ce dont nous rêvons : franchir les portes en vie. Le rêve impossible est devenu réalité. Je suis sortie, et je n’ai même pas eu à me transformer en une monstrueuse sorcière des ténèbres pour y parvenir. Nous avons sauvé la promotion, rendu la terre sûre pour tous les sorciers et apporté la paix et l’harmonie dans toutes les enclaves. Ha, je plaisante ! En fait, tout a mal tourné...",
       "editeur": "J’ai Lu",
       "dateAjout": "2026-12-13",
@@ -27908,11 +27933,11 @@
       ],
       "spicy": 1,
       "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
         "serie": "Scholomance",
         "tome": "Tome 3",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte"
       },
       "serie": "Scholomance",
       "tome": 3,
@@ -28029,11 +28054,11 @@
       ],
       "spicy": 0,
       "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
         "serie": "Téméraire",
-        "tome": "Intégrale 3",
-        "anneeParution": "2026"
+        "tome": "Tome 3",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
       },
       "serie": "Téméraire",
       "tome": 3,
@@ -28314,16 +28339,16 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
         "serie": "The Hurricane Wars",
         "tome": "Tome 1",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte"
       },
       "serie": "The Hurricane Wars",
       "tome": 1,
       "coupDeCoeur": false,
-      "selection": false,
+      "selection": true,
       "exemple": false,
       "motifReliure": "epee"
     },
@@ -29960,16 +29985,16 @@
       ],
       "spicy": 1,
       "infosComplementaires": {
-        "langue": "Français",
-        "publicCible": "Adulte",
         "serie": "Les Aventures d'Amina al-Sirafi",
         "tome": "Tome 1",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte"
       },
       "serie": "Les Aventures d'Amina al-Sirafi",
       "tome": 1,
       "coupDeCoeur": false,
-      "selection": false,
+      "selection": true,
       "exemple": false,
       "motifReliure": "astrolabe"
     },

@@ -14939,7 +14939,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy"
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Morally Grey",
@@ -14975,10 +14976,11 @@
       "resume": "Dotée du pouvoir rare de guérir instantanément les blessures au prix d’un fragment de sa propre vie, Edira Brillwyn dissimule ses dons depuis toujours. Lorsque son frère contracte le Fléau, une maladie incurable qu’elle ne peut soigner seule, elle se résout à conclure un pacte avec les redoutables Immortels Fernglove : leur chef Orin accepte de ralentir le mal en échange de son installation dans leur manoir isolé. Entre le taciturne Orin et le séduisant Rorik, Edira découvre peu à peu que les sombres secrets enfouis derrière les murs des Fernglove pourraient s’avérer plus mortels encore que la maladie qui menace les siens.",
       "editeur": "Korrigan",
       "dateAjout": "2026-12-11",
-      "genrePrincipal": "Dark Fantasy",
+      "genrePrincipal": "Romantasy",
       "tags": [
-        "Romantasy",
-        "High Fantasy"
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -15018,7 +15020,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -15058,7 +15061,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -15098,7 +15102,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Dark Fantasy",
-        "Romantasy"
+        "Romantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Réécriture de conte",
@@ -15134,7 +15139,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
-        "Urban Fantasy"
+        "Low Fantasy",
+        "Urban Fantasy",
+        "Young Adult"
       ],
       "tropes": [
         "Slow Burn",
@@ -15142,7 +15149,6 @@
       ],
       "ambiances": [
         "Dark Academia",
-        "Gothique",
         "Automnale"
       ],
       "geographie": [],
@@ -15170,7 +15176,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -15180,7 +15187,6 @@
       ],
       "ambiances": [
         "Épique",
-        "Humoristique",
         "Mythologie grecque",
         "Antique"
       ],
@@ -15212,7 +15218,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Found Family",
@@ -15220,7 +15227,6 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Maritime",
         "Épique",
         "Mythologie grecque",
         "Antique"
@@ -15253,7 +15259,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Found Family",
@@ -15291,16 +15298,19 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "High Fantasy"
+        "Low Fantasy",
+        "Urban Fantasy",
+        "Adulte"
       ],
       "tropes": [
+        "Forced Proximity",
         "Found Family",
         "Soulmates"
       ],
       "ambiances": [
+        "Hivernale",
         "Épique",
-        "Mythologie grecque",
-        "Antique"
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -15329,13 +15339,14 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
+        "Friends to Lovers",
         "Forced Proximity",
         "Found Family",
-        "Grumpy / Sunshine"
+        "Slow Burn"
       ],
       "ambiances": [
         "Épique",
@@ -15369,7 +15380,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -15410,7 +15422,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -15450,7 +15463,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Forced Proximity",
@@ -15490,7 +15504,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -15506,7 +15521,7 @@
       "geographie": [],
       "creatures": [
         "Sorcières & Mages",
-        "Loups-garous",
+        "Dieux & Créatures mythiques",
         "Métamorphes"
       ],
       "spicy": 3,
@@ -15531,9 +15546,11 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
+        "Friends to Lovers",
         "Forced Proximity",
         "Slow Burn",
         "Found Family",
@@ -15570,9 +15587,11 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
+        "Friends to Lovers",
         "Found Family",
         "Slow Burn",
         "Soulmates"
@@ -15607,7 +15626,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Found Family",
@@ -15645,7 +15665,9 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Medieval Fantasy"
+        "Medieval Fantasy",
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -15664,7 +15686,7 @@
         "Faes & Fées",
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 1,
       "infosComplementaires": {
         "serie": "Les Amants maudits",
         "tome": "Tome 1",
@@ -15686,7 +15708,9 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Medieval Fantasy"
+        "Medieval Fantasy",
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -15727,12 +15751,15 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Medieval Fantasy"
+        "Medieval Fantasy",
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Forbidden Love",
         "Morally Grey",
-        "Second Chance"
+        "Second Chance",
+        "Arranged Marriage"
       ],
       "ambiances": [
         "Gothique",
@@ -15767,7 +15794,9 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Epic Fantasy"
+        "Medieval Fantasy",
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Forbidden Love",
@@ -15807,7 +15836,9 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Epic Fantasy"
+        "Medieval Fantasy",
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Forbidden Love",
@@ -15846,12 +15877,15 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "Urban Fantasy"
+        "Low Fantasy",
+        "Urban Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
         "Slow Burn",
-        "Forced Proximity"
+        "Forced Proximity",
+        "Forbidden Love"
       ],
       "ambiances": [
         "Hivernale",
@@ -15882,7 +15916,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "Urban Fantasy"
+        "Low Fantasy",
+        "Urban Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Slow Burn",
@@ -15920,7 +15956,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "High Fantasy"
+        "High Fantasy",
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -15955,7 +15993,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "High Fantasy"
+        "High Fantasy",
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -15969,7 +16009,7 @@
       ],
       "geographie": [],
       "creatures": [],
-      "spicy": 2,
+      "spicy": 1,
       "infosComplementaires": {
         "serie": "Accords corrompus",
         "tome": "Tome 2",
@@ -15991,7 +16031,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Slow Burn",
@@ -15999,11 +16040,12 @@
         "Morally Grey"
       ],
       "ambiances": [
+        "Hivernale",
         "Épique"
       ],
       "geographie": [],
       "creatures": [],
-      "spicy": 2,
+      "spicy": 1,
       "infosComplementaires": {
         "serie": "Accords corrompus",
         "tome": "Tome 3",
@@ -16025,7 +16067,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Found Family",
@@ -16037,7 +16080,7 @@
       ],
       "geographie": [],
       "creatures": [],
-      "spicy": 2,
+      "spicy": 1,
       "infosComplementaires": {
         "serie": "Accords corrompus",
         "tome": "Tome 4",
@@ -16058,8 +16101,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "Low Fantasy",
+        "Urban Fantasy",
         "Dark Fantasy",
-        "Urban Fantasy"
+        "Adulte"
       ],
       "tropes": [
         "Reverse Harem",
@@ -16070,12 +16115,12 @@
       ],
       "ambiances": [
         "Dark Academia",
-        "Gothique",
         "Automnale"
       ],
       "geographie": [],
       "creatures": [
-        "Vampires"
+        "Vampires",
+        "Sorcières & Mages"
       ],
       "spicy": 3,
       "infosComplementaires": {
@@ -16098,8 +16143,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "Low Fantasy",
+        "Urban Fantasy",
         "Dark Fantasy",
-        "Urban Fantasy"
+        "Adulte"
       ],
       "tropes": [
         "Reverse Harem",
@@ -16109,12 +16156,12 @@
       ],
       "ambiances": [
         "Dark Academia",
-        "Gothique",
         "Automnale"
       ],
       "geographie": [],
       "creatures": [
-        "Vampires"
+        "Vampires",
+        "Sorcières & Mages"
       ],
       "spicy": 3,
       "infosComplementaires": {
@@ -16137,8 +16184,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "Low Fantasy",
+        "Urban Fantasy",
         "Dark Fantasy",
-        "Urban Fantasy"
+        "Adulte"
       ],
       "tropes": [
         "Reverse Harem",
@@ -16147,12 +16196,14 @@
         "Found Family"
       ],
       "ambiances": [
-        "Dark Academia",
-        "Gothique"
+        "Gothique",
+        "Hivernale",
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
-        "Vampires"
+        "Vampires",
+        "Sorcières & Mages"
       ],
       "spicy": 3,
       "infosComplementaires": {
@@ -16175,8 +16226,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Reverse Harem",
@@ -16214,8 +16267,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Reverse Harem",
@@ -16253,8 +16308,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Reverse Harem",
@@ -16264,8 +16321,8 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Dark Academia",
-        "Automnale"
+        "Automnale",
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -16292,8 +16349,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Reverse Harem",
@@ -16303,8 +16362,8 @@
         "Found Family"
       ],
       "ambiances": [
-        "Dark Academia",
-        "Automnale"
+        "Automnale",
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -16331,8 +16390,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Reverse Harem",
@@ -16342,13 +16403,13 @@
         "Found Family"
       ],
       "ambiances": [
-        "Dark Academia",
         "Automnale",
         "Épique"
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
       ],
       "spicy": 3,
       "infosComplementaires": {
@@ -16371,8 +16432,10 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
+        "Low Fantasy",
         "Romantasy",
-        "Dark Fantasy"
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Reverse Harem",
@@ -16381,13 +16444,13 @@
         "Found Family"
       ],
       "ambiances": [
-        "Dark Academia",
         "Automnale",
         "Épique"
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages"
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
       ],
       "spicy": 3,
       "infosComplementaires": {
@@ -16410,8 +16473,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
-        "High Fantasy"
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -16427,7 +16491,7 @@
       "geographie": [],
       "creatures": [
         "Sorcières & Mages",
-        "Vampires"
+        "Métamorphes"
       ],
       "spicy": 2,
       "infosComplementaires": {
@@ -16450,8 +16514,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
-        "High Fantasy"
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -16468,7 +16533,7 @@
       "geographie": [],
       "creatures": [
         "Sorcières & Mages",
-        "Vampires"
+        "Métamorphes"
       ],
       "spicy": 3,
       "infosComplementaires": {
@@ -16491,24 +16556,28 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
-        "High Fantasy"
+        "Adulte"
       ],
       "tropes": [
+        "Réécriture de conte",
+        "Forced Proximity",
         "Morally Grey",
         "Found Family",
         "Forbidden Love"
       ],
       "ambiances": [
+        "Hivernale",
         "Gothique",
-        "Automnale",
-        "Féerique",
-        "Épique"
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages",
-        "Vampires"
+        "Métamorphes",
+        "Loups-garous",
+        "Fantômes & Esprits"
       ],
       "spicy": 3,
       "infosComplementaires": {
@@ -16533,7 +16602,7 @@
       "tags": [
         "Romantasy",
         "Dark Fantasy",
-        "Intrigues politiques"
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -16573,7 +16642,7 @@
       "tags": [
         "Romantasy",
         "Dark Fantasy",
-        "Intrigues politiques"
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -16611,23 +16680,27 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "Low Fantasy",
+        "Urban Fantasy",
         "Dark Fantasy",
-        "High Fantasy"
+        "Adulte"
       ],
       "tropes": [
         "Réécriture de conte",
         "Enemies to Lovers",
         "Forced Proximity",
-        "Morally Grey"
+        "Morally Grey",
+        "Soulmates",
+        "Age Gap"
       ],
       "ambiances": [
         "Gothique",
-        "Féerique",
+        "Mythologie grecque",
         "Automnale"
       ],
       "geographie": [],
       "creatures": [
-        "Monstres",
+        "Dieux & Créatures mythiques",
         "Sorcières & Mages"
       ],
       "spicy": 3,
@@ -16651,7 +16724,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "High Fantasy"
+        "High Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -16668,7 +16742,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 1,
       "infosComplementaires": {
         "serie": "Le Tisseur du roi",
         "tome": "Tome 1",
@@ -16689,7 +16763,8 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "High Fantasy"
+        "High Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -16705,7 +16780,7 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 1,
       "infosComplementaires": {
         "serie": "Le Tisseur du roi",
         "tome": "Tome 2",
@@ -16726,17 +16801,21 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "High Fantasy"
+        "High Fantasy",
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
         "Slow Burn",
         "Forced Proximity",
+        "Forbidden Love",
         "Found Family"
       ],
       "ambiances": [
         "Féerique",
-        "Épique"
+        "Épique",
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -16763,12 +16842,15 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Urban Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
         "Slow Burn",
-        "Grumpy / Sunshine"
+        "Grumpy / Sunshine",
+        "Found Family"
       ],
       "ambiances": [
         "Dark Academia",
@@ -16800,9 +16882,13 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Cozy Fantasy",
       "tags": [
-        "Romantasy"
+        "High Fantasy",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
         "Grumpy / Sunshine",
         "Small Town",
         "Slow Burn",
@@ -16816,8 +16902,8 @@
       ],
       "geographie": [],
       "creatures": [
-        "Sorcières & Mages",
-        "Faes & Fées"
+        "Faes & Fées",
+        "Monstres"
       ],
       "spicy": 1,
       "infosComplementaires": {
@@ -16840,8 +16926,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Romantasy",
       "tags": [
+        "High Fantasy",
         "Dark Fantasy",
-        "High Fantasy"
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -16856,6 +16943,7 @@
       ],
       "geographie": [],
       "creatures": [
+        "Dieux & Créatures mythiques",
         "Monstres",
         "Sorcières & Mages"
       ],
@@ -16878,22 +16966,28 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy"
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
+        "Second Chance",
         "Slow Burn",
         "Found Family",
         "Forbidden Love"
       ],
       "ambiances": [
         "Épique",
-        "Féerique"
+        "Mythologie égyptienne",
+        "Antique"
       ],
-      "geographie": [],
+      "geographie": [
+        "Afrique du Nord"
+      ],
       "creatures": [
         "Sorcières & Mages",
-        "Dieux & Créatures mythiques"
+        "Dieux & Créatures mythiques",
+        "Monstres"
       ],
       "spicy": 2,
       "infosComplementaires": {
@@ -16914,18 +17008,25 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy"
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
+        "Enemies to Lovers",
         "Slow Burn",
         "Found Family",
-        "Forbidden Love"
+        "Forbidden Love",
+        "Morally Grey"
       ],
       "ambiances": [
+        "Dark Academia",
         "Épique",
-        "Féerique"
+        "Mythologie égyptienne",
+        "Antique"
       ],
-      "geographie": [],
+      "geographie": [
+        "Afrique du Nord"
+      ],
       "creatures": [
         "Sorcières & Mages",
         "Dieux & Créatures mythiques"
@@ -16950,12 +17051,14 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
         "Forced Proximity",
         "Slow Burn",
+        "Forbidden Love",
         "Grumpy / Sunshine"
       ],
       "ambiances": [
@@ -16985,7 +17088,9 @@
       "dateAjout": "2026-12-11",
       "genrePrincipal": "Dark Fantasy",
       "tags": [
-        "Romantasy"
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
       ],
       "tropes": [
         "Slow Burn",
@@ -16998,8 +17103,8 @@
       ],
       "geographie": [],
       "creatures": [
-        "Fantômes & Esprits",
-        "Sorcières & Mages"
+        "Monstres",
+        "Fantômes & Esprits"
       ],
       "spicy": 1,
       "infosComplementaires": {
@@ -17022,7 +17127,8 @@
       "tags": [
         "Dark Fantasy",
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -17066,7 +17172,8 @@
       "tags": [
         "Dark Fantasy",
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -17110,7 +17217,8 @@
       "tags": [
         "Dark Fantasy",
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -17154,7 +17262,8 @@
       "tags": [
         "Dark Fantasy",
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -17198,7 +17307,8 @@
       "tags": [
         "Dark Fantasy",
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Grumpy / Sunshine",
@@ -17240,7 +17350,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Epic Fantasy"
+        "Epic Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Slow Burn",
@@ -17251,8 +17362,7 @@
       ],
       "ambiances": [
         "Féerique",
-        "Épique",
-        "Humoristique"
+        "Épique"
       ],
       "geographie": [
         "Asie de l'Est"
@@ -17262,7 +17372,7 @@
         "Fantômes & Esprits",
         "Démons & Anges"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "La Bénédiction des Cieux",
         "tome": "Tome 1",

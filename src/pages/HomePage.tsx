@@ -230,9 +230,9 @@ export function HomePage() {
                 className="hero-title-halo pointer-events-none absolute left-1/2 top-1/2 -z-10 h-44 w-[min(92vw,34rem)] -translate-x-1/2 -translate-y-1/2 rounded-full blur-3xl"
               />
               <h1 className="relative font-display text-4xl sm:text-5xl lg:text-[4.15rem] font-medium leading-[1.08] tracking-[0.015em] text-[#F8F5EE] drop-shadow-[0_2px_22px_rgba(223,192,122,0.18)]">
-                La Bibliothèque{' '}
+                Pick My{' '}
                 <span className="block sm:inline italic font-normal text-[#DFC07A] tracking-[0.01em]">
-                  de Garance
+                  Next Read
                 </span>
               </h1>
             </div>

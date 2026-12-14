@@ -61,7 +61,7 @@ export function AboutPage() {
                     {hasPortrait ? (
                       <img
                         src={apropos.portraitUrl}
-                        alt="Portrait de la créatrice de La Bibliothèque de Garance"
+                        alt="Portrait de la créatrice de Pick My Next Read"
                         referrerPolicy="no-referrer"
                         onError={() => setPortraitFailed(true)}
                         className="h-full w-full object-cover"

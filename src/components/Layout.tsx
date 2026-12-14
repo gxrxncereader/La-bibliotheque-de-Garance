@@ -36,7 +36,7 @@ export function Layout({children}: {children: React.ReactNode}) {
             onClick={(e) => handleNav(e, 'accueil')}
             className="font-display text-lg sm:text-xl font-semibold tracking-tight text-[#F8F5EE] hover:text-[#DFC07A] transition-colors whitespace-nowrap shrink-0"
           >
-            La Bibliothèque <span className="italic font-normal text-[#DFC07A]">de Garance</span>
+            Pick My <span className="italic font-normal text-[#DFC07A]">Next Read</span>
           </a>
 
           {/* Primary Navigation Links */}
@@ -127,7 +127,7 @@ export function Layout({children}: {children: React.ReactNode}) {
           <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:items-start">
             <div>
               <h2 className="font-display text-xl font-semibold text-[#F8F5EE]">
-                La Bibliothèque <span className="italic font-normal text-[#DFC07A]">de Garance</span>
+                Pick My <span className="italic font-normal text-[#DFC07A]">Next Read</span>
               </h2>
               <p className="mt-2.5 max-w-sm font-serif text-sm leading-relaxed text-[#EAE3D2]/75">
                 Catalogue littéraire personnel consacré à la fantasy, à la romantasy et
@@ -173,7 +173,7 @@ export function Layout({children}: {children: React.ReactNode}) {
           </div>
 
           <div className="mt-10 border-t border-[#C8A252]/20 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#EAE3D2]/60">
-            <p>© {new Date().getFullYear()} La Bibliothèque de Garance</p>
+            <p>© {new Date().getFullYear()} Pick My Next Read</p>
             <div className="flex items-center gap-4">
               <span className="tabular-nums">
                 {data.livres.length}{' '}

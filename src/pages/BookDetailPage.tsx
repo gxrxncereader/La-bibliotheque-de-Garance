@@ -315,13 +315,13 @@ export function BookDetailPage() {
               </p>
 
               <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <div>
-                  <h3 className="font-display text-sm font-semibold text-[#4E1D2B]">
-                    Tropes
-                  </h3>
-                  <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1.5 font-serif text-sm">
-                    {livre.tropes.length > 0 ? (
-                      livre.tropes.map((trope, idx) => (
+                {livre.tropes.length > 0 && (
+                  <div>
+                    <h3 className="font-display text-sm font-semibold text-[#4E1D2B]">
+                      Tropes
+                    </h3>
+                    <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1.5 font-serif text-sm">
+                      {livre.tropes.map((trope, idx) => (
                         <React.Fragment key={trope}>
                           {idx > 0 && (
                             <span aria-hidden="true" className="text-[#C8A252]">
@@ -336,20 +336,18 @@ export function BookDetailPage() {
                             {trope}
                           </button>
                         </React.Fragment>
-                      ))
-                    ) : (
-                      <span className="italic text-[#4A5362]">Non renseigné</span>
-                    )}
+                      ))}
+                    </div>
                   </div>
-                </div>
+                )}
 
-                <div>
-                  <h3 className="font-display text-sm font-semibold text-[#1B3B2B]">
-                    Ambiances
-                  </h3>
-                  <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1.5 font-serif text-sm">
-                    {livre.ambiances.length > 0 ? (
-                      livre.ambiances.map((a, idx) => (
+                {livre.ambiances.length > 0 && (
+                  <div>
+                    <h3 className="font-display text-sm font-semibold text-[#1B3B2B]">
+                      Ambiances
+                    </h3>
+                    <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1.5 font-serif text-sm">
+                      {livre.ambiances.map((a, idx) => (
                         <React.Fragment key={a}>
                           {idx > 0 && (
                             <span aria-hidden="true" className="text-[#C8A252]">
@@ -364,20 +362,18 @@ export function BookDetailPage() {
                             {a}
                           </button>
                         </React.Fragment>
-                      ))
-                    ) : (
-                      <span className="italic text-[#4A5362]">Non renseigné</span>
-                    )}
+                      ))}
+                    </div>
                   </div>
-                </div>
+                )}
 
-                <div>
-                  <h3 className="font-display text-sm font-semibold text-[#244435]">
-                    Géographie
-                  </h3>
-                  <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1.5 font-serif text-sm">
-                    {geographie.length > 0 ? (
-                      geographie.map((geo, idx) => (
+                {geographie && geographie.length > 0 && (
+                  <div>
+                    <h3 className="font-display text-sm font-semibold text-[#244435]">
+                      Géographie
+                    </h3>
+                    <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1.5 font-serif text-sm">
+                      {geographie.map((geo, idx) => (
                         <React.Fragment key={geo}>
                           {idx > 0 && (
                             <span aria-hidden="true" className="text-[#C8A252]">
@@ -392,20 +388,18 @@ export function BookDetailPage() {
                             {geo}
                           </button>
                         </React.Fragment>
-                      ))
-                    ) : (
-                      <span className="italic text-[#4A5362]">Non renseigné</span>
-                    )}
+                      ))}
+                    </div>
                   </div>
-                </div>
+                )}
 
-                <div>
-                  <h3 className="font-display text-sm font-semibold text-[#4E1D2B]">
-                    Créatures
-                  </h3>
-                  <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1.5 font-serif text-sm">
-                    {creatures.length > 0 ? (
-                      creatures.map((creature, idx) => (
+                {creatures && creatures.length > 0 && (
+                  <div>
+                    <h3 className="font-display text-sm font-semibold text-[#4E1D2B]">
+                      Créatures
+                    </h3>
+                    <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1.5 font-serif text-sm">
+                      {creatures.map((creature, idx) => (
                         <React.Fragment key={creature}>
                           {idx > 0 && (
                             <span aria-hidden="true" className="text-[#C8A252]">
@@ -420,12 +414,10 @@ export function BookDetailPage() {
                             {creature}
                           </button>
                         </React.Fragment>
-                      ))
-                    ) : (
-                      <span className="italic text-[#4A5362]">Aucune créature particulière</span>
-                    )}
+                      ))}
+                    </div>
                   </div>
-                </div>
+                )}
 
                 <div className="sm:col-span-2 border-t border-[#DFD6C3] pt-4">
                   <h3 className="font-display text-sm font-semibold text-[#152238]">

@@ -147,13 +147,13 @@ export function RouterProvider({children}: {children: React.ReactNode}) {
 
   useEffect(() => {
     const titles: Record<PageId, string> = {
-      accueil: 'La Bibliothèque de Garance — Catalogue littéraire fantasy',
-      catalogue: 'Catalogue — La Bibliothèque de Garance',
-      livre: 'Fiche livre — La Bibliothèque de Garance',
-      nouveautes: 'Nouveautés — La Bibliothèque de Garance',
-      grimoire: 'Grimoire des genres — La Bibliothèque de Garance',
-      'a-propos': 'À propos — La Bibliothèque de Garance',
-      admin: 'Administration — La Bibliothèque de Garance',
+      accueil: 'Pick My Next Read — Catalogue littéraire fantasy',
+      catalogue: 'Catalogue — Pick My Next Read',
+      livre: 'Fiche livre — Pick My Next Read',
+      nouveautes: 'Nouveautés — Pick My Next Read',
+      grimoire: 'Grimoire des genres — Pick My Next Read',
+      'a-propos': 'À propos — Pick My Next Read',
+      admin: 'Administration — Pick My Next Read',
     };
     document.title = titles[route.page];
   }, [route.page]);

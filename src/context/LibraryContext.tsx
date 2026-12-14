@@ -1,9 +1,11 @@
 import React, {createContext, useContext, useEffect, useMemo, useRef, useState} from 'react';
 import {DEFAULT_LIBRARY_DATA} from '../data/defaultLibrary';
+import {DEFAULT_PUBLISHERS, sanitizePublisher} from '../data/defaultPublishers';
 import {
   BibliothequeData,
   ContenuAPropos,
   Livre,
+  MaisonEdition,
   TaxonomiePersonnalisee,
   TaxonomyKey,
 } from '../types/library';
@@ -38,6 +40,7 @@ interface LibraryContextValue {
   data: BibliothequeData;
   publishedData: BibliothequeData;
   taxonomy: TaxonomiePersonnalisee;
+  maisonsEdition: MaisonEdition[];
   hasLocalDraft: boolean;
   isLoading: boolean;
   addBook: (book: Omit<Livre, 'id'> & {id?: string}) => Livre;
@@ -48,6 +51,7 @@ interface LibraryContextValue {
   renameTaxonomyItem: (category: TaxonomyKey, oldValue: string, newValue: string) => void;
   deleteTaxonomyItem: (category: TaxonomyKey, value: string) => void;
   updateAPropos: (next: ContenuAPropos) => void;
+  updateMaisonsEdition: (next: MaisonEdition[]) => void;
   replaceAllData: (next: BibliothequeData) => void;
   mergeImportedBooks: (books: Livre[], mode: 'merge' | 'replace') => number;
   resetLocalDraft: () => void;
@@ -164,6 +168,14 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
   const taxonomy = useMemo(
     () => buildTaxonomy(data.livres, data.taxonomie),
     [data.livres, data.taxonomie],
+  );
+
+  const maisonsEdition = useMemo(
+    () =>
+      data.maisonsEdition && data.maisonsEdition.length > 0
+        ? data.maisonsEdition
+        : DEFAULT_PUBLISHERS,
+    [data.maisonsEdition],
   );
 
   const addBook = (bookInput: Omit<Livre, 'id'> & {id?: string}): Livre => {
@@ -304,6 +316,14 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
     }));
   };
 
+  const updateMaisonsEdition = (next: MaisonEdition[]) => {
+    const cleaned = next.map((pub, idx) => sanitizePublisher(pub, idx));
+    commitDraft((prev) => ({
+      ...prev,
+      maisonsEdition: cleaned,
+    }));
+  };
+
   const replaceAllData = (next: BibliothequeData) => {
     commitDraft(() => next);
   };
@@ -345,6 +365,7 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
         data,
         publishedData,
         taxonomy,
+        maisonsEdition,
         hasLocalDraft,
         isLoading,
         addBook,
@@ -355,6 +376,7 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
         renameTaxonomyItem,
         deleteTaxonomyItem,
         updateAPropos,
+        updateMaisonsEdition,
         replaceAllData,
         mergeImportedBooks,
         resetLocalDraft,

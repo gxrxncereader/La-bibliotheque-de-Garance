@@ -11,6 +11,7 @@ const NAV_ITEMS: {id: PageId; label: string}[] = [
   {id: 'catalogue', label: 'Catalogue'},
   {id: 'nouveautes', label: 'Nouveautés'},
   {id: 'grimoire', label: 'Grimoire'},
+  {id: 'editeurs', label: 'Maisons d’édition'},
   {id: 'a-propos', label: 'À propos'},
 ];
 

@@ -40,6 +40,7 @@ function parseInitialRoute(): RouteState {
     }
     if (segments[0] === 'nouveautes') return {page: 'nouveautes'};
     if (segments[0] === 'grimoire') return {page: 'grimoire'};
+    if (segments[0] === 'editeurs') return {page: 'editeurs'};
     if (segments[0] === 'a-propos') return {page: 'a-propos'};
     if (segments[0] === 'admin') return {page: 'admin'};
     return {page: 'accueil'};
@@ -69,6 +70,9 @@ function parseInitialRoute(): RouteState {
   if (pathname.endsWith('grimoire.html') || dataPage === 'grimoire') {
     return {page: 'grimoire'};
   }
+  if (pathname.endsWith('editeurs.html') || dataPage === 'editeurs') {
+    return {page: 'editeurs'};
+  }
   if (pathname.endsWith('a-propos.html') || dataPage === 'a-propos') {
     return {page: 'a-propos'};
   }
@@ -89,6 +93,8 @@ function parseFiltersFromParams(params: URLSearchParams): Partial<CatalogueFilte
   const creature = params.get('creature');
   const spicyRaw = params.get('spicy');
   const coupsDeCoeurRaw = params.get('coupsdecoeur');
+  const francophoneRaw = params.get('francophone');
+  const editeurParam = params.get('editeur');
   const tag = params.get('tag');
 
   if (q) preset.recherche = q;
@@ -104,6 +110,12 @@ function parseFiltersFromParams(params: URLSearchParams): Partial<CatalogueFilte
   }
   if (coupsDeCoeurRaw === '1' || coupsDeCoeurRaw === 'true') {
     preset.coupDeCoeurUniquement = true;
+  }
+  if (francophoneRaw === '1' || francophoneRaw === 'true') {
+    preset.fantasyFrancophoneUniquement = true;
+  }
+  if (editeurParam) {
+    preset.editeurNom = editeurParam;
   }
   if (tag) preset.tags = [tag];
   return preset;
@@ -126,6 +138,12 @@ function buildHash(page: PageId, options?: {bookId?: string; cataloguePreset?: P
     if (p?.creatures?.[0]) params.set('creature', p.creatures[0]);
     if (p?.spicy !== undefined && p?.spicy !== null) params.set('spicy', String(p.spicy));
     if (p?.coupDeCoeurUniquement) params.set('coupsdecoeur', '1');
+    if (p?.fantasyFrancophoneUniquement) params.set('francophone', '1');
+    if (p?.editeurNom) {
+      params.set('editeur', p.editeurNom);
+    } else if (p?.editeurs?.[0]) {
+      params.set('editeur', p.editeurs[0]);
+    }
     if (p?.tags?.[0]) params.set('tag', p.tags[0]);
     const qs = params.toString();
     return qs ? `#/catalogue?${qs}` : '#/catalogue';
@@ -152,6 +170,7 @@ export function RouterProvider({children}: {children: React.ReactNode}) {
       livre: 'Fiche livre — Pick My Next Read',
       nouveautes: 'Nouveautés — Pick My Next Read',
       grimoire: 'Grimoire des genres — Pick My Next Read',
+      editeurs: 'Maisons d’édition — Pick My Next Read',
       'a-propos': 'À propos — Pick My Next Read',
       admin: 'Administration — Pick My Next Read',
     };

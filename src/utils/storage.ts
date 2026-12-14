@@ -7,9 +7,14 @@ import {
   OFFICIAL_TROPES,
 } from '../data/defaultLibrary';
 import {
+  DEFAULT_PUBLISHERS,
+  sanitizePublisher,
+} from '../data/defaultPublishers';
+import {
   BibliothequeData,
   ContenuAPropos,
   Livre,
+  MaisonEdition,
 } from '../types/library';
 import {
   normalizeText,
@@ -41,6 +46,8 @@ export interface AdminDraftOverlay {
   removedTags: string[];
   /** Unexported edits to the "À propos" page. */
   aProposOverride: ContenuAPropos | null;
+  /** Unexported edits to the "Maisons d'édition" directory. */
+  maisonsEditionOverride: MaisonEdition[] | null;
   /** ISO date (YYYY-MM-DD) of the last unexported Admin edit. */
   misAJourLe: string | null;
 }
@@ -59,6 +66,7 @@ export function createEmptyDraftOverlay(): AdminDraftOverlay {
     addedTags: [],
     removedTags: [],
     aProposOverride: null,
+    maisonsEditionOverride: null,
     misAJourLe: null,
   };
 }
@@ -99,6 +107,7 @@ function canonicalBookJson(book: Livre): string {
     serie: sanitized.serie ?? '',
     tome: sanitized.tome ?? null,
     coupDeCoeur: Boolean(sanitized.coupDeCoeur),
+    fantasyFrancophone: Boolean(sanitized.fantasyFrancophone),
     selection: Boolean(sanitized.selection),
     exemple: Boolean(sanitized.exemple),
     motifReliure: sanitized.motifReliure ?? '',
@@ -113,6 +122,10 @@ function areAProposEqual(a: ContenuAPropos, b: ContenuAPropos): boolean {
   return JSON.stringify(a) === JSON.stringify(b);
 }
 
+function arePublishersEqual(a: MaisonEdition[], b: MaisonEdition[]): boolean {
+  return JSON.stringify(a) === JSON.stringify(b);
+}
+
 /**
  * Forces the four official reference taxonomies (Genres, Tropes, Ambiances, Créatures)
  * to always come from src/data/defaultLibrary.ts and sanitizes every book against them.
@@ -120,6 +133,11 @@ function areAProposEqual(a: ContenuAPropos, b: ContenuAPropos): boolean {
 export function normalizePublishedData(raw: BibliothequeData): BibliothequeData {
   const validated = validateImportedJson(raw);
   const base = validated ?? raw;
+  const publishers =
+    Array.isArray(base.maisonsEdition) && base.maisonsEdition.length > 0
+      ? base.maisonsEdition.map((pub, idx) => sanitizePublisher(pub, idx))
+      : DEFAULT_PUBLISHERS.map((pub, idx) => sanitizePublisher(pub, idx));
+
   return {
     ...base,
     taxonomie: {
@@ -131,6 +149,7 @@ export function normalizePublishedData(raw: BibliothequeData): BibliothequeData 
       creatures: [...OFFICIAL_CREATURES],
       tags: Array.isArray(base.taxonomie?.tags) ? [...base.taxonomie.tags] : [],
     },
+    maisonsEdition: publishers,
     livres: base.livres.map((book, idx) => sanitizeBook(book, idx)),
   };
 }
@@ -154,6 +173,7 @@ export function computeLibrarySignature(published: BibliothequeData): string {
     },
     tags: normalized.taxonomie.tags,
     aPropos: normalized.aPropos,
+    maisonsEdition: normalized.maisonsEdition ?? [],
     livres: normalized.livres.map((b) => canonicalBookJson(b)),
   });
   return `${normalized.version}:${normalized.livres.length}:${stableHash(payload)}`;
@@ -165,7 +185,8 @@ export function hasDraftChanges(draft: AdminDraftOverlay): boolean {
     draft.deletedBookIds.length > 0 ||
     draft.addedTags.length > 0 ||
     draft.removedTags.length > 0 ||
-    draft.aProposOverride !== null
+    draft.aProposOverride !== null ||
+    draft.maisonsEditionOverride !== null
   );
 }
 
@@ -210,6 +231,11 @@ function sanitizeDraftOverlay(raw: unknown): AdminDraftOverlay {
       ? (obj.aProposOverride as ContenuAPropos)
       : null;
 
+  const maisonsEditionOverride =
+    Array.isArray(obj.maisonsEditionOverride) && obj.maisonsEditionOverride.length > 0
+      ? obj.maisonsEditionOverride.map((pub, idx) => sanitizePublisher(pub, idx))
+      : null;
+
   const misAJourLe = typeof obj.misAJourLe === 'string' ? obj.misAJourLe : null;
 
   return {
@@ -219,6 +245,7 @@ function sanitizeDraftOverlay(raw: unknown): AdminDraftOverlay {
     addedTags,
     removedTags,
     aProposOverride,
+    maisonsEditionOverride,
     misAJourLe,
   };
 }
@@ -379,6 +406,12 @@ export function computeDraftFromTarget(
     ? null
     : normTarget.aPropos;
 
+  const pubPublishers = normPublished.maisonsEdition ?? DEFAULT_PUBLISHERS;
+  const targetPublishers = normTarget.maisonsEdition ?? DEFAULT_PUBLISHERS;
+  const maisonsEditionOverride = arePublishersEqual(pubPublishers, targetPublishers)
+    ? null
+    : targetPublishers;
+
   const draft: AdminDraftOverlay = {
     upsertedBooks,
     addedBookOrder,
@@ -386,6 +419,7 @@ export function computeDraftFromTarget(
     addedTags,
     removedTags,
     aProposOverride,
+    maisonsEditionOverride,
     misAJourLe: null,
   };
 
@@ -476,11 +510,18 @@ export function reconcileWithPublished(
     }
   }
 
-  // 5. Reconcile À propos
+  // 5. Reconcile À propos & Maisons d'édition
   const nextAProposOverride =
     sanitizedDraft.aProposOverride &&
     !areAProposEqual(normPublished.aPropos, sanitizedDraft.aProposOverride)
       ? sanitizedDraft.aProposOverride
+      : null;
+
+  const publishedPublishers = normPublished.maisonsEdition ?? DEFAULT_PUBLISHERS;
+  const nextMaisonsEditionOverride =
+    sanitizedDraft.maisonsEditionOverride &&
+    !arePublishersEqual(publishedPublishers, sanitizedDraft.maisonsEditionOverride)
+      ? sanitizedDraft.maisonsEditionOverride
       : null;
 
   const prunedDraft: AdminDraftOverlay = {
@@ -490,6 +531,7 @@ export function reconcileWithPublished(
     addedTags: nextAddedTags,
     removedTags: nextRemovedTags,
     aProposOverride: nextAProposOverride,
+    maisonsEditionOverride: nextMaisonsEditionOverride,
     misAJourLe: sanitizedDraft.misAJourLe,
   };
 
@@ -526,6 +568,7 @@ export function reconcileWithPublished(
       tags: Array.from(mergedTagsMap.values()),
     },
     aPropos: nextAProposOverride ?? normPublished.aPropos,
+    maisonsEdition: nextMaisonsEditionOverride ?? publishedPublishers,
     livres: mergedBooks,
   };
 

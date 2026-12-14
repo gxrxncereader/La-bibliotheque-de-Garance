@@ -42,9 +42,30 @@ export interface Livre {
   serie?: string;
   tome?: number;
   coupDeCoeur?: boolean;
+  fantasyFrancophone?: boolean;
   selection?: boolean;
   exemple?: boolean;
   motifReliure?: BindingMotif;
+}
+
+export type MaisonEditionCategorie =
+  | 'specialise'
+  | 'romantasy'
+  | 'jeunesse'
+  | 'generaliste';
+
+export interface MaisonEditionLabel {
+  nom: string;
+  description: string;
+}
+
+export interface MaisonEdition {
+  id: string;
+  nom: string;
+  categorie: MaisonEditionCategorie;
+  description: string;
+  labels: MaisonEditionLabel[];
+  editeursAssocies?: string[];
 }
 
 export interface TaxonomiePersonnalisee {
@@ -74,6 +95,7 @@ export interface BibliothequeData {
   misAJourLe: string;
   taxonomie: TaxonomiePersonnalisee;
   aPropos: ContenuAPropos;
+  maisonsEdition?: MaisonEdition[];
   livres: Livre[];
 }
 
@@ -87,6 +109,9 @@ export interface CatalogueFilters {
   creatures: string[];
   spicy: number | null;
   coupDeCoeurUniquement?: boolean;
+  fantasyFrancophoneUniquement?: boolean;
+  editeurs?: string[];
+  editeurNom?: string;
   tags: string[];
   tri: 'recent' | 'ancien' | 'titre' | 'auteur';
 }
@@ -106,5 +131,6 @@ export type PageId =
   | 'livre'
   | 'nouveautes'
   | 'grimoire'
+  | 'editeurs'
   | 'a-propos'
   | 'admin';

@@ -1,5 +1,5 @@
 import React, {useMemo, useState} from 'react';
-import {ArrowRight, BookOpen, Search, Sparkles} from 'lucide-react';
+import {ArrowRight, BookOpen, Feather, Search, Sparkles} from 'lucide-react';
 import {BookCard} from '../components/BookCard';
 import {WaxSealHeartIcon} from '../components/WaxSealBadge';
 import {
@@ -101,6 +101,11 @@ export function HomePage() {
 
   const favoriteBooks = useMemo(
     () => data.livres.filter((l) => l.coupDeCoeur),
+    [data.livres],
+  );
+
+  const francophoneCount = useMemo(
+    () => data.livres.filter((l) => l.fantasyFrancophone).length,
     [data.livres],
   );
 
@@ -500,10 +505,10 @@ export function HomePage() {
               ))}
             </div>
 
-            {/* Quick Public Filter Footer inside Index */}
+            {/* Quick Public & Fantasy Francophone Filter Footer inside Index */}
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3 border-t border-[#DFD6C3]/80 pt-6">
               <span className="font-serif text-xs italic tracking-[0.08em] text-[#4A5362]">
-                Ou filtrer directement par public :
+                Accès rapides :
               </span>
               {taxonomy.publics.map((pub) => {
                 const count = countBy.publicCounts.get(normalizeText(pub)) ?? 0;
@@ -519,6 +524,17 @@ export function HomePage() {
                   </button>
                 );
               })}
+
+              <button
+                type="button"
+                onClick={() => openCatalogueWith({fantasyFrancophoneUniquement: true})}
+                title="Romans de fantasy écrits par des auteurs francophones (France, Suisse, Belgique, Canada)"
+                className="inline-flex min-h-[38px] items-center gap-2 rounded-full border border-[#1B3B2B]/45 bg-[#FAF7F0] px-4 py-1.5 font-serif text-xs sm:text-sm text-[#1B3B2B] hover:border-[#1B3B2B] hover:bg-[#1B3B2B] hover:text-[#F8F5EE] transition-colors cursor-pointer whitespace-nowrap"
+              >
+                <Feather className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                <span className="font-medium">Fantasy francophone</span>
+                <span className="text-xs opacity-75 tabular-nums">{francophoneCount}</span>
+              </button>
             </div>
           </div>
         </div>

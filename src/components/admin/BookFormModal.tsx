@@ -1,5 +1,5 @@
 import React, {useState} from 'react';
-import {BookOpen, Lock, Plus, Search, Upload, X} from 'lucide-react';
+import {BookOpen, Feather, Lock, Plus, Search, Upload, X} from 'lucide-react';
 import {BookCover} from '../BookCover';
 import {SpicyIndicator} from '../SpicyIndicator';
 import {WaxSealHeartIcon} from '../WaxSealBadge';
@@ -269,6 +269,9 @@ export function BookFormModal({
   const [coupDeCoeur, setCoupDeCoeur] = useState<boolean>(
     initialBook?.coupDeCoeur ?? false,
   );
+  const [fantasyFrancophone, setFantasyFrancophone] = useState<boolean>(
+    initialBook?.fantasyFrancophone ?? false,
+  );
   const [selection, setSelection] = useState<boolean>(initialBook?.selection ?? false);
   const [exemple, setExemple] = useState<boolean>(initialBook?.exemple ?? false);
 
@@ -426,6 +429,7 @@ export function BookFormModal({
       serie: cleanSerie,
       tome: parsedTome,
       coupDeCoeur,
+      fantasyFrancophone,
       selection,
       exemple,
       infosComplementaires: {
@@ -673,6 +677,19 @@ export function BookFormModal({
                   />
                   <WaxSealHeartIcon className="h-4 w-4 shrink-0" />
                   <span>Coup de cœur de Garance</span>
+                </label>
+
+                <label className="flex items-start gap-2.5 rounded-[8px] border border-[#152238]/35 bg-[#FAF7F0] px-3 py-2 font-serif text-xs font-medium text-[#152238] cursor-pointer hover:border-[#1B3B2B] transition-colors">
+                  <input
+                    type="checkbox"
+                    checked={fantasyFrancophone}
+                    onChange={(e) => setFantasyFrancophone(e.target.checked)}
+                    className="mt-0.5 h-4 w-4 shrink-0 accent-[#1B3B2B]"
+                  />
+                  <Feather className="mt-0.5 h-4 w-4 shrink-0 text-[#1B3B2B]" aria-hidden="true" />
+                  <span className="leading-snug">
+                    Fantasy francophone (France, Suisse, Belgique, Canada)
+                  </span>
                 </label>
 
                 <label className="flex items-center gap-2.5 font-serif text-xs text-[#141A24] cursor-pointer">

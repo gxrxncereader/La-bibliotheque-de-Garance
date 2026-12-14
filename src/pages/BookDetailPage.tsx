@@ -1,5 +1,5 @@
 import React, {useEffect, useMemo, useState} from 'react';
-import {ArrowLeft} from 'lucide-react';
+import {ArrowLeft, Feather} from 'lucide-react';
 import {BookCard} from '../components/BookCard';
 import {BookCover} from '../components/BookCover';
 import {WaxSealHeartIcon} from '../components/WaxSealBadge';
@@ -249,6 +249,24 @@ export function BookDetailPage() {
                   >
                     <WaxSealHeartIcon className="h-3.5 w-3.5" />
                     <span>Coup de cœur de Garance</span>
+                  </button>
+                </>
+              )}
+              {livre.fantasyFrancophone && (
+                <>
+                  <span aria-hidden="true" className="text-[#C8A252]">
+                    ·
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      openCatalogueWith({fantasyFrancophoneUniquement: true})
+                    }
+                    title="Roman écrit par une plume francophone (France, Suisse, Belgique, Canada)"
+                    className="inline-flex items-center gap-1.5 border border-[#1B3B2B]/40 bg-[#1B3B2B]/10 px-2.5 py-0.5 font-serif text-xs font-semibold text-[#1B3B2B] hover:border-[#1B3B2B] hover:bg-[#1B3B2B] hover:text-[#F8F5EE] transition-colors cursor-pointer"
+                  >
+                    <Feather className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                    <span>Plume francophone</span>
                   </button>
                 </>
               )}

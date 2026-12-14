@@ -1,11 +1,14 @@
 import React, {useMemo, useState} from 'react';
 import {
+  Building2,
   Check,
   Download,
   Edit3,
   Eye,
+  Feather,
   FileSpreadsheet,
   FileText,
+  Layers,
   Lock,
   Plus,
   RefreshCw,
@@ -18,12 +21,20 @@ import {BookCover} from '../components/BookCover';
 import {SpicyIndicator} from '../components/SpicyIndicator';
 import {WaxSealHeartIcon} from '../components/WaxSealBadge';
 import {BookFormModal} from '../components/admin/BookFormModal';
+import {PublisherFormModal} from '../components/admin/PublisherFormModal';
 import {KeyAndVinesDivider} from '../components/ornaments/EngravedDividers';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
 import {
+  countBooksForPublisher,
+  DEFAULT_PUBLISHERS,
+  getPublisherMatchTerms,
+  PUBLISHER_CATEGORIES,
+} from '../data/defaultPublishers';
+import {
   ContenuAPropos,
   Livre,
+  MaisonEdition,
   TaxonomyKey,
 } from '../types/library';
 import {clearAllCoverCache} from '../utils/coverLookup';
@@ -39,7 +50,7 @@ import {
   validateImportedJson,
 } from '../utils/libraryEngine';
 
-type AdminTab = 'livres' | 'categories' | 'import-export' | 'a-propos';
+type AdminTab = 'livres' | 'editeurs' | 'categories' | 'import-export' | 'a-propos';
 
 const TAXONOMY_META: {key: TaxonomyKey; label: string; singular: string}[] = [
   {key: 'genres', label: 'Genres', singular: 'un genre'},
@@ -55,6 +66,7 @@ export function AdminPage() {
   const {
     data,
     taxonomy,
+    maisonsEdition,
     hasLocalDraft,
     addBook,
     updateBook,
@@ -64,16 +76,23 @@ export function AdminPage() {
     renameTaxonomyItem,
     deleteTaxonomyItem,
     updateAPropos,
+    updateMaisonsEdition,
     replaceAllData,
     mergeImportedBooks,
     resetLocalDraft,
   } = useLibrary();
-  const {openBook} = useRouter();
+  const {openBook, openCatalogueWith} = useRouter();
 
   const [activeTab, setActiveTab] = useState<AdminTab>('livres');
   const [search, setSearch] = useState('');
+  const [publisherSearch, setPublisherSearch] = useState('');
   const [editingBook, setEditingBook] = useState<Livre | null | undefined>(undefined);
+  const [editingPublisher, setEditingPublisher] = useState<
+    MaisonEdition | null | undefined
+  >(undefined);
   const [confirmDeleteBook, setConfirmDeleteBook] = useState<Livre | null>(null);
+  const [confirmDeletePublisher, setConfirmDeletePublisher] =
+    useState<MaisonEdition | null>(null);
   const [confirmDeleteSamples, setConfirmDeleteSamples] = useState(false);
   const [confirmResetDraft, setConfirmResetDraft] = useState(false);
 
@@ -103,6 +122,22 @@ export function AdminPage() {
   const visibleBooks = useMemo(() => {
     return data.livres.filter((b) => matchesSearch(b, search));
   }, [data.livres, search]);
+
+  const visiblePublishers = useMemo(() => {
+    const q = normalizeText(publisherSearch);
+    if (!q) return maisonsEdition;
+    return maisonsEdition.filter((pub) => {
+      const hay = normalizeText(
+        [
+          pub.nom,
+          pub.description,
+          ...pub.labels.flatMap((l) => [l.nom, l.description]),
+          ...(pub.editeursAssocies ?? []),
+        ].join(' '),
+      );
+      return hay.includes(q);
+    });
+  }, [maisonsEdition, publisherSearch]);
 
   const showNotice = (message: string, type: 'success' | 'error' = 'success') => {
     setNotice({type, message});
@@ -319,6 +354,10 @@ export function AdminPage() {
           >
             {[
               {id: 'livres' as AdminTab, label: `Livres (${data.livres.length})`},
+              {
+                id: 'editeurs' as AdminTab,
+                label: `Maisons d’édition (${maisonsEdition.length})`,
+              },
               {id: 'categories' as AdminTab, label: 'Catégories & Tags'},
               {id: 'import-export' as AdminTab, label: 'Import & Export (JSON / CSV)'},
               {id: 'a-propos' as AdminTab, label: 'Page À propos'},
@@ -468,6 +507,15 @@ export function AdminPage() {
                             </span>
                           </>
                         )}
+                        {livre.fantasyFrancophone && (
+                          <>
+                            <span aria-hidden="true" className="text-[#C8A252]">·</span>
+                            <span className="inline-flex items-center gap-1 text-[#1B3B2B] font-semibold">
+                              <Feather className="h-3.5 w-3.5" aria-hidden="true" />
+                              <span>Plume francophone</span>
+                            </span>
+                          </>
+                        )}
                         {livre.selection && (
                           <>
                             <span aria-hidden="true" className="text-[#C8A252]">·</span>
@@ -538,7 +586,139 @@ export function AdminPage() {
           </div>
         )}
 
-        {/* TAB 2: CATÉGORIES & TAGS */}
+        {/* TAB 2: MAISONS D'ÉDITION */}
+        {activeTab === 'editeurs' && (
+          <div className="space-y-6">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="relative flex-1 max-w-md">
+                <Search
+                  className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-[#9E7D38]"
+                  aria-hidden="true"
+                />
+                <input
+                  type="search"
+                  value={publisherSearch}
+                  onChange={(e) => setPublisherSearch(e.target.value)}
+                  placeholder="Filtrer par maison d’édition ou label…"
+                  className="h-11 w-full border border-[#DFD6C3] bg-white pl-10 pr-3 font-serif text-sm text-[#141A24] placeholder:text-[#4A5362]/60 focus:border-[#C8A252] focus:outline-none"
+                />
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2.5">
+                <button
+                  type="button"
+                  onClick={() => setEditingPublisher(null)}
+                  className="inline-flex min-h-[42px] items-center gap-2 border border-[#1B3B2B] bg-[#1B3B2B] px-4 py-2 font-serif text-xs sm:text-sm font-medium text-[#F8F5EE] hover:bg-[#244D39] transition-colors cursor-pointer whitespace-nowrap"
+                >
+                  <Plus className="h-4 w-4 text-[#DFC07A]" aria-hidden="true" />
+                  <span>Ajouter une maison d’édition</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    updateMaisonsEdition(DEFAULT_PUBLISHERS);
+                    showNotice(
+                      `Liste des ${DEFAULT_PUBLISHERS.length} maisons d’édition par défaut rétablie.`,
+                    );
+                  }}
+                  className="inline-flex min-h-[42px] items-center gap-2 border border-[#DFD6C3] bg-white px-4 py-2 font-serif text-xs sm:text-sm text-[#141A24] hover:border-[#C8A252] transition-colors cursor-pointer whitespace-nowrap"
+                >
+                  <RotateCcw className="h-3.5 w-3.5 text-[#9E7D38]" aria-hidden="true" />
+                  <span>Rétablir la liste par défaut</span>
+                </button>
+              </div>
+            </div>
+
+            <div className="divide-y divide-[#DFD6C3] border border-[#DFD6C3] bg-[#FCFBF7]">
+              {visiblePublishers.map((publisher) => {
+                const bookCount = countBooksForPublisher(data.livres, publisher);
+                const catMeta = PUBLISHER_CATEGORIES.find(
+                  (c) => c.id === publisher.categorie,
+                );
+                return (
+                  <div
+                    key={publisher.id}
+                    className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 p-4 sm:p-5 hover:bg-[#F1ECE1]/65 transition-colors"
+                  >
+                    <div className="min-w-0 flex-1">
+                      <div className="flex flex-wrap items-center gap-2 font-serif text-xs text-[#4E1D2B]">
+                        <span className="inline-flex items-center gap-1 font-medium">
+                          <Building2 className="h-3.5 w-3.5 text-[#C8A252]" aria-hidden="true" />
+                          <span>{catMeta?.shortLabel ?? 'Imaginaire'}</span>
+                        </span>
+                        <span aria-hidden="true" className="text-[#C8A252]">·</span>
+                        <span className="text-[#4A5362] tabular-nums">
+                          {bookCount} {bookCount > 1 ? 'romans' : 'roman'} au catalogue
+                        </span>
+                        {publisher.labels.length > 0 && (
+                          <>
+                            <span aria-hidden="true" className="text-[#C8A252]">·</span>
+                            <span className="inline-flex items-center gap-1 text-[#152238] font-medium">
+                              <Layers className="h-3 w-3 text-[#9E7D38]" aria-hidden="true" />
+                              <span>
+                                {publisher.labels.map((l) => l.nom).join(', ')}
+                              </span>
+                            </span>
+                          </>
+                        )}
+                      </div>
+
+                      <h2 className="mt-1 font-display text-lg font-semibold text-[#141A24]">
+                        {publisher.nom}
+                      </h2>
+                      <p className="mt-1 font-serif text-xs sm:text-sm text-[#4A5362] line-clamp-2">
+                        {publisher.description || 'Aucune description éditoriale renseignée.'}
+                      </p>
+                    </div>
+
+                    <div className="flex flex-wrap items-center gap-2 shrink-0">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          openCatalogueWith({
+                            editeurs: getPublisherMatchTerms(publisher),
+                            editeurNom: publisher.nom,
+                          })
+                        }
+                        className="inline-flex min-h-[40px] items-center gap-1.5 border border-[#DFD6C3] bg-white px-3 py-1.5 font-serif text-xs text-[#141A24] hover:border-[#C8A252] cursor-pointer"
+                      >
+                        <Eye className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>Catalogue</span>
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={() => setEditingPublisher(publisher)}
+                        className="inline-flex min-h-[40px] items-center gap-1.5 border border-[#1B3B2B] bg-[#1B3B2B] px-3 py-1.5 font-serif text-xs text-[#F8F5EE] hover:bg-[#244D39] cursor-pointer"
+                      >
+                        <Edit3 className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>Modifier</span>
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={() => setConfirmDeletePublisher(publisher)}
+                        className="inline-flex min-h-[40px] items-center gap-1.5 border border-[#4E1D2B]/45 bg-white px-3 py-1.5 font-serif text-xs text-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer"
+                      >
+                        <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>Supprimer</span>
+                      </button>
+                    </div>
+                  </div>
+                );
+              })}
+
+              {visiblePublishers.length === 0 && (
+                <div className="p-10 text-center font-serif text-sm text-[#4A5362]">
+                  Aucune maison d’édition ne correspond à votre recherche.
+                </div>
+              )}
+            </div>
+          </div>
+        )}
+
+        {/* TAB 3: CATÉGORIES & TAGS */}
         {activeTab === 'categories' && (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
             <div className="lg:col-span-4 space-y-2">
@@ -1088,6 +1268,77 @@ export function AdminPage() {
             setEditingBook(undefined);
           }}
         />
+      )}
+
+      {/* Publisher Add / Edit Modal */}
+      {editingPublisher !== undefined && (
+        <PublisherFormModal
+          initialPublisher={editingPublisher}
+          existingIds={new Set(maisonsEdition.map((m) => m.id))}
+          onClose={() => setEditingPublisher(undefined)}
+          onSave={(saved) => {
+            if (editingPublisher) {
+              updateMaisonsEdition(
+                maisonsEdition.map((item) =>
+                  item.id === editingPublisher.id ? saved : item,
+                ),
+              );
+              showNotice(`Maison d’édition « ${saved.nom} » mise à jour.`);
+            } else {
+              updateMaisonsEdition([...maisonsEdition, saved]);
+              showNotice(`Maison d’édition « ${saved.nom} » ajoutée à l’annuaire.`);
+            }
+            setEditingPublisher(undefined);
+          }}
+        />
+      )}
+
+      {/* Confirmation Modal: Delete Publisher */}
+      {confirmDeletePublisher && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#0D1626]/75 p-4"
+          role="dialog"
+          aria-modal="true"
+        >
+          <div className="w-full max-w-md border border-[#C8A252]/65 bg-[#F8F5EE] text-[#141A24] p-6 space-y-4">
+            <h3 className="font-display text-xl font-semibold">
+              Retirer cette maison d’édition ?
+            </h3>
+            <p className="font-serif text-sm text-[#4A5362]">
+              Voulez-vous retirer{' '}
+              <strong className="text-[#141A24]">
+                « {confirmDeletePublisher.nom} »
+              </strong>{' '}
+              de la page Maisons d’édition ? Les livres du catalogue ne seront pas
+              supprimés.
+            </p>
+            <div className="flex justify-end gap-3 pt-2">
+              <button
+                type="button"
+                onClick={() => setConfirmDeletePublisher(null)}
+                className="min-h-[40px] border border-[#DFD6C3] bg-white px-4 py-2 font-serif text-xs text-[#141A24] cursor-pointer"
+              >
+                Annuler
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  const next = maisonsEdition.filter(
+                    (m) => m.id !== confirmDeletePublisher.id,
+                  );
+                  updateMaisonsEdition(next);
+                  showNotice(
+                    `Maison d’édition « ${confirmDeletePublisher.nom} » retirée.`,
+                  );
+                  setConfirmDeletePublisher(null);
+                }}
+                className="min-h-[40px] bg-[#4E1D2B] px-4 py-2 font-serif text-xs font-medium text-[#F8F5EE] cursor-pointer"
+              >
+                Retirer de l’annuaire
+              </button>
+            </div>
+          </div>
+        </div>
       )}
 
       {/* Confirmation Modal: Delete Single Book */}

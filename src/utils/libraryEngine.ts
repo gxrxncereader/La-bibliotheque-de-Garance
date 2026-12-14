@@ -7,6 +7,11 @@ import {
   OFFICIAL_TROPES,
 } from '../data/defaultLibrary';
 import {
+  DEFAULT_PUBLISHERS,
+  matchesAnyPublisherTerm,
+  sanitizePublisher,
+} from '../data/defaultPublishers';
+import {
   BibliothequeData,
   BindingMotif,
   CatalogueFilters,
@@ -31,6 +36,9 @@ export const EMPTY_FILTERS: CatalogueFilters = {
   creatures: [],
   spicy: null,
   coupDeCoeurUniquement: false,
+  fantasyFrancophoneUniquement: false,
+  editeurs: [],
+  editeurNom: undefined,
   tags: [],
   tri: 'recent',
 };
@@ -269,6 +277,10 @@ export function filterBooks(livres: Livre[], filters: CatalogueFilters): Livre[]
       if (normalizeSpicyLevel(livre.spicy ?? 0) !== filters.spicy) return false;
     }
     if (filters.coupDeCoeurUniquement && !livre.coupDeCoeur) return false;
+    if (filters.fantasyFrancophoneUniquement && !livre.fantasyFrancophone) return false;
+    if (filters.editeurs && filters.editeurs.length > 0) {
+      if (!matchesAnyPublisherTerm(livre.editeur, filters.editeurs)) return false;
+    }
     if (!hasAllValues(livre.tags, filters.tags)) return false;
     return true;
   });
@@ -329,6 +341,17 @@ export function countCoupDeCoeurOption(
   const probe: CatalogueFilters = {
     ...filters,
     coupDeCoeurUniquement: true,
+  };
+  return filterBooks(livres, probe).length;
+}
+
+export function countFantasyFrancophoneOption(
+  livres: Livre[],
+  filters: CatalogueFilters,
+): number {
+  const probe: CatalogueFilters = {
+    ...filters,
+    fantasyFrancophoneUniquement: true,
   };
   return filterBooks(livres, probe).length;
 }
@@ -702,6 +725,7 @@ const CSV_HEADERS = [
   'resume',
   'couverture',
   'coupDeCoeur',
+  'fantasyFrancophone',
   'selection',
   'exemple',
   'serie',
@@ -745,6 +769,7 @@ export function exportBooksToCsv(livres: Livre[]): string {
       livre.resume,
       livre.couverture,
       livre.coupDeCoeur ? 'oui' : 'non',
+      livre.fantasyFrancophone ? 'oui' : 'non',
       livre.selection ? 'oui' : 'non',
       livre.exemple ? 'oui' : 'non',
       livre.serie ?? info.serie ?? '',
@@ -781,6 +806,7 @@ export function createCsvTemplate(): string {
     resume: 'Résumé du livre ici...',
     couverture: './covers/mon-premier-livre.jpg',
     coupDeCoeur: false,
+    fantasyFrancophone: false,
     selection: false,
     exemple: false,
     serie: 'Nom de la saga',
@@ -963,6 +989,9 @@ export function importBooksFromCsv(
       resume: getCell(row, 'resume', 'synopsis', 'description') || '',
       couverture: getCell(row, 'couverture', 'image', 'cover') || '',
       coupDeCoeur: parseBooleanCell(getCell(row, 'coupdecoeur', 'favori')),
+      fantasyFrancophone: parseBooleanCell(
+        getCell(row, 'fantasyfrancophone', 'francophone', 'plumefrancophone'),
+      ),
       selection: parseBooleanCell(getCell(row, 'selection')),
       exemple: parseBooleanCell(getCell(row, 'exemple')),
       serie: getCell(row, 'serie', 'saga') || undefined,
@@ -1054,6 +1083,10 @@ export function validateImportedJson(raw: unknown): BibliothequeData | null {
       instagramUrl:
         obj.aPropos?.instagramUrl ?? 'https://www.instagram.com/gxrxnce_reader/',
     },
+    maisonsEdition:
+      Array.isArray(obj.maisonsEdition) && obj.maisonsEdition.length > 0
+        ? obj.maisonsEdition.map((pub, idx) => sanitizePublisher(pub, idx))
+        : DEFAULT_PUBLISHERS.map((pub, idx) => sanitizePublisher(pub, idx)),
     livres: obj.livres.map(sanitizeBook),
   };
 }
@@ -1106,6 +1139,7 @@ export function sanitizeBook(raw: Partial<Livre>, idx = 0): Livre {
           ? parseTomeNumber(raw.tome)
           : undefined,
     coupDeCoeur: Boolean(raw.coupDeCoeur),
+    fantasyFrancophone: Boolean(raw.fantasyFrancophone),
     selection: Boolean(raw.selection),
     exemple: Boolean(raw.exemple),
     motifReliure: raw.motifReliure ?? MOTIFS[idx % MOTIFS.length],

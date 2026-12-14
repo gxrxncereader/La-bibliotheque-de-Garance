@@ -1,5 +1,5 @@
 import React, {useEffect, useMemo, useState} from 'react';
-import {RotateCcw, Search, SlidersHorizontal, X} from 'lucide-react';
+import {Building2, Feather, RotateCcw, Search, SlidersHorizontal, X} from 'lucide-react';
 import {BookCard} from '../components/BookCard';
 import {WaxSealHeartIcon} from '../components/WaxSealBadge';
 import {GrimoireAstrolabeDivider} from '../components/ornaments/EngravedDividers';
@@ -8,10 +8,12 @@ import {getSpicyMeta, SpicyIndicator} from '../components/SpicyIndicator';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
 import {SPICY_LEVELS} from '../data/defaultLibrary';
+import {getPublisherMatchTerms} from '../data/defaultPublishers';
 import {CatalogueFilters} from '../types/library';
 import {
   countCoupDeCoeurOption,
   countFacetOption,
+  countFantasyFrancophoneOption,
   countSpicyOption,
   EMPTY_FILTERS,
   filterBooks,
@@ -28,27 +30,47 @@ type MultiFacetKey =
   | 'tags';
 
 export function CataloguePage() {
-  const {data, taxonomy} = useLibrary();
+  const {data, taxonomy, maisonsEdition} = useLibrary();
   const {route} = useRouter();
-  const [filters, setFilters] = useState<CatalogueFilters>(() => ({
-    ...EMPTY_FILTERS,
-    ...route.cataloguePreset,
-  }));
+
+  const resolvePreset = (preset?: Partial<CatalogueFilters>): CatalogueFilters => {
+    const merged: CatalogueFilters = {
+      ...EMPTY_FILTERS,
+      ...preset,
+    };
+    if (merged.editeurNom && (!merged.editeurs || merged.editeurs.length === 0)) {
+      const matched = maisonsEdition.find(
+        (m) =>
+          normalizeText(m.id) === normalizeText(merged.editeurNom!) ||
+          normalizeText(m.nom) === normalizeText(merged.editeurNom!),
+      );
+      if (matched) {
+        merged.editeurNom = matched.nom;
+        merged.editeurs = getPublisherMatchTerms(matched);
+      } else {
+        merged.editeurs = [merged.editeurNom];
+      }
+    }
+    return merged;
+  };
+
+  const [filters, setFilters] = useState<CatalogueFilters>(() =>
+    resolvePreset(route.cataloguePreset),
+  );
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
 
   useEffect(() => {
     if (route.cataloguePreset) {
-      setFilters({
-        ...EMPTY_FILTERS,
-        ...route.cataloguePreset,
-      });
+      setFilters(resolvePreset(route.cataloguePreset));
     }
-  }, [route.cataloguePreset]);
+  }, [route.cataloguePreset, maisonsEdition]);
 
   const filteredBooks = useMemo(
     () => filterBooks(data.livres, filters),
     [data.livres, filters],
   );
+
+  const hasPublisherFilter = Boolean(filters.editeurs && filters.editeurs.length > 0);
 
   const hasActiveFilters = Boolean(
     filters.recherche.trim() ||
@@ -60,6 +82,8 @@ export function CataloguePage() {
       filters.creatures.length > 0 ||
       filters.spicy !== null ||
       filters.coupDeCoeurUniquement ||
+      filters.fantasyFrancophoneUniquement ||
+      hasPublisherFilter ||
       filters.tags.length > 0,
   );
 
@@ -72,11 +96,18 @@ export function CataloguePage() {
     filters.creatures.length +
     (filters.spicy !== null ? 1 : 0) +
     (filters.coupDeCoeurUniquement ? 1 : 0) +
+    (filters.fantasyFrancophoneUniquement ? 1 : 0) +
+    (hasPublisherFilter ? 1 : 0) +
     filters.tags.length +
     (filters.recherche.trim() ? 1 : 0);
 
   const coupDeCoeurCount = useMemo(
     () => countCoupDeCoeurOption(data.livres, filters),
+    [data.livres, filters],
+  );
+
+  const fantasyFrancophoneCount = useMemo(
+    () => countFantasyFrancophoneOption(data.livres, filters),
     [data.livres, filters],
   );
 
@@ -105,6 +136,21 @@ export function CataloguePage() {
     setFilters((prev) => ({
       ...prev,
       coupDeCoeurUniquement: !prev.coupDeCoeurUniquement,
+    }));
+  };
+
+  const toggleFantasyFrancophone = () => {
+    setFilters((prev) => ({
+      ...prev,
+      fantasyFrancophoneUniquement: !prev.fantasyFrancophoneUniquement,
+    }));
+  };
+
+  const clearPublisherFilter = () => {
+    setFilters((prev) => ({
+      ...prev,
+      editeurs: [],
+      editeurNom: undefined,
     }));
   };
 
@@ -187,8 +233,8 @@ export function CataloguePage() {
         )}
       </div>
 
-      {/* Filtre rapide Coups de cœur de Garance */}
-      <div className="border-b border-[#DFD6C3] pb-5">
+      {/* Filtres rapides : Coups de cœur & Fantasy francophone */}
+      <div className="border-b border-[#DFD6C3] pb-5 space-y-2.5">
         <button
           type="button"
           onClick={toggleCoupDeCoeur}
@@ -209,6 +255,35 @@ export function CataloguePage() {
             }`}
           >
             {coupDeCoeurCount}
+          </span>
+        </button>
+
+        <button
+          type="button"
+          onClick={toggleFantasyFrancophone}
+          aria-pressed={Boolean(filters.fantasyFrancophoneUniquement)}
+          title="Afficher uniquement les romans écrits par des auteurs francophones (France, Suisse, Belgique, Canada)"
+          className={`flex w-full min-h-[42px] items-center justify-between gap-2 rounded-full border px-3.5 py-2 text-left font-serif text-sm transition-colors cursor-pointer ${
+            filters.fantasyFrancophoneUniquement
+              ? 'border-[#C8A252] bg-[#1B3B2B] text-[#F8F5EE] font-medium shadow-xs'
+              : 'border-[#1B3B2B]/40 bg-[#F8F5EE] text-[#1B3B2B] hover:border-[#1B3B2B] hover:bg-[#F1ECE1]'
+          }`}
+        >
+          <span className="inline-flex items-center gap-2 min-w-0">
+            <Feather
+              className={`h-4 w-4 shrink-0 ${
+                filters.fantasyFrancophoneUniquement ? 'text-[#DFC07A]' : 'text-[#1B3B2B]'
+              }`}
+              aria-hidden="true"
+            />
+            <span className="truncate">Fantasy francophone</span>
+          </span>
+          <span
+            className={`text-xs tabular-nums shrink-0 ${
+              filters.fantasyFrancophoneUniquement ? 'text-[#DFC07A]' : 'text-[#7A6B4F]'
+            }`}
+          >
+            {fantasyFrancophoneCount}
           </span>
         </button>
       </div>
@@ -416,6 +491,29 @@ export function CataloguePage() {
                     </span>
                   </button>
 
+                  <button
+                    type="button"
+                    onClick={toggleFantasyFrancophone}
+                    aria-pressed={Boolean(filters.fantasyFrancophoneUniquement)}
+                    className={`inline-flex min-h-[36px] items-center gap-2 rounded-full border px-3.5 py-1.5 font-serif text-xs font-medium transition-colors cursor-pointer whitespace-nowrap ${
+                      filters.fantasyFrancophoneUniquement
+                        ? 'border-[#C8A252] bg-[#1B3B2B] text-[#F8F5EE]'
+                        : 'border-[#1B3B2B]/40 bg-[#FAF7F0] text-[#1B3B2B] hover:border-[#1B3B2B] hover:bg-[#1B3B2B]/10'
+                    }`}
+                  >
+                    <Feather className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                    <span>Fantasy francophone</span>
+                    <span
+                      className={`tabular-nums ${
+                        filters.fantasyFrancophoneUniquement
+                          ? 'text-[#DFC07A]'
+                          : 'text-[#7A6B4F]'
+                      }`}
+                    >
+                      ({fantasyFrancophoneCount})
+                    </span>
+                  </button>
+
                   {hasActiveFilters && (
                     <button
                       type="button"
@@ -442,6 +540,32 @@ export function CataloguePage() {
                     >
                       <WaxSealHeartIcon className="h-3.5 w-3.5" />
                       <span>Coups de cœur de Garance</span>
+                      <X className="h-3 w-3 text-[#DFC07A]" aria-hidden="true" />
+                    </button>
+                  )}
+
+                  {filters.fantasyFrancophoneUniquement && (
+                    <button
+                      type="button"
+                      onClick={toggleFantasyFrancophone}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-[#C8A252] bg-[#1B3B2B] px-3 py-1 font-serif text-xs text-[#F8F5EE] hover:bg-[#244D39] cursor-pointer"
+                    >
+                      <Feather className="h-3.5 w-3.5 text-[#DFC07A]" aria-hidden="true" />
+                      <span>Fantasy francophone</span>
+                      <X className="h-3 w-3 text-[#DFC07A]" aria-hidden="true" />
+                    </button>
+                  )}
+
+                  {hasPublisherFilter && (
+                    <button
+                      type="button"
+                      onClick={clearPublisherFilter}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-[#C8A252] bg-[#0D1626] px-3 py-1 font-serif text-xs text-[#F8F5EE] hover:bg-[#152238] cursor-pointer"
+                    >
+                      <Building2 className="h-3.5 w-3.5 text-[#DFC07A]" aria-hidden="true" />
+                      <span>
+                        Maison d’édition : {filters.editeurNom || filters.editeurs?.[0]}
+                      </span>
                       <X className="h-3 w-3 text-[#DFC07A]" aria-hidden="true" />
                     </button>
                   )}

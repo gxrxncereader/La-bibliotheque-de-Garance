@@ -9,6 +9,7 @@ import {CataloguePage} from './pages/CataloguePage';
 import {GrimoirePage} from './pages/GrimoirePage';
 import {HomePage} from './pages/HomePage';
 import {NewArrivalsPage} from './pages/NewArrivalsPage';
+import {PublishersPage} from './pages/PublishersPage';
 
 function PageView() {
   const {route} = useRouter();
@@ -22,6 +23,8 @@ function PageView() {
       return <NewArrivalsPage />;
     case 'grimoire':
       return <GrimoirePage />;
+    case 'editeurs':
+      return <PublishersPage />;
     case 'a-propos':
       return <AboutPage />;
     case 'admin':

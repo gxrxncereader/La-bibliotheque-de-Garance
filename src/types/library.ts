@@ -41,6 +41,7 @@ export interface Livre {
   infosComplementaires: InfosComplementaires;
   serie?: string;
   tome?: number;
+  univers?: string;
   coupDeCoeur?: boolean;
   fantasyFrancophone?: boolean;
   selection?: boolean;

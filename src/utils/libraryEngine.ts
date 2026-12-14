@@ -245,6 +245,7 @@ export function matchesSearch(livre: Livre, recherche: string): boolean {
       ...(livre.creatures ?? []),
       livre.serie ?? '',
       livre.infosComplementaires?.serie ?? '',
+      livre.univers ?? '',
     ].join(' '),
   );
   return tokens.every((token) => haystack.includes(token));
@@ -587,8 +588,10 @@ export function getSagaBooks(target: Livre, allBooks: Livre[]): SagaCollection |
     const rawInfoTome = livre.infosComplementaires?.tome?.trim();
     const tomeLabel =
       tome !== undefined
-        ? tome === 0
-          ? 'Prélude'
+        ? tome < 1
+          ? rawInfoTome && !/^tome\b/i.test(rawInfoTome)
+            ? rawInfoTome
+            : 'Prélude'
           : `Tome ${tome}`
         : rawInfoTome || 'Volume';
     return {livre, tome, tomeLabel};
@@ -605,6 +608,54 @@ export function getSagaBooks(target: Livre, allBooks: Livre[]): SagaCollection |
     serieNom: displaySerieName,
     volumes,
   };
+}
+
+/**
+ * Finds all volumes of a referenced saga universe (used for standalone novels
+ * sharing an existing saga's world via `livre.univers`).
+ */
+export function getUniverseSagaBooks(
+  universNom: string,
+  allBooks: Livre[],
+  excludeBookId?: string,
+): SagaVolume[] {
+  const targetKey = normalizeText(universNom);
+  if (targetKey.length < 3) return [];
+
+  const matched = allBooks.filter((candidate) => {
+    if (excludeBookId && candidate.id === excludeBookId) return false;
+    const explicit = getBookExplicitSerie(candidate);
+    if (explicit && normalizeText(explicit) === targetKey) return true;
+    const extracted = extractSeriesFromTitle(candidate.titre);
+    if (extracted && normalizeText(extracted.serie) === targetKey) return true;
+    return normalizeText(candidate.titre) === targetKey;
+  });
+
+  const volumes: SagaVolume[] = matched.map((livre) => {
+    let tome = getBookTomeNumber(livre);
+    if (tome === undefined && normalizeText(livre.titre) === targetKey) {
+      tome = 1;
+    }
+    const rawInfoTome = livre.infosComplementaires?.tome?.trim();
+    const tomeLabel =
+      tome !== undefined
+        ? tome < 1
+          ? rawInfoTome && !/^tome\b/i.test(rawInfoTome)
+            ? rawInfoTome
+            : 'Prélude'
+          : `Tome ${tome}`
+        : rawInfoTome || 'Volume';
+    return {livre, tome, tomeLabel};
+  });
+
+  volumes.sort((a, b) => {
+    const ta = a.tome ?? Number.POSITIVE_INFINITY;
+    const tb = b.tome ?? Number.POSITIVE_INFINITY;
+    if (ta !== tb) return ta - tb;
+    return a.livre.titre.localeCompare(b.livre.titre, 'fr', {sensitivity: 'base'});
+  });
+
+  return volumes;
 }
 
 export interface BookRecommendation {
@@ -1138,6 +1189,10 @@ export function sanitizeBook(raw: Partial<Livre>, idx = 0): Livre {
         : raw.tome !== undefined
           ? parseTomeNumber(raw.tome)
           : undefined,
+    univers:
+      typeof raw.univers === 'string' && raw.univers.trim()
+        ? raw.univers.trim()
+        : undefined,
     coupDeCoeur: Boolean(raw.coupDeCoeur),
     fantasyFrancophone: Boolean(raw.fantasyFrancophone),
     selection: Boolean(raw.selection),

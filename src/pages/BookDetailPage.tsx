@@ -1,5 +1,5 @@
 import React, {useEffect, useMemo, useState} from 'react';
-import {ArrowLeft, Feather} from 'lucide-react';
+import {ArrowLeft, Compass, Feather} from 'lucide-react';
 import {BookCard} from '../components/BookCard';
 import {BookCover} from '../components/BookCover';
 import {WaxSealHeartIcon} from '../components/WaxSealBadge';
@@ -19,6 +19,7 @@ import {
   getBookTomeNumber,
   getSagaBooks,
   getSimilarBooks,
+  getUniverseSagaBooks,
 } from '../utils/libraryEngine';
 import {
   fetchOfficialBookSummary,
@@ -38,6 +39,11 @@ export function BookDetailPage() {
     if (!livre) return null;
     return getSagaBooks(livre, data.livres);
   }, [livre, data.livres]);
+
+  const universeVolumes = useMemo(() => {
+    if (!livre?.univers) return [];
+    return getUniverseSagaBooks(livre.univers, data.livres, livre.id);
+  }, [livre?.id, livre?.univers, data.livres]);
 
   const recommendations = useMemo(() => {
     if (!livre) return [];
@@ -109,16 +115,24 @@ export function BookDetailPage() {
   const displayTomeNum = getBookTomeNumber(livre);
   const displayTome =
     displayTomeNum !== undefined
-      ? displayTomeNum === 0
-        ? 'Prélude'
+      ? displayTomeNum < 1
+        ? info.tome && !/^tome\b/i.test(info.tome)
+          ? info.tome
+          : 'Prélude'
         : `Tome ${displayTomeNum}`
       : info.tome;
+
+  const universeEntryVolume =
+    universeVolumes.find((v) => v.tome === 1) ?? universeVolumes[0] ?? null;
 
   const accessionRows: {label: string; value: string}[] = [
     {label: 'Maison d’édition', value: livre.editeur},
     {label: 'Niveau Spicy', value: spicyMeta.description},
     {label: 'Ajouté le', value: formatFrenchDate(livre.dateAjout)},
     ...(displaySerie ? [{label: 'Série / Saga', value: displaySerie}] : []),
+    ...(livre.univers && !displaySerie
+      ? [{label: 'Univers', value: livre.univers}]
+      : []),
     ...(displayTome ? [{label: 'Volume', value: displayTome}] : []),
     ...(info.pages ? [{label: 'Pagination', value: `${info.pages} pages`}] : []),
     ...(info.anneeParution
@@ -318,6 +332,71 @@ export function BookDetailPage() {
                 />
               </div>
             </section>
+
+            {/* Discreet Shared Universe Editorial Cross-Reference (Standalone in a Saga World) */}
+            {livre.univers && (
+              <aside
+                aria-label="Univers partagé"
+                className="mt-6 border border-[#C8A252]/55 bg-[#FCFBF7] px-5 py-4 sm:px-6 sm:py-5"
+              >
+                <div className="flex items-start gap-3">
+                  <Compass
+                    className="mt-0.5 h-4 w-4 shrink-0 text-[#4E1D2B]"
+                    aria-hidden="true"
+                  />
+                  <div className="min-w-0 flex-1 font-serif text-sm leading-relaxed text-[#2B3340]">
+                    <p>
+                      Roman indépendant se déroulant dans le même univers que la saga{' '}
+                      {universeEntryVolume ? (
+                        <a
+                          href={hrefFor('livre', universeEntryVolume.livre.id)}
+                          onClick={(e) => {
+                            e.preventDefault();
+                            openBook(universeEntryVolume.livre.id);
+                          }}
+                          className="font-semibold text-[#4E1D2B] underline decoration-[#C8A252]/75 underline-offset-4 hover:text-[#152238] hover:decoration-[#152238] transition-colors"
+                        >
+                          {livre.univers}
+                        </a>
+                      ) : (
+                        <button
+                          type="button"
+                          onClick={() => openCatalogueWith({recherche: livre.univers})}
+                          className="font-semibold text-[#4E1D2B] underline decoration-[#C8A252]/75 underline-offset-4 hover:text-[#152238] hover:decoration-[#152238] transition-colors cursor-pointer"
+                        >
+                          {livre.univers}
+                        </button>
+                      )}
+                      .
+                    </p>
+                    {universeVolumes.length > 0 && (
+                      <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#4A5362]">
+                        <span className="italic">Découvrir la saga :</span>
+                        {universeVolumes.map((vol, idx) => (
+                          <React.Fragment key={vol.livre.id}>
+                            {idx > 0 && (
+                              <span aria-hidden="true" className="text-[#C8A252]">
+                                ·
+                              </span>
+                            )}
+                            <a
+                              href={hrefFor('livre', vol.livre.id)}
+                              onClick={(e) => {
+                                e.preventDefault();
+                                openBook(vol.livre.id);
+                              }}
+                              className="text-[#152238] underline decoration-[#C8A252]/65 underline-offset-4 hover:text-[#4E1D2B] hover:decoration-[#4E1D2B] transition-colors"
+                            >
+                              {vol.tomeLabel} — {vol.livre.titre}
+                            </a>
+                          </React.Fragment>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                </div>
+              </aside>
+            )}
 
             {/* Structured Editorial Index of Tropes, Univers, Ambiances & Tags */}
             <section

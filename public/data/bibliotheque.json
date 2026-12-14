@@ -303,7 +303,6 @@
       "genrePrincipal": "Medieval Fantasy",
       "tags": [
         "High Fantasy",
-        "Romantasy",
         "Adulte",
         "Intrigues politiques"
       ],
@@ -346,7 +345,6 @@
       "genrePrincipal": "Medieval Fantasy",
       "tags": [
         "High Fantasy",
-        "Romantasy",
         "Adulte",
         "Intrigues politiques"
       ],
@@ -389,7 +387,6 @@
       "genrePrincipal": "Medieval Fantasy",
       "tags": [
         "High Fantasy",
-        "Romantasy",
         "Adulte",
         "Intrigues politiques"
       ],
@@ -877,7 +874,6 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
-        "Romantasy",
         "Young Adult",
         "Magie"
       ],
@@ -922,7 +918,6 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
-        "Romantasy",
         "Young Adult",
         "Magie"
       ],
@@ -963,7 +958,6 @@
       "dateAjout": "2026-11-22",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy",
         "Young Adult",
         "Intrigues politiques"
       ],
@@ -1005,7 +999,6 @@
       "dateAjout": "2026-11-21",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy",
         "Young Adult",
         "Intrigues politiques"
       ],
@@ -1048,7 +1041,6 @@
       "genrePrincipal": "Dark Fantasy",
       "tags": [
         "High Fantasy",
-        "Romantasy",
         "Young Adult",
         "Magie"
       ],
@@ -1092,7 +1084,6 @@
       "tags": [
         "Low Fantasy",
         "Urban Fantasy",
-        "Romantasy",
         "Young Adult",
         "Vampires"
       ],
@@ -1177,7 +1168,6 @@
       "dateAjout": "2026-11-17",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy",
         "Epic Fantasy",
         "Young Adult",
         "Magie"
@@ -1219,7 +1209,6 @@
       "dateAjout": "2026-11-16",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy",
         "Young Adult",
         "Dragons"
       ],
@@ -1244,7 +1233,6 @@
       ],
       "spicy": 0,
       "infosComplementaires": {
-        "serie": "Univers Six Couronnes écarlates",
         "tome": "One-shot",
         "langue": "Français",
         "publicCible": "Young Adult"
@@ -1252,7 +1240,8 @@
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon"
+      "motifReliure": "dragon",
+      "univers": "Six Couronnes écarlates"
     },
     {
       "id": "une-eclatante-malediction",
@@ -1264,7 +1253,6 @@
       "dateAjout": "2026-11-15",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy",
         "Young Adult",
         "Contes",
         "Démons"
@@ -1290,15 +1278,17 @@
       ],
       "spicy": 0,
       "infosComplementaires": {
-        "serie": "Univers Six Couronnes écarlates",
-        "tome": "Préquel (One-shot)",
+        "serie": "Six Couronnes écarlates",
+        "tome": "Prélude",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "fleur"
+      "motifReliure": "fleur",
+      "serie": "Six Couronnes écarlates",
+      "tome": 0.5
     },
     {
       "id": "six-couronnes-ecarlates",
@@ -1311,7 +1301,6 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
-        "Romantasy",
         "Young Adult",
         "Contes"
       ],
@@ -1360,7 +1349,6 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
-        "Romantasy",
         "Young Adult",
         "Dragons"
       ],
@@ -1392,7 +1380,9 @@
       "coupDeCoeur": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon"
+      "motifReliure": "dragon",
+      "serie": "Six Couronnes écarlates",
+      "tome": 2
     },
     {
       "id": "fallen-city-les-amants-d-isara",
@@ -1444,7 +1434,6 @@
       "dateAjout": "2026-11-11",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy",
         "Young Adult",
         "Pirates"
       ],
@@ -1483,7 +1472,6 @@
       "dateAjout": "2026-11-10",
       "genrePrincipal": "Low Fantasy",
       "tags": [
-        "Romantasy",
         "Victorian",
         "Young Adult",
         "Magie"
@@ -1818,10 +1806,9 @@
       "resume": "Retenu prisonnier dans la citadelle glaciale du Nord par la reine Wren, celle qu'il a jadis aimée et qui l'a trahi, le prince Oak doit user de tout son charme et de sa finesse politique pour rester en vie. Alors que les armées de Domelfe se préparent à marcher sur le Nord et que des complots se trament à l'intérieur même de la citadelle, chaque geste devient une partie d'échecs mortelle. Dans ce second volet captivant, Oak devra choisir entre sa loyauté envers sa famille et la jeune reine au cœur brisé qu'il refuse d'abandonner.",
       "editeur": "Rageot",
       "dateAjout": "2026-11-02",
-      "genrePrincipal": "Romantasy",
+      "genrePrincipal": "Dark Fantasy",
       "tags": [
         "Low Fantasy",
-        "Dark Fantasy",
         "Young Adult",
         "Faës",
         "Intrigues politiques"
@@ -1863,10 +1850,9 @@
       "resume": "Huit ans après la bataille du Serpent, Suren, l'ancienne reine enfant de la cruelle Cour des Dents, vit cachée dans les bois du monde mortel pour échapper aux monstres de son passé. Son refuge s'effondre lorsque le prince Oak, désormais âgé de dix-sept ans et héritier du trône de Domelfe, surgit pour lui demander son aide dans une quête périlleuse vers le Nord. Liés par des souvenirs d'enfance et une méfiance brûlante, ils s'engagent dans un voyage hivernal semé de pièges féeriques et de trahisons.",
       "editeur": "Rageot",
       "dateAjout": "2026-11-01",
-      "genrePrincipal": "Romantasy",
+      "genrePrincipal": "Dark Fantasy",
       "tags": [
         "Low Fantasy",
-        "Dark Fantasy",
         "Young Adult",
         "Faës"
       ],
@@ -1911,7 +1897,6 @@
       "tags": [
         "Low Fantasy",
         "Dark Fantasy",
-        "Romantasy",
         "Young Adult",
         "Faës"
       ],
@@ -2037,9 +2022,8 @@
       "resume": "Dans le royaume de Keirdre, les sirènes sont craintes et pourchassées pour leur chant mortel. Saoirse Sorkova cache sa véritable nature afin de protéger sa petite sœur, mais lorsqu'elle accepte de devenir la garde du corps du séduisant prince Hayes pour subvenir à leurs besoins, le danger se rapproche dangereusement. Tandis qu'un meurtrier frappe au cœur du palais, Saoirse doit démasquer le coupable sans trahir son propre secret ni céder à ses sentiments pour le prince.",
       "editeur": "Rageot",
       "dateAjout": "2026-10-28",
-      "genrePrincipal": "Romantasy",
+      "genrePrincipal": "High Fantasy",
       "tags": [
-        "High Fantasy",
         "Young Adult",
         "Intrigues politiques"
       ],
@@ -2083,7 +2067,6 @@
       "genrePrincipal": "Urban Fantasy",
       "tags": [
         "Low Fantasy",
-        "Romantasy",
         "Adulte",
         "Magie"
       ],
@@ -2126,7 +2109,6 @@
       "genrePrincipal": "Cozy Fantasy",
       "tags": [
         "High Fantasy",
-        "Romantasy",
         "Adulte",
         "Magie"
       ],
@@ -3485,7 +3467,6 @@
       "dateAjout": "2026-09-25",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy",
         "Young Adult",
         "Magie",
         "Intrigues politiques"
@@ -3525,7 +3506,6 @@
       "dateAjout": "2026-09-24",
       "genrePrincipal": "High Fantasy",
       "tags": [
-        "Romantasy",
         "Young Adult",
         "Magie",
         "Intrigues politiques"
@@ -3567,7 +3547,6 @@
       "genrePrincipal": "Dark Fantasy",
       "tags": [
         "High Fantasy",
-        "Romantasy",
         "Young Adult",
         "Intrigues politiques",
         "Magie"
@@ -3611,7 +3590,6 @@
       "genrePrincipal": "Dark Fantasy",
       "tags": [
         "High Fantasy",
-        "Romantasy",
         "Young Adult",
         "Intrigues politiques",
         "Magie"
@@ -3655,7 +3633,6 @@
       "genrePrincipal": "Dark Fantasy",
       "tags": [
         "High Fantasy",
-        "Romantasy",
         "Young Adult",
         "Contes",
         "Faës"
@@ -3702,7 +3679,6 @@
       "genrePrincipal": "Dark Fantasy",
       "tags": [
         "High Fantasy",
-        "Romantasy",
         "Young Adult",
         "Faës",
         "Magie"
@@ -3749,7 +3725,6 @@
       "tags": [
         "High Fantasy",
         "Victorian",
-        "Romantasy",
         "Young Adult",
         "Vampires"
       ],
@@ -3791,7 +3766,6 @@
       "tags": [
         "High Fantasy",
         "Victorian",
-        "Romantasy",
         "Young Adult",
         "Vampires"
       ],

@@ -33,6 +33,8 @@ export default defineConfig(({command}) => {
           catalogue: path.resolve(__dirname, 'catalogue.html'),
           livre: path.resolve(__dirname, 'livre.html'),
           nouveautes: path.resolve(__dirname, 'nouveautes.html'),
+          grimoire: path.resolve(__dirname, 'grimoire.html'),
+          editeurs: path.resolve(__dirname, 'editeurs.html'),
           aPropos: path.resolve(__dirname, 'a-propos.html'),
           admin: path.resolve(__dirname, 'admin.html'),
         },

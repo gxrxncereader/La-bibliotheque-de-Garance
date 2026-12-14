@@ -163,20 +163,6 @@ export function RouterProvider({children}: {children: React.ReactNode}) {
     return () => window.removeEventListener('hashchange', onHashChange);
   }, []);
 
-  useEffect(() => {
-    const titles: Record<PageId, string> = {
-      accueil: 'Pick My Next Read — Catalogue littéraire fantasy',
-      catalogue: 'Catalogue — Pick My Next Read',
-      livre: 'Fiche livre — Pick My Next Read',
-      nouveautes: 'Nouveautés — Pick My Next Read',
-      grimoire: 'Grimoire des genres — Pick My Next Read',
-      editeurs: 'Maisons d’édition — Pick My Next Read',
-      'a-propos': 'À propos — Pick My Next Read',
-      admin: 'Administration — Pick My Next Read',
-    };
-    document.title = titles[route.page];
-  }, [route.page]);
-
   const navigate = useCallback(
     (
       page: PageId,

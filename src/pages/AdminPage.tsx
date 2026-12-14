@@ -25,6 +25,7 @@ import {PublisherFormModal} from '../components/admin/PublisherFormModal';
 import {KeyAndVinesDivider} from '../components/ornaments/EngravedDividers';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
+import {useSEO} from '../hooks/useSEO';
 import {
   countBooksForPublisher,
   DEFAULT_PUBLISHERS,
@@ -63,6 +64,13 @@ const TAXONOMY_META: {key: TaxonomyKey; label: string; singular: string}[] = [
 ];
 
 export function AdminPage() {
+  useSEO({
+    title: 'Administration — Pick My Next Read',
+    description: "Espace d'administration du catalogue Pick My Next Read.",
+    path: 'admin.html',
+    robots: 'noindex, nofollow',
+  });
+
   const {
     data,
     taxonomy,

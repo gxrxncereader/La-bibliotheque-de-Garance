@@ -3,11 +3,19 @@ import {BookCard} from '../components/BookCard';
 import {DragonCrestDivider} from '../components/ornaments/EngravedDividers';
 import {MidnightArchTransition} from '../components/ornaments/MidnightArchTransition';
 import {useLibrary} from '../context/LibraryContext';
+import {useSEO} from '../hooks/useSEO';
 import {normalizeText} from '../utils/libraryEngine';
 
 export function NewArrivalsPage() {
   const {data, taxonomy} = useLibrary();
   const [selectedGenre, setSelectedGenre] = useState<string>('');
+
+  useSEO({
+    title: 'Derniers ajouts Fantasy & Romantasy | Pick My Next Read',
+    description:
+      'Découvrez les derniers romans Fantasy, Romantasy, Dark Fantasy, Cozy Fantasy et Young Adult ajoutés dans les rayonnages de Pick My Next Read.',
+    path: 'nouveautes.html',
+  });
 
   const latestBooks = useMemo(() => {
     const filtered = selectedGenre

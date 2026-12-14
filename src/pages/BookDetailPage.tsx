@@ -12,6 +12,12 @@ import {IlluminatedDropCap} from '../components/ornaments/IlluminatedDropCap';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
 import {
+  buildAbsoluteSiteUrl,
+  resolveAbsoluteImageUrl,
+  truncateMetaDescription,
+  useSEO,
+} from '../hooks/useSEO';
+import {
   formatFrenchDate,
   formatPublicAuthor,
   getBookExplicitSerie,
@@ -79,6 +85,87 @@ export function BookDetailPage() {
       cancelled = true;
     };
   }, [livre?.id, livre?.titre, normalizedAuthor]);
+
+  const effectiveSummary = useMemo(() => {
+    if (!livre) return '';
+    return (officialSummary || livre.resume || '').trim();
+  }, [livre, officialSummary]);
+
+  const bookSeoPath = livre
+    ? `livre.html?id=${encodeURIComponent(livre.id)}`
+    : 'livre.html';
+
+  const bookJsonLd = useMemo(() => {
+    if (!livre) return null;
+    const bookUrl = buildAbsoluteSiteUrl(bookSeoPath);
+    const coverImage = resolveAbsoluteImageUrl(livre.couverture);
+    const genres = Array.from(
+      new Set([livre.genrePrincipal, ...(livre.tags ?? [])].filter(Boolean)),
+    );
+    const extraInfo = livre.infosComplementaires ?? {};
+
+    const schema: Record<string, unknown> = {
+      '@context': 'https://schema.org',
+      '@type': 'Book',
+      name: livre.titre,
+      url: bookUrl,
+      inLanguage: extraInfo.langue || 'fr',
+      author: {
+        '@type': 'Person',
+        name: normalizedAuthor || livre.auteur,
+      },
+    };
+
+    if (livre.editeur?.trim()) {
+      schema.publisher = {
+        '@type': 'Organization',
+        name: livre.editeur.trim(),
+      };
+    }
+
+    if (effectiveSummary) {
+      schema.description = effectiveSummary;
+    }
+
+    if (coverImage) {
+      schema.image = coverImage;
+    }
+
+    if (genres.length > 0) {
+      schema.genre = genres;
+    }
+
+    if (extraInfo.isbn) {
+      schema.isbn = extraInfo.isbn;
+    }
+
+    if (extraInfo.pages) {
+      schema.numberOfPages = extraInfo.pages;
+    }
+
+    if (extraInfo.anneeParution) {
+      schema.datePublished = String(extraInfo.anneeParution);
+    }
+
+    return schema;
+  }, [livre, bookSeoPath, normalizedAuthor, effectiveSummary]);
+
+  useSEO({
+    title: livre
+      ? `${livre.titre} (${normalizedAuthor || livre.auteur}) — Résumé, Tropes & Univers | Pick My Next Read`
+      : 'Ouvrage introuvable | Pick My Next Read',
+    description: livre
+      ? truncateMetaDescription(
+          effectiveSummary ||
+            `Découvrez ${livre.titre} de ${normalizedAuthor || livre.auteur} : résumé, tropes, ambiances et univers sur Pick My Next Read.`,
+          155,
+        )
+      : "Cet ouvrage ne figure plus dans le catalogue Pick My Next Read.",
+    image: livre?.couverture,
+    path: bookSeoPath,
+    type: livre ? 'book' : 'website',
+    jsonLd: bookJsonLd,
+  });
 
   if (!livre) {
     return (

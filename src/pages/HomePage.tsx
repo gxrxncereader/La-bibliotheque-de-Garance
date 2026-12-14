@@ -22,6 +22,7 @@ import {
 } from '../components/ornaments/TaxonomyEngravings';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
+import {useSEO} from '../hooks/useSEO';
 import {getBookGenres, getBookPublics, normalizeText} from '../utils/libraryEngine';
 
 type ShelfTabId = 'genres' | 'tropes' | 'ambiances' | 'geographie' | 'creatures';
@@ -98,6 +99,14 @@ export function HomePage() {
   const {navigate, openBook, openCatalogueWith, hrefFor} = useRouter();
   const [searchTerm, setSearchTerm] = useState('');
   const [activeShelfTab, setActiveShelfTab] = useState<ShelfTabId>('genres');
+
+  useSEO({
+    title:
+      'Pick My Next Read — Trouvez votre prochaine lecture Fantasy & Romantasy par tropes et ambiances',
+    description:
+      'Trouvez votre prochaine lecture Fantasy, Romantasy, Young Adult et imaginaire francophone en filtrant plus de 1 100 romans par tropes, créatures et ambiances.',
+    path: '',
+  });
 
   const favoriteBooks = useMemo(
     () => data.livres.filter((l) => l.coupDeCoeur),

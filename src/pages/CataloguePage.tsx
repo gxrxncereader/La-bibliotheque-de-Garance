@@ -7,6 +7,7 @@ import {MidnightArchTransition} from '../components/ornaments/MidnightArchTransi
 import {getSpicyMeta, SpicyIndicator} from '../components/SpicyIndicator';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
+import {useSEO} from '../hooks/useSEO';
 import {SPICY_LEVELS} from '../data/defaultLibrary';
 import {getPublisherMatchTerms} from '../data/defaultPublishers';
 import {CatalogueFilters} from '../types/library';
@@ -32,6 +33,14 @@ type MultiFacetKey =
 export function CataloguePage() {
   const {data, taxonomy, maisonsEdition} = useLibrary();
   const {route} = useRouter();
+
+  useSEO({
+    title:
+      'Catalogue de romans Fantasy & Romantasy — Filtrer par tropes, créatures et ambiances | Pick My Next Read',
+    description:
+      'Explorez et filtrez plus de 1 100 romans Fantasy, Romantasy, Dark Fantasy et Young Adult par tropes, créatures, géographies, ambiances et niveau spicy.',
+    path: 'catalogue.html',
+  });
 
   const resolvePreset = (preset?: Partial<CatalogueFilters>): CatalogueFilters => {
     const merged: CatalogueFilters = {

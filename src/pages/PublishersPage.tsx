@@ -7,6 +7,7 @@ import {
 import {MidnightArchTransition} from '../components/ornaments/MidnightArchTransition';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
+import {useSEO} from '../hooks/useSEO';
 import {
   countBooksForPublisher,
   getPublisherMatchTerms,
@@ -87,6 +88,14 @@ export function PublishersPage() {
   const {openCatalogueWith, navigate, hrefFor} = useRouter();
   const [selectedCategory, setSelectedCategory] = useState<PublisherFilterId>('tous');
   const [searchQuery, setSearchQuery] = useState('');
+
+  useSEO({
+    title:
+      "Maisons d'édition de l'imaginaire & labels Fantasy en France | Pick My Next Read",
+    description:
+      "Explorez les maisons d'édition de l'imaginaire, labels Fantasy, Romantasy et Young Adult en France : Bragelonne, De Saxus, Lumen, Rageot, Gulf Stream, Bookmark et plus.",
+    path: 'editeurs.html',
+  });
 
   const publisherStats = useMemo(() => {
     const counts = new Map<string, number>();

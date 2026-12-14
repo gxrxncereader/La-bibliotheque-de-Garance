@@ -7,6 +7,7 @@ import {
 import {MidnightArchTransition} from '../components/ornaments/MidnightArchTransition';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
+import {buildAbsoluteSiteUrl, useSEO} from '../hooks/useSEO';
 import {CatalogueFilters} from '../types/library';
 import {getBookGenres, normalizeText} from '../utils/libraryEngine';
 
@@ -457,10 +458,80 @@ function PlateEmblem({type}: {type: GrimoireEntry['emblem']}) {
   }
 }
 
+const GRIMOIRE_ARTICLE_PREFIX: Record<string, string> = {
+  'High Fantasy': 'la ',
+  'Low Fantasy': 'la ',
+  Romantasy: 'la ',
+  'Dark Fantasy': 'la ',
+  'Cozy Fantasy': 'la ',
+  'Urban Fantasy': "l'",
+  'Gaslamp Fantasy': 'la ',
+  Steampunk: 'le ',
+  'Epic Fantasy': "l'",
+  'Medieval Fantasy': 'la ',
+  'Regency Fantasy': 'la ',
+  'Victorian Fantasy': 'la ',
+  Dystopie: 'la ',
+  'Bit-Lit': 'la ',
+  'Urban Mythology': "l'",
+};
+
 export function GrimoirePage() {
   const {data} = useLibrary();
   const {openCatalogueWith} = useRouter();
   const [family, setFamily] = useState<GrimoireFamily>('tous');
+
+  const grimoireJsonLd = useMemo(() => {
+    const grimoireUrl = buildAbsoluteSiteUrl('grimoire.html');
+    return {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'DefinedTermSet',
+          '@id': `${grimoireUrl}#defined-terms`,
+          name: 'Le Grimoire des sous-genres de la Fantasy',
+          description:
+            'Définitions littéraires, atmosphères et marqueurs clés des 15 grands sous-genres de la fantasy et de la romantasy.',
+          url: grimoireUrl,
+          inLanguage: 'fr-FR',
+          hasDefinedTerm: GRIMOIRE_ENTRIES.map((entry) => ({
+            '@type': 'DefinedTerm',
+            name: entry.nom,
+            termCode: entry.id,
+            description: `${entry.definition} Atmosphère : ${entry.atmosphere}`,
+            url: `${grimoireUrl}#planche-${entry.id}`,
+            inDefinedTermSet: `${grimoireUrl}#defined-terms`,
+          })),
+        },
+        {
+          '@type': 'FAQPage',
+          '@id': `${grimoireUrl}#faq`,
+          url: grimoireUrl,
+          inLanguage: 'fr-FR',
+          mainEntity: GRIMOIRE_ENTRIES.map((entry) => {
+            const prefix = GRIMOIRE_ARTICLE_PREFIX[entry.nom] ?? '';
+            return {
+              '@type': 'Question',
+              name: `Qu'est-ce que ${prefix}${entry.nom} ?`,
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: `${entry.definition} Atmosphère : ${entry.atmosphere} Marqueurs clés : ${entry.marqueurs.join(', ')}.`,
+              },
+            };
+          }),
+        },
+      ],
+    };
+  }, []);
+
+  useSEO({
+    title:
+      'Le Grimoire des sous-genres de la Fantasy (Romantasy, High Fantasy, Cozy, Dark Academia...) | Pick My Next Read',
+    description:
+      'Découvrez les définitions illustrées de 15 sous-genres de la fantasy : High Fantasy, Low Fantasy, Romantasy, Dark Fantasy, Cozy Fantasy, Urban Fantasy, Gaslamp et Steampunk.',
+    path: 'grimoire.html',
+    jsonLd: grimoireJsonLd,
+  });
 
   const genreCounts = useMemo(() => {
     const map = new Map<string, number>();

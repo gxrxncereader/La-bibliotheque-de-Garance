@@ -8,11 +8,19 @@ import {IlluminatedDropCap} from '../components/ornaments/IlluminatedDropCap';
 import {MidnightArchTransition} from '../components/ornaments/MidnightArchTransition';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
+import {useSEO} from '../hooks/useSEO';
 
 export function AboutPage() {
   const {data} = useLibrary();
   const {navigate, hrefFor} = useRouter();
   const [portraitFailed, setPortraitFailed] = useState(false);
+
+  useSEO({
+    title: 'À propos de Pick My Next Read — Catalogue littéraire imaginaire',
+    description:
+      "Découvrez l'histoire de Pick My Next Read, un catalogue littéraire indépendant dédié à la recommandation de romans Fantasy, Romantasy et imaginaire francophone.",
+    path: 'a-propos.html',
+  });
 
   const apropos = data.aPropos;
   const hasPortrait = Boolean(apropos.portraitUrl?.trim()) && !portraitFailed;

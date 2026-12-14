@@ -34455,6 +34455,1313 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
+    },
+    {
+      "id": "la-couronne-d-aubepine-tome-1-la-couronne-d-aubepine",
+      "titre": "La Couronne d’aubépine, tome 1 : La Couronne d’aubépine",
+      "auteur": "Cléo Blackwood",
+      "couverture": "https://servimg.eyrolles.com/static/media/0616/9782385160616_internet_h1400.jpg",
+      "resume": "Héritière de la Cour de la Lune, Théa est promise à une sombre destinée. Une vision prédit sa mort et le massacre de son peuple par son ennemi, Arkham, l'héritier de la Cour du Soleil. Pour tenter de conjurer cette prophétie, la princesse n'a d'autre choix que de s'engager dans l'armée adverse en se travestissant en homme. L'objectif ? Influencer le futur en toute discrétion. Le risque ? Attirer l'attention du prince, tomber entre ses griffes et entraîner son royaume dans sa chute. De son côté, Arkham lutte pour sa survie : s'il ne succède pas à son père, il sera assassiné. Or, un fae touché par la magie démoniaque ne peut prétendre au trône. Malgré les complots et les épreuves, il ne recule devant rien pour que son secret ne s'ébruite pas. Quitte à s'entourer d'un nouveau garde du corps, aussi talentueux que mystérieux. Mais à qui va réellement sa loyauté ?",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Démons & Anges"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "La Couronne d’aubépine",
+        "tome": "Tome 1",
+        "anneeParution": "2024"
+      },
+      "serie": "La Couronne d’aubépine",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-couronne-d-aubepine-tome-2-la-couronne-d-aubepine-t2",
+      "titre": "La Couronne d’aubépine, tome 2 : La Couronne d’aubépine T2",
+      "auteur": "Cléo Blackwood",
+      "couverture": "",
+      "resume": "",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Démons & Anges"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "La Couronne d’aubépine",
+        "tome": "Tome 2"
+      },
+      "serie": "La Couronne d’aubépine",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "the-night-and-its-moon-tome-1-the-night-and-its-moon",
+      "titre": "The Night and its Moon, tome 1 : The Night and its Moon",
+      "auteur": "Piper C. J.",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f4/de/36/f4de36e3-0096-d3a5-343f-4d7fc1fe2e4e/9791041200641-001-x.jpeg/600x900bb.jpg",
+      "resume": "D'une beauté surnaturelle car elles sont de sang-mêlé Faé et Humain, Nox et Amaris grandissent dans un orphelinat. Inséparables, les deux jeunes filles se font une promesse : un jour, elles vivront ensemble, loin de cet enfer où elles ne sont que de vulgaires marchandises. Mais lorsque la patronne d'une maison close offre une fortune pour acheter Nox, celle-ci devient esclave de plaisirs au service d'hommes riches et puissants. Amaris réussit alors à s'enfuir dans les montagnes du Royaume du Nord, dans une forteresse où elle s'initie aux arts de la guerre. Malgré la distance et les difficultés, Nox et Amaris n'oublient pas leur promesse et sont prêtes à tout pour se retrouver. Alors qu'une guerre entre Humains et Faés éclate, elles sont entraînées dans un dangereux jeu de complots. Le destin des royaumes est entre les mains des deux orphelines... et de leur amour.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Friends to Lovers",
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "The Night and its Moon",
+        "tome": "Tome 1",
+        "anneeParution": "2023"
+      },
+      "serie": "The Night and its Moon",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "the-night-and-its-moon-tome-2-the-sun-and-its-shade",
+      "titre": "The Night and its Moon, tome 2 : The Sun and its Shade",
+      "auteur": "Piper C. J.",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/1d/28/b4/1d28b496-4506-e494-624c-40eb442bfd5e/9782385160494-001-x.jpeg/600x900bb.jpg",
+      "resume": "« Je t'aime... » Les mots remplis de larmes de Nox résonnent encore sur le sable alors qu'elle est à nouveau séparée d'Amaris. Après avoir lutté sans merci pour se retrouver, elles étaient à peine réunies qu'Amaris a été emmenée par le dragon de la reine. Désespérée, Nox est contrainte de naviguer dans les eaux troubles des complots politiques. La jeune femme noue une alliance avec la ligue des bretteurs pour retrouver Amaris et ramener la paix entre les royaumes. Les deux jeunes femmes doivent pousser leur magie jusqu'à ses limites pour espérer, un jour, créer un monde meilleur. Mais peu à peu, un doute s'immisce : leur amour est-il aussi puissant qu'elles le pensent ? Ou bien est-ce une force supérieure, différente et mystérieuse, qui les lie ?",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Friends to Lovers",
+        "Slow Burn",
+        "Found Family",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Dragons"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "The Night and its Moon",
+        "tome": "Tome 2",
+        "anneeParution": "2024"
+      },
+      "serie": "The Night and its Moon",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "the-burning-empire-tome-1-ceux-qui-decideront-du-monde",
+      "titre": "The Burning Empire, tome 1 : Ceux qui décideront du monde",
+      "auteur": "Veronica Roth",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/44/3c/57/443c57f9-4543-d556-8cbb-7f3828166d5c/9782385162320-001-x.jpeg/600x900bb.jpg",
+      "resume": "Élégie n’a jamais cherché à avoir un destin extraordinaire. Soldate parmi tant d’autres, elle défend chaque jour son pays contre les Talusars, qui tirent leur puissance d’une fièvre mortelle et des pouvoirs surnaturels qu’elle leur confère.\n\nJusqu’au jour où elle est convoquée pour entendre une prophétie aux côtés de Rava Vidar, la redoutable générale de l’armée talusare. Le futur est sans appel : elles apprennent que l’une d’elles mènera son peuple à la victoire et détruira l’autre… sans savoir laquelle.\n\nAu croisement de leurs destins se tient un homme. Un homme dont, selon la prophétie, Élégie tombera amoureuse. Alors que le sort de leurs nations est en jeu, Élégie voit toutes ses certitudes s’effondrer. Pour l’emporter, elle devra tout sacrifier – son avenir, sa raison d’être… et peut-être même son cœur.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "The Burning Empire",
+        "tome": "Tome 1",
+        "anneeParution": "2026"
+      },
+      "serie": "The Burning Empire",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-melodie-du-metal-tome-1-dominion",
+      "titre": "La Mélodie du métal, tome 1 : Dominion",
+      "auteur": "Jean Kwok",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d0/a5/d0/d0a5d064-192e-2357-05c6-c70060a655a0/9782385162245-001-x.jpeg/600x900bb.jpg",
+      "resume": "Dans un monde divisé en quatre territoires rivaux, la magie est essentielle – et celle de Rubi est insignifiante. Après la catastrophe qui lui a pris sa patrie et balayé ses souvenirs, elle survit en tant que danseuse, réfugiée au sein du territoire du Tygre d’Argent.\nTout bascule le jour où elle blesse accidentellement un tygre de guerre magique. Cet élan d’imprudence attire l'attention de Blake Axefire, le redoutable chef des guerriers tygres. Et bien qu'il incarne tout ce dont elle se méfie, il est aussi le seul à déceler son véritable potentiel.\nEnrôlée de force dans son unité d'élite, Rubi se retrouve projetée au cœur d'une lutte désespérée : le cataclysme qui a ravagé sa terre natale menace désormais les autres territoires. Pour sauver ce monde au bord du chaos, elle va devoir lever le voile sur ses souvenirs enfouis... tout en luttant contre son attirance pour l'homme qui pourrait causer sa perte.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "La Mélodie du métal",
+        "tome": "Tome 1",
+        "anneeParution": "2026"
+      },
+      "serie": "La Mélodie du métal",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "the-wolf-and-his-king",
+      "titre": "The Wolf and His King",
+      "auteur": "Finn Longman",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/63/fc/2d/63fc2d38-7f07-8060-4691-bb063740328c/9782385161972-001-x.jpeg/600x900bb.jpg",
+      "resume": "Bisclavret est maudit : il doit vivre en exil, prendre involontairement la forme d'un loup et mentir à tous ceux qu'il rencontre. Et pourtant, il a toujours rêvé de devenir chevalier et de faire partie d'une confrérie. Lorsque le vieux roi meurt subitement, Bisclavret se rend à la cour pour réclamer son héritage légitime et prêter serment d'allégeance au nouveau roi. C'est là qu'il découvre que le mystérieux jeune guerrier qui porte désormais la couronne est prêt à lui offrir bien plus que les terres de son père, et soudain, la vie qui semblait être un rêve impossible devient à sa portée. Mais quelqu'un qui n'est pas vraiment un homme peut-il vraiment devenir chevalier ? Le roi est seul : il vient de revenir à la cour après un exil pour hériter d'une couronne dont il ne voulait pas. Et pourtant, il est fasciné par son nouveau chevalier, un homme qui porte des secrets avec son épée. Lorsque Bisclavret est apparemment tué par un loup, le poids du chagrin du roi le détruit presque. Il jure de se venger, mais au plus fort de la chasse, il rencontre un animal qui semble trop intelligent pour être la bête violente qu'il recherche. On pourrait même dire qu'il a l'esprit d'un homme...",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Low Fantasy",
+        "Medieval Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Épique"
+      ],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Roman indépendant",
+        "tome": "One-shot",
+        "anneeParution": "2026"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-tres-facheuse-affaire-lyford",
+      "titre": "La Très Fâcheuse Affaire Lyford",
+      "auteur": "Alexandra Rowland",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a6/75/74/a675742c-7da8-c747-3883-22299ee51222/9782385162269-001-x.jpeg/600x900bb.jpg",
+      "resume": "Depuis plus de vingt ans, Tam Becket nourrit une haine viscérale envers Nicolau Lyford, cet imbécile égoïste qui a explosé sa courgette lors du concours de légumes, le laissant sans offrande pour sa déesse. Quel malheur pour Tam que Lyford soit si doué au lit !\nEt quand il découvre que cette même déesse a choisi de bénir son ennemi juré alors qu’elle ignore toutes ses prières, c’est la goutte de trop : se sentant délaissé par la vie, Tam prend ses cliques et ses claques et fuit.\nMais sa rancune est profonde – et Lyford n’est jamais loin de ses pensées. Il est sûr de le détester. Presque sûr. Pourtant, s’il est le premier à lui chercher des défauts, Lyford, lui, semble prêt à l’accepter pour qui il est…",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Grumpy / Sunshine",
+        "Small Town",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Humoristique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Roman indépendant",
+        "tome": "One-shot",
+        "anneeParution": "2026"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "les-petits-guides-du-seigneur-des-tenebres-tome-1-l-art-de-la-seduction",
+      "titre": "Les Petits Guides du seigneur des ténèbres, tome 1 : L’Art de la séduction (et autres crimes de guerre)",
+      "auteur": "Tiffany Hunt",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f4/ac/36/f4ac362e-6c20-7ec7-ef7d-065c55c93c2b/9782385162191-001-x.jpeg/600x900bb.jpg",
+      "resume": "Le plan de Kazimir Blackrose était simple. Capturer une descendante du Premier Héros, l’épouser, mettre la main sur son sang, et devenir le plus puissant Seigneur des Ténèbres qui soit. Seulement voilà : sa nouvelle épouse ne semble pas vraiment d’accord.\nAyant survécu à la tyrannie de son propre père, Arabella n'est pas impressionnée par le vilain le plus redouté du royaume. Si Kazimir veut son sang et sa coopération, il va devoir apprendre la courtoisie… Entre deux parties de golf avec les globes oculaires de ses ennemis, Kazimir se retrouve à faire l'impensable : essayer de lui plaire.\nAlors que la guerre menace et que leurs complots risquent de déchirer le monde, le plus grand danger n'est pas la magie noire, mais ce sentiment absurde qui commence à les lier.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Arranged Marriage",
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Humoristique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Les Petits Guides du seigneur des ténèbres",
+        "tome": "Tome 1",
+        "anneeParution": "2026"
+      },
+      "serie": "Les Petits Guides du seigneur des ténèbres",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-nouveaux-alchimistes-tome-1-red-city",
+      "titre": "Les Nouveaux Alchimistes, tome 1 : Red City",
+      "auteur": "Marie Lu",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b7/89/c1/b789c1cf-7a8d-6480-ebac-cafc51c6de14/dj.fomwjslt.jpeg/600x900bb.jpg",
+      "resume": "L'alchimie est l'art caché de la transformation. Un pouvoir exclusif détenu par des organisations criminelles qui le commercialisent sous la forme de sable, une drogue qui transforme ceux qui la consomment en une version plus parfaite d'eux-mêmes.\n\nDans la ville d'Angel City, l'alchimie est contrôlée par deux syndicats rivaux : Grand Central et Lumines. Mais lorsque deux amis d'enfance interviennent dans ce fragile équilibre, celui-ci ne tient plus qu'à un fil. Fille d'une mère célibataire et démunie, Sam est prête à tout pour se frayer un chemin dans les rangs de Grand Central. Arraché à sa famille lorsqu'il était enfant pour devenir un apprenti Lumines, Ari est l'une des étoiles montantes les plus brillantes de son syndicat.Autrefois, ils auraient pu s'aimer. Mais alors que les deux alchimistes s'affrontent de part et d'autre d'un conflit qui ne cesse de s'intensifier, l'ambition devient pouvoir, la loyauté devient mensonge, et aucune transformation n'est assez parfaite pour qu'ils puissent tous deux survivre à la guerre qui s'annonce.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Friends to Lovers",
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Les Nouveaux Alchimistes",
+        "tome": "Tome 1",
+        "anneeParution": "2025"
+      },
+      "serie": "Les Nouveaux Alchimistes",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "darkless-tome-1-darkless",
+      "titre": "Darkless, tome 1 : Darkless",
+      "auteur": "Eilema Decker",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/57/44/5f/57445fa5-50c3-fd5f-c819-44476b7d1b0d/9782385161002-001-x.jpeg/600x900bb.jpg",
+      "resume": "Les démons vivent cachés depuis la nuit des temps. Mais il y a peu, ils sont sortis de l'ombre, imposant leurs clans et leurs coutumes sanglantes à l'humanité, qui n'a rien pu faire pour les en empêcher. Rosalia méprise leur violence et leur arrogance. Pourtant, pour subvenir à ses besoins, la jeune femme est contrainte de plonger dans la fosse aux démons et de travailler pour eux. Tout va bien jusqu'au jour où elle s'attire les foudres de Kahel, le criminel le plus séduisant et le plus redouté de la ville. Kahel n'a qu'une obsession : récupérer le pouvoir démoniaque qu'on lui a dérobé il y a des siècles. Sur le point de triompher, c'est toutefois Rosalia qui rafle mystérieusement son bien le plus précieux. Il est désormais contraint de protéger cette humaine qui l'agace profondément... et le fascine.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Darkless",
+        "tome": "Tome 1",
+        "anneeParution": "2024"
+      },
+      "serie": "Darkless",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "darkless-tome-2-darkless-t2",
+      "titre": "Darkless, tome 2 : Darkless T2",
+      "auteur": "Eilema Decker",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ab/82/82/ab828240-02e4-f62e-7150-ad40b3c59d38/9782385161477-001-x.jpeg/600x900bb.jpg",
+      "resume": "Rosalia doit faire preuve de courage, car ses ennuis ne font que commencer. Devoir s'acclimater à un clan de démons aux coutumes bien éloignées des siennes semble désormais dérisoire face au nombre de surprises et de révélations qui ponctuent son quotidien à Hell Street.\n\nDes liens familiaux se tissent et se délitent, chamboulant toutes les certitudes ; des pouvoirs secrets rebattent toutes les cartes ; des attaques incessantes sur le clan de démons le fragilisent... et depuis les ombres, quelqu'un semble bien déterminé à détruire ce que Kahel a bâti durant des centaines d'années.\n\nEt au milieu de tout cela, Kahel et Rosalia tentent désespérément de dompter leur amour naissant. L'adversité aura-t-elle raison de leur indéniable attraction ? Que leur faudra-t-il sacrifier pour goûter au bonheur ?",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Darkless",
+        "tome": "Tome 2",
+        "anneeParution": "2025"
+      },
+      "serie": "Darkless",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "darkless-tome-3-darkless-t3",
+      "titre": "Darkless, tome 3 : Darkless T3",
+      "auteur": "Eilema Decker",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/35/f5/b7/35f5b72c-cf1d-2cc8-8198-1b01bb4025bf/9782385161798-001-x.jpeg/600x900bb.jpg",
+      "resume": "Abandonnée le soir de sa nuit de noces, Rosalia est bouleversée. Mais elle n’a pas d’autre choix que de garder la tête froide, car en partant, Kahel lui a confié les rênes du clan. Devenue reine, elle doit donc mettre sa tristesse – et ses secrets – de côté pour faire face à l’adversité.\nMême si elle ne perd pas espoir que Kahel revienne, elle s’interroge : pourquoi a-t-il disparu sans rien dire ? Qu’est-il parti chercher ? Tandis que ces questions restent sans réponses, les exorcistes semblent sortir de l’ombre, plus véhéments et organisés que jamais.\nAlors que la guerre est proche, Rosalia, une sorcière surpuissante, est prise pour cible. Avec les siens, elle devra se montrer résolue face à la menace...",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Darkless",
+        "tome": "Tome 3",
+        "anneeParution": "2025"
+      },
+      "serie": "Darkless",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-dieux-dechus-tome-1-les-dieux-dechus-rachel-van-dyken",
+      "titre": "Les Dieux déchus, tome 1 : Les Dieux déchus",
+      "auteur": "Rachel Van Dyken",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/1f/4d/76/1f4d7615-7d37-14e8-1449-85bb4c8edbe2/9782385161491-001-x.jpeg/600x900bb.jpg",
+      "resume": "Quand les Géants ont volé le marteau de Thor, Odin est entré dans une fureur noire. Il a transformé les Dieux et les Géants en simples mortels, les privant de leurs souvenirs, étouffant leurs pouvoirs, pour gagner du temps et retrouver l’arme dérobée.\n\nLa fille d’Odin, Rory a été élevée dans ce but. Elle est envoyée à l’université d’Endir, un lieu qui abrite d’anciens secrets. Sa mission : récupérer au plus vite le légendaire marteau. Si elle échoue, tous ceux qu'elle aime périront.\n\nC’est là qu’elle rencontre Aric Erikson, l’héritier du plus grand ennemi d’Odin. Hautain et dangereux, c’est l’homme dont elle ne doit pas s’approcher. Mais l’attraction est irrésistible et le mur de glace derrière lequel ils dissimulent leurs sentiments semble fondre dangereusement. Des sentiments qui pourraient embraser l’univers, car si elle est l’étincelle, il est la mèche…",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Low Fantasy",
+        "Urban Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Mythologie nordique",
+        "Dark Academia",
+        "Hivernale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Les Dieux déchus",
+        "tome": "Tome 1",
+        "anneeParution": "2026"
+      },
+      "serie": "Les Dieux déchus",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "the-elemental-races-tome-1-le-sanctuaire-des-ombres",
+      "titre": "The Elemental Races, tome 1 : Le Sanctuaire des ombres",
+      "auteur": "Aurora Ascher",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/c9/93/fd/c993fdca-bd11-e792-5272-931771da77dc/9782385160487-001-x.jpeg/600x900bb.jpg",
+      "resume": "Pour les humains, le cirque est un lieu d'émerveillement. Pour Harrow, c'est un endroit où se cacher des ennemis qui ont massacré toute sa famille. Dissimuler ses pouvoirs derrière ses numéros de cirque a permis à la jeune femme de préserver sa véritable identité pendant des années. Jusqu'à l'arrivée d'un homme. Un homme sans nom, sans souvenir de qui il est, ni même de ce qu'il est. Un homme solitaire aux pouvoirs étranges et mortels. Mais lorsque Harrow le regarde dans ses yeux d'encre cerclés de flammes, elle voit une âme tourmentée qui ressemble à la sienne. Irrésistiblement attirée par les ténèbres de cet homme mystérieux, Harrow sait qu'elle devrait rester loin de lui. Et lorsque ses ennemis ressurgissent de son passé, la jeune femme comprend qu'ils ont l'arme parfaite pour la détruire : cet homme qu'elle aime mais dont les pouvoirs pourraient se retourner contre elle...",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forced Proximity",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "The Elemental Races",
+        "tome": "Tome 1",
+        "anneeParution": "2024"
+      },
+      "serie": "The Elemental Races",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "les-vampires-de-marchwood-tome-1-hidden",
+      "titre": "Les Vampires de Marchwood, tome 1 : Hidden",
+      "auteur": "Shalini Boland",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/7d/47/42/7d474273-627c-c24e-e973-49398a660363/9791041200801-001-x.jpeg/600x900bb.jpg",
+      "resume": "Un jour, Madison franchit la porte grinçante du vieux manoir dont elle vient tout juste d’hériter. Pour cette jeune orpheline de 17 ans qui vivait jusqu’alors dans une famille d’accueil, c’est un véritable enchantement. Elle n’aurait jamais osé imaginer cela, même dans ses rêves les plus fous !\n\nUn rêve, vraiment ? Pas sûr, car Marchwood House dissimule de lourds secrets. Alors qu’elle explore le sous-sol de la maison, elle ouvre une grande caisse poussiéreuse. Et se retrouve face à un homme particulièrement attirant. Un peu trop !\n\nElle vient de réveiller Alexandre, un effrayant vampire au passé sombre. Mais lorsqu’il demande de l’aide, Madison est incapable de résister. La jeune mortelle vient de s’engager dans un jeu terriblement dangereux…",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Vampires"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Les Vampires de Marchwood",
+        "tome": "Tome 1",
+        "anneeParution": "2023"
+      },
+      "serie": "Les Vampires de Marchwood",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "les-vampires-de-marchwood-tome-2-taken",
+      "titre": "Les Vampires de Marchwood, tome 2 : Taken",
+      "auteur": "Shalini Boland",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/d9/0d/c6/d90dc6de-5b13-22a1-9bb6-897a3e7f0c8c/9782385160500-001-x.jpeg/600x900bb.jpg",
+      "resume": "Je m'appelle Madison Greene et j'étais une adolescente ordinaire jusqu'à ce que je tombe amoureuse... d'un vampire. Alexandre est grand, avec un accent français sexy et des yeux fascinants. Il me fait me sentir particulière et il a complètement conquis mon coeur. À Marchwood House, notre vaste manoir niché dans la campagne anglaise, nous sommes ensemble dans notre propre bulle parfaite. Mais, en un clin d'oeil, tout bascule lorsqu'un vieil ennemi d'Alexandre me tend un piège et m'arrache de ses bras. L'ancien démon m'emmène dans sa ville souterraine, au plus profond du désert étouffant. Dans les tunnels sinueux et les énormes cavernes voûtées, il y a un vampire assoiffé de sang à chaque coin de rue. Je n'ai jamais été aussi terrifié... Il semble qu'il n'y ait aucune issue à ce labyrinthe souterrain. Ma vie ne tient qu'à un fil, et chaque seconde que je passe ici est un pas de plus vers la mort...",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Vampires",
+        "Démons & Anges"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Les Vampires de Marchwood",
+        "tome": "Tome 2",
+        "anneeParution": "2024"
+      },
+      "serie": "Les Vampires de Marchwood",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "les-vampires-de-marchwood-tome-3-hunted",
+      "titre": "Les Vampires de Marchwood, tome 3 : Hunted",
+      "auteur": "Shalini Boland",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/46/54/83/46548349-b017-0c9b-6141-9ab21d58f47c/9782385160579-001-x.jpeg/600x900bb.jpg",
+      "resume": "Après avoir échappé au démon qui l'a kidnappée, Madison pense être enfin en sécurité. Dans son manoir de la campagne anglaise, elle file le parfait amour avec Alexandre, le beau vampire dont elle est tombée amoureuse. Mais vivre avec un Immortel n'est pas de tout repos. Au moment où elle s'y attend le moins, Madison doit à nouveau faire face au danger lorsque l'étrange Nadia fait irruption dans sa vie. Cette femme à la beauté vénéneuse, venue du passé d'Alexandre, est bien décidée à tout faire pour les séparer. Madison n'a pas le choix : elle doit savoir qui est vraiment Nadia. Et c'est dans une cité souterraine grouillante de démons et de vampires qu'elle pourra découvrir ses sombres secrets et espérer libérer Alexandre des chaînes de son passé. Si elle réussit à survivre jusque là...",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Vampires",
+        "Démons & Anges"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Les Vampires de Marchwood",
+        "tome": "Tome 3",
+        "anneeParution": "2024"
+      },
+      "serie": "Les Vampires de Marchwood",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "le-royaume-des-corbeaux-tome-5-la-maison-au-froid-brulant",
+      "titre": "Le Royaume des corbeaux, tome 5 : La Maison au froid brûlant",
+      "auteur": "Olivia Wildenstein",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c5/eb/57/c5eb576e-8145-d492-8a5b-6d45d4f660be/9782385161828-001-x.jpeg/600x900bb.jpg",
+      "resume": "Princesse du royaume du Ciel, Isla est une puissante Immortelle. La jeune femme a hérité des pouvoirs de métamorphe de son père et de la sorcellerie sanguine de sa mère. Des dons qui vont lui être particulièrement utiles alors qu’elle se rend dans la capitale des Faés du Froid pour fêter le règne du roi Konstantin.\n\nUne prophétie a prédit que c’est à cette occasion que la jeune Isla rencontrera son âme sœur. Mais sur place, elle découvre un royaume au bord de la guerre civile, rongé par une haine des métamorphes et dirigé par un souverain aussi glacial que fascinant.\n\nIsla se retrouve au cœur des tensions qui agitent la cour de Glace lorsque le roi Konstantin lui propose un mariage arrangé afin de piéger ceux qui tentent de le renverser. Mais ce qui commence comme un simple marché entre eux se transforme en un jeu très dangereux, entre complots politiques et désir brûlant…",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Soulmates",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Féerique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Le Royaume des Corbeaux",
+        "tome": "Tome 5",
+        "anneeParution": "2025"
+      },
+      "serie": "Le Royaume des Corbeaux",
+      "tome": 5,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "fire-and-frost-tome-3-les-tenebres",
+      "titre": "Fire & Frost, tome 3 : Les Ténèbres",
+      "auteur": "Elly Blake",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/40/b9/88/40b988e7-f143-1ce5-1030-6821c500b779/9782385160692-001-x.jpeg/600x900bb.jpg",
+      "resume": "Le monde de Ruby n'est plus que chaos. Héritière du Trône de Feu, elle est tombée amoureuse du roi Sang-de-Glace, l'ennemi héréditaire de son royaume... Elle vient aussi d'apprendre avec effroi qu'elle est une Sang-de-Nuit, la fille d'une divinité vengeresse déterminée à libérer une armée de créatures maléfiques. Une fois libérés, ces monstres envahiront le monde, dévorant les esprits des humains jusqu'à ce qu'ils ne soient plus que des enveloppes vides. Ruby a le pouvoir de contrôler ces créatures... dans une certaine mesure. Mais cette connexion ténue menace de la consumer. Le temps presse et elle doit convaincre les Sang-de-Glace et les Sang-de-Feu de faire la paix et de s'allier contre ce nouvel ennemi. C'est le seul espoir de retrouver, un jour, un monde libre.",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Fire & Frost",
+        "tome": "Tome 3",
+        "anneeParution": "2024"
+      },
+      "serie": "Fire & Frost",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "savage-lands-tome-3-dead-lands",
+      "titre": "Savage Lands, tome 3 : Dead Lands",
+      "auteur": "Stacey Marie Brown",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/dd/90/b3/dd90b39b-5fad-4dbd-e3b4-02e4051c60a3/9782385160678-001-x.jpeg/600x900bb.jpg",
+      "resume": "Kidnappée par un groupe de rebelles, Brexley découvre que son lien est plus profond qu'elle ne l'imaginait. Retrouvant de vieilles connaissances et découvrant un oncle qu'elle n'a jamais connu, la jeune femme est propulsée dans le monde vicieux de la politique, où les dirigeants humains et faés font tout pour s'imposer. Et comme si sa vie n'était pas assez compliquée, sa relation avec le légendaire Warwick se renforce et se complique. Ils sont pris dans un monde entre la vie et la mort, où la passion brutale et la fureur se heurtent. Et l'étrange lien de Brexley avec le Livre des Faés la conduit dans un voyage inattendu. Un voyage qui la rapproche des réponses qu'elle cherche. Mais une fois qu'elle ouvre la porte, tous les secrets et mensonges de son passé affluent. Des vérités auxquelles elle n'est pas prête à faire face. Et des trahisons qui font mal...",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Dystopie",
+        "Romantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "geographie": [
+        "Europe de l'Est & Slave"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Vampires",
+        "Métamorphes"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Savage Lands",
+        "tome": "Tome 3",
+        "anneeParution": "2024"
+      },
+      "serie": "Savage Lands",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "savage-lands-tome-4-bad-lands",
+      "titre": "Savage Lands, tome 4 : Bad Lands",
+      "auteur": "Stacey Marie Brown",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fb/c4/96/fbc4968d-51ba-a301-e26e-d7df8b600145/9782385160838-001-x.jpeg/600x900bb.jpg",
+      "resume": "Après avoir enfin découvert le secret du nectar, cet élixir permettant de transformer n'importe quel Humain en Faé, Brexley est en grand danger. Car dans la guerre qui fait rage entre les deux mondes, cette substance est l'objet de toutes les convoitises. Lorsque l'homme qu'elle aime, le légendaire et séduisant Warwick, est enlevé et emprisonné par leur ennemi le plus impitoyable, la jeune femme doit tout faire pour le retrouver et le sauver. Même si cela signifie que Brexley doit mettre sa vie en jeu. Elle se lance à corps perdu dans un affrontement mortel face à un homme prêt à tout pour s'emparer du nectar. Une lutte impitoyable qui va la conduire aux confins du mal et au cours de laquelle elle ne peut plus compter sur son pouvoir qui s'affaiblit de jour en jour. Dans ce combat, il ne peut y avoir qu'un seul survivant...",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Dystopie",
+        "Romantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "geographie": [
+        "Europe de l'Est & Slave"
+      ],
+      "creatures": [
+        "Faes & Fées",
+        "Vampires",
+        "Métamorphes"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Savage Lands",
+        "tome": "Tome 4",
+        "anneeParution": "2024"
+      },
+      "serie": "Savage Lands",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-sorts-de-la-vie-et-de-la-mort-tome-2-quiet-spells",
+      "titre": "Les Sorts de la vie et de la mort, tome 2 : Quiet Spells",
+      "auteur": "Isa Agajanian",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ce/58/6f/ce586fd9-1af0-0c34-9864-fe17e7137b1c/9782385162030-001-x.jpeg/600x900bb.jpg",
+      "resume": "Teddy ignore tout du sort de Gemma, disparue depuis plus de six mois. Entre les murs du refuge de Townsend, chargé de veiller sur l’enfant qu’elle a laissée derrière elle, il ne survit que dans l’attente d’un signe.\nMais le retour d’Aurelia bouleverse son exil. Son ancienne rivale n’arrive pas les mains vides : sa propre mère vient de mourir, et un fantôme s’éveille entre les pages de sa lettre d’adieu.\nAlors qu’un coven désespéré tente de sauver les sorcières de l’extinction, la résurrection devient leur ultime espoir. La mère d’Aurelia détenait-elle les clés de la nécromancie ? Dans cette quête entre la vie et la mort, pourront-ils survivre sans y perdre leur âme ?",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Les Sorts de la vie et de la mort",
+        "tome": "Tome 2",
+        "anneeParution": "2026"
+      },
+      "serie": "Les Sorts de la vie et de la mort",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "le-trone-d-epines-tome-1-la-promesse-de-l-aurore",
+      "titre": "Le Trône d'épines, tome 1 : La Promesse de l'aurore",
+      "auteur": "Heather Walter",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/bf/2d/14/bf2d14e2-12b2-d036-be9f-27964f8126da/9791038167537.jpg/600x900bb.jpg",
+      "resume": "Il était une fois une fée maléfique qui maudit une lignée de princesses, les condamnant à mourir – un sort qui ne pouvait être brisé que par le baiser du grand amour.\nVous connaissez l’histoire. Le beau prince. Le « ils vécurent heureux ».\nQuelle absurdité.\n\nPersonne ne se soucie réellement du destin des princesses. Moi non plus... jusqu’à ce que je rencontre la princesse Aurore.\nDernière héritière du trône, future reine dont son royaume a besoin, Aurore est la seule à ne pas craindre ce que je suis : la Grâce Sombre, honnie et crainte pour la magie obscure qui coule dans mes veines. Elle affirme que je devrais être fière de mes dons. Qu’elle... tient à moi.\nMême si un pouvoir semblable au mien est à l’origine de sa malédiction.\n\nIl reste moins d’un an avant que le sort ne l’emporte, et Aurore refuse d’embrasser un énième prince aussi prévisible qu’ennuyeux. Je veux l’aider. Si ma magie a déclenché la malédiction, peut-être est-ce elle aussi qui peut l’anéantir. Peut-être pourrions-nous, ensemble, façonner un monde nouveau.\nMais nous savons tous comment cette histoire est censée se terminer, n’est-ce pas ?\n\nAurore est la princesse.\nEt moi... je suis la méchante.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Le Trône d'épines",
+        "tome": "Tome 1",
+        "anneeParution": "2026"
+      },
+      "serie": "Le Trône d'épines",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "les-heritiers-d-alantha-tome-1-le-prince-et-l-assassin",
+      "titre": "Les Héritiers d'Alantha, tome 1 : Le Prince et l'Assassin",
+      "auteur": "Tavia Lark",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b1/b1/e4/b1b1e41b-3d5e-ffdb-9332-cce768395a72/9791038137646.jpg/600x900bb.jpg",
+      "resume": "Il était censé tuer le prince Julien. Pas tomber amoureux de lui.\n\nWhisper ne se souvient pas de son vrai nom. Tout ce qu’il sait, c’est qu’il appartient à une guilde d’assassins d’élite qui le contrôle par la menace de la magie du sang et qu’il est tourmenté par de terribles cauchemars. Il n’est pas en mesure de refuser les missions qui lui sont assignées, même quand elles lui semblent insensées, comme la dernière en date :\nInfiltrer la cour du prince Julien, le protéger jusqu’au signal, puis le tuer.\n\nJulien dissimule ses manigances derrière une réputation sordide. Il ne fait confiance à personne en dehors de ses frères, et certainement pas à l’étranger aussi distant que magnifique qui vient d’arriver à la cour. Mais ça ne l’empêche pas d’être attiré par lui, surtout après que celui-ci lui sauve la vie.\n\nPuis Julien sauve Whisper à son tour, et la réserve de Whisper vole en éclats.\nSous son masque de séducteur, Julien cache une chaleur à laquelle Whisper ne peut résister. Il n’a jamais été consolé auparavant, jamais choyé de la sorte. Alors que ses cauchemars empirent, Julien devient son unique réconfort… Mais tomber amoureux pourrait les détruire tous les deux.\nCar la mission de Whisper n’a pas changé, et le prix de l’échec est pire que la mort.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Les Héritiers d'Alantha",
+        "tome": "Tome 1",
+        "anneeParution": "2025"
+      },
+      "serie": "Les Héritiers d'Alantha",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-heritiers-d-alantha-tome-2-la-symphonie-des-cendres",
+      "titre": "Les Héritiers d'Alantha, tome 2 : La Symphonie des Cendres",
+      "auteur": "Tavia Lark",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/9e/4b/839e4bf3-3d2b-a518-b6ee-698fdb8b0f00/9791038137660.jpg/600x900bb.jpg",
+      "resume": "Rakos n’est pas vraiment un fermier. Bellamy n’est certainement pas un ménestrel.\n\nLe prince Bellamy n’a jamais connu l’aventure… jusqu’à ce qu’il soit capturé en territoire ennemi. Pour survivre, il se fait passer pour un ménestrel, un rôle qu’il maîtrise aussi mal que sa panique.\n\nRakos, un dragonnier trahi et déchu, n’a qu’un objectif : récupérer son dragon. Mais quand Bellamy révèle une magie précieuse, une alliance inattendue naît entre eux.\n\nEntre poursuites mortelles et bals masqués, leur lien se renforce, brisant les masques qu’ils portent. Pourtant, protéger Bellamy pourrait bien coûter à Rakos tout ce qu’il lui reste.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dragons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Les Héritiers d'Alantha",
+        "tome": "Tome 2",
+        "anneeParution": "2025"
+      },
+      "serie": "Les Héritiers d'Alantha",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "les-heritiers-d-alantha-tome-3-le-poids-des-non-dits",
+      "titre": "Les Héritiers d'Alantha, tome 3 : Le Poids des non-dits",
+      "auteur": "Tavia Lark",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a9/29/da/a929daaa-1d7b-4520-1765-2f483ab3b60a/9791038137684.jpg/600x900bb.jpg",
+      "resume": "Sois obéissant. Sois reconnaissant.\n\nFils illégitime et négligé d’une famille puissante, Corin est destiné à suivre son frère, doté de magie, au palais... en tant que serviteur. Résigné, il s’accorde une dernière nuit de distraction dans les bras d’un inconnu.\nIl ignorait que le plaisir et la douleur pouvaient être aussi grisants. Aussi réconfortants. Corin est persuadé de ne jamais revoir cet homme... jusqu’au lendemain, lorsqu’il découvre le fiancé du mariage arrangé de son frère.\n\nLe prince Audric ne veut pas d’un mariage politique sans amour, mais il est prêt à tout pour son royaume. Sa dernière nuit d’abandon était une faiblesse... et une terrible erreur. Corin est doux, magnifique, et le voit comme personne ne l’a jamais vu.\n\nMais Audric ne peut plus jamais le toucher, car Corin est aussi le jeune frère de son fiancé. Leur proximité forcée devient une torture, d’autant plus que Corin pourrait être la clé pour démêler un complot menaçant ses fiançailles...\nEt qu’il continue de s’évanouir dans les bras du prince.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Forced Proximity",
+        "Arranged Marriage",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Les Héritiers d'Alantha",
+        "tome": "Tome 3",
+        "anneeParution": "2026"
+      },
+      "serie": "Les Héritiers d'Alantha",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-clan-bennett-tome-1-le-chant-du-loup",
+      "titre": "Le Clan Bennett, tome 1 : Le Chant du loup",
+      "auteur": "T. J. Klune",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/51/a7/60/51a76009-9593-05d5-03da-cf337259ec74/9782375741382.jpg/600x900bb.jpg",
+      "resume": "Ox a douze ans quand son père quitte le foyer familial en lui disant qu’il ne vaut rien et que les gens ne le comprendront jamais. Il en a seize lorsqu’il rencontre Joe Bennett dont la famille vient d’emménager dans la maison au bout du chemin.\n\nJoe, qui parle, parle, parle. Qui parle comme il ne l’avait plus fait depuis presque deux ans. La vie d’Ox change du jour au lendemain, car les Bennett accueillent à bras ouverts cet adolescent solitaire au sein de leur famille. De leur clan. De leur meute.\n\nDès lors, Ox n’est plus seul et s’épanouit auprès de Joe et de ses frères. Mais il sent que des choses lui échappent : des secrets qu’on lui cache, des dangers dont on veut le protéger. Des secrets rouge Alpha, orange Bêta, violet Oméga.\n\nDes dangers surgis du passé et qui menacent désormais tout le clan Bennett...",
+      "editeur": "MxM Bookmark",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Friends to Lovers",
+        "Slow Burn",
+        "Soulmates",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Le Clan Bennett",
+        "tome": "Tome 1",
+        "anneeParution": "2025"
+      },
+      "serie": "Le Clan Bennett",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "le-clan-bennett-tome-2-le-chant-du-corbeau",
+      "titre": "Le Clan Bennett, tome 2 : Le Chant du corbeau",
+      "auteur": "T. J. Klune",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e9/c6/dc/e9c6dc2b-9ba2-9b13-26c6-b70674450677/9782375746493.jpg/600x900bb.jpg",
+      "resume": "Gordo Livingstone n'a jamais oublié les leçons gravées dans sa peau. Endurci par la trahison d'une meute qui l'a abandonné, il a cherché le réconfort dans le garage de sa minuscule ville de montagne, se jurant de ne plus jamais s'impliquer dans les affaires des loups.\n\nCela aurait dû être suffisant. Et ça l'a été, jusqu'à ce que les loups reviennent, et avec eux, Mark Bennett. Au final, ils ont affronté la bête ensemble en tant que meute… et ont gagné. Aujourd'hui, un an plus tard, Green Creek a retrouvé son calme après la mort de Richard Collins ; Gordo se retrouve une fois de plus mage du clan Bennett et lutte constamment pour ignorer Mark et le chant qui résonne entre eux.\n\nMais le temps vient à manquer. Quelque chose arrive. Et cette fois-ci, cela vient de l'intérieur. Certains liens, peu importe leur force, étaient faits pour être brisés.",
+      "editeur": "MxM Bookmark",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Second Chance",
+        "Found Family",
+        "Slow Burn",
+        "Soulmates",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Le Clan Bennett",
+        "tome": "Tome 2",
+        "anneeParution": "2025"
+      },
+      "serie": "Le Clan Bennett",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "le-clan-bennett-tome-3-le-chant-du-coeur",
+      "titre": "Le Clan Bennett, tome 3 : Le Chant du cœur",
+      "auteur": "T. J. Klune",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d9/71/94/d971948d-76b0-25de-ff4e-3f2f8e194c1c/9782375749722.jpg/600x900bb.jpg",
+      "resume": "Tout ce que Robbie Fontaine a toujours voulu, c’est un endroit où être à sa place.\n\nAprès la mort de sa mère, il passe de meute en meute, tissant des liens temporaires afin de ne pas devenir sauvage. Cela lui suffit – jusqu’à ce qu’il reçoive une convocation du bastion des loups de Caswell dans le Maine. La vie en tant que fidèle second de Michelle Hughes – l’Alpha suprême – enseigne à Robbie – devenu l’ami proche d’un gentil vieux mage – ce que cela signifie de faire partie d’une meute, d’avoir une famille. Mais lorsque Michelle envoie Robbie en mission sur le terrain, il finit par remettre en question le lieu où il a trouvé sa place et tout ce qu’on lui a dit.\n\nDes rumeurs de loups traîtres et de magie sauvage abondent... mais qui sont les traîtres et qui sont les trahis ? Plus que tout, Robbie a faim de réponses et de vérité. Bientôt, tout volera en éclat.",
+      "editeur": "MxM Bookmark",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Soulmates",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Le Clan Bennett",
+        "tome": "Tome 3",
+        "anneeParution": "2025"
+      },
+      "serie": "Le Clan Bennett",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
     }
   ]
 }

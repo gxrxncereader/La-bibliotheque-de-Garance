@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "misAJourLe": "2026-12-13",
+  "misAJourLe": "2026-12-14",
   "taxonomie": {
     "genres": [
       "High Fantasy",
@@ -33211,6 +33211,1250 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
+    },
+    {
+      "id": "la-passeuse-de-mots-tome-1-la-passeuse-de-mots",
+      "titre": "La Passeuse de mots, tome 1 : La Passeuse de mots",
+      "auteur": "Alric & Jennifer Twice",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/29/a8/c229a847-4b0c-2d77-6037-bd75f7f02918/9782017146612-001-x.jpeg/600x900bb.jpg",
+      "resume": "Dans le royaume de Hélios, les mots ont un pouvoir. Celui de créer, d’équilibrer, puis de détruire le monde. Lorsqu’on les prononce, aucun retour en arrière n’est possible.\n\nArya, une jeune fille de la capitale, est passionnée de livres. Elle en dévore chaque mot. Mais elle est loin de se douter qu’elle est la clé pour sauver son royaume, le seul qui ait restreint l’utilisation de la magie grâce à un traité. Un traité qui ne plaît pas aux rebelles, prêts à tout pour l’éradiquer.\n\nÀ l’aube des changements qui s’annoncent, les Mots se réveillent pour établir l’ordre dans le chaos, la vérité dans l’illusion.\nIls attendent leur Appel. Celui de la Passeuse de Mots.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "La Passeuse de mots",
+        "tome": "Tome 1",
+        "anneeParution": "2021"
+      },
+      "serie": "La Passeuse de mots",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "la-passeuse-de-mots-tome-2-l-oeil-de-verite",
+      "titre": "La Passeuse de mots, tome 2 : L'Œil de vérité",
+      "auteur": "Alric & Jennifer Twice",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/99/41/30/9941309b-2cf3-5c64-deb5-ec15d2f06023/9782017146834-001-x.jpeg/600x900bb.jpg",
+      "resume": "La Cité Immergée n’aura pas laissé Arya et ses compagnons indemnes. De retour sur le Narcisse, convaincue par les deux nouveaux pouvoirs qui lui ont été délivrés, Arya croit plus que jamais à ce lien indéfectible qui relie tous ceux qui l’accompagnent sur son chemin et à l’espoir qui grandit chaque jour de retrouver les héritiers d’Hélianthe et sa famille. Pourtant, une toute autre réalité s’impose à elle. Celle d'un détour inévitable parmi les dunes brûlantes du désert, d'une traversée dans le temps et de la découverte d'âmes aimantes prêtes à braver les interdits. La menace des soldats de Verre, quant à elle, se répand comme du venin sur les terres d'Hélios et le danger s'accroît de jour en jour. Arya le sait, les liens du cœur et de la vérité scelleront son destin de Passeuse de Mots à jamais.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "La Passeuse de mots",
+        "tome": "Tome 2",
+        "anneeParution": "2021"
+      },
+      "serie": "La Passeuse de mots",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "la-passeuse-de-mots-tome-3-la-memoire-de-la-lune",
+      "titre": "La Passeuse de mots, tome 3 : La Mémoire de la lune",
+      "auteur": "Alric & Jennifer Twice",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/bb/18/fd/bb18fd59-1789-03e1-df4a-370b5bfa805d/9782017169765-001-x.jpeg/600x900bb.jpg",
+      "resume": "La vérité aura exigé maints sacrifices, mélange de sang et d’encre.\nSuite à l’affrontement au château d’Hélianthe, Arya et ses compagnons sont marqués par la perte, mais le voile de l’illusion s’est enfin levé. Ensemble, ils continuent de fuir et traversent une nouvelle Frontière. Là-bas, la lune est reine et les souvenirs recèlent de très nombreux et anciens secrets. À Archelune, la Passeuse de Mots n’a jamais été aussi proche de sa propre histoire et de la mémoire de ses prédécesseurs. Chaque révélation changera son âme et la nature profonde et spirituelle de sa quête.\nPlus que jamais, Arya va devoir comprendre ce qu’elle est, ce qu’on attend d’elle, et se battre. Contre les Miasmes, ses émotions, contre des ennemis de plus en plus sombres, ses propres démons et ceux des autres, et les obscurs desseins de l’Eidolôn. Pour discerner le vrai du faux, elle devra se fier à la loyauté de ses compagnons et de ses nouveaux alliés, prêts à lui prêter allégeance et croire en elle pour soigner les maux d’Hélios.\nLe voyage continue dans un royaume dangereux et brisé, où tout peut arriver. Le meilleur comme le pire. La cendre ou la poussière d’étoiles.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique",
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "La Passeuse de mots",
+        "tome": "Tome 3",
+        "anneeParution": "2022"
+      },
+      "serie": "La Passeuse de mots",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "la-passeuse-de-mots-tome-4-les-larmes-du-saule",
+      "titre": "La Passeuse de mots, tome 4 : Les Larmes du Saule",
+      "auteur": "Alric & Jennifer Twice",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e5/e1/fd/e5e1fdf8-a3ce-3d2c-40d8-60528fe5feb0/9782017203179-001-x.jpeg/600x900bb.jpg",
+      "resume": "Tandis que la résistance s'arme sous la bannière de la Passeuse de Mots, une pression grandissante pèse sur les épaules d'Arya.\nEn route vers la ville pervertie de Palladium, elle et ses compagnons s’approchent au plus près des machinations d'AÏdan... jusqu’à découvrir que le chaos, à l’instar des cristaux, possède bien des facettes.\nLe destin de la Passeuse de Mots continue de s’écrire pour les cœurs qui résonnent au nom de la liberté.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique",
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "La Passeuse de mots",
+        "tome": "Tome 4",
+        "anneeParution": "2024"
+      },
+      "serie": "La Passeuse de mots",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "la-passeuse-de-mots-prequel-la-legende-d-hellebore",
+      "titre": "La Passeuse de mots : Préquel – La Légende d'Hellébore",
+      "auteur": "Alric & Jennifer Twice",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/fc/94/e2/fc94e22f-207a-75b2-7194-20f8b3cbaca0/9782017219408-001-x.jpeg/600x900bb.jpg",
+      "resume": "De Hélianthe à Hellébore en passant par les dunes de Sol’Zar, l’heure est aux célébrations. À travers tout le royaume, des bougies étincellent derrière chaque fenêtre en hommage à la jeune Sydän. Créature esseulée, née du frimas et des épines glacées du rejet, sa venue réchauffe les êtres solitaires, illumine les foyers et rassemble les âmes. Entrez dans la légende d'Hellébore, forgée bien avant les Mots. Accueillez sa flamme, porteuse d’espoir et de magie, celle qui brûle dans les cœurs inconnus, liés par un même destin.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "La Passeuse de mots",
+        "tome": "Préquel",
+        "anneeParution": "2023"
+      },
+      "serie": "La Passeuse de mots",
+      "tome": 0,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "fleurs-d-oko-livre-1",
+      "titre": "Fleurs d'Oko, livre 1",
+      "auteur": "Laëtitia Danae",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/a3/aa/66/a3aa66d2-a847-97bc-c86f-781ffb4188a3/9782017190325-001-x.jpeg/600x900bb.jpg",
+      "resume": "Dans le royaume de Sangaré, la magie est réservée aux hommes. Mais Oko est une jeune femme spéciale : elle parle le Langage des fleurs. Quand elle apprend que le grand sorcier Soumaoro, envoûteur à la Cour, cherche un aspirant, Oko s’enfuit pour tenter sa chance et accéder à un monde meilleur.\nSélectionnée et emmenée au palais d’Ivoire, Oko déchante. La jeune magicienne n’est pas la seule à posséder un don unique. Au total, vingt candidats, filles et garçons, ont été réunis pour participer à quatre cycles dans lesquels\nchacun devra apprendre à maîtriser les quatre magies ancestrales. Jusqu’à ce qu’il n’en reste qu’un. Le successeur.\n\nEntre magie, compétition, intrigues à la cour, ruses et coups bas, à qui Oko pourra t-elle se fier dans sa quête d’émancipation ?",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Botanique",
+        "Épique"
+      ],
+      "geographie": [
+        "Afrique de l'Ouest"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Fleurs d'Oko",
+        "tome": "Tome 1",
+        "anneeParution": "2023"
+      },
+      "serie": "Fleurs d'Oko",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "fleurs-d-oko-livre-2",
+      "titre": "Fleurs d'Oko, livre 2",
+      "auteur": "Laëtitia Danae",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/0a/91/eb/0a91eb45-3810-ae33-50ea-aa7080b1b8f5/9782017190370-001-x.jpeg/600x900bb.jpg",
+      "resume": "Éprouvée par la Brousse et par une trahison inattendue, Oko est envoyée à Merveille, la cité des Mutilés et des Fous. Là-bas, la magie bouillonne aussi fort que la révolte gronde dans le cœur de la jeune magicienne. Mais de nouvelles révélations viennent remettre en question tout ce qu’elle pensait savoir. À qui peut-elle désormais se fier ? Dans un monde en souffrance et soumis aux affres d’une mystérieuse entité ivre de vengeance, Oko n’aura d’autre choix que de s’abandonner tout entière sur l’autel du sacrifice si elle souhaite sauver le royaume de Sangaré.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Botanique",
+        "Épique"
+      ],
+      "geographie": [
+        "Afrique de l'Ouest"
+      ],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Fleurs d'Oko",
+        "tome": "Tome 2",
+        "anneeParution": "2023"
+      },
+      "serie": "Fleurs d'Oko",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "allunia-tome-1",
+      "titre": "Allunia, tome 1",
+      "auteur": "Tiphs",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c1/e9/1b/c1e91b9b-91e8-afbc-f3d0-f49b790fde65/cover.jpg/600x900bb.jpg",
+      "resume": "Enfermée dans une vie vide de sens, Leah cherche encore sa voie. Une chose est sûre : elle n’aurait jamais songé à mourir foudroyée.\n\nSauf que voilà, elle est bel et bien morte. À moins que ce ne soit un peu plus compliqué ?\n\nNouveau départ. Tout se bouscule. Traquée, embarquée par un groupe de rebelles, elle n’a d’autre choix que de se joindre à eux et de prêter allégeance à leur énigmatique leader, Zam.\n\nBienvenue sur Allunia où magie ancestrale et nouvelle technologie se côtoient intimement et où les âmes tendent à recéler de mystérieux pouvoirs qui, mal utilisés, engendrent de terribles conséquences.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dystopie",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Allunia",
+        "tome": "Tome 1",
+        "anneeParution": "2021"
+      },
+      "serie": "Allunia",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "allunia-tome-2",
+      "titre": "Allunia, tome 2",
+      "auteur": "Tiphs",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ee/29/05/ee2905cb-01e5-0a65-7546-d1395bd9368f/cover.jpg/600x900bb.jpg",
+      "resume": "Quatre mois ont passé.\n\nLa rébellion doit se réorganiser pour préparer un plan d’attaque contre le Grand Oracle.\n\nMalgré la prudence excessive du nouveau commandement, Leah reste focalisée sur ses objectifs : tuer Kahini quoi qu’il lui en coûte. Briser le joug de l’Allégeance. Terminer le travail de Zam.\n\nOr, dans quelques semaines aura lieu la cérémonie annuelle du Chant des Âmes, l’occasion parfaite pour accomplir cette vengeance. Mais s’il y avait plus ? Si ses cauchemars cherchaient à la prévenir d’une catastrophe imminente ?\n\nDes vestiges d’une civilisation oubliée aux légendaires amélys antiques, Leah devra démêler les fils du destin, tout en prenant garde de ne pas s’y retrouver piégée, car le prix à payer pour sauver Allunia pourrait bien s’avérer plus lourd que prévu.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dystopie",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Allunia",
+        "tome": "Tome 2",
+        "anneeParution": "2022"
+      },
+      "serie": "Allunia",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "elles-et-le-feu-tome-2-elles-et-la-cendre",
+      "titre": "Elles et le Feu, tome 2 : Elles et la Cendre",
+      "auteur": "Alice Doublier",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9b/e9/a3/9be9a3f2-1e8c-66cf-fa4f-25fd0cbd19b6/9782017260479-001-x.jpeg/600x900bb.jpg",
+      "resume": "Depuis la bataille entre Kapall et Scio, la menace d'une guerre gronde dans les royaumes unifiés.\n\nAlyhia, rongée par la culpabilité d'être la raison de ce chaos, meurt d'envie d'offrir la victoire à son camp. Mais parviendra-t-elle à trouver la solution sans trahir ses alliés ?\nEfia, perdue entre des vents contraires, ne sait plus à qui se fier. Doit-elle continuer sur le sinistre chemin qu'elle a emprunté ou tourner le dos à la seule famille qui lui reste ?\nEnfin, Sybil n'a aucun regret et souhaite protéger Alyhia jusqu'au bout. Mais qu'en est-il de ces sombres sentiments qui viennent entacher son idylle ? Et si la guerre lui faisait perdre bien plus que ce qu'elle craignait ?\n\nLes trois jeunes femmes devront redoubler de courage pour affronter ce qui les attend, mais le destin du continent se joue autant sur le champ de bataille que dans les affres de leurs cœurs, et aucune d'elle n'en sortira indemne.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Epic Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Elles et le Feu",
+        "tome": "Tome 2",
+        "anneeParution": "2025"
+      },
+      "serie": "Elles et le Feu",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "le-tribut-des-dieux-tome-1-octavia",
+      "titre": "Le Tribut des dieux, tome 1 : Octavia",
+      "auteur": "Bleuenn Guillou",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/24/cf/e3/24cfe3cc-badc-5d71-de60-088ba29e14fd/9782017169727-001-x.jpeg/600x900bb.jpg",
+      "resume": "Qu’ils renaissent de mes mensonges…\nDans ce monde où les magiciens sont élus par les dieux, on croit ces derniers immortels. Il n’en est rien : tous les cent ans, chaque dieu choisit l’héritier qui prendra sa place. Une lutte intestine oppose ceux qui ambitionnent l'immortalité et ceux qui la proscrivent… Loin de ce combat, Octavia fait sa rentrée à l’Académie de magie. Avec une seule idée en tête : trouver un moyen de ressusciter sa famille, morte dans l’incendie qui a détruit leur maison. Et pour cela, elle est prête à tout. Y compris à passer un pacte avec le dieu maya du sacrifice humain et de la guerre. Enfermée dans sa souffrance et obsédée par sa quête, multipliant les mensonges, Octavia ignore les véritables intentions du dieu et les enjeux qui la dépassent…",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Low Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Dark Academia"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Le Tribut des dieux",
+        "tome": "Tome 1",
+        "anneeParution": "2022"
+      },
+      "serie": "Le Tribut des dieux",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "le-tribut-des-dieux-tome-2-tahirah",
+      "titre": "Le Tribut des dieux, tome 2 : Tahirah",
+      "auteur": "Bleuenn Guillou",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/9f/a2/859fa240-7db7-5507-d63d-0de6ace2fd0c/9782017169741-001-x.jpeg/600x900bb.jpg",
+      "resume": "Depuis quinze ans et la révélation de la mortalité des dieux, les magiciens s’affrontent au sein de tournois dans le but de succéder aux dieux et déesses. Cette année, c’est au tour de Tahira de faire partie des prétendants. Dotée de la magie du corps, elle ne reculera devant rien pour gagner ses épreuves. Si elle y parvient, elle prendra la place de Sekhmet, déesse du panthéon égyptien. Mais contrairement à ses concurrents, il semblerait que les desseins de la jeune magicienne soient plus sombres que ce qu’elle laisse croire…\nPour elle, l’heure est venue d’anéantir les dieux.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Low Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Mythologie égyptienne",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Le Tribut des dieux",
+        "tome": "Tome 2",
+        "anneeParution": "2022"
+      },
+      "serie": "Le Tribut des dieux",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-ville-sans-vent-livre-1",
+      "titre": "La Ville sans vent, livre 1",
+      "auteur": "Éléonore Devillepoix",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/2e/2e/91/2e2e91d6-1383-5008-34a4-db3a2c9d519e/9782017109952-001-x.jpeg/600x900bb.jpg",
+      "resume": "A dix-neuf ans, Lastyanax termine sa formation de mage et s’attend à devoir gravir un à un les échelons du pouvoir, quand le mystérieux meurtre de son mentor le propulse au plus haut niveau d’Hyperborée.\nSon chemin, semé d’embûches politiques, va croiser celui d ‘Arka, une jeune guerrière à peine arrivée en ville et dotée d’un certain talent pour se sortir de situations périlleuses. Ca tombe bien, elle a tendance à les déclencher…\nLui recherche l’assassin de son maître, elle le père qu’elle n’a jamais connu. Lui a un avenir. Elle un passé.\nPour déjouer les complots qui menacent la ville sans vent, ils vont devoir s’apprivoiser.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Found Family",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "La Ville sans vent",
+        "tome": "Tome 1",
+        "anneeParution": "2020"
+      },
+      "serie": "La Ville sans vent",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "la-ville-sans-vent-livre-2-la-fille-de-la-foret",
+      "titre": "La Ville sans vent, livre 2 : La Fille de la forêt",
+      "auteur": "Éléonore Devillepoix",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/12/49/d2/1249d202-0491-b348-25aa-56663dab08cd/9782017110019-001-x.jpeg/600x900bb.jpg",
+      "resume": "Alors que le froid s’abat sur Hyperborée, Lastyanax et Arka sont séparés. Le jeune mage a laissé derrière lui famille et amis pour se lancer à la recherche de sa disciple, partie retrouver ses racines loin du nord.\nPendant ce temps, la conquête de la cité semble à portée de main pour le maître des lémures. Mais les projets mortifères de ses supérieurs vont faire vaciller ses plans…\nParmi ces êtres aux destins entrelacés, qui prendra la tête de la ville sans vent ?",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Grumpy / Sunshine"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "La Ville sans vent",
+        "tome": "Tome 2",
+        "anneeParution": "2020"
+      },
+      "serie": "La Ville sans vent",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "aether-dreams-tome-1-gardienne-de-l-ether",
+      "titre": "Aether Dreams, tome 1 : Gardienne de l'Éther",
+      "auteur": "Hayden Deterra",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/12/de/42/12de42b5-d266-04ee-8411-c8460f887488/9782017219477-001-x.jpeg/600x900bb.jpg",
+      "resume": "Amnésique et perdue au milieu de la nature, Hayden est plus seule que jamais. L'unique chose qui la relie à son passé est un étrange collier qu'elle portait autour du cou à son réveil dans la forêt. De mystérieuses énergies semblent habiter son pendentif et, au contact de ses émotions, les pierres se mettent à briller, comme si elles prenaient vie. Alors qu'elle tente de s'acclimater tant bien que mal à son nouveau quotidien, Hayden fait la rencontre de Leigh, un jeune homme aussi énigmatique qu'envahissant, qui semble savoir exactement qui elle est. À ses côtés, Hayden se retrouve plongée dans un monde tissé de magie et de dangers dans lequel elle est la peut-être la clé... Jusqu'où sa quête d'identité la mènera-t-elle ?",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Aether Dreams",
+        "tome": "Tome 1",
+        "anneeParution": "2023"
+      },
+      "serie": "Aether Dreams",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "yenni-la-promise-du-dragon",
+      "titre": "Yenni, la promise du dragon",
+      "auteur": "Nandi Taylor",
+      "couverture": "https://media.hachette.fr/imgArticle/HACHETTEROMANS/2022/9782017195856-001-X.jpeg?source=web&v=045e6de71e4a22e0e8734475b98dfa82",
+      "resume": "LIÉS PAR LE DESTIN. SÉPARÉS PAR LE DEVOIR. Quand son père, le valeureux chef de la tribu Yirba, tombe grièvement malade, la princesse Yenni se lance dans une périlleuse quête à la recherche d’un remède miracle. Son voyage la mène jusqu’à l’empire Cresh, dans l’intransigeant Institut des Arts magiques. Sur ces terres inconnues, la jeune femme pourra compter sur son intelligence, sa force et ses runes sacrées, l’essence-même de sa magie, pour mener à bien sa mission. Mais tout bascule quand Yenni fait la rencontre de Weysh. Mi-homme, mi-dragon, cet être aussi exaspérant que fascinant ne cesse de la troubler. Et de clamer à qui veut l’entendre que Yenni est sa Promise, celle que le destin aurait placée sur son chemin. Malgré ses réticences, la princesse va devoir s’allier à Weysh pour avancer, quitte à lutter contre son attirance pour le dragon qui, jour après jour, devient plus forte.",
+      "editeur": "Hachette Romans",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Slow Burn",
+        "Enemies to Lovers",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
+        "Afrique de l'Ouest"
+      ],
+      "creatures": [
+        "Dragons",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Roman indépendant",
+        "tome": "One-shot",
+        "pages": 480,
+        "anneeParution": "2023"
+      },
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "grisha-tome-1",
+      "titre": "Grisha, tome 1",
+      "auteur": "Leigh Bardugo",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5c/b3/c4/5cb3c464-b0fa-bda4-8364-2969da607865/9782745997074-001-x.jpeg/600x900bb.jpg",
+      "resume": "OMBRE. GUERRE. CHAOS.\nUn royaume envahi par les ténèbres.\nUne élite magique qui se bat sans relâche contre ce mal.\nDes citoyens envoyés en pâture aux créatures qui peuplent le Shadow Fold.\nParmi eux : Alina Starkov.\nESPOIR. DESTINÉE. RENOUVEAU.\nL'avenir de tous repose sur les épaules d'une orpheline qui ignore tout de son pouvoir.\nL'Invocatrice de lumière.",
+      "editeur": "Le Livre de Poche Jeunesse",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Friends to Lovers",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "geographie": [
+        "Europe de l'Est & Slave"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Grisha",
+        "tome": "Tome 1",
+        "anneeParution": "2017"
+      },
+      "serie": "Grisha",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "grisha-tome-2",
+      "titre": "Grisha, tome 2",
+      "auteur": "Leigh Bardugo",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/6d/41/a2/6d41a257-2172-b8ec-c1d8-2cf6bdbda93a/9782745999795-001-x.jpeg/600x900bb.jpg",
+      "resume": "\" Je suis l'Invocatrice de lumière. Et je suis votre dernière chance. \"\n\nDÉVOTION. REMORDS. MARTYR.\n\nUn pays déchiré par la guerre civile.\nUne jeune femme idolâtrée, rongée par ses propres pouvoirs.\nUn corsaire flamboyant et mystérieux.\nUn soldat renégat, en proie aux doutes.\nUne menace grandissante. Un danger imminent.\n\nRÉSISTANCE. POUVOIR. SACRIFICE.\n\nPour s'opposer au Darkling, Alina devra explorer ses propres ténèbres. Au risque d'y perdre sa lumière.",
+      "editeur": "Le Livre de Poche Jeunesse",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "geographie": [
+        "Europe de l'Est & Slave"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Grisha",
+        "tome": "Tome 2",
+        "anneeParution": "2018"
+      },
+      "serie": "Grisha",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "grisha-tome-3",
+      "titre": "Grisha, tome 3",
+      "auteur": "Leigh Bardugo",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/82/cb/57/82cb5783-176e-90e8-084b-49c5818e7a05/9782408000882-001-x.jpeg/600x900bb.jpg",
+      "resume": "\" Et je devins une lame.\"\n\nMANIPULATION. PARJURE. TRAQUE.\n\nUn royaume au bord du chaos.\nUn tyran sur un trône d'ombre.\nUne sainte sans pouvoirs.\nSans alliés. Sans armée.\nLe combat final de la lumière contre les ténèbres.\n\nAMOUR. LOYAUTÉ. DÉLIVRANCE.\n\nLe salut de Ravka mérite-t-il tous les sacrifices ?\nSeule l'Invocatrice de lumière en décidera.",
+      "editeur": "Le Livre de Poche Jeunesse",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "geographie": [
+        "Europe de l'Est & Slave"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Grisha",
+        "tome": "Tome 3",
+        "anneeParution": "2018"
+      },
+      "serie": "Grisha",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "six-of-crows-tome-1",
+      "titre": "Six of Crows, tome 1",
+      "auteur": "Leigh Bardugo",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d7/55/ff/d755ffe1-36e5-5bc2-a8d8-f3bfeb46b8e5/9782745984401-001-x.jpeg/600x900bb.jpg",
+      "resume": "KAZ. INEJ. WYLAN\n\nUn voleur exceptionnel surnommé \"Dirtyhands\".\nUne espionne défiant les lois de la gravité.\nUn fugueur des beaux quartiers.\nUn tireur d'élite accro au jeu.\nUn soldat assoiffé de vengeance.\nUne Grisha aux pouvoirs exceptionnels.\n\nJESPER. MATTHIAS. NINA.\n\nEnsemble, ils peuvent sauver leur monde de la destruction... s'ils ne s'entretuent pas avant.\n\nLe prisonnier à enlever est l'inventeur de la \"Jurda parem\", une drogue multipliant sans limites le pouvoir des Grishas tout en les rendant soumis et dépendants. Kaz décide donc de réunir une équipe aux talents exceptionnels :\n- Inej, espionne hors pair alias le Spectre,\n- Matthias, soldat druskelle dévoré par sa haine des Grishas,\n- Nina, ancienne guerrière de l'armée grisha,\n- Wylan, escamoteur débutant, fugueur et otage volontaire,\n- Jesper, tireur d'élite qui parierait sa vie pour le goût du jeu.\n\nCes coéquipiers malgré eux feront face à un enchaînement effréné d'épreuves : libérer Matthias d'Hellgate, faire face aux gangs rivaux prêts à les doubler, survivre à l'explosion de leur navire et surtout s'infiltrer dans l'imprenable cité des glaces !",
+      "editeur": "Le Livre de Poche Jeunesse",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Steampunk",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Six of Crows",
+        "tome": "Tome 1",
+        "anneeParution": "2016"
+      },
+      "serie": "Six of Crows",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "six-of-crows-tome-2",
+      "titre": "Six of Crows, tome 2",
+      "auteur": "Leigh Bardugo",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/6a/95/a9/6a95a94a-a614-6e6f-b851-7075b9233d36/9782745989864-001-x.jpeg/600x900bb.jpg",
+      "resume": "VENGEANCE. COMPLOT. TRAHISON.\n\nUne mission sépare Kaz et ses complices de la liberté.\nUne mission pour survivre devenir riches et obtenir la gloire.\nUne mission au cours de laquelle tout Ketterdam se dresse contre eux.\nVIOLENCE. ALLIANCE. RÉDEMPTION.\n\nUne partie mortelle. Six destins.\nQuand les dés sont truqués, ils changent les règles du jeu...",
+      "editeur": "Le Livre de Poche Jeunesse",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Steampunk",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Six of Crows",
+        "tome": "Tome 2",
+        "anneeParution": "2017"
+      },
+      "serie": "Six of Crows",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "king-of-scars-tome-1",
+      "titre": "King of Scars, tome 1",
+      "auteur": "Leigh Bardugo",
+      "couverture": "https://media.hachette.fr/imgArticle/LIVREDEPOCHEJEUNESSE/2023/9782017881292-001-X.jpeg?source=web&v=91f43ea3966a1dc1f891820d4b9e8848",
+      "resume": "Nikolai, le jeune roi de Ravka, a déjà tout d'un souverain de légende : adulé par son peuple, respecté par la noblesse, il est également craint par ses ennemis. Or, Nikolai cache un terrible secret. Victime d'une malédiction, le monarque se transforme chaque nuit en une créature monstrueuse que seuls quelques Grishas - une caste adepte de la Petite Science - semblent pouvoir maîtriser. Hélà, les ténèbres qui l'habitent sont de plus en plus fortes, et Nikolai craint de devenir un monstre pour toujours. Résolu à combattre le mal qui le ronge, il décide de partir en quête de réponses dans un lieu où règne la plus sombre des magies.",
+      "editeur": "Le Livre de Poche Jeunesse",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Dark Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "geographie": [
+        "Europe de l'Est & Slave"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres",
+        "Démons & Anges"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "King of Scars",
+        "tome": "Tome 1",
+        "pages": 528,
+        "anneeParution": "2023"
+      },
+      "serie": "King of Scars",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "king-of-scars-tome-2",
+      "titre": "King of Scars, tome 2",
+      "auteur": "Leigh Bardugo",
+      "couverture": "https://media.hachette.fr/imgArticle/LIVREDEPOCHEJEUNESSE/2023/9782017240235-001-X.jpeg?source=web&v=4882947c8106db2ed3622086d4422103",
+      "resume": "LE ROI DÉMON Ravka est encerclé d’ennemis et Nikolai a réveillé un fléau ancestral dévorant tout sur son passage. Et si pour sauver son royaume, le jeune monarque devait faire appel aux ténèbres qui sommeillent en lui ? LA FILLE DES TEMPÊTES Zoya Nazyalensky, générale de la Seconde Armée, détient de nouveaux pouvoirs extraordinaires. Seront-ils suffisants pour faire d’elle l’arme dont son pays a désespérément besoin ? LA REINE DES SANGLOTS Sous une fausse identité, Nina s’est infiltrée au plus près du pouvoir ennemi, en plein territoire fjerdan. Les motivations de l’espionne n’iraient-elles pas bien au-delà du simple patriotisme ? UN ROI. UNE GÉNÉRALE. UNE ESPIONNE. Trois destins capables de façonner l’avenir d’un pays. Ou d’en provoquer la chute.",
+      "editeur": "Le Livre de Poche Jeunesse",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Dark Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "geographie": [
+        "Europe de l'Est & Slave"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres",
+        "Démons & Anges"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "King of Scars",
+        "tome": "Tome 2",
+        "pages": 592,
+        "anneeParution": "2023"
+      },
+      "serie": "King of Scars",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "red-queen-tome-1-red-queen",
+      "titre": "Red Queen, tome 1 : Red Queen",
+      "auteur": "Victoria Aveyard",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/93/73/4a/93734aee-840e-04a1-cee2-05fddde83b74/9782017241935-001-x.jpeg/600x900bb.jpg",
+      "resume": "Mare Barrow, dix-sept ans, tente de survivre dans une société qui la traite comme une moins que rien. Quand elle s'avère détenir des pouvoirs magiques dont elle ignorait l'existence, sa vie change du tout au tout. Enfermée dans le palais de la famille royale, promise à un prince, elle va devoir apprendre à déjouer les intrigues de la cour, à maîtriser un pouvoir qui la dépasse, et à reconnaître ses ennemis.",
+      "editeur": "Le Livre de Poche Jeunesse",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dystopie",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Red Queen",
+        "tome": "Tome 1",
+        "anneeParution": "2016"
+      },
+      "serie": "Red Queen",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "red-queen-tome-2-glass-sword",
+      "titre": "Red Queen, tome 2 : Glass Sword",
+      "auteur": "Victoria Aveyard",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b9/51/3b/b9513b11-7734-e7fd-83e9-c67490de8b46/9782017241942-001-x.jpeg/600x900bb.jpg",
+      "resume": "Mare Barrow a le sang rouge, comme la plupart des habitants de Norta. Mais comme les seigneurs de Norta, qui se distinguent par leur sang couleur de l’argent, elle possède un pouvoir extraordinaire, celui de contrôler la foudre et l’électricité. Pour les dirigeants de Norta, elle est une anomalie, une aberration. Une dangereuse machine de guerre. Alors qu’elle fuit la famille royale et Maven, le prince qui l’a trahie, Mare fait une découverte qui change la donne : elle n’est pas seule. D’autres Rouges, comme elle, cachent l’étendue de leurs pouvoirs. Traquée par Maven, Mare fait face à sa nouvelle mission : recruter une armée, rouge et argent. Aussi rouge que l’aube, plus rapide qu’un éclair d’argent. Capable de renverser ceux qui les oppriment depuis toujours.\nMais le pouvoir est un jeu dangereux, et Mare en connaît déjà le prix.",
+      "editeur": "Le Livre de Poche Jeunesse",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dystopie",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Red Queen",
+        "tome": "Tome 2",
+        "anneeParution": "2017"
+      },
+      "serie": "Red Queen",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "red-queen-tome-3-king-s-cage",
+      "titre": "Red Queen, tome 3 : King's Cage",
+      "auteur": "Victoria Aveyard",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/15/88/a3/1588a3b1-e9ff-a61a-615a-d0ed5f400e91/9782017334460-001-x.jpeg/600x900bb.jpg",
+      "resume": "Mare Barrow a échangé sa liberté contre celle de ses amis. Retenue prisonnière par l'homme qu'elle aimait autrefois et désormais roi, elle est dans l'incapacité d'utiliser son pouvoir et subit maintes humiliations et mauvais traitements. Pendant ce temps, la rébellion continue de s'organiser, et d'étendre son influence, plus que jamais décidée à lutter contre l'oppresseur. Mais en l'absence de la faiseuse d'éclairs, qui mènera cette armée au bout de son ambition ?",
+      "editeur": "Le Livre de Poche Jeunesse",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dystopie",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Red Queen",
+        "tome": "Tome 3",
+        "anneeParution": "2018"
+      },
+      "serie": "Red Queen",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "red-queen-tome-4-war-storm",
+      "titre": "Red Queen, tome 4 : War Storm",
+      "auteur": "Victoria Aveyard",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/82/0c/d2/820cd2aa-ab7c-81c3-07f6-85d5d47f5d7d/9782017911029-001-x.jpeg/600x900bb.jpg",
+      "resume": "« N’importe qui peut trahir n’importe qui. » Mare Barrow, Rouge dotée des pouvoirs des Argents, a eu tort de l’oublier. Après Maven, c’est maintenant Cal qui l’abandonne. Alors Mare se jure d’assurer, quoi qu’il lui en coûte, la liberté et la protection des Rouges et des Sangs Neufs. Et pour cela, quoi de mieux que de renverser une fois pour toutes le royaume de Norta ? À commencer par la couronne sur la tête de Maven… Mais personne ne peut gagner seul une guerre : pour unir enfin les Rouges et vaincre Maven, Mare devra choisir avec soin ses alliés, invoquer toute sa puissance et embrasser son destin. Car ce combat les mettra tous à l’épreuve, mais tous ne survivront pas...",
+      "editeur": "Le Livre de Poche Jeunesse",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dystopie",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey",
+        "Second Chance"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Red Queen",
+        "tome": "Tome 4",
+        "anneeParution": "2019"
+      },
+      "serie": "Red Queen",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "ash-princess-tome-1-ash-princess",
+      "titre": "Ash Princess, tome 1 : Ash Princess",
+      "auteur": "Laura Sebastian",
+      "couverture": "https://media.hachette.fr/imgArticle/LIVREDEPOCHEJEUNESSE/2025/9782017119050-001-X.jpeg?source=web&v=d4ce1b6d94ff7935755f95b113417b12",
+      "resume": "Theodosia avait six ans quand son pays a été attaqué, et quand sa mère, la reine du Feu, a été assassinée sous ses yeux. Dix ans ont passé. Dix ans à vivre sous le joug du Kaiser, ses tortures incessantes, son régime de terreur. Dix ans qu’elle n’a pas prononcé son véritable nom. Theodosia s’appelle maintenant Thora, princesse de Cendres. Le jour où le Kaiser la force à exécuter son dernier allié, celui qu’elle voit comme son unique chance de survie, Theodosia ne peut plus ignorer sa rage vengeresse. Elle se lance dans une intrigue où la séduction cache des crimes de sang, où les amitiés ne servent plus qu’à une chose : regagner son pouvoir. Incapable de déterminer à qui elle peut vraiment se fier, Theodosia va apprendre jusqu’où elle est prête à aller pour venger sa mère, regagner son peuple et reprendre son titre de reine.",
+      "editeur": "Le Livre de Poche Jeunesse",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Ash Princess",
+        "tome": "Tome 1",
+        "pages": 528,
+        "anneeParution": "2020"
+      },
+      "serie": "Ash Princess",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "ash-princess-tome-2-lady-smoke",
+      "titre": "Ash Princess, tome 2 : Lady Smoke",
+      "auteur": "Laura Sebastian",
+      "couverture": "https://media.hachette.fr/imgArticle/LIVREDEPOCHEJEUNESSE/2022/9782017134190-001-X.jpeg?source=web&v=2dc8886426953db17932b4bb695cfdbf",
+      "resume": "Le Kaiser a tué la mère de Theodosia quand celle-ci n’était encore qu’une enfant. Après dix ans de torture et de privations, Theodosia s’est relevée, décidée à reprendre sa place de reine. Alors qu’elle vient de fuir la cour du Kaiser, emmenant en otage le prince héritier, la jeune reine du feu fait face à son destin de femme de pouvoir. Évitant les pièges de ses ennemis, elle va devoir fédérer autour d’elle un royaume moribond et éclaté. Mais pour renverser définitivement le Kaiser, Theodosia devra faire appel à sa meilleure arme : son intelligence.",
+      "editeur": "Le Livre de Poche Jeunesse",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Ash Princess",
+        "tome": "Tome 2",
+        "anneeParution": "2021"
+      },
+      "serie": "Ash Princess",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "ash-princess-tome-3-ember-queen",
+      "titre": "Ash Princess, tome 3 : Ember Queen",
+      "auteur": "Laura Sebastian",
+      "couverture": "https://media.hachette.fr/imgArticle/LIVREDEPOCHEJEUNESSE/2022/9782017881339-001-X.jpeg?source=web&v=adfbb5cc492e9d2f569cf4e8b2822e63",
+      "resume": "Prisonnière de l’usurpateur de son trône pendant des années, Theodosia a repris sa liberté, ne renonçant à aucune concession, aucun sacrifice. Pendant des années, on lui a imposé une couronne de cendres, mais c’est bien le feu qui coule dans ses veines, le feu de sa mère, le feu d’Astrée. Aujourd’hui libre, à la tête d’une armée de hors-la-loi, Theodosia n’a qu’une idée en tête : libérer son peuple et reprendre la place qui lui revient de droit. Pour cela, elle devra affronter la nouvelle Kaiserin, et son pouvoir mystérieux. La nouvelle Kaiserin, celle qui a un jour été sa propre sœur.",
+      "editeur": "Le Livre de Poche Jeunesse",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 0,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "serie": "Ash Princess",
+        "tome": "Tome 3",
+        "anneeParution": "2022"
+      },
+      "serie": "Ash Princess",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     }
   ]
 }

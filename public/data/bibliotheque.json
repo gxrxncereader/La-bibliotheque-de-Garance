@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "misAJourLe": "2026-12-14",
+  "misAJourLe": "2026-12-15",
   "taxonomie": {
     "genres": [
       "High Fantasy",
@@ -46960,6 +46960,1335 @@
         "publicCible": "Adulte",
         "isbn": "9782017307341"
       },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-guilde-des-ombres-tome-1-le-don-de-mort",
+      "titre": "La Guilde des Ombres, tome 1 : Le Don de mort",
+      "auteur": "Anna Triss",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/92/f2/46/92f24680-e305-9672-347a-dae7339ba8e5/cover.jpg/600x900bb.jpg",
+      "resume": "« Nous sommes tous destinés au baiser de la Mort. Seuls les dieux sont immortels. »\n\nLa Guilde des Ombres règne sur les rues misérables de Clepsydre, alias la Cité des Vices. Ces assassins elfides sont les bras armés de la déesse de la Mort depuis cinq siècles. Pour accomplir leur œuvre ténébreuse, ils se servent de leurs lames affûtées ainsi que de leurs Dons surnaturels.\n\nEn ce jour, la Guilde des Ombres accueille une nouvelle recrue dans ses souterrains. Pour la première fois de l’histoire de Terreflamme, une enfant humaine est pressentie pour devenir une Ombre.\n\nSi elle échoue à embrasser cette voie, la Mort viendra réclamer son dû.",
+      "editeur": "Pocket",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn",
+        "Found Family",
+        "Age Gap"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Guilde des Ombres",
+        "tome": "1",
+        "anneeParution": "2021",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "La Guilde des Ombres",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-guilde-des-ombres-tome-2-la-grande-traque",
+      "titre": "La Guilde des Ombres, tome 2 : La Grande Traque",
+      "auteur": "Anna Triss",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/71/62/52/71625212-012a-d426-9a54-b32d5e583497/cover.jpg/600x900bb.jpg",
+      "resume": "« Nous sommes tous destinés au baiser de la Mort. Seuls les dieux sont immortels. »\n\nSanguine ne ressemble à aucune autre. Elle peut tuer par simple contact.\nSes liens avec Faucheur deviennent plus intimes que jamais, mais les évènements se compliquent pour la jeune femme. Les complots politiques, comme les desseins des dieux, paraissent se resserrer autour de sa gorge, telle une corde sinueuse.\n\nEt si sa destinée n'était pas seulement de devenir une Ombre prodigieuse ?",
+      "editeur": "Pocket",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn",
+        "Found Family",
+        "Age Gap"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Guilde des Ombres",
+        "tome": "2",
+        "anneeParution": "2021",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "La Guilde des Ombres",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-guilde-des-ombres-tome-3-le-don-de-vie",
+      "titre": "La Guilde des Ombres, tome 3 : Le Don de vie",
+      "auteur": "Anna Triss",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/01/b6/7b/01b67b6b-02c1-0902-daee-1c43747d2252/cover.jpg/600x900bb.jpg",
+      "resume": "« Nos choix et nos actes définissent ce que nous sommes. »\n\nSept ans après la Grande Traque qui a signé la destruction spectaculaire de la confrérie des assassins à laquelle elle appartenait, Panama Carswell, l'Ombre exilée de Clepsydre que l'on surnommait autrefois Sanguine, est devenue une mercenaire endurcie. Elle voyage de cité en cité aux côtés de son frère Gorgon et de son ami Menos en louant son épée au plus offrant.\n\nMais depuis plusieurs semaines, des rumeurs de guerre enflent sur le Continent. Une armée gigantesque serait en train de se rassembler dans les montagnes au nord de Terreflamme, et les fantômes du passé de Panama pourraient y être étroitement liés.\n\nLa guerrière pensait avoir définitivement tourné la page par rapport à la Guilde des Ombres, mais il semblerait qu'un commanditaire de sa connaissance ait un dernier contrat d'assassinat à lui proposer, le plus dangereux de toute son existence...",
+      "editeur": "Pocket",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn",
+        "Found Family",
+        "Second Chance"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Guilde des Ombres",
+        "tome": "3",
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "La Guilde des Ombres",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-guilde-des-ombres-tome-4-l-etoile-de-feu",
+      "titre": "La Guilde des Ombres, tome 4 : L'Étoile de Feu",
+      "auteur": "Anna Triss",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/84/61/c8/8461c8a6-73da-8f49-b9b7-9c247b05b413/cover.jpg/600x900bb.jpg",
+      "resume": "« Nos choix et nos actes définissent ce que nous sommes. »\n\nLes tensions s’amplifient.\n\nPour les habitants de Terreflamme, une nouvelle aube est sur le point d’éclore et de bousculer la face du monde à jamais.\n\nCachés depuis des siècles, les dragons émergent de leur tanière afin de participer à cette guerre.\n\nAu cœur du conflit, Panama se découvre un allié improbable : l’Ombre Damnée en personne, dont les secrets réservent d’étranges surprises à la jeune femme. Traqués par leurs ennemis, les compagnons se lancent dans une quête dangereuse avec l’espoir de contrer la gigantesque menace qui plane sur le Continent.\n\nDe son côté, Faucheur recherche les puissantes Reliques Célestes.\n\nIl ne reculera devant rien pour les obtenir.\n\nL’Enfant des Dix Prophéties est en chemin pour accomplir sa destinée... qui pourrait tout faire basculer.",
+      "editeur": "Pocket",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Dragons"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Guilde des Ombres",
+        "tome": "4",
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "La Guilde des Ombres",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "la-guilde-des-ombres-tome-5-la-guerre-celeste",
+      "titre": "La Guilde des Ombres, tome 5 : La Guerre céleste",
+      "auteur": "Anna Triss",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c9/d4/18/c9d418eb-b2f8-2815-f185-19158f6e8046/cover.jpg/600x900bb.jpg",
+      "resume": "« Tombe cent fois. Relève-toi cent fois. N’abandonne jamais. »\n\nPromue Étoile de Feu, Panama mène l’armée elfique sur Terreflamme. Bien que tourmentée par ses doutes, elle s’efforce d’assurer ses fonctions de général et de sceller des alliances militaires.\nSur le plan personnel, ses relations avec Beladyn et Aube ne sont pas toujours simples à gérer.\n\nDans la capitale, Jillia et Enkonan doivent composer avec les exigences de la Ligue Mercantile, qui ne coïncident pas avec leurs valeurs morales.\nSi des complots se trament dans l’ombre du palais, la révolte du peuple gronde de plus en plus fort dans les rues de Clepsydre.\n\nKhamar, quant à lui, continue à déplacer ses pions sur le plateau du jeu avec une redoutable intelligence stratégique, car dans cette Guerre Céleste, conserver un coup d’avance sur ses adversaires devient une question de survie.",
+      "editeur": "Pocket",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Dragons"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Guilde des Ombres",
+        "tome": "5",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "La Guilde des Ombres",
+      "tome": 5,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "la-guilde-des-ombres-tome-6-la-dixieme-prophetie",
+      "titre": "La Guilde des Ombres, tome 6 : La Dixième Prophétie",
+      "auteur": "Anna Triss",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7c/a9/8f/7ca98f6e-5590-a374-1e07-c4434b7b1604/cover.jpg/600x900bb.jpg",
+      "resume": "« Tombe cent fois. Relève-toi cent fois. N’abandonne jamais. »\n\nBeladyn et Aube sont en danger entre les griffes du Seigneur des Ombres.\nPanama est prête à tout pour les sauver, quitte à se constituer prisonnière avec ses Reliques Célestes et à affronter la fureur glaciale de son plus proche ennemi.\n\nDe son côté, plus perdue que jamais, l’Enfant des Dix Prophéties est déchirée entre ses parents.\nLa destinée que la petite fille choisira d’embrasser sera décisive dans la Guerre Céleste.\n\nQui remportera l’ultime partie de Dieux et Dragons ?\nLa Donneuse de mort ou le Donneur de vie ?",
+      "editeur": "Pocket",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Dragons"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Guilde des Ombres",
+        "tome": "6",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "La Guilde des Ombres",
+      "tome": 6,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "le-plus-doux-des-poisons-tome-1-le-plus-doux-des-poisons",
+      "titre": "Le Plus Doux des poisons, tome 1 : Le Plus Doux des poisons",
+      "auteur": "Natalie Mae",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6b/34/fa/6b34fa69-4289-5afa-c5e0-3847845083b3/9782362315619-001-x.jpeg/600x900bb.jpg",
+      "resume": "À seize ans, Zahru a toujours rêvé de quitter sa petite ville natale. Malheureusement, dans un monde régi par la magie, la jeune fille n'en possède qu'une forme très simple, celle de communiquer avec les animaux, qui la condamne à travailler dans les écuries de son père jusqu'à ce que son talent s'épuise.\n\nAlors que le roi relance une tradition ancestrale, une course à travers le désert entre ses héritiers, dont le vainqueur accédera au trône au prix d'un sacrifice humain, un somptueux banquet est organisé au palais. Zahru saisit sa chance de s'y inviter... mais l'innocente escapade tourne à l'erreur fatale. Car la jeune fille attire l'attention des deux princes héritiers et se retrouve au cœur de leur rivalité venimeuse.\n\nSa seule chance d'en revenir et de retrouver sa vie d'avant va être de tenter d'adoucir les individus les plus dangereux du royaume...",
+      "editeur": "Castelmore",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Le Plus Doux des poisons",
+        "tome": "1",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782362315619"
+      },
+      "serie": "Le Plus Doux des poisons",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-plus-doux-des-poisons-tome-2-le-plus-cruel-des-pardons",
+      "titre": "Le Plus Doux des poisons, tome 2 : Le Plus Cruel des pardons",
+      "auteur": "Natalie Mae",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/12/dc/32/12dc3263-fba5-90e8-3204-6c5b3002c3c1/9782362314766-001-x.jpeg/600x900bb.jpg",
+      "resume": "Une jeune fille destinée à régner. Une guerre qui menace. Un allié plus dangereux que tout autre ennemi.\n\nAprès les événements de la Traversée, Zahru s'est juré de ne plus rêver d'aventure. Mais tandis que le prince Jet cherche à éviter la guerre qui menace Orkena, le prince Kasta fait son grand retour, clamant qu'il est le vrai vainqueur et l'héritier. Il porte même la marque divine qui prouve ses dires.\n\nMais il n'est pas le seul... Zahru aussi porte cette marque, qui fait d'elle l'égale de Kasta. Avec Jet et leurs alliés, elle va se lancer dans une course contre la montre pour enrayer l'ascension du prince impitoyable, et l'empêcher de déchaîner des horreurs sans nom dans le but de gagner la guerre.\n\nZahru est prête à tout pour le bien d'Orkena... mais en s'opposant à la brutalité de Kasta, ne risque-t-elle pas de révéler la sienne ?",
+      "editeur": "Castelmore",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Le Plus Doux des poisons",
+        "tome": "2",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782362314766"
+      },
+      "serie": "Le Plus Doux des poisons",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-plus-doux-des-poisons-tome-3-la-plus-tendre-des-trahisons",
+      "titre": "Le Plus Doux des poisons, tome 3 : La Plus Tendre des trahisons",
+      "auteur": "Natalie Mae",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5e/23/a5/5e23a56f-5fc9-c28a-2755-f6810db838ec/9782362314223-001-x.jpeg/600x900bb.jpg",
+      "resume": "Dans la conclusion haletante de cette trilogie, la guerre envahit Orkena... Zahru pourra-t-elle y faire face sans se perdre elle-même ?\n\nForte de la magie divine héritée de son sacrifice, Zahru gouverne seule Orkena. Elle s'apprête à mettre un terme pacifique au conflit historique qui oppose le royaume à Wyrim, mais ses alliés refusent de lui apporter leur soutien si Kasta ne règne pas à ses côtés.\n\nAlors que les pièges et les trahisons poussent Zahru à des stratégies de plus en plus sombres, elle finit par se demander si Kasta n'a pas toujours eu raison ; peut-être la paix n'a-t-elle jamais été une véritable option...\n\nLe salut d'Orkena ne pourra-t-il se gagner que si Zahru devient le monstre dont son peuple a besoin ?",
+      "editeur": "Castelmore",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Le Plus Doux des poisons",
+        "tome": "3",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782362314223"
+      },
+      "serie": "Le Plus Doux des poisons",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "the-bone-season-tome-1-saison-d-os",
+      "titre": "The Bone Season, tome 1 : Saison d'os",
+      "auteur": "Samantha Shannon",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e5/15/b4/e515b444-2059-ba8d-3674-c031dc860644/9782378766221.jpg/600x900bb.jpg",
+      "resume": "2059. Depuis que la République de Scion a pris le contrôle de toute l'Angleterre, être clairvoyant est un crime. Capables de voir et d'interagir avec l'éther, ces « anormaux » sont traqués inlassablement.\n\nPaige fait partie de la pègre et se fait une place grandissante dans le monde du crime. Elle est aussi une marcherêve, capable de s'immiscer dans l'esprit des autres. Après un faux pas, elle est capturée par Scion et envoyée à Oxford, une ville que tous pensaient détruite. Au sein de cette colonie pénitentiaire, les clairvoyants ne sont rien d'autre que les armes d'une guerre séculaire opposant des êtres mystérieux à des monstres assoiffés de sang.\n\nCible de toutes les convoitises, le pouvoir unique de Paige pourrait devenir la clé de sa survie ou l'instrument de son trépas. Quand rien n'a plus de sens, la seule solution semble être de former des alliances inattendues. Mais à quel prix ?",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Dystopie",
+      "tags": [
+        "Low Fantasy",
+        "Urban Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn",
+        "Forced Proximity",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "The Bone Season",
+        "tome": "1",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782378766221"
+      },
+      "serie": "The Bone Season",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "the-bone-season-tome-2-l-ordre-des-mimes",
+      "titre": "The Bone Season, tome 2 : L'Ordre des mimes",
+      "auteur": "Samantha Shannon",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/76/73/8b/76738b49-5f06-8384-549f-d02ababede01/9782378766566.jpg/600x900bb.jpg",
+      "resume": "Paige Mahoney a réussi à s'échapper d'Oxford, mais il s'en est fallu de peu : l'ancienne colonie pénitentiaire est en flammes, et la marcherêve est de retour dans les bas-fonds de Londres, où elle panse ses plaies loin des griffes de Scion et des réph.\n\nQuand Paige est déclarée ennemie numéro 1 de la citadelle, elle ne peut compter que sur les Sept Sceaux, dirigés par le charismatique Dompteur blanc. La malonette pourrait fermer les yeux sur l'étendue du complot qu'elle a découvert et retourner à sa vie d'avant, aux mesquineries et aux coups-bas du monde clandestin.\n\nMais elle a d'autres projets, à commencer par révéler l'existence des réphaïm à tous les voyants. Les anciennes alliances et les nouveaux ennemis pourraient bien permettre à Paige de démanteler les machinations qui gangrènent Londres... au risque de la conduire à sa perte.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Dystopie",
+      "tags": [
+        "Low Fantasy",
+        "Urban Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "The Bone Season",
+        "tome": "2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782378766566"
+      },
+      "serie": "The Bone Season",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "the-bone-season-tome-3-le-chant-se-leve",
+      "titre": "The Bone Season, tome 3 : Le Chant se lève",
+      "auteur": "Samantha Shannon",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2e/06/35/2e063537-d67d-1381-62e4-21304675fc52/9782378766603.jpg/600x900bb.jpg",
+      "resume": "La bataille pour la Couronne de roses s'est achevée dans la trahison et le sang. Toutefois, Paige en est sortie victorieuse, et s'élève au dangereux mais convoité statut de suzeraine de l'ombre. Toujours traquée par ses ennemis, elle doit trouver un moyen d'unifier une pègre qui se divise un peu plus chaque jour.\n\nAlors que l'Ordre des Mimes grandit, la cohabitation entre voyants, viles augures et rantiens n'est pas de tout repos. Plus que jamais, Paige et le Gouverneur doivent garder leur relation secrète, sous peine de voir s'écrouler un équilibre déjà fragile.\n\nMais lorsque les détecteurs Senshield sont installés dans toute la citadelle, c'est l'ensemble de la communauté voyante qui se retrouve menacée. La Suzeraine doit alors faire un choix : fuir les rues de Londres et se cacher, ou attaquer Scion et tout risquer... sa liberté, sa vie et celles de tous ceux qu'elle a juré de protéger.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Dystopie",
+      "tags": [
+        "Low Fantasy",
+        "Urban Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "The Bone Season",
+        "tome": "3",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782378766603"
+      },
+      "serie": "The Bone Season",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "the-bone-season-tome-4-le-masque-tombe",
+      "titre": "The Bone Season, tome 4 : Le Masque tombe",
+      "auteur": "Samantha Shannon",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/ea/5f/21ea5f53-657a-3cf7-0657-b73b1c1e80cd/9782378766801.jpg/600x900bb.jpg",
+      "resume": "Paige Mahoney est morte. C'est du moins ce que croit le monde entier. En réalité, elle a survécu aux semaines de torture et d'humiliation, mais son corps est brisé, son esprit déchiré, son don estropié.\n\nPour redevenir celle qu'elle était, la suzeraine de l'ombre n'a d'autre choix que de quitter Londres. Elle trouve refuge dans la citadelle de Scion-Paris où elle rejoint les rangs du programme Domino, pilier de la résistance dans ce qu'on appelait autrefois l'Europe. Car Scion s'étend. Jour après jour, de nouveaux pays courbent l'échine et se soumettent à la République, désormais plus forte et plus influente que jamais.\n\nMais Paige et ses nouveaux alliés sont prêts à tout pour l'empêcher de conquérir le monde entier. Des tunnels sombres des catacombes aux couloirs dorés des palais parisiens, Paige découvre une pègre instable, recelant d'agents doubles et de complots, qui se mêlent dans une citadelle où le moindre faux pas la ferait disparaître à jamais.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Dystopie",
+      "tags": [
+        "Low Fantasy",
+        "Urban Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "The Bone Season",
+        "tome": "4",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782378766801"
+      },
+      "serie": "The Bone Season",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "the-bone-season-tome-5-le-miroir-sombre",
+      "titre": "The Bone Season, tome 5 : Le Miroir sombre",
+      "auteur": "Samantha Shannon",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/36/93/38/369338ba-c5cd-3f7c-626c-c45bb517d667/9782378766931.jpg/600x900bb.jpg",
+      "resume": "Monde libre, septembre 2060. Après s'être réveillée seule et sans aucun souvenir des six derniers mois, Paige fuit ses ravisseurs pour rejoindre la pègre et Domino. Mais quand d'anciens alliés croisent sa route, et alors que ses souvenirs lui reviennent peu à peu, une chose devient claire : la trahison d'Arcturus n'en était pas une et il court un grave danger.\n\nAprès Prague, la suzeraine de l'ombre rejoint l'Italie, où le Commandement lui donne une nouvelle mission : comprendre ce qu'est l'opération Ventriloque et pourquoi des pays libres rejoignent subitement Scion de leur plein gré. Car l'Italie pourrait bien être la prochaine cible de l'empire, et le temps de la liberté est compté.\n\nDans les rues de Venise, Naples et Rome, Paige et ses complices se lancent à la poursuite de la nouvelle arme secrète de Scion. La course contre la montre commence... Tout va changer.",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Dystopie",
+      "tags": [
+        "Low Fantasy",
+        "Urban Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "The Bone Season",
+        "tome": "5",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782378766931"
+      },
+      "serie": "The Bone Season",
+      "tome": 5,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "wicked-tome-1-tentation",
+      "titre": "Wicked, tome 1 : Tentation",
+      "auteur": "Jennifer L. Armentrout",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e7/24/8d/e7248d49-52ef-ef8e-61e7-fcee0c7824d3/9782385660215.jpg/600x900bb.jpg",
+      "resume": "Les choses sont sur le point de se gâter à La Nouvelle-Orléans...\n\nIvy travaille pour l'Ordre, une organisation qui traque et tue les Faes qui pénètrent le monde des humains. Un soir, elle affronte une créature plus redoutable que les autres et se retrouve blessée. Personne ne la croit lorsqu'elle essaie d'expliquer que ce Fae avait des pouvoirs incroyables... hormis Ren, nouveau venu qui a pour rôle de chasser les Anciens.\n\nLes deux agents se retrouvent à faire équipe et, à mesure que leur enquête avance, l'attirance grandit entre eux. Mais Ivy a du mal à laisser libre cours à ses sentiments par peur de souffrir, d'autant qu'elle soupçonne Ren de lui cacher quelque chose...\n\nAlors que La Nouvelle-Orléans est sur le point d'affronter la plus grande menace qu'elle ait jamais connue, Ivy acceptera-t-elle de lui faire confiance ?",
+      "editeur": "Roncière",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Wicked",
+        "tome": "1",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782385660215"
+      },
+      "serie": "Wicked",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "wicked-tome-2-tourment",
+      "titre": "Wicked, tome 2 : Tourment",
+      "auteur": "Jennifer L. Armentrout",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/85/8c/1e/858c1e0e-2901-d72d-2af3-94e378a5fb11/9782385660918.jpg/600x900bb.jpg",
+      "resume": "Elle devra choisir entre son devoir et sa survie.\n\nToutes les certitudes d'Ivy ont volé en éclats. Après avoir échappé au cruel prince des Faes, elle se retrouve meurtrie, et est désormais accablée d'un secret bouleversant qu'elle doit dissimuler à tout prix... Car si l'Ordre le découvre, ses membres la tueront.\n\nLa situation est d'autant plus dangereuse qu'Ivy est tombée amoureuse de son co-équipier Ren. Leur alchimie est incandescente, mais Ivy sait que l'agent a toujours privilégié son devoir envers l'Ordre. S'il apprenait la vérité, il ne voudrait plus jamais la toucher - dans l'éventualité où il lui laisserait la vie sauve. Par peur de le perdre, Ivy n'ose se confier à lui.\n\nAlors que le prince des Faes se rapproche, avec l'intention d'ouvrir à jamais les portes de l'Autre Monde, Ivy est à court d'options. Si elle ne découvre pas rapidement à qui elle peut se fier, ce n'est pas seulement son existence qui sera en péril, mais bien celle du monde tout entier.",
+      "editeur": "Roncière",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Wicked",
+        "tome": "2",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782385660918"
+      },
+      "serie": "Wicked",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "wicked-tome-3-bravoure",
+      "titre": "Wicked, tome 3 : Bravoure",
+      "auteur": "Jennifer L. Armentrout",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/dd/72/2c/dd722c51-7d8a-2fe4-817e-95aec8735daa/9782385661403.jpg/600x900bb.jpg",
+      "resume": "L'apocalypse est aux portes de La Nouvelle-Orléans.\n\nIvy ne se reconnaît plus. Son séjour forcé au sein de la demeure du prince des Faes l'a brisée. Les sévices qu'il lui a fait endurer l'ont changée. Et la question n'est plus de savoir si elle peut faire confiance à ses proches, mais à elle-même.\n\nUne sensation sombre et vicieuse ronge son corps tandis que sa véritable nature prend le dessus. La faim... Le genre de faim qu'aucune nourriture ne peut assouvir. Et qui risque de mettre à mal sa relation avec Ren, l'homme dont elle est tombée profondément amoureuse.\n\nMais le combat final contre les Faes est imminent. Si Ivy veut survivre, elle devra se montrer plus courageuse que jamais, afin de sauver ceux qu'elle aime, et se sauver elle-même.",
+      "editeur": "Roncière",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Wicked",
+        "tome": "3",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782385661403"
+      },
+      "serie": "Wicked",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "le-sang-et-la-cendre-tome-5-5-memoires-de-la-chair-et-du-sang",
+      "titre": "Le Sang et la Cendre, tome 5.5 : Mémoires de la chair et du sang",
+      "auteur": "Jennifer L. Armentrout",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a6/36/13/a636135e-90bd-5eda-494b-d5bb7446a729/9782378767648.jpg/600x900bb.jpg",
+      "resume": "Chère lectrice, cher lecteur,\n\nSi tu es en train de parcourir ces pages, c'est que quelqu'un a mis la main sur mon journal et décidé d'en dévoiler au moins une partie. Comme tu le sais, je suis dans ce monde depuis longtemps et j'ai été le témoin de beaucoup de choses au cours de ma vie. Et en tant que médium... j'en ai vu encore davantage.\n\nQu'elles concernent l'histoire de Sera et Nyktos ou celle de Poppy et Casteel, je ne peux ignorer les visions du sang et l'appel de la chair. Si tu possèdes, comme moi, une âme aventurière et une curiosité effrénée, je peux te dire sans vergogne que tu trouveras certains passages absolument délicieux.\n\nBonne lecture,\nMlle Willa",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique",
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Vampires",
+        "Dieux & Créatures mythiques",
+        "Métamorphes"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Le Sang et la Cendre",
+        "tome": "5.5",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782378767648"
+      },
+      "serie": "Le Sang et la Cendre",
+      "tome": 5.5,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "reine-de-l-ombre-tome-3-cour-de-monstres-et-de-malice",
+      "titre": "Reine de l'ombre, tome 3 : Cour de monstres et de malice",
+      "auteur": "Eliza Raine",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/92/19/f8921971-a87e-7c07-518d-e909e16196c9/9781004186945.jpg/600x600bb.jpg",
+      "resume": "Les amis de Reyna étaient censés être en sécurité dans la Cour des ombres, mais elle a des ennemis partout. Et à moins que Mazrith ne lui pardonne, il rejoindra ce nombre.\n\nBien qu'elle souhaite que cela ne soit pas vrai, le désir de Reyna pour le Prince devient aussi féroce que son besoin de gagner les jeux et de trouver le bâton qui le libérera.\n\nMais elle est sur le point de découvrir qui il est vraiment, et ce qu'il lui a caché - et cela va tout changer.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forbidden Love",
+        "Morally Grey",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Féerique",
+        "Mythologie nordique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Monstres"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Reine de l'ombre",
+        "tome": "3",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9781913864637"
+      },
+      "serie": "Reine de l'ombre",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "reine-de-l-ombre-tome-4-cour-des-serpents-et-des-secrets",
+      "titre": "Reine de l'ombre, tome 4 : Cour des serpents et des secrets",
+      "auteur": "Eliza Raine",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/d9/8f/c2d98f70-441f-60a8-e96f-58b135900cf7/9781004190553.jpg/600x600bb.jpg",
+      "resume": "Les secrets de Reyna sont bien pâles en comparaison de ce que Mazrith lui a caché. Maintenant qu'elle sait ce qu'il est, il n'a plus rien à perdre.\n\nAlors que l'équilibre des forces se modifie, Reyna et Mazrith seront tous deux contraints de faire des choix. Se sauver l'un l'autre ou empêcher les monstres de régner sur Yggdrasil.\n\nMais l'amour peut rendre fou même les personnes les plus saines d'esprit, et s'ils ne parviennent pas à se sauver l'un l'autre, ils pourraient bien devenir les monstres qui menacent leur monde.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Forbidden Love",
+        "Morally Grey",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Féerique",
+        "Mythologie nordique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Monstres"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Reine de l'ombre",
+        "tome": "4",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9781913864835"
+      },
+      "serie": "Reine de l'ombre",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "wings-of-starlight",
+      "titre": "Wings of Starlight",
+      "auteur": "Allison Saft",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d7/84/e5/d784e56b-cbb2-4fb7-e18b-4aba63782098/9782017272069-001-x.jpeg/600x900bb.jpg",
+      "resume": "Avant de devenir reine de la Vallée des Fées, elle n’était qu’une jeune fée tiraillée entre son cœur et son devoir.\n\nCela fait des siècles qu’une fée des saisons chaudes ne s’est pas aventurée dans la Forêt Blanche. Mais, alors que tous et toutes craignent les monstres légendaires qui peuplent les terres gelées, Clarion ne peut s’empêcher d’être captivée par la tranquille beauté de l’hiver. Sous la surveillance du monarque et des ministres des Saisons, elle n’a cependant pas le loisir de laisser libre cours à ses rêves éveillés, tandis que s’écoulent les jours qui la séparent de son couronnement.\n\nLorsque le royaume est mis en garde contre des monstres venus de l’Hiver, Clarion saisit sa chance de prouver qu’elle est digne du trône. À la lisière de la Forêt Blanche, où elle pensait trouver un monstre, elle rencontre Milori, un jeune gardien de la Forêt. Ensemble, ils nouent une alliance inattendue motivée par le même désir de protéger leurs terres.\n\nAlors que ce lien se mue en quelque chose de plus fort, Clarion et Milori vont découvrir qu’il existe une raison pour laquelle les fées des saisons chaudes et les fées de l’Hiver ne doivent s’unir sous aucun prétexte… et le prix à payer est tout aussi terrible qu’une armée de monstres rôdant dans les bois.",
+      "editeur": "Hachette Heroes",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Hivernale",
+        "Printanière",
+        "Botanique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782017272069"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "lone-wolf-tome-1-maudite",
+      "titre": "Lone Wolf, tome 1 : Maudite",
+      "auteur": "Heather Hildenbrand",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f5/2f/02/f52f020d-f3f1-f65f-edc8-f27e1e4e548f/9791038133792.jpg/600x900bb.jpg",
+      "resume": "Les mauvais garçons vous brisent le cœur, mais je veillerai à ce que le mien reste intact.\n\nAprès un passé cauchemardesque, repartir à zéro devrait être un rêve. Mais quand mon père meurt, je suis contrainte de fuir et de chercher refuge chez le seul membre de ma famille qu’il me reste : un oncle que je n’ai jamais rencontré. Son attitude est détestable et son cercle d’amis me rappelle beaucoup trop la vie toxique que j’ai laissée derrière moi.\n\nKai Stone, un homme cruel et incroyablement séduisant, est le pire d’entre eux. Parfois, sous la pleine lune, j’ai l’impression qu’il y a quelque chose de presque bestial en lui, un monstre qui se nourrit du chaos environnant. Malgré mes réticences, quelque chose en lui m’attire irrésistiblement.\n\nMais j’ai un secret. Et quand Kai le découvrira, je devrai le convaincre de me laisser rester. Pire encore, je devrai lui accorder ma confiance. Et gagner la sienne. Je sais qu’il cache aussi quelque chose. Et lorsque j’apprendrai ce dont il s’agit, tout changera entre nous. Car s’il y a bien une chose que Kai ne tolère pas, ce sont les étrangers. Dommage que ni lui ni moi ne sachions résister à une mauvaise idée.",
+      "editeur": "Teen Spirit",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Small Town",
+        "Found Family",
+        "Slow Burn",
+        "Soulmates",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Lone Wolf",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9791038133792"
+      },
+      "serie": "Lone Wolf",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "lone-wolf-tome-2-piegee",
+      "titre": "Lone Wolf, tome 2 : Piégée",
+      "auteur": "Heather Hildenbrand",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/56/a4/70/56a4702e-5c2b-cd56-bfd3-ad78ea2389ff/9791038133815.jpg/600x900bb.jpg",
+      "resume": "Je ne laisserai personne m’arracher ceux que j’aime.\n\nEn fin de compte, la petite ville de Ridley Falls a tout ce dont j’ai toujours rêvé. J’y ai trouvé une famille, un foyer, des amis et même un petit ami. Enfin, un compagnon. Oui, c’est bizarre à dire, et pourtant...\n\nMais au moment où le bonheur semble à portée de main, quelqu’un surgit pour tout me prendre à nouveau. Cette fois, ce ne sont pas Silas et ses brutes qui m’obligent à me battre pour rester ici. Ces gens le feraient passer pour un gentil scout. Ils sont bien plus dangereux, et prêts à tout pour obtenir ce qu’ils veulent : moi.\n\nQuand Kai m’est arraché, je ne peux m’empêcher de me sentir responsable de tout ce qui arrive. Non seulement de son sort, mais aussi de celui de toute la meute. Et puis, il y a Drake. Il est prêt à tout pour éviter que la malédiction se brise, même si ça signifie me pousser à affronter mon compagnon pour le titre d’alpha.\n\nMais j’en ai assez que les autres décident de ma vie. Je suis une louve solitaire, et j’ai assez donné.",
+      "editeur": "Teen Spirit",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Small Town",
+        "Found Family",
+        "Slow Burn",
+        "Soulmates",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Lone Wolf",
+        "tome": "2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9791038133815"
+      },
+      "serie": "Lone Wolf",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "lone-wolf-tome-3-elue",
+      "titre": "Lone Wolf, tome 3 : Élue",
+      "auteur": "Heather Hildenbrand",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/24/2c/98242cba-0918-1500-6eaf-244f6d22fa3a/9791038133945.jpg/600x900bb.jpg",
+      "resume": "Ils m’ont fait croire que les monstres en avaient après moi. Mais c’est moi qui suis devenue le monstre.\n\nNous devrions fêter notre victoire. Après une horrible bataille pour le titre d’alpha, la malédiction aurait dû être vaincue. Ridley Falls devrait être en sécurité. Pourtant, les choses sont encore pires qu’avant.\n\nTrois meutes viennent de fusionner, et ça ne plaît pas à tout le monde. À vrai dire, nous sommes aux portes de la rébellion. En plus de devoir reconstruire une meute brisée, pleine de marginaux et de criminels, le destin de la magie des hexerei repose entre mes mains… littéralement.\n\nJe veux rester et me battre pour l’avenir que nous méritons tous, mais la menace numéro un pour notre sécurité n’est ni Cohen ni les hexerei. C’est moi.\n\nJ’ai passé ma vie à fuir. C’est comme ça que j’ai survécu toutes ces années. Mais cette fois, ce ne sera pas pour sauver ma peau. Cette fois, si je m’enfuis, ce sera pour ne pas tout détruire. Ils m’ont élue pour les protéger. Pour les guider. Maintenant, c’est à mon tour de les choisir. Même si cela signifie tout sacrifier.",
+      "editeur": "Teen Spirit",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Small Town",
+        "Found Family",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Lone Wolf",
+        "tome": "3",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9791038133945"
+      },
+      "serie": "Lone Wolf",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "lone-wolf-tome-4-revelee",
+      "titre": "Lone Wolf, tome 4 : Révélée",
+      "auteur": "Heather Hildenbrand",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/63/23/19/6323196c-15a4-c442-5d4a-f2fe851593ac/9791038133969.jpg/600x900bb.jpg",
+      "resume": "Pourquoi les filles sages craquent-elles toujours pour les méchants ?\n\nJ’ai toujours été du genre responsable, à obtenir de bonnes notes et rentrer avant le couvre-feu. Mais ça, c’était avant. Avant que Silas Hales mette un pied sur nos terres et que je me retrouve inexplicablement attirée par lui. Il est hors-limites. Un voleur. Un meurtrier. Un hybride.\n\nLa cheffe de notre coven pense que l’aider à se réinsérer forcera les autres à le considérer comme l’un des nôtres malgré son côté lupin. Seulement, c’est cette facette de lui qui le rend aussi dangereux. Le désirer va à l’encontre de tout ce que l’on m’a enseigné. Le fréquenter pourrait me tuer.\n\nPourtant, où que j’aille, je suis hantée par son regard doré. Impossible de garder mes distances.",
+      "editeur": "Teen Spirit",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Small Town",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Lone Wolf",
+        "tome": "4",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9791038133969"
+      },
+      "serie": "Lone Wolf",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "l-empire-d-ecume-tome-1-la-fille-aux-eclats-d-os",
+      "titre": "L'Empire d'écume, tome 1 : La Fille aux éclats d'os",
+      "auteur": "Andrea Stewart",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ed/33/5b/ed335bd1-a063-27aa-3de4-23ec3e074177/9782362315954-001-x.jpeg/600x900bb.jpg",
+      "resume": "Dans un empire contrôlé par la magie d'os, Lin, la fille de l'empereur, va devoir lutter pour réclamer son droit au trône.\n\nSur toutes les îles de l'Empire, on prélève sur chaque enfant un éclat d'os derrière l'oreille, lors d'un rituel trop souvent mortel. Depuis son palais, l'empereur utilise ces précieux fragments pour créer et contrôler de redoutables chimères animales, les concepts, qui font régner la loi. Mais son autorité vacille et partout la révolte gronde.\n\nSa fille, Lin, a été privée de ses souvenirs par une étrange maladie et passe ses journées dans l'immense palais plein de portes closes et de noirs secrets. Pour regagner l'estime de son père, elle décide de se lancer dans le périlleux apprentissage de la magie d'os. Une magie qui a un prix... alors que la révolution vient frapper aux portes du palais, Lin devra décider jusqu'où elle peut aller pour reconquérir son héritage... et sauver son peuple.",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Maritime"
+      ],
+      "geographie": [
+        "Asie de l'Est"
+      ],
+      "creatures": [
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "L'Empire d'écume",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782362315954"
+      },
+      "serie": "L'Empire d'écume",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "l-empire-d-ecume-tome-2-l-imperatrice-aux-eclats-d-os",
+      "titre": "L'Empire d'écume, tome 2 : L'Impératrice aux éclats d'os",
+      "auteur": "Andrea Stewart",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/12/a4/17/12a4178f-575d-f125-55a0-d694597f535c/9782362314780-001-x.jpeg/600x900bb.jpg",
+      "resume": "L'empereur est mort. Vive l'impératrice !\n\nLin Sukai occupe enfin le trône qu'elle a conquis au prix d'immenses sacrifices, mais la lutte ne fait que commencer. Son peuple se méfie d'elle. Ses alliances politiques sont fragiles. Et, au nord-est de l'empire, une armée de concepts rebelles fait des ravages, sous les ordres d'une femme mystérieuse qui compte s'emparer du trône.\n\nPourtant ce n'est pas le pire des dangers : les Alanga, ces êtres terrifiants dont parlent les légendes, sont de retour dans les îles de l'empire. Et il s'avère que les légendes ne disaient pas tout, loin de là...",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Maritime"
+      ],
+      "geographie": [
+        "Asie de l'Est"
+      ],
+      "creatures": [
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "L'Empire d'écume",
+        "tome": "2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782362314780"
+      },
+      "serie": "L'Empire d'écume",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "l-empire-d-ecume-tome-3-la-guerre-des-eclats-d-os",
+      "titre": "L'Empire d'écume, tome 3 : La Guerre des éclats d'os",
+      "auteur": "Andrea Stewart",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/00/7a/eb/007aebb5-52fa-452c-84ce-0f3d5c6a747d/9782362317651-001-x.jpeg/600x900bb.jpg",
+      "resume": "L'empire se meurt-il ?\n\nDeux ans se sont écoulés depuis que Lin Sukai a remporté sa première bataille en tant qu'impératrice, mais la paix demeure fragile et l'avenir incertain. Les Alanga se font de plus en plus nombreux, et la population de l'empire se méfie de ces créatures magiques aux pouvoirs terrifiants.\n\nTandis que ses gouverneurs complotent, et que les sans-éclat redoublent d'hostilité, Lin découvre que sa vieille ennemie Nisong s'est alliée à Ragan, l'Alanga dévoyé. Son seul espoir se trouve dans l'Histoire de la Mer sans fin et de ses îles à la dérive. Les légendes parlent de sept épées à lame blanche, aux pouvoirs mystérieux.\n\nSi Lin parvient à s'en emparer avant ses adversaires, elle pourra peut-être sauver l'empire. Si elle échoue...",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Maritime"
+      ],
+      "geographie": [
+        "Asie de l'Est"
+      ],
+      "creatures": [
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "L'Empire d'écume",
+        "tome": "3",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782362317651"
+      },
+      "serie": "L'Empire d'écume",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "la-brume-assassine-tome-1-defier-les-ombres",
+      "titre": "La Brume assassine, tome 1 : Défier les ombres",
+      "auteur": "Katherine Quinn",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fe/10/34/fe10344a-1654-6af0-23a4-a2f59313e054/9782385661045.jpg/600x900bb.jpg",
+      "resume": "Elle trahira leurs sens. Elle donnera vie à leurs pires cauchemars. La plupart n'en réchapperont pas.\n\nEn tant que Main de la Mort, Jude Maddox ne connaît que son sinistre devoir : guider les Chevaliers de l'Étoile éternelle à travers une terre remplie de cauchemars, pour ramener la lumière et vaincre la malédiction qui pèse sur le royaume. Ce n'est que lorsqu'il la voit – une jeune femme aussi féroce et rapide que les créatures de l'ombre – qu'il sent la fièvre envahir son sang...\n\nKiara Frey, nouvelle recrue de l'armée royale, ne craint aucunement ce commandant mortel. Elle voit en lui un homme qui sait comment survivre. Quelqu'un comme elle. Mais le désirer est aussi dangereux que les ombres elles-mêmes... et tout aussi séduisant.\n\nDans un royaume au bord de l'effondrement, les chevaliers devront s'aventurer au cœur de la Brume et percer les secrets de ses ténèbres. Mais au cours de cette mission suicide, le mal s'attaquera à leurs esprits et se régalera de leur chair.",
+      "editeur": "PAL",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Forced Proximity",
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Brume assassine",
+        "tome": "1",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782385661045"
+      },
+      "serie": "La Brume assassine",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-brume-assassine-tome-2-briser-la-nuit",
+      "titre": "La Brume assassine, tome 2 : Briser la nuit",
+      "auteur": "Katherine Quinn",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/82/8e/ac/828eacbb-e838-4181-9409-1e72ddbb4594/9782385661618.jpg/600x900bb.jpg",
+      "resume": "Elle a été touchée par les ténèbres. Il est né de la lumière. Ensemble, ils sauveront le monde ou le consumeront.\n\nLe cœur lourd, Jude a abandonné Kiara dans la Brume, afin de trouver un autre moyen de briser la malédiction qui pèse sur le royaume. Un moyen qui n'implique pas qu'elle doive mourir pour libérer le fragment de magie qui sommeille en elle. Mais cette dernière ne compte pas le laisser mener cette quête seul, et se lance aussitôt à sa poursuite.\n\nQuand Kiara apprend que le dieu de la lune en personne est à leurs trousses, elle décide de tout faire pour l'arrêter, avec Jude à ses côtés. Seulement, pour réussir, il leur faudra à tout prix apprendre à contrôler leurs nouveaux pouvoirs.\n\nS'ils n'y parviennent pas, la lumière de Jude condamnera Kiara, tandis que les ténèbres de la jeune femme pourraient aussi bien sauver le monde que le détruire.",
+      "editeur": "Roncière",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Forced Proximity",
+        "Forbidden Love",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Monstres",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Brume assassine",
+        "tome": "2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782385661618"
+      },
+      "serie": "La Brume assassine",
+      "tome": 2,
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "motifReliure": "epee"

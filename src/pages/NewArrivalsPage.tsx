@@ -92,7 +92,7 @@ export function NewArrivalsPage() {
       </section>
 
       {/* Continuous Harmonious Grid (Newest to Oldest, No Month/Year Headings or Dates) */}
-      <section className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <section className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
         {latestBooks.length === 0 ? (
           <div className="folio-frame-light bg-[#FAF7F0] px-6 py-14 text-center">
             <h2 className="font-display text-2xl font-semibold text-[#141A24]">
@@ -106,7 +106,7 @@ export function NewArrivalsPage() {
         ) : (
           <div>
             {selectedGenre && (
-              <div className="mb-8 flex flex-wrap items-baseline justify-between gap-2 border-b border-[#DFD6C3] pb-3">
+              <div className="mb-7 flex flex-wrap items-baseline justify-between gap-2 border-b border-[#DFD6C3] pb-3">
                 <p className="font-serif text-sm italic text-[#4E1D2B]">
                   Sélection : <span className="font-semibold not-italic text-[#141A24]">{selectedGenre}</span>
                 </p>
@@ -117,9 +117,9 @@ export function NewArrivalsPage() {
               </div>
             )}
 
-            <div className="grid grid-cols-2 gap-x-5 gap-y-11 sm:grid-cols-3 lg:grid-cols-4 sm:gap-x-7">
+            <div className="grid grid-cols-2 gap-x-5 gap-y-8 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6">
               {latestBooks.map((livre) => (
-                <BookCard key={livre.id} livre={livre} />
+                <BookCard key={livre.id} livre={livre} compact />
               ))}
             </div>
           </div>

@@ -84,7 +84,7 @@ export function BookCard({
         href={hrefFor('livre', livre.id)}
         onClick={handleClick}
         className={`flex flex-1 flex-col focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C8A252] ${
-          compact ? 'mx-auto w-full max-w-[196px]' : ''
+          compact ? 'mx-auto w-full max-w-[195px]' : ''
         }`}
       >
         <div className="book-stage-3d relative w-full">
@@ -119,11 +119,11 @@ export function BookCard({
         </div>
 
         {/* Clean editorial metadata on parchment ground */}
-        <div className={`flex flex-1 flex-col ${compact ? 'mt-3' : 'mt-4'}`}>
+        <div className={`flex flex-1 flex-col ${compact ? 'mt-2.5' : 'mt-4'}`}>
           <div className="flex items-center justify-between gap-1.5">
             <p
               className={`font-serif text-[#4E1D2B] truncate ${
-                compact ? 'text-[11px]' : 'text-xs'
+                compact ? 'text-[11px] leading-tight' : 'text-xs'
               }`}
             >
               <span className="font-medium">{livre.genrePrincipal}</span>
@@ -143,7 +143,7 @@ export function BookCard({
 
           <h3
             className={`font-display font-semibold leading-snug text-[#141A24] group-hover:text-[#4E1D2B] transition-colors line-clamp-2 ${
-              compact ? 'mt-1 text-[15px] sm:text-base' : 'mt-1.5 text-lg sm:text-[19px]'
+              compact ? 'mt-1 text-[14.5px] sm:text-[15px]' : 'mt-1.5 text-lg sm:text-[19px]'
             }`}
           >
             {livre.titre}
@@ -151,7 +151,7 @@ export function BookCard({
 
           <p
             className={`font-serif italic text-[#4A5362] line-clamp-1 ${
-              compact ? 'mt-0.5 text-xs sm:text-[13px]' : 'mt-1 text-sm'
+              compact ? 'mt-0.5 text-xs' : 'mt-1 text-sm'
             }`}
           >
             {publicAuthor}
@@ -160,7 +160,7 @@ export function BookCard({
           {subtitleNote ? (
             <p
               className={`border-t border-[#DFD6C3] font-serif text-[#4A5362] line-clamp-2 ${
-                compact ? 'mt-2 pt-1.5 text-[11px]' : 'mt-2.5 pt-2 text-xs'
+                compact ? 'mt-2 pt-1.5 text-[11px] leading-snug' : 'mt-2.5 pt-2 text-xs'
               }`}
             >
               {subtitleNote}
@@ -169,7 +169,7 @@ export function BookCard({
             conciseHighlights.length > 0 && (
               <p
                 className={`border-t border-[#DFD6C3] font-serif text-[#4A5362] line-clamp-1 ${
-                  compact ? 'mt-2 pt-1.5 text-[11px]' : 'mt-2.5 pt-2 text-xs'
+                  compact ? 'mt-2 pt-1.5 text-[11px] leading-snug' : 'mt-2.5 pt-2 text-xs'
                 }`}
               >
                 {conciseHighlights.join(' · ')}

@@ -730,18 +730,18 @@ export function CataloguePage() {
       </section>
 
       {/* Main Catalog Workspace on Light Parchment */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+      <section className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+        <div className="grid grid-cols-1 lg:grid-cols-[252px_minmax(0,1fr)] gap-7 items-start">
           {/* Desktop Faceted Filter Sidebar */}
           <aside
             aria-label="Filtres du catalogue"
-            className="hidden lg:block lg:col-span-3 folio-frame-light bg-[#FAF7F0] p-4 sm:p-5"
+            className="hidden lg:block folio-frame-light bg-[#FAF7F0] p-4 sm:p-5"
           >
             {filterPanelContent}
           </aside>
 
           {/* Book Results Column */}
-          <div className="lg:col-span-9">
+          <div className="min-w-0">
             {/* Results Counter & Clickable Active Filter Pills */}
             <div className="border-b border-[#DFD6C3] pb-4 space-y-3.5">
               <div className="flex flex-wrap items-center justify-between gap-3">
@@ -1007,9 +1007,9 @@ export function CataloguePage() {
 
             {/* Book Grid or Empty State */}
             {filteredBooks.length > 0 ? (
-              <div className="mt-8 grid grid-cols-2 gap-x-5 gap-y-11 sm:grid-cols-3 sm:gap-x-7">
+              <div className="mt-7 grid grid-cols-2 gap-x-5 gap-y-8 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
                 {filteredBooks.map((livre) => (
-                  <BookCard key={livre.id} livre={livre} />
+                  <BookCard key={livre.id} livre={livre} compact />
                 ))}
               </div>
             ) : (

@@ -827,11 +827,12 @@ export function BookDetailPage() {
               </h2>
             </div>
 
-            <div className="mt-10 grid grid-cols-2 gap-x-5 gap-y-10 sm:gap-x-7 lg:grid-cols-4">
+            <div className="mt-8 grid grid-cols-2 gap-x-5 gap-y-8 md:grid-cols-3 lg:grid-cols-4">
               {recommendations.map((rec) => (
                 <BookCard
                   key={rec.livre.id}
                   livre={rec.livre}
+                  compact
                   subtitleNote={
                     rec.raisons.length > 0
                       ? `En commun : ${rec.raisons.slice(0, 2).join(' · ')}`

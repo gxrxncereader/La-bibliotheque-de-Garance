@@ -55,6 +55,7 @@ interface LibraryContextValue {
   replaceAllData: (next: BibliothequeData) => void;
   mergeImportedBooks: (books: Livre[], mode: 'merge' | 'replace') => number;
   resetLocalDraft: () => void;
+  getExportableData: () => BibliothequeData;
 }
 
 const LibraryContext = createContext<LibraryContextValue | null>(null);
@@ -86,6 +87,8 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
 
   const publishedRef = useRef<BibliothequeData>(publishedData);
   publishedRef.current = publishedData;
+  const dataRef = useRef<BibliothequeData>(data);
+  dataRef.current = data;
 
   useEffect(() => {
     let active = true;
@@ -146,21 +149,20 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
   }, []);
 
   const commitDraft = (updater: (prev: BibliothequeData) => BibliothequeData) => {
-    setData((prev) => {
-      const currentPublished = publishedRef.current;
-      const candidateTarget = updater(prev);
-      const nextDraft = computeDraftFromTarget(currentPublished, candidateTarget);
-      const reconciled = reconcileWithPublished(currentPublished, nextDraft);
+    const currentPublished = publishedRef.current;
+    const candidateTarget = updater(dataRef.current);
+    const nextDraft = computeDraftFromTarget(currentPublished, candidateTarget);
+    const reconciled = reconcileWithPublished(currentPublished, nextDraft);
 
-      savePersistedState({
-        schemaVersion: 1,
-        repoSignature: reconciled.repoSignature,
-        draft: reconciled.draft,
-      });
-
-      setHasLocalDraft(reconciled.hasDraft);
-      return reconciled.data;
+    savePersistedState({
+      schemaVersion: 1,
+      repoSignature: reconciled.repoSignature,
+      draft: reconciled.draft,
     });
+
+    dataRef.current = reconciled.data;
+    setData(reconciled.data);
+    setHasLocalDraft(reconciled.hasDraft);
   };
 
   // Official Genres, Tropes, Ambiances, and Créatures always come directly from
@@ -356,7 +358,48 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
     const repoSignature = computeLibrarySignature(currentPublished);
     clearDraftOverlay(repoSignature);
     setHasLocalDraft(false);
+    dataRef.current = currentPublished;
     setData(currentPublished);
+  };
+
+  const getExportableData = (): BibliothequeData => {
+    const currentPublished = publishedRef.current;
+    const persisted = loadPersistedState(currentPublished);
+    const fromStorage = reconcileWithPublished(currentPublished, persisted.draft);
+    const inMemoryDraft = computeDraftFromTarget(currentPublished, dataRef.current);
+    const mergedDraft = {
+      ...fromStorage.draft,
+      upsertedBooks: {
+        ...fromStorage.draft.upsertedBooks,
+        ...inMemoryDraft.upsertedBooks,
+      },
+      addedBookOrder: Array.from(
+        new Set([
+          ...inMemoryDraft.addedBookOrder,
+          ...fromStorage.draft.addedBookOrder,
+        ]),
+      ),
+      deletedBookIds: Array.from(
+        new Set([
+          ...fromStorage.draft.deletedBookIds,
+          ...inMemoryDraft.deletedBookIds,
+        ]),
+      ),
+      addedTags: Array.from(
+        new Set([...fromStorage.draft.addedTags, ...inMemoryDraft.addedTags]),
+      ),
+      removedTags: Array.from(
+        new Set([...fromStorage.draft.removedTags, ...inMemoryDraft.removedTags]),
+      ),
+      aProposOverride:
+        inMemoryDraft.aProposOverride ?? fromStorage.draft.aProposOverride,
+      maisonsEditionOverride:
+        inMemoryDraft.maisonsEditionOverride ??
+        fromStorage.draft.maisonsEditionOverride,
+      misAJourLe: inMemoryDraft.misAJourLe ?? fromStorage.draft.misAJourLe,
+    };
+
+    return reconcileWithPublished(currentPublished, mergedDraft).data;
   };
 
   return (
@@ -380,6 +423,7 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
         replaceAllData,
         mergeImportedBooks,
         resetLocalDraft,
+        getExportableData,
       }}
     >
       {children}

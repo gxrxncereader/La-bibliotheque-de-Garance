@@ -76,6 +76,7 @@ export function AdminPage() {
     taxonomy,
     maisonsEdition,
     hasLocalDraft,
+    isLoading,
     addBook,
     updateBook,
     deleteBook,
@@ -88,6 +89,7 @@ export function AdminPage() {
     replaceAllData,
     mergeImportedBooks,
     resetLocalDraft,
+    getExportableData,
   } = useLibrary();
   const {openBook, openCatalogueWith} = useRouter();
 
@@ -179,14 +181,22 @@ export function AdminPage() {
   };
 
   const handleExportJson = () => {
-    const jsonString = JSON.stringify(data, null, 2);
+    if (isLoading) {
+      showNotice(
+        'Le catalogue est encore en cours de chargement. Réessayez dans un instant.',
+        'error',
+      );
+      return;
+    }
+    const exportData = getExportableData();
+    const jsonString = JSON.stringify(exportData, null, 2);
     triggerFileDownload(
       jsonString,
       'bibliotheque.json',
       'application/json;charset=utf-8',
     );
     showNotice(
-      'Fichier bibliotheque.json téléchargé. Remplacez public/data/bibliotheque.json dans votre dépôt GitHub pour publier ces modifications.',
+      `Fichier bibliotheque.json téléchargé (${exportData.livres.length} ouvrages, brouillons locaux inclus). Remplacez public/data/bibliotheque.json dans votre dépôt GitHub pour publier ces modifications.`,
     );
   };
 

@@ -418,23 +418,23 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 4. INDEX DES RAYONNAGES — AIRY THEMATIC TABS & BOTANICAL SEAL LABELS */}
-      <section className="parchment-warm-surface border-y border-[#DFD6C3] py-10 sm:py-14">
+      {/* 4. INDEX DES RAYONNAGES — COMPACT THEMATIC TABS & BOTANICAL SEAL LABELS */}
+      <section className="parchment-warm-surface border-y border-[#DFD6C3] py-7 sm:py-9">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <CrownFolioDivider tone="burgundy" className="mb-5" />
+          <CrownFolioDivider tone="burgundy" className="mb-3" />
 
           <div className="mx-auto max-w-2xl text-center">
             <p className="font-serif text-xs italic tracking-[0.14em] text-[#1B3B2B]">
               Index des rayonnages
             </p>
-            <h2 className="mt-1 font-display text-2xl sm:text-3xl font-semibold text-[#141A24]">
+            <h2 className="mt-1 font-display text-2xl sm:text-[1.75rem] font-semibold text-[#141A24]">
               Entrer par{' '}
               <span className="italic font-normal text-[#4E1D2B]">
                 genres, tropes
               </span>
               , ambiances, géographie et créatures
             </h2>
-            <p className="mt-3 font-serif text-sm sm:text-base text-[#4A5362]">
+            <p className="mt-1.5 font-serif text-xs sm:text-sm text-[#4A5362]">
               Choisissez un rayon ci-dessous, puis touchez un sceau botanique pour
               ouvrir immédiatement les ouvrages correspondants dans le catalogue.
             </p>
@@ -444,7 +444,7 @@ export function HomePage() {
           <div
             role="tablist"
             aria-label="Rayonnages de la bibliothèque"
-            className="mt-9 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3"
+            className="mt-5 flex flex-wrap items-center justify-center gap-2"
           >
             {SHELF_TABS.map((tab) => {
               const isActive = activeShelfTab === tab.id;
@@ -455,14 +455,14 @@ export function HomePage() {
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => setActiveShelfTab(tab.id)}
-                  className={`inline-flex min-h-[44px] items-center gap-2.5 rounded-full border px-4 sm:px-5 py-2 font-serif text-sm transition-all duration-200 cursor-pointer whitespace-nowrap ${
+                  className={`inline-flex min-h-[36px] items-center gap-2 rounded-full border px-3.5 sm:px-4 py-1.5 font-serif text-xs sm:text-sm transition-all duration-200 cursor-pointer whitespace-nowrap ${
                     isActive
-                      ? `${tab.activeBg} shadow-[0_8px_20px_-8px_rgba(13,22,38,0.45)]`
+                      ? `${tab.activeBg} shadow-[0_6px_16px_-8px_rgba(13,22,38,0.45)]`
                       : 'border-[#C8A252]/55 bg-[#FAF7F0] text-[#141A24] hover:border-[#C8A252] hover:bg-white'
                   }`}
                 >
                   <span className={isActive ? 'brightness-150 saturate-50' : ''}>
-                    {renderTabEngraving(tab.id, 'h-6 w-6 shrink-0')}
+                    {renderTabEngraving(tab.id, 'h-5 w-5 shrink-0')}
                   </span>
                   <span className="font-medium">{tab.label}</span>
                 </button>
@@ -473,16 +473,16 @@ export function HomePage() {
           {/* Active Tab Botanical Seal Cloud Panel */}
           <div
             role="tabpanel"
-            className="mt-8 rounded-[24px] border border-[#C8A252]/55 bg-[#FCFBF7]/92 p-6 sm:p-10 shadow-[0_18px_40px_-24px_rgba(13,22,38,0.22),inset_0_0_0_5px_rgba(248,245,238,0.9),inset_0_0_0_6px_rgba(200,162,82,0.25)]"
+            className="mt-4 rounded-[20px] border border-[#C8A252]/55 bg-[#FCFBF7]/92 px-5 py-4 sm:px-7 sm:py-5 shadow-[0_14px_32px_-22px_rgba(13,22,38,0.2),inset_0_0_0_4px_rgba(248,245,238,0.9),inset_0_0_0_5px_rgba(200,162,82,0.22)]"
           >
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#DFD6C3] pb-5">
-              <div className="flex items-center gap-3.5">
-                {renderTabEngraving(activeTabMeta.id, 'h-11 w-11 shrink-0')}
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 border-b border-[#DFD6C3] pb-3">
+              <div className="flex items-center gap-3">
+                {renderTabEngraving(activeTabMeta.id, 'h-8 w-8 shrink-0')}
                 <div>
-                  <h3 className="font-display text-2xl font-semibold text-[#141A24]">
+                  <h3 className="font-display text-lg sm:text-xl font-semibold text-[#141A24]">
                     {activeTabMeta.label}
                   </h3>
-                  <p className="mt-0.5 font-serif text-xs sm:text-sm text-[#4A5362]">
+                  <p className="font-serif text-xs text-[#4A5362]">
                     {activeTabMeta.subtitle}
                   </p>
                 </div>
@@ -495,7 +495,7 @@ export function HomePage() {
                     e.preventDefault();
                     navigate('grimoire');
                   }}
-                  className="inline-flex items-center gap-1.5 border-b border-[#C8A252] pb-0.5 font-serif text-xs sm:text-sm text-[#4E1D2B] hover:text-[#141A24] transition-colors self-start sm:self-auto whitespace-nowrap"
+                  className="inline-flex items-center gap-1.5 border-b border-[#C8A252] pb-0.5 font-serif text-xs text-[#4E1D2B] hover:text-[#141A24] transition-colors self-start sm:self-auto whitespace-nowrap"
                 >
                   <BookOpen className="h-3.5 w-3.5 text-[#C8A252]" aria-hidden="true" />
                   <span>Consulter le Grimoire des genres</span>
@@ -503,21 +503,21 @@ export function HomePage() {
               )}
             </div>
 
-            {/* Rounded Botanical Seals / Apothecary Labels */}
-            <div className="mt-7 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
+            {/* Compact Rounded Botanical Seals / Apothecary Labels */}
+            <div className="mt-4 flex flex-wrap items-center justify-center gap-1.5 sm:gap-2">
               {activeTabItems.map((entry) => (
                 <button
                   key={entry.label}
                   type="button"
                   onClick={entry.onSelect}
-                  className={`group inline-flex min-h-[42px] items-center gap-2.5 rounded-full border border-[#C8A252]/65 bg-[#F8F5EE] px-4 py-2 font-serif text-sm text-[#141A24] shadow-[inset_0_0_0_2px_rgba(255,252,245,0.85)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_10px_20px_-10px_rgba(13,22,38,0.3)] cursor-pointer whitespace-nowrap ${activeTabMeta.hoverRing}`}
+                  className={`group inline-flex min-h-[32px] items-center gap-1.5 rounded-full border border-[#C8A252]/65 bg-[#F8F5EE] px-3 py-1 font-serif text-xs sm:text-[13px] text-[#141A24] shadow-[inset_0_0_0_1.5px_rgba(255,252,245,0.85)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_8px_16px_-10px_rgba(13,22,38,0.28)] cursor-pointer whitespace-nowrap ${activeTabMeta.hoverRing}`}
                 >
                   <span
                     aria-hidden="true"
                     className="h-1.5 w-1.5 rotate-45 bg-[#C8A252] transition-transform duration-200 group-hover:scale-125 group-hover:bg-[#DFC07A]"
                   />
                   <span>{entry.label}</span>
-                  <span className="font-serif text-xs text-[#7A6B4F] group-hover:text-[#DFC07A] tabular-nums">
+                  <span className="font-serif text-[11px] text-[#7A6B4F] group-hover:text-[#DFC07A] tabular-nums">
                     {entry.count}
                   </span>
                 </button>
@@ -525,8 +525,8 @@ export function HomePage() {
             </div>
 
             {/* Quick Public & Fantasy Francophone Filter Footer inside Index */}
-            <div className="mt-8 flex flex-wrap items-center justify-center gap-3 border-t border-[#DFD6C3]/80 pt-6">
-              <span className="font-serif text-xs italic tracking-[0.08em] text-[#4A5362]">
+            <div className="mt-4 flex flex-wrap items-center justify-center gap-2 border-t border-[#DFD6C3]/80 pt-3.5">
+              <span className="font-serif text-[11px] italic tracking-[0.06em] text-[#4A5362]">
                 Accès rapides :
               </span>
               {taxonomy.publics.map((pub) => {
@@ -536,10 +536,10 @@ export function HomePage() {
                     key={pub}
                     type="button"
                     onClick={() => openCatalogueWith({publics: [pub]})}
-                    className="inline-flex min-h-[38px] items-center gap-2 rounded-full border border-[#152238]/35 bg-[#FAF7F0] px-4 py-1.5 font-serif text-xs sm:text-sm text-[#152238] hover:border-[#152238] hover:bg-[#152238] hover:text-[#F8F5EE] transition-colors cursor-pointer whitespace-nowrap"
+                    className="inline-flex min-h-[30px] items-center gap-1.5 rounded-full border border-[#152238]/35 bg-[#FAF7F0] px-3 py-1 font-serif text-xs text-[#152238] hover:border-[#152238] hover:bg-[#152238] hover:text-[#F8F5EE] transition-colors cursor-pointer whitespace-nowrap"
                   >
                     <span className="font-medium">{pub}</span>
-                    <span className="text-xs opacity-75 tabular-nums">{count}</span>
+                    <span className="text-[11px] opacity-75 tabular-nums">{count}</span>
                   </button>
                 );
               })}
@@ -548,22 +548,22 @@ export function HomePage() {
                 type="button"
                 onClick={() => openCatalogueWith({fantasyFrancophoneUniquement: true})}
                 title="Romans de fantasy écrits par des auteurs francophones (France, Suisse, Belgique, Canada)"
-                className="inline-flex min-h-[38px] items-center gap-2 rounded-full border border-[#1B3B2B]/45 bg-[#FAF7F0] px-4 py-1.5 font-serif text-xs sm:text-sm text-[#1B3B2B] hover:border-[#1B3B2B] hover:bg-[#1B3B2B] hover:text-[#F8F5EE] transition-colors cursor-pointer whitespace-nowrap"
+                className="inline-flex min-h-[30px] items-center gap-1.5 rounded-full border border-[#1B3B2B]/45 bg-[#FAF7F0] px-3 py-1 font-serif text-xs text-[#1B3B2B] hover:border-[#1B3B2B] hover:bg-[#1B3B2B] hover:text-[#F8F5EE] transition-colors cursor-pointer whitespace-nowrap"
               >
-                <Feather className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                <Feather className="h-3 w-3 shrink-0" aria-hidden="true" />
                 <span className="font-medium">Fantasy francophone</span>
-                <span className="text-xs opacity-75 tabular-nums">{francophoneCount}</span>
+                <span className="text-[11px] opacity-75 tabular-nums">{francophoneCount}</span>
               </button>
 
               <button
                 type="button"
                 onClick={() => openCatalogueWith({format: 'oneshot'})}
                 title="Romans indépendants se lisant en un seul tome"
-                className="inline-flex min-h-[38px] items-center gap-2 rounded-full border border-[#4E1D2B]/40 bg-[#FAF7F0] px-4 py-1.5 font-serif text-xs sm:text-sm text-[#4E1D2B] hover:border-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer whitespace-nowrap"
+                className="inline-flex min-h-[30px] items-center gap-1.5 rounded-full border border-[#4E1D2B]/40 bg-[#FAF7F0] px-3 py-1 font-serif text-xs text-[#4E1D2B] hover:border-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer whitespace-nowrap"
               >
-                <BookMarked className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                <BookMarked className="h-3 w-3 shrink-0" aria-hidden="true" />
                 <span className="font-medium">One-shot</span>
-                <span className="text-xs opacity-75 tabular-nums">{oneShotCount}</span>
+                <span className="text-[11px] opacity-75 tabular-nums">{oneShotCount}</span>
               </button>
             </div>
           </div>

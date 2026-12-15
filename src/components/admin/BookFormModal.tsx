@@ -428,6 +428,7 @@ export function BookFormModal({
       tags,
       serie: cleanSerie,
       tome: parsedTome,
+      univers: initialBook?.univers,
       coupDeCoeur,
       fantasyFrancophone,
       selection,

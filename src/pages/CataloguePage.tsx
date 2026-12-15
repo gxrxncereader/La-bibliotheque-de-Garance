@@ -1,5 +1,15 @@
 import React, {useEffect, useMemo, useState} from 'react';
-import {BookMarked, Building2, Feather, RotateCcw, Search, SlidersHorizontal, X} from 'lucide-react';
+import {
+  BookMarked,
+  Building2,
+  ChevronDown,
+  ChevronRight,
+  Feather,
+  RotateCcw,
+  Search,
+  SlidersHorizontal,
+  X,
+} from 'lucide-react';
 import {BookCard} from '../components/BookCard';
 import {WaxSealHeartIcon} from '../components/WaxSealBadge';
 import {GrimoireAstrolabeDivider} from '../components/ornaments/EngravedDividers';
@@ -30,6 +40,41 @@ type MultiFacetKey =
   | 'geographie'
   | 'creatures'
   | 'tags';
+
+type AccordionSectionKey =
+  | 'format'
+  | 'genres'
+  | 'publics'
+  | 'tropes'
+  | 'ambiances'
+  | 'geographie'
+  | 'creatures'
+  | 'spicy';
+
+const DEFAULT_OPEN_SECTIONS: Record<AccordionSectionKey, boolean> = {
+  format: true,
+  genres: true,
+  publics: false,
+  tropes: false,
+  ambiances: false,
+  geographie: false,
+  creatures: false,
+  spicy: false,
+};
+
+function computeInitialOpenSections(
+  preset?: Partial<CatalogueFilters>,
+): Record<AccordionSectionKey, boolean> {
+  return {
+    ...DEFAULT_OPEN_SECTIONS,
+    ...(preset?.publics?.length ? {publics: true} : {}),
+    ...(preset?.tropes?.length ? {tropes: true} : {}),
+    ...(preset?.ambiances?.length ? {ambiances: true} : {}),
+    ...(preset?.geographie?.length ? {geographie: true} : {}),
+    ...(preset?.creatures?.length ? {creatures: true} : {}),
+    ...(preset?.spicy !== undefined && preset?.spicy !== null ? {spicy: true} : {}),
+  };
+}
 
 export function CataloguePage() {
   const {data, taxonomy, maisonsEdition} = useLibrary();
@@ -68,12 +113,21 @@ export function CataloguePage() {
     resolvePreset(route.cataloguePreset),
   );
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
+  const [filterSearch, setFilterSearch] = useState('');
+  const [openSections, setOpenSections] = useState<Record<AccordionSectionKey, boolean>>(
+    () => computeInitialOpenSections(route.cataloguePreset),
+  );
 
   useEffect(() => {
     if (route.cataloguePreset) {
       setFilters(resolvePreset(route.cataloguePreset));
+      setOpenSections(computeInitialOpenSections(route.cataloguePreset));
     }
   }, [route.cataloguePreset, maisonsEdition]);
+
+  const toggleSection = (key: AccordionSectionKey) => {
+    setOpenSections((prev) => ({...prev, [key]: !prev[key]}));
+  };
 
   const filteredBooks = useMemo(
     () => filterBooks(data.livres, filters),
@@ -188,27 +242,136 @@ export function CataloguePage() {
     setFilters(EMPTY_FILTERS);
   };
 
+  const normalizedFilterQuery = normalizeText(filterSearch);
+  const isSearchingFilters = normalizedFilterQuery.length > 0;
+
+  const formatOptions = [
+    {id: 'tous' as const, label: 'Tous', fullLabel: 'Tous les formats', count: formatCounts.tous},
+    {id: 'oneshot' as const, label: 'One-shot', fullLabel: 'One-shot', count: formatCounts.oneshot},
+    {
+      id: 'saga' as const,
+      label: 'Sagas & Duologies',
+      fullLabel: 'Sagas & Duologies',
+      count: formatCounts.saga,
+    },
+  ];
+
+  const matchingFormatOptions = isSearchingFilters
+    ? normalizeText('Format').includes(normalizedFilterQuery)
+      ? formatOptions
+      : formatOptions.filter(
+          (o) =>
+            normalizeText(o.label).includes(normalizedFilterQuery) ||
+            normalizeText(o.fullLabel).includes(normalizedFilterQuery),
+        )
+    : formatOptions;
+
+  const matchingSpicyLevels = isSearchingFilters
+    ? normalizeText('Niveau Spicy').includes(normalizedFilterQuery)
+      ? SPICY_LEVELS
+      : SPICY_LEVELS.filter(
+          (item) =>
+            normalizeText(item.shortLabel).includes(normalizedFilterQuery) ||
+            normalizeText(item.description).includes(normalizedFilterQuery),
+        )
+    : SPICY_LEVELS;
+
+  const renderAccordionSection = ({
+    sectionKey,
+    title,
+    activeCount,
+    tone,
+    isForceOpen,
+    children,
+  }: {
+    sectionKey: AccordionSectionKey;
+    title: string;
+    activeCount: number;
+    tone: 'burgundy' | 'forest' | 'midnight';
+    isForceOpen: boolean;
+    children: React.ReactNode;
+  }) => {
+    const isExpanded = isForceOpen || openSections[sectionKey];
+    const badgeColor =
+      tone === 'burgundy'
+        ? 'bg-[#4E1D2B] text-[#F8F5EE]'
+        : tone === 'midnight'
+          ? 'bg-[#152238] text-[#F8F5EE]'
+          : 'bg-[#1B3B2B] text-[#F8F5EE]';
+
+    return (
+      <div className="border-t border-[#DFD6C3]/85 first:border-t-0">
+        <button
+          type="button"
+          onClick={() => toggleSection(sectionKey)}
+          aria-expanded={isExpanded}
+          className="flex w-full items-center justify-between gap-2 py-2.5 text-left transition-colors hover:text-[#4E1D2B] cursor-pointer group"
+        >
+          <span className="inline-flex items-center gap-2 min-w-0">
+            <span className="font-display text-[15px] font-semibold text-[#141A24] group-hover:text-[#4E1D2B] transition-colors">
+              {title}
+            </span>
+            {activeCount > 0 && (
+              <span
+                className={`inline-flex h-5 min-w-[20px] items-center justify-center rounded-full px-1.5 font-serif text-[11px] font-semibold tabular-nums ${badgeColor}`}
+              >
+                {activeCount}
+              </span>
+            )}
+          </span>
+          {isExpanded ? (
+            <ChevronDown
+              className="h-4 w-4 shrink-0 text-[#7A6B4F] group-hover:text-[#4E1D2B] transition-transform"
+              aria-hidden="true"
+            />
+          ) : (
+            <ChevronRight
+              className="h-4 w-4 shrink-0 text-[#7A6B4F] group-hover:text-[#4E1D2B] transition-transform"
+              aria-hidden="true"
+            />
+          )}
+        </button>
+
+        {isExpanded && <div className="pb-3 pt-0.5">{children}</div>}
+      </div>
+    );
+  };
+
   const renderMultiFacetSection = (
+    sectionKey: Exclude<AccordionSectionKey, 'format' | 'spicy'>,
     title: string,
     key: MultiFacetKey,
     options: string[],
     activeTone: 'burgundy' | 'forest' | 'midnight' = 'forest',
-    firstSection = false,
   ) => {
+    const titleMatches =
+      isSearchingFilters && normalizeText(title).includes(normalizedFilterQuery);
+    const visibleOptions = isSearchingFilters
+      ? titleMatches
+        ? options
+        : options.filter((opt) => normalizeText(opt).includes(normalizedFilterQuery))
+      : options;
+
+    if (isSearchingFilters && visibleOptions.length === 0) {
+      return null;
+    }
+
     const activeClasses =
       activeTone === 'burgundy'
-        ? 'border-[#4E1D2B] bg-[#4E1D2B] text-[#F8F5EE] font-medium'
+        ? 'border-[#4E1D2B] bg-[#4E1D2B] text-[#F8F5EE] font-medium shadow-2xs'
         : activeTone === 'midnight'
-          ? 'border-[#152238] bg-[#152238] text-[#F8F5EE] font-medium'
-          : 'border-[#1B3B2B] bg-[#1B3B2B] text-[#F8F5EE] font-medium';
+          ? 'border-[#152238] bg-[#152238] text-[#F8F5EE] font-medium shadow-2xs'
+          : 'border-[#1B3B2B] bg-[#1B3B2B] text-[#F8F5EE] font-medium shadow-2xs';
 
-    return (
-      <fieldset className={firstSection ? '' : 'border-t border-[#DFD6C3] pt-5'}>
-        <legend className="font-display text-base font-semibold text-[#141A24]">
-          {title}
-        </legend>
-        <div className="mt-3 space-y-1.5">
-          {options.map((option) => {
+    return renderAccordionSection({
+      sectionKey,
+      title,
+      activeCount: filters[key].length,
+      tone: activeTone,
+      isForceOpen: isSearchingFilters,
+      children: (
+        <div className="flex flex-wrap gap-1.5">
+          {visibleOptions.map((option) => {
             const isSelected = filters[key].some(
               (item) => normalizeText(item) === normalizeText(option),
             );
@@ -221,17 +384,17 @@ export function CataloguePage() {
                 type="button"
                 onClick={() => toggleMultiFacet(key, option)}
                 aria-pressed={isSelected}
-                className={`flex w-full min-h-[38px] items-center justify-between gap-2 px-3 py-1.5 text-left font-serif text-sm transition-colors cursor-pointer border ${
+                className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 font-serif text-xs leading-tight transition-colors cursor-pointer ${
                   isSelected
                     ? activeClasses
                     : isDisabledHint
-                      ? 'border-transparent bg-transparent text-[#141A24]/35 hover:border-[#DFD6C3] hover:text-[#4A5362]'
-                      : 'border-transparent bg-[#F8F5EE] text-[#141A24]/90 hover:border-[#C8A252]/65 hover:bg-[#F1ECE1]'
+                      ? 'border-[#DFD6C3]/65 bg-transparent text-[#141A24]/35 hover:border-[#DFD6C3] hover:text-[#4A5362]'
+                      : 'border-[#DFD6C3] bg-[#F8F5EE] text-[#141A24]/90 hover:border-[#C8A252] hover:bg-[#F1ECE1]'
                 }`}
               >
-                <span className="truncate">{option}</span>
+                <span>{option}</span>
                 <span
-                  className={`text-xs tabular-nums shrink-0 ${
+                  className={`text-[11px] tabular-nums ${
                     isSelected ? 'text-[#DFC07A]' : 'text-[#7A6B4F]'
                   }`}
                 >
@@ -241,46 +404,164 @@ export function CataloguePage() {
             );
           })}
         </div>
-      </fieldset>
-    );
+      ),
+    });
   };
 
+  const renderedSections = [
+    matchingFormatOptions.length > 0
+      ? renderAccordionSection({
+          sectionKey: 'format',
+          title: 'Format',
+          activeCount: hasFormatFilter ? 1 : 0,
+          tone: 'midnight',
+          isForceOpen: isSearchingFilters,
+          children: (
+            <div className="flex flex-wrap gap-1.5">
+              {matchingFormatOptions.map((option) => {
+                const isSelected = activeFormat === option.id;
+                const isZero = !isSelected && option.count === 0;
+                return (
+                  <button
+                    key={option.id}
+                    type="button"
+                    onClick={() => setFormatFilter(option.id)}
+                    aria-pressed={isSelected}
+                    title={option.fullLabel}
+                    className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 font-serif text-xs leading-tight transition-colors cursor-pointer ${
+                      isSelected
+                        ? 'border-[#152238] bg-[#152238] text-[#F8F5EE] font-medium shadow-2xs'
+                        : isZero
+                          ? 'border-[#DFD6C3]/65 text-[#141A24]/35 hover:border-[#DFD6C3]'
+                          : 'border-[#DFD6C3] bg-[#F8F5EE] text-[#141A24]/90 hover:border-[#C8A252] hover:bg-[#F1ECE1]'
+                    }`}
+                  >
+                    <span>{option.label}</span>
+                    <span
+                      className={`text-[11px] tabular-nums ${
+                        isSelected ? 'text-[#DFC07A]' : 'text-[#7A6B4F]'
+                      }`}
+                    >
+                      {option.count}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          ),
+        })
+      : null,
+    renderMultiFacetSection('genres', 'Genres', 'genres', taxonomy.genres, 'burgundy'),
+    renderMultiFacetSection('publics', 'Public', 'publics', taxonomy.publics, 'midnight'),
+    renderMultiFacetSection('tropes', 'Tropes', 'tropes', taxonomy.tropes, 'forest'),
+    renderMultiFacetSection('ambiances', 'Ambiances', 'ambiances', taxonomy.ambiances, 'midnight'),
+    renderMultiFacetSection(
+      'geographie',
+      'Géographie',
+      'geographie',
+      taxonomy.geographie,
+      'forest',
+    ),
+    renderMultiFacetSection('creatures', 'Créatures', 'creatures', taxonomy.creatures, 'burgundy'),
+    matchingSpicyLevels.length > 0
+      ? renderAccordionSection({
+          sectionKey: 'spicy',
+          title: 'Niveau Spicy',
+          activeCount: filters.spicy !== null ? 1 : 0,
+          tone: 'burgundy',
+          isForceOpen: isSearchingFilters,
+          children: (
+            <div className="flex flex-wrap gap-1.5">
+              {matchingSpicyLevels.map((item) => {
+                const isSelected = filters.spicy === item.level;
+                const count = countSpicyOption(data.livres, filters, item.level);
+                const isZero = !isSelected && count === 0;
+                return (
+                  <button
+                    key={item.level}
+                    type="button"
+                    onClick={() => toggleSpicy(item.level)}
+                    aria-pressed={isSelected}
+                    title={item.description}
+                    className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 font-serif text-xs leading-tight transition-colors cursor-pointer ${
+                      isSelected
+                        ? 'border-[#4E1D2B] bg-[#4E1D2B] text-[#F8F5EE] font-medium shadow-2xs'
+                        : isZero
+                          ? 'border-[#DFD6C3]/65 text-[#141A24]/35 hover:border-[#DFD6C3]'
+                          : 'border-[#DFD6C3] bg-[#F8F5EE] text-[#141A24]/90 hover:border-[#C8A252] hover:bg-[#F1ECE1]'
+                    }`}
+                  >
+                    <SpicyIndicator
+                      level={item.level}
+                      size="xs"
+                      showZero
+                      tone={isSelected ? 'dark' : 'parchment'}
+                      className="shrink-0"
+                    />
+                    <span>{item.shortLabel}</span>
+                    <span
+                      className={`text-[11px] tabular-nums ${
+                        isSelected ? 'text-[#DFC07A]' : 'text-[#7A6B4F]'
+                      }`}
+                    >
+                      {count}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          ),
+        })
+      : null,
+  ].filter(Boolean);
+
   const filterPanelContent = (
-    <div className="space-y-6">
-      <div className="flex items-center justify-between gap-2">
-        <p className="font-serif text-xs italic text-[#4A5362]">
-          Sélection multiple croisée (logique ET)
-        </p>
-        {hasActiveFilters && (
+    <div className="space-y-3.5">
+      {/* Mini-barre de recherche rapide dans les filtres */}
+      <div className="relative">
+        <label htmlFor="sidebar-filter-search" className="sr-only">
+          Filtrer un tag, une créature, un trope ou une ambiance
+        </label>
+        <Search
+          className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[#7A6B4F]"
+          aria-hidden="true"
+        />
+        <input
+          id="sidebar-filter-search"
+          type="text"
+          value={filterSearch}
+          onChange={(e) => setFilterSearch(e.target.value)}
+          placeholder="Filtrer un tag, une créature..."
+          className="h-9 w-full rounded-full border border-[#C8A252]/55 bg-[#FCFBF7] pl-8 pr-7 font-serif text-xs text-[#141A24] placeholder:text-[#7A6B4F]/85 focus:border-[#4E1D2B] focus:outline-none"
+        />
+        {filterSearch && (
           <button
             type="button"
-            onClick={resetFilters}
-            className="inline-flex items-center gap-1.5 font-serif text-xs text-[#4E1D2B] hover:text-[#141A24] underline underline-offset-4 cursor-pointer whitespace-nowrap"
+            onClick={() => setFilterSearch('')}
+            aria-label="Effacer le filtre rapide"
+            className="absolute right-2 top-1/2 -translate-y-1/2 p-1 text-[#7A6B4F] hover:text-[#4E1D2B] cursor-pointer"
           >
-            <RotateCcw className="h-3 w-3" aria-hidden="true" />
-            <span>Tout réinitialiser</span>
+            <X className="h-3.5 w-3.5" aria-hidden="true" />
           </button>
         )}
       </div>
 
-      {/* Filtres rapides : Coups de cœur & Fantasy francophone */}
-      <div className="border-b border-[#DFD6C3] pb-5 space-y-2.5">
+      {/* Filtres rapides compacts : Coups de cœur & Fantasy francophone */}
+      <div className="flex flex-wrap gap-1.5 border-b border-[#DFD6C3] pb-3.5">
         <button
           type="button"
           onClick={toggleCoupDeCoeur}
           aria-pressed={Boolean(filters.coupDeCoeurUniquement)}
-          className={`flex w-full min-h-[42px] items-center justify-between gap-2 rounded-full border px-3.5 py-2 text-left font-serif text-sm transition-colors cursor-pointer ${
+          className={`inline-flex min-h-[34px] items-center gap-1.5 rounded-full border px-3 py-1 font-serif text-xs transition-colors cursor-pointer whitespace-nowrap ${
             filters.coupDeCoeurUniquement
-              ? 'border-[#C8A252] bg-[#4E1D2B] text-[#F8F5EE] font-medium shadow-xs'
+              ? 'border-[#C8A252] bg-[#4E1D2B] text-[#F8F5EE] font-medium shadow-2xs'
               : 'border-[#C8A252]/65 bg-[#F8F5EE] text-[#4E1D2B] hover:border-[#4E1D2B] hover:bg-[#F1ECE1]'
           }`}
         >
-          <span className="inline-flex items-center gap-2 min-w-0">
-            <WaxSealHeartIcon className="h-4 w-4 shrink-0" />
-            <span className="truncate">Coups de cœur uniquement</span>
-          </span>
+          <WaxSealHeartIcon className="h-3.5 w-3.5 shrink-0" />
+          <span>Coups de cœur</span>
           <span
-            className={`text-xs tabular-nums shrink-0 ${
+            className={`text-[11px] tabular-nums ${
               filters.coupDeCoeurUniquement ? 'text-[#DFC07A]' : 'text-[#7A6B4F]'
             }`}
           >
@@ -293,23 +574,21 @@ export function CataloguePage() {
           onClick={toggleFantasyFrancophone}
           aria-pressed={Boolean(filters.fantasyFrancophoneUniquement)}
           title="Afficher uniquement les romans écrits par des auteurs francophones (France, Suisse, Belgique, Canada)"
-          className={`flex w-full min-h-[42px] items-center justify-between gap-2 rounded-full border px-3.5 py-2 text-left font-serif text-sm transition-colors cursor-pointer ${
+          className={`inline-flex min-h-[34px] items-center gap-1.5 rounded-full border px-3 py-1 font-serif text-xs transition-colors cursor-pointer whitespace-nowrap ${
             filters.fantasyFrancophoneUniquement
-              ? 'border-[#C8A252] bg-[#1B3B2B] text-[#F8F5EE] font-medium shadow-xs'
+              ? 'border-[#C8A252] bg-[#1B3B2B] text-[#F8F5EE] font-medium shadow-2xs'
               : 'border-[#1B3B2B]/40 bg-[#F8F5EE] text-[#1B3B2B] hover:border-[#1B3B2B] hover:bg-[#F1ECE1]'
           }`}
         >
-          <span className="inline-flex items-center gap-2 min-w-0">
-            <Feather
-              className={`h-4 w-4 shrink-0 ${
-                filters.fantasyFrancophoneUniquement ? 'text-[#DFC07A]' : 'text-[#1B3B2B]'
-              }`}
-              aria-hidden="true"
-            />
-            <span className="truncate">Fantasy francophone</span>
-          </span>
+          <Feather
+            className={`h-3.5 w-3.5 shrink-0 ${
+              filters.fantasyFrancophoneUniquement ? 'text-[#DFC07A]' : 'text-[#1B3B2B]'
+            }`}
+            aria-hidden="true"
+          />
+          <span>Fantasy francophone</span>
           <span
-            className={`text-xs tabular-nums shrink-0 ${
+            className={`text-[11px] tabular-nums ${
               filters.fantasyFrancophoneUniquement ? 'text-[#DFC07A]' : 'text-[#7A6B4F]'
             }`}
           >
@@ -318,116 +597,33 @@ export function CataloguePage() {
         </button>
       </div>
 
-      {/* Format / Type d'ouvrage */}
-      <fieldset className="border-b border-[#DFD6C3] pb-5">
-        <legend className="font-display text-base font-semibold text-[#141A24]">
-          Format
-        </legend>
-        <div className="mt-3 space-y-1.5">
-          {(
-            [
-              {
-                id: 'tous',
-                label: 'Tous les formats',
-                count: formatCounts.tous,
-              },
-              {
-                id: 'oneshot',
-                label: 'One-shot',
-                count: formatCounts.oneshot,
-              },
-              {
-                id: 'saga',
-                label: 'Sagas & Duologies',
-                count: formatCounts.saga,
-              },
-            ] as const
-          ).map((option) => {
-            const isSelected = activeFormat === option.id;
-            const isZero = !isSelected && option.count === 0;
-            return (
-              <button
-                key={option.id}
-                type="button"
-                onClick={() => setFormatFilter(option.id)}
-                aria-pressed={isSelected}
-                className={`flex w-full min-h-[38px] items-center justify-between gap-2 px-3 py-1.5 text-left font-serif text-sm transition-colors cursor-pointer border ${
-                  isSelected
-                    ? 'border-[#152238] bg-[#152238] text-[#F8F5EE] font-medium'
-                    : isZero
-                      ? 'border-transparent text-[#141A24]/35 hover:border-[#DFD6C3]'
-                      : 'border-transparent bg-[#F8F5EE] text-[#141A24]/90 hover:border-[#C8A252]/65 hover:bg-[#F1ECE1]'
-                }`}
-              >
-                <span className="truncate">{option.label}</span>
-                <span
-                  className={`text-xs tabular-nums shrink-0 ${
-                    isSelected ? 'text-[#DFC07A]' : 'text-[#7A6B4F]'
-                  }`}
-                >
-                  {option.count}
-                </span>
-              </button>
-            );
-          })}
-        </div>
-      </fieldset>
+      {/* En-tête logique ET + réinitialisation */}
+      <div className="flex items-center justify-between gap-2">
+        <p className="font-serif text-[11px] italic text-[#4A5362]">
+          Filtres cumulables (ET)
+        </p>
+        {hasActiveFilters && (
+          <button
+            type="button"
+            onClick={resetFilters}
+            className="inline-flex items-center gap-1 font-serif text-[11px] text-[#4E1D2B] hover:text-[#141A24] underline underline-offset-4 cursor-pointer whitespace-nowrap"
+          >
+            <RotateCcw className="h-3 w-3" aria-hidden="true" />
+            <span>Réinitialiser</span>
+          </button>
+        )}
+      </div>
 
-      {renderMultiFacetSection('Genres', 'genres', taxonomy.genres, 'burgundy', true)}
-      {renderMultiFacetSection('Public', 'publics', taxonomy.publics, 'midnight')}
-
-      {/* Niveau Spicy */}
-      <fieldset className="border-t border-[#DFD6C3] pt-5">
-        <legend className="font-display text-base font-semibold text-[#141A24]">
-          Niveau Spicy
-        </legend>
-        <div className="mt-3 space-y-1.5">
-          {SPICY_LEVELS.map((item) => {
-            const isSelected = filters.spicy === item.level;
-            const count = countSpicyOption(data.livres, filters, item.level);
-            const isZero = !isSelected && count === 0;
-            return (
-              <button
-                key={item.level}
-                type="button"
-                onClick={() => toggleSpicy(item.level)}
-                aria-pressed={isSelected}
-                title={item.description}
-                className={`flex w-full min-h-[38px] items-center justify-between gap-2 px-3 py-1.5 text-left font-serif text-sm transition-colors cursor-pointer border ${
-                  isSelected
-                    ? 'border-[#4E1D2B] bg-[#4E1D2B] text-[#F8F5EE] font-medium'
-                    : isZero
-                      ? 'border-transparent text-[#141A24]/35 hover:border-[#DFD6C3]'
-                      : 'border-transparent bg-[#F8F5EE] text-[#141A24]/90 hover:border-[#C8A252]/65 hover:bg-[#F1ECE1]'
-                }`}
-              >
-                <span className="inline-flex items-center gap-2 min-w-0">
-                  <SpicyIndicator
-                    level={item.level}
-                    size="xs"
-                    showZero
-                    tone={isSelected ? 'dark' : 'parchment'}
-                    className="shrink-0"
-                  />
-                  <span className="truncate">{item.shortLabel}</span>
-                </span>
-                <span
-                  className={`text-xs tabular-nums shrink-0 ${
-                    isSelected ? 'text-[#DFC07A]' : 'text-[#7A6B4F]'
-                  }`}
-                >
-                  {count}
-                </span>
-              </button>
-            );
-          })}
-        </div>
-      </fieldset>
-
-      {renderMultiFacetSection('Tropes', 'tropes', taxonomy.tropes, 'forest')}
-      {renderMultiFacetSection('Ambiances', 'ambiances', taxonomy.ambiances, 'midnight')}
-      {renderMultiFacetSection('Géographie', 'geographie', taxonomy.geographie, 'forest')}
-      {renderMultiFacetSection('Créatures', 'creatures', taxonomy.creatures, 'burgundy')}
+      {/* Sections en accordéons repliables */}
+      <div>
+        {renderedSections.length > 0 ? (
+          renderedSections
+        ) : (
+          <p className="py-4 text-center font-serif text-xs italic text-[#4A5362]">
+            Aucun filtre ne correspond à « {filterSearch.trim()} ».
+          </p>
+        )}
+      </div>
     </div>
   );
 
@@ -536,7 +732,7 @@ export function CataloguePage() {
           {/* Desktop Faceted Filter Sidebar */}
           <aside
             aria-label="Filtres du catalogue"
-            className="hidden lg:block lg:col-span-3 folio-frame-light bg-[#FAF7F0] p-6"
+            className="hidden lg:block lg:col-span-3 folio-frame-light bg-[#FAF7F0] p-4 sm:p-5"
           >
             {filterPanelContent}
           </aside>
@@ -544,7 +740,7 @@ export function CataloguePage() {
           {/* Book Results Column */}
           <div className="lg:col-span-9">
             {/* Results Counter & Clickable Active Filter Pills */}
-            <div className="border-b border-[#DFD6C3] pb-5 space-y-4">
+            <div className="border-b border-[#DFD6C3] pb-4 space-y-3.5">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <p className="font-serif text-sm text-[#4A5362] tabular-nums">
                   <span className="font-display text-xl font-semibold text-[#141A24]">
@@ -554,19 +750,19 @@ export function CataloguePage() {
                   <span>{data.livres.length}</span>
                 </p>
 
-                <div className="flex flex-wrap items-center gap-2.5">
+                <div className="flex flex-wrap items-center gap-2">
                   <button
                     type="button"
                     onClick={toggleCoupDeCoeur}
                     aria-pressed={Boolean(filters.coupDeCoeurUniquement)}
-                    className={`inline-flex min-h-[36px] items-center gap-2 rounded-full border px-3.5 py-1.5 font-serif text-xs font-medium transition-colors cursor-pointer whitespace-nowrap ${
+                    className={`inline-flex min-h-[34px] items-center gap-1.5 rounded-full border px-3 py-1 font-serif text-xs font-medium transition-colors cursor-pointer whitespace-nowrap ${
                       filters.coupDeCoeurUniquement
                         ? 'border-[#C8A252] bg-[#4E1D2B] text-[#F8F5EE]'
                         : 'border-[#C8A252]/65 bg-[#FAF7F0] text-[#4E1D2B] hover:border-[#4E1D2B] hover:bg-[#4E1D2B]/10'
                     }`}
                   >
                     <WaxSealHeartIcon className="h-3.5 w-3.5 shrink-0" />
-                    <span>Coups de cœur uniquement</span>
+                    <span>Coups de cœur</span>
                     <span
                       className={`tabular-nums ${
                         filters.coupDeCoeurUniquement ? 'text-[#DFC07A]' : 'text-[#7A6B4F]'

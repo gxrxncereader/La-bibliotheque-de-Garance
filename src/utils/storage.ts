@@ -106,6 +106,7 @@ function canonicalBookJson(book: Livre): string {
     infosComplementaires: sanitized.infosComplementaires ?? {},
     serie: sanitized.serie ?? '',
     tome: sanitized.tome ?? null,
+    univers: sanitized.univers ?? '',
     coupDeCoeur: Boolean(sanitized.coupDeCoeur),
     fantasyFrancophone: Boolean(sanitized.fantasyFrancophone),
     selection: Boolean(sanitized.selection),

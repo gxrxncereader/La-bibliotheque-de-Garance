@@ -300,7 +300,10 @@ export function CataloguePage() {
           : 'bg-[#1B3B2B] text-[#F8F5EE]';
 
     return (
-      <div className="border-t border-[#DFD6C3]/85 first:border-t-0">
+      <div
+        key={sectionKey}
+        className="border-t border-[#DFD6C3]/85 first:border-t-0"
+      >
         <button
           type="button"
           onClick={() => toggleSection(sectionKey)}

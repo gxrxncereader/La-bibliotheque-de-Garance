@@ -447,6 +447,27 @@ export function BookDetailPage() {
               </div>
             </section>
 
+            {/* L'avis de Garance (affiché uniquement si une note de lecture est renseignée) */}
+            {info.notePersonnelle?.trim() && (
+              <aside
+                aria-label="L'avis de Garance"
+                className="mt-6 border border-[#6E2236]/20 border-l-4 border-l-[#6E2236] bg-[#F5E8EC] px-6 py-5 sm:px-7 sm:py-6 shadow-[0_8px_22px_-16px_rgba(78,29,43,0.28)]"
+              >
+                <div className="flex items-center gap-2.5 border-b border-[#C8A252]/40 pb-2.5">
+                  <Feather
+                    className="h-4 w-4 shrink-0 text-[#6E2236]"
+                    aria-hidden="true"
+                  />
+                  <h2 className="font-display text-lg font-semibold tracking-tight text-[#4E1D2B]">
+                    L’avis de Garance
+                  </h2>
+                </div>
+                <p className="mt-3.5 max-w-prose whitespace-pre-line font-serif text-[15px] sm:text-base italic leading-relaxed text-[#2A151D]">
+                  {info.notePersonnelle.trim()}
+                </p>
+              </aside>
+            )}
+
             {/* Discreet Shared Universe Editorial Cross-Reference (Standalone in a Saga World) */}
             {livre.univers && (
               <aside
@@ -660,33 +681,20 @@ export function BookDetailPage() {
               </div>
             </section>
 
-            {/* Informations complémentaires */}
-            {(info.notePersonnelle || info.avertissements) && (
+            {/* Avertissements de contenu */}
+            {info.avertissements?.trim() && (
               <section
-                aria-label="Informations complémentaires"
-                className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-6"
+                aria-label="Avertissements de contenu"
+                className="mt-6"
               >
-                {info.notePersonnelle && (
-                  <div className="border border-[#DFD6C3] bg-[#FCFBF7] p-5">
-                    <h3 className="font-display text-sm font-semibold text-[#1B3B2B]">
-                      Note de lecture
-                    </h3>
-                    <p className="mt-2 font-serif text-sm leading-relaxed text-[#2B3340]">
-                      {info.notePersonnelle}
-                    </p>
-                  </div>
-                )}
-
-                {info.avertissements && (
-                  <div className="border border-[#DFD6C3] bg-[#FCFBF7] p-5">
-                    <h3 className="font-display text-sm font-semibold text-[#4E1D2B]">
-                      Avertissements de contenu
-                    </h3>
-                    <p className="mt-2 font-serif text-sm leading-relaxed text-[#2B3340]">
-                      {info.avertissements}
-                    </p>
-                  </div>
-                )}
+                <div className="border border-[#DFD6C3] bg-[#FCFBF7] p-5">
+                  <h3 className="font-display text-sm font-semibold text-[#4E1D2B]">
+                    Avertissements de contenu
+                  </h3>
+                  <p className="mt-2 font-serif text-sm leading-relaxed text-[#2B3340]">
+                    {info.avertissements.trim()}
+                  </p>
+                </div>
               </section>
             )}
           </div>

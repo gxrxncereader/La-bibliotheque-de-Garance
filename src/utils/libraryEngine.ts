@@ -7,6 +7,10 @@ import {
   OFFICIAL_TROPES,
 } from '../data/defaultLibrary';
 import {
+  DEFAULT_DOSSIERS,
+  sanitizeDossier,
+} from '../data/defaultDossiers';
+import {
   DEFAULT_PUBLISHERS,
   matchesAnyPublisherTerm,
   sanitizePublisher,
@@ -16,6 +20,7 @@ import {
   BindingMotif,
   BookFormatFilter,
   CatalogueFilters,
+  DossierEditorial,
   Livre,
   TaxonomiePersonnalisee,
 } from '../types/library';
@@ -1101,7 +1106,7 @@ export function validateImportedJson(raw: unknown): BibliothequeData | null {
     );
     if (validBooks.length === 0) return null;
     return {
-      version: '1.3',
+      version: '3.1',
       misAJourLe: new Date().toISOString().slice(0, 10),
       taxonomie: {
         genres: [...OFFICIAL_GENRES],
@@ -1123,15 +1128,36 @@ export function validateImportedJson(raw: unknown): BibliothequeData | null {
         instagramHandle: '@gxrxnce_reader',
         instagramUrl: 'https://www.instagram.com/gxrxnce_reader/',
       },
+      maisonsEdition: DEFAULT_PUBLISHERS.map((pub, idx) => sanitizePublisher(pub, idx)),
+      dossiers: DEFAULT_DOSSIERS.map((d, idx) => sanitizeDossier(d, idx)),
       livres: validBooks.map(sanitizeBook),
     };
   }
 
-  const obj = raw as Partial<BibliothequeData>;
-  if (!Array.isArray(obj.livres)) return null;
+  const obj = raw as Partial<BibliothequeData> & {
+    books?: unknown;
+    dossiers?: Partial<DossierEditorial>[];
+  };
+  const rawBooks = Array.isArray(obj.livres)
+    ? obj.livres
+    : Array.isArray(obj.books)
+      ? obj.books
+      : null;
+
+  if (!rawBooks) return null;
+
+  const validBooks = rawBooks.filter(
+    (item): item is Partial<Livre> =>
+      Boolean(item && typeof item === 'object' && 'titre' in item),
+  );
+
+  const sanitizedDossiers =
+    Array.isArray(obj.dossiers) && obj.dossiers.length > 0
+      ? obj.dossiers.map((d, idx) => sanitizeDossier(d, idx))
+      : DEFAULT_DOSSIERS.map((d, idx) => sanitizeDossier(d, idx));
 
   return {
-    version: typeof obj.version === 'string' ? obj.version : '1.3',
+    version: typeof obj.version === 'string' ? obj.version : '3.1',
     misAJourLe:
       typeof obj.misAJourLe === 'string'
         ? obj.misAJourLe
@@ -1161,7 +1187,8 @@ export function validateImportedJson(raw: unknown): BibliothequeData | null {
       Array.isArray(obj.maisonsEdition) && obj.maisonsEdition.length > 0
         ? obj.maisonsEdition.map((pub, idx) => sanitizePublisher(pub, idx))
         : DEFAULT_PUBLISHERS.map((pub, idx) => sanitizePublisher(pub, idx)),
-    livres: obj.livres.map(sanitizeBook),
+    dossiers: sanitizedDossiers,
+    livres: validBooks.map(sanitizeBook),
   };
 }
 

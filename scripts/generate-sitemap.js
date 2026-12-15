@@ -48,7 +48,9 @@ function generateSitemap() {
     ? parsed
     : Array.isArray(parsed?.livres)
       ? parsed.livres
-      : [];
+      : Array.isArray(parsed?.books)
+        ? parsed.books
+        : [];
 
   const todayIso = new Date().toISOString().slice(0, 10);
 
@@ -59,6 +61,7 @@ function generateSitemap() {
     {path: 'nouveautes.html', changefreq: 'weekly', priority: '0.8', lastmod: todayIso},
     {path: 'grimoire.html', changefreq: 'monthly', priority: '0.8', lastmod: todayIso},
     {path: 'editeurs.html', changefreq: 'monthly', priority: '0.8', lastmod: todayIso},
+    {path: 'coulisses.html', changefreq: 'monthly', priority: '0.8', lastmod: todayIso},
     {path: 'a-propos.html', changefreq: 'monthly', priority: '0.6', lastmod: todayIso},
   ];
 

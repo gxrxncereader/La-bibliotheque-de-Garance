@@ -35,6 +35,7 @@ export default defineConfig(({command}) => {
           nouveautes: path.resolve(__dirname, 'nouveautes.html'),
           grimoire: path.resolve(__dirname, 'grimoire.html'),
           editeurs: path.resolve(__dirname, 'editeurs.html'),
+          coulisses: path.resolve(__dirname, 'coulisses.html'),
           aPropos: path.resolve(__dirname, 'a-propos.html'),
           admin: path.resolve(__dirname, 'admin.html'),
         },

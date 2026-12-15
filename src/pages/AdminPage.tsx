@@ -1,5 +1,6 @@
 import React, {useMemo, useState} from 'react';
 import {
+  BookOpen,
   Building2,
   Check,
   Download,
@@ -21,11 +22,13 @@ import {BookCover} from '../components/BookCover';
 import {SpicyIndicator} from '../components/SpicyIndicator';
 import {WaxSealHeartIcon} from '../components/WaxSealBadge';
 import {BookFormModal} from '../components/admin/BookFormModal';
+import {DossierFormModal} from '../components/admin/DossierFormModal';
 import {PublisherFormModal} from '../components/admin/PublisherFormModal';
 import {KeyAndVinesDivider} from '../components/ornaments/EngravedDividers';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
 import {useSEO} from '../hooks/useSEO';
+import {DEFAULT_DOSSIERS} from '../data/defaultDossiers';
 import {
   countBooksForPublisher,
   DEFAULT_PUBLISHERS,
@@ -34,6 +37,7 @@ import {
 } from '../data/defaultPublishers';
 import {
   ContenuAPropos,
+  DossierEditorial,
   Livre,
   MaisonEdition,
   TaxonomyKey,
@@ -51,7 +55,13 @@ import {
   validateImportedJson,
 } from '../utils/libraryEngine';
 
-type AdminTab = 'livres' | 'editeurs' | 'categories' | 'import-export' | 'a-propos';
+type AdminTab =
+  | 'livres'
+  | 'editeurs'
+  | 'dossiers'
+  | 'categories'
+  | 'import-export'
+  | 'a-propos';
 
 const TAXONOMY_META: {key: TaxonomyKey; label: string; singular: string}[] = [
   {key: 'genres', label: 'Genres', singular: 'un genre'},
@@ -75,6 +85,7 @@ export function AdminPage() {
     data,
     taxonomy,
     maisonsEdition,
+    dossiers,
     hasLocalDraft,
     isLoading,
     addBook,
@@ -86,12 +97,13 @@ export function AdminPage() {
     deleteTaxonomyItem,
     updateAPropos,
     updateMaisonsEdition,
+    updateDossiers,
     replaceAllData,
     mergeImportedBooks,
     resetLocalDraft,
     getExportableData,
   } = useLibrary();
-  const {openBook, openCatalogueWith} = useRouter();
+  const {navigate, openBook, openCatalogueWith} = useRouter();
 
   const [activeTab, setActiveTab] = useState<AdminTab>('livres');
   const [search, setSearch] = useState('');
@@ -100,9 +112,14 @@ export function AdminPage() {
   const [editingPublisher, setEditingPublisher] = useState<
     MaisonEdition | null | undefined
   >(undefined);
+  const [editingDossier, setEditingDossier] = useState<
+    DossierEditorial | null | undefined
+  >(undefined);
   const [confirmDeleteBook, setConfirmDeleteBook] = useState<Livre | null>(null);
   const [confirmDeletePublisher, setConfirmDeletePublisher] =
     useState<MaisonEdition | null>(null);
+  const [confirmDeleteDossier, setConfirmDeleteDossier] =
+    useState<DossierEditorial | null>(null);
   const [confirmDeleteSamples, setConfirmDeleteSamples] = useState(false);
   const [confirmResetDraft, setConfirmResetDraft] = useState(false);
 
@@ -196,7 +213,7 @@ export function AdminPage() {
       'application/json;charset=utf-8',
     );
     showNotice(
-      `Fichier bibliotheque.json téléchargé (${exportData.livres.length} ouvrages, brouillons locaux inclus). Remplacez public/data/bibliotheque.json dans votre dépôt GitHub pour publier ces modifications.`,
+      `Fichier bibliotheque.json téléchargé (${exportData.livres.length} ouvrages et ${(exportData.dossiers ?? []).length} dossiers éditoriaux, brouillons locaux inclus). Remplacez public/data/bibliotheque.json dans votre dépôt GitHub pour publier ces modifications.`,
     );
   };
 
@@ -375,6 +392,10 @@ export function AdminPage() {
               {
                 id: 'editeurs' as AdminTab,
                 label: `Maisons d’édition (${maisonsEdition.length})`,
+              },
+              {
+                id: 'dossiers' as AdminTab,
+                label: `Dossiers & Coulisses (${dossiers.length})`,
               },
               {id: 'categories' as AdminTab, label: 'Catégories & Tags'},
               {id: 'import-export' as AdminTab, label: 'Import & Export (JSON / CSV)'},
@@ -736,6 +757,125 @@ export function AdminPage() {
           </div>
         )}
 
+        {/* TAB: DOSSIERS & COULISSES */}
+        {activeTab === 'dossiers' && (
+          <div className="space-y-6">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h2 className="font-display text-2xl font-semibold text-[#141A24]">
+                  Dossiers éditoriaux « Coulisses du livre »
+                </h2>
+                <p className="mt-1 font-serif text-sm text-[#4A5362]">
+                  Modifiez librement les titres, chiffres clés, paragraphes et listes
+                  structurées. Vos modifications sont enregistrées dans votre brouillon
+                  local puis exportées dans le fichier unique{' '}
+                  <code className="text-[#152238] font-medium">bibliotheque.json</code>.
+                </p>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+                <button
+                  type="button"
+                  onClick={() => setEditingDossier(null)}
+                  className="inline-flex min-h-[42px] items-center gap-2 border border-[#1B3B2B] bg-[#1B3B2B] px-4 py-2 font-serif text-xs sm:text-sm font-medium text-[#F8F5EE] hover:bg-[#244D39] transition-colors cursor-pointer whitespace-nowrap"
+                >
+                  <Plus className="h-4 w-4 text-[#DFC07A]" aria-hidden="true" />
+                  <span>Ajouter un dossier</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    updateDossiers(DEFAULT_DOSSIERS);
+                    showNotice(
+                      `Les ${DEFAULT_DOSSIERS.length} dossiers éditoriaux par défaut ont été rétablis.`,
+                    );
+                  }}
+                  className="inline-flex min-h-[42px] items-center gap-2 border border-[#DFD6C3] bg-white px-4 py-2 font-serif text-xs sm:text-sm text-[#141A24] hover:border-[#C8A252] transition-colors cursor-pointer whitespace-nowrap"
+                >
+                  <RotateCcw className="h-3.5 w-3.5 text-[#9E7D38]" aria-hidden="true" />
+                  <span>Rétablir les 3 dossiers par défaut</span>
+                </button>
+              </div>
+            </div>
+
+            <div className="divide-y divide-[#DFD6C3] border border-[#DFD6C3] bg-[#FCFBF7]">
+              {dossiers.map((dossier, idx) => (
+                <div
+                  key={dossier.id}
+                  className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 p-5 hover:bg-[#F1ECE1]/65 transition-colors"
+                >
+                  <div className="min-w-0 flex-1">
+                    <div className="flex flex-wrap items-center gap-2 font-serif text-xs text-[#4E1D2B]">
+                      <span className="inline-flex items-center gap-1 font-medium">
+                        <BookOpen className="h-3.5 w-3.5 text-[#C8A252]" aria-hidden="true" />
+                        <span>Dossier {String(idx + 1).padStart(2, '0')}</span>
+                      </span>
+                      <span aria-hidden="true" className="text-[#C8A252]">·</span>
+                      <span className="text-[#152238] font-medium">{dossier.badge}</span>
+                      <span aria-hidden="true" className="text-[#C8A252]">·</span>
+                      <span className="text-[#4A5362]">{dossier.dateMiseAJour}</span>
+                      <span aria-hidden="true" className="text-[#C8A252]">·</span>
+                      <span className="text-[#4A5362] tabular-nums">
+                        {dossier.chiffresCles.length}{' '}
+                        {dossier.chiffresCles.length > 1 ? 'chiffres clés' : 'chiffre clé'}
+                        {' · '}
+                        {dossier.sections.length}{' '}
+                        {dossier.sections.length > 1 ? 'sections' : 'section'}
+                      </span>
+                    </div>
+
+                    <h3 className="mt-1.5 font-display text-lg font-semibold text-[#141A24]">
+                      {dossier.titre}
+                    </h3>
+                    {dossier.sousTitre && (
+                      <p className="mt-1 font-serif text-xs sm:text-sm text-[#4A5362] line-clamp-2">
+                        {dossier.sousTitre}
+                      </p>
+                    )}
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-2 shrink-0">
+                    <button
+                      type="button"
+                      onClick={() => navigate('coulisses')}
+                      className="inline-flex min-h-[40px] items-center gap-1.5 border border-[#DFD6C3] bg-white px-3 py-1.5 font-serif text-xs text-[#141A24] hover:border-[#C8A252] cursor-pointer"
+                    >
+                      <Eye className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>Voir la page</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => setEditingDossier(dossier)}
+                      className="inline-flex min-h-[40px] items-center gap-1.5 border border-[#1B3B2B] bg-[#1B3B2B] px-3 py-1.5 font-serif text-xs text-[#F8F5EE] hover:bg-[#244D39] cursor-pointer"
+                    >
+                      <Edit3 className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>Modifier</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => setConfirmDeleteDossier(dossier)}
+                      className="inline-flex min-h-[40px] items-center gap-1.5 border border-[#4E1D2B]/45 bg-white px-3 py-1.5 font-serif text-xs text-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer"
+                    >
+                      <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>Supprimer</span>
+                    </button>
+                  </div>
+                </div>
+              ))}
+
+              {dossiers.length === 0 && (
+                <div className="p-10 text-center font-serif text-sm text-[#4A5362]">
+                  Aucun dossier éditorial pour le moment. Cliquez sur « Ajouter un dossier »
+                  ou rétablissez les 3 dossiers par défaut.
+                </div>
+              )}
+            </div>
+          </div>
+        )}
+
         {/* TAB 3: CATÉGORIES & TAGS */}
         {activeTab === 'categories' && (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
@@ -973,9 +1113,10 @@ export function AdminPage() {
                   </div>
                   <p className="mt-3 font-serif text-sm leading-relaxed text-[#4A5362]">
                     Le fichier <code className="text-[#152238] font-medium">bibliotheque.json</code>{' '}
-                    contient l’intégralité de vos livres, vos catégories, vos couvertures
-                    et votre page À propos. C’est ce fichier qu’il faut déposer dans votre
-                    dépôt GitHub Pages pour publier vos mises à jour.
+                    contient l’intégralité de vos livres, vos avis de lecture, vos coups de
+                    cœur, vos maisons d’édition, vos dossiers « Coulisses du livre » et votre
+                    page À propos. C’est ce fichier unique qu’il faut déposer dans votre dépôt
+                    GitHub Pages pour publier vos mises à jour.
                   </p>
                 </div>
 
@@ -1309,6 +1450,74 @@ export function AdminPage() {
             setEditingPublisher(undefined);
           }}
         />
+      )}
+
+      {/* Dossier Add / Edit Modal */}
+      {editingDossier !== undefined && (
+        <DossierFormModal
+          initialDossier={editingDossier}
+          existingIds={new Set(dossiers.map((d) => d.id))}
+          onClose={() => setEditingDossier(undefined)}
+          onSave={(saved) => {
+            if (editingDossier) {
+              updateDossiers(
+                dossiers.map((item) => (item.id === editingDossier.id ? saved : item)),
+              );
+              showNotice(
+                `Dossier « ${saved.titre} » mis à jour dans le brouillon local. Cliquez sur Exporter bibliotheque.json pour publier.`,
+              );
+            } else {
+              updateDossiers([...dossiers, saved]);
+              showNotice(`Nouveau dossier « ${saved.titre} » ajouté aux Coulisses du livre.`);
+            }
+            setEditingDossier(undefined);
+          }}
+        />
+      )}
+
+      {/* Confirmation Modal: Delete Dossier */}
+      {confirmDeleteDossier && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#0D1626]/75 p-4"
+          role="dialog"
+          aria-modal="true"
+        >
+          <div className="w-full max-w-md border border-[#C8A252]/65 bg-[#F8F5EE] text-[#141A24] p-6 space-y-4">
+            <h3 className="font-display text-xl font-semibold">
+              Supprimer ce dossier éditorial ?
+            </h3>
+            <p className="font-serif text-sm text-[#4A5362]">
+              Voulez-vous retirer{' '}
+              <strong className="text-[#141A24]">
+                « {confirmDeleteDossier.titre} »
+              </strong>{' '}
+              de la rubrique Coulisses du livre ?
+            </p>
+            <div className="flex justify-end gap-3 pt-2">
+              <button
+                type="button"
+                onClick={() => setConfirmDeleteDossier(null)}
+                className="min-h-[40px] border border-[#DFD6C3] bg-white px-4 py-2 font-serif text-xs text-[#141A24] cursor-pointer"
+              >
+                Annuler
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  const next = dossiers.filter(
+                    (d) => d.id !== confirmDeleteDossier.id,
+                  );
+                  updateDossiers(next);
+                  showNotice(`Dossier « ${confirmDeleteDossier.titre} » supprimé.`);
+                  setConfirmDeleteDossier(null);
+                }}
+                className="min-h-[40px] bg-[#4E1D2B] px-4 py-2 font-serif text-xs font-medium text-[#F8F5EE] cursor-pointer"
+              >
+                Supprimer le dossier
+              </button>
+            </div>
+          </div>
+        </div>
       )}
 
       {/* Confirmation Modal: Delete Publisher */}

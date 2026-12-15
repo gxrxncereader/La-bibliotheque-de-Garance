@@ -7,12 +7,17 @@ import {
   OFFICIAL_TROPES,
 } from '../data/defaultLibrary';
 import {
+  DEFAULT_DOSSIERS,
+  sanitizeDossier,
+} from '../data/defaultDossiers';
+import {
   DEFAULT_PUBLISHERS,
   sanitizePublisher,
 } from '../data/defaultPublishers';
 import {
   BibliothequeData,
   ContenuAPropos,
+  DossierEditorial,
   Livre,
   MaisonEdition,
 } from '../types/library';
@@ -48,6 +53,8 @@ export interface AdminDraftOverlay {
   aProposOverride: ContenuAPropos | null;
   /** Unexported edits to the "Maisons d'édition" directory. */
   maisonsEditionOverride: MaisonEdition[] | null;
+  /** Unexported edits to the "Coulisses du livre" editorial dossiers. */
+  dossiersOverride: DossierEditorial[] | null;
   /** ISO date (YYYY-MM-DD) of the last unexported Admin edit. */
   misAJourLe: string | null;
 }
@@ -67,6 +74,7 @@ export function createEmptyDraftOverlay(): AdminDraftOverlay {
     removedTags: [],
     aProposOverride: null,
     maisonsEditionOverride: null,
+    dossiersOverride: null,
     misAJourLe: null,
   };
 }
@@ -127,9 +135,13 @@ function arePublishersEqual(a: MaisonEdition[], b: MaisonEdition[]): boolean {
   return JSON.stringify(a) === JSON.stringify(b);
 }
 
+function areDossiersEqual(a: DossierEditorial[], b: DossierEditorial[]): boolean {
+  return JSON.stringify(a) === JSON.stringify(b);
+}
+
 /**
- * Forces the four official reference taxonomies (Genres, Tropes, Ambiances, Créatures)
- * to always come from src/data/defaultLibrary.ts and sanitizes every book against them.
+ * Forces the official reference taxonomies to always come from src/data/defaultLibrary.ts
+ * and sanitizes every book, publisher, and editorial dossier against them.
  */
 export function normalizePublishedData(raw: BibliothequeData): BibliothequeData {
   const validated = validateImportedJson(raw);
@@ -138,6 +150,11 @@ export function normalizePublishedData(raw: BibliothequeData): BibliothequeData 
     Array.isArray(base.maisonsEdition) && base.maisonsEdition.length > 0
       ? base.maisonsEdition.map((pub, idx) => sanitizePublisher(pub, idx))
       : DEFAULT_PUBLISHERS.map((pub, idx) => sanitizePublisher(pub, idx));
+
+  const dossiers =
+    Array.isArray(base.dossiers) && base.dossiers.length > 0
+      ? base.dossiers.map((d, idx) => sanitizeDossier(d, idx))
+      : DEFAULT_DOSSIERS.map((d, idx) => sanitizeDossier(d, idx));
 
   return {
     ...base,
@@ -151,6 +168,7 @@ export function normalizePublishedData(raw: BibliothequeData): BibliothequeData 
       tags: Array.isArray(base.taxonomie?.tags) ? [...base.taxonomie.tags] : [],
     },
     maisonsEdition: publishers,
+    dossiers,
     livres: base.livres.map((book, idx) => sanitizeBook(book, idx)),
   };
 }
@@ -175,6 +193,7 @@ export function computeLibrarySignature(published: BibliothequeData): string {
     tags: normalized.taxonomie.tags,
     aPropos: normalized.aPropos,
     maisonsEdition: normalized.maisonsEdition ?? [],
+    dossiers: normalized.dossiers ?? [],
     livres: normalized.livres.map((b) => canonicalBookJson(b)),
   });
   return `${normalized.version}:${normalized.livres.length}:${stableHash(payload)}`;
@@ -187,7 +206,8 @@ export function hasDraftChanges(draft: AdminDraftOverlay): boolean {
     draft.addedTags.length > 0 ||
     draft.removedTags.length > 0 ||
     draft.aProposOverride !== null ||
-    draft.maisonsEditionOverride !== null
+    draft.maisonsEditionOverride !== null ||
+    draft.dossiersOverride !== null
   );
 }
 
@@ -237,6 +257,11 @@ function sanitizeDraftOverlay(raw: unknown): AdminDraftOverlay {
       ? obj.maisonsEditionOverride.map((pub, idx) => sanitizePublisher(pub, idx))
       : null;
 
+  const dossiersOverride =
+    Array.isArray(obj.dossiersOverride)
+      ? obj.dossiersOverride.map((d, idx) => sanitizeDossier(d, idx))
+      : null;
+
   const misAJourLe = typeof obj.misAJourLe === 'string' ? obj.misAJourLe : null;
 
   return {
@@ -247,6 +272,7 @@ function sanitizeDraftOverlay(raw: unknown): AdminDraftOverlay {
     removedTags,
     aProposOverride,
     maisonsEditionOverride,
+    dossiersOverride,
     misAJourLe,
   };
 }
@@ -413,6 +439,15 @@ export function computeDraftFromTarget(
     ? null
     : targetPublishers;
 
+  const pubDossiers = normPublished.dossiers ?? DEFAULT_DOSSIERS;
+  const targetDossiers =
+    Array.isArray(target.dossiers)
+      ? target.dossiers.map((d, idx) => sanitizeDossier(d, idx))
+      : pubDossiers;
+  const dossiersOverride = areDossiersEqual(pubDossiers, targetDossiers)
+    ? null
+    : targetDossiers;
+
   const draft: AdminDraftOverlay = {
     upsertedBooks,
     addedBookOrder,
@@ -421,6 +456,7 @@ export function computeDraftFromTarget(
     removedTags,
     aProposOverride,
     maisonsEditionOverride,
+    dossiersOverride,
     misAJourLe: null,
   };
 
@@ -525,6 +561,13 @@ export function reconcileWithPublished(
       ? sanitizedDraft.maisonsEditionOverride
       : null;
 
+  const publishedDossiers = normPublished.dossiers ?? DEFAULT_DOSSIERS;
+  const nextDossiersOverride =
+    sanitizedDraft.dossiersOverride &&
+    !areDossiersEqual(publishedDossiers, sanitizedDraft.dossiersOverride)
+      ? sanitizedDraft.dossiersOverride
+      : null;
+
   const prunedDraft: AdminDraftOverlay = {
     upsertedBooks: nextUpserted,
     addedBookOrder: nextAddedOrder,
@@ -533,6 +576,7 @@ export function reconcileWithPublished(
     removedTags: nextRemovedTags,
     aProposOverride: nextAProposOverride,
     maisonsEditionOverride: nextMaisonsEditionOverride,
+    dossiersOverride: nextDossiersOverride,
     misAJourLe: sanitizedDraft.misAJourLe,
   };
 
@@ -570,6 +614,7 @@ export function reconcileWithPublished(
     },
     aPropos: nextAProposOverride ?? normPublished.aPropos,
     maisonsEdition: nextMaisonsEditionOverride ?? publishedPublishers,
+    dossiers: nextDossiersOverride ?? publishedDossiers,
     livres: mergedBooks,
   };
 

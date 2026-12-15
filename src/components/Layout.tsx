@@ -12,6 +12,7 @@ const NAV_ITEMS: {id: PageId; label: string}[] = [
   {id: 'nouveautes', label: 'Nouveautés'},
   {id: 'grimoire', label: 'Grimoire'},
   {id: 'editeurs', label: 'Maisons d’édition'},
+  {id: 'coulisses', label: 'Coulisses du livre'},
   {id: 'a-propos', label: 'À propos'},
 ];
 
@@ -43,7 +44,7 @@ export function Layout({children}: {children: React.ReactNode}) {
           {/* Primary Navigation Links */}
           <nav
             aria-label="Navigation principale"
-            className="hidden md:flex items-center gap-7 lg:gap-10"
+            className="hidden md:flex items-center md:gap-4 lg:gap-7"
           >
             {NAV_ITEMS.map((item) => {
               const isActive =
@@ -55,7 +56,7 @@ export function Layout({children}: {children: React.ReactNode}) {
                   href={hrefFor(item.id)}
                   onClick={(e) => handleNav(e, item.id)}
                   aria-current={isActive ? 'page' : undefined}
-                  className={`relative py-1 font-serif text-sm tracking-wide transition-colors whitespace-nowrap shrink-0 ${
+                  className={`relative py-1 font-serif text-[13px] lg:text-sm tracking-wide transition-colors whitespace-nowrap shrink-0 ${
                     isActive
                       ? 'text-[#DFC07A]'
                       : 'text-[#EAE3D2]/85 hover:text-[#F8F5EE]'

@@ -91,12 +91,46 @@ export interface ContenuAPropos {
   instagramUrl: string;
 }
 
+export interface DossierChiffreCle {
+  valeur: string;
+  libelle: string;
+  precision?: string;
+}
+
+export interface DossierListeItem {
+  titre: string;
+  valeur?: string;
+  detail?: string;
+  elements?: string[];
+}
+
+export type DossierSectionPresentation = 'texte' | 'groupes' | 'liste' | 'encadre';
+
+export interface DossierSection {
+  id: string;
+  titreSection: string;
+  presentation?: DossierSectionPresentation;
+  contenu: string;
+  liste?: DossierListeItem[];
+}
+
+export interface DossierEditorial {
+  id: string;
+  titre: string;
+  sousTitre: string;
+  badge: string;
+  dateMiseAJour: string;
+  chiffresCles: DossierChiffreCle[];
+  sections: DossierSection[];
+}
+
 export interface BibliothequeData {
   version: string;
   misAJourLe: string;
   taxonomie: TaxonomiePersonnalisee;
   aPropos: ContenuAPropos;
   maisonsEdition?: MaisonEdition[];
+  dossiers?: DossierEditorial[];
   livres: Livre[];
 }
 
@@ -136,5 +170,6 @@ export type PageId =
   | 'nouveautes'
   | 'grimoire'
   | 'editeurs'
+  | 'coulisses'
   | 'a-propos'
   | 'admin';

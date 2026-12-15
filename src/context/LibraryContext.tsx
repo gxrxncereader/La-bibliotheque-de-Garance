@@ -1,9 +1,11 @@
 import React, {createContext, useContext, useEffect, useMemo, useRef, useState} from 'react';
+import {DEFAULT_DOSSIERS, sanitizeDossier} from '../data/defaultDossiers';
 import {DEFAULT_LIBRARY_DATA} from '../data/defaultLibrary';
 import {DEFAULT_PUBLISHERS, sanitizePublisher} from '../data/defaultPublishers';
 import {
   BibliothequeData,
   ContenuAPropos,
+  DossierEditorial,
   Livre,
   MaisonEdition,
   TaxonomiePersonnalisee,
@@ -41,6 +43,7 @@ interface LibraryContextValue {
   publishedData: BibliothequeData;
   taxonomy: TaxonomiePersonnalisee;
   maisonsEdition: MaisonEdition[];
+  dossiers: DossierEditorial[];
   hasLocalDraft: boolean;
   isLoading: boolean;
   addBook: (book: Omit<Livre, 'id'> & {id?: string}) => Livre;
@@ -52,6 +55,7 @@ interface LibraryContextValue {
   deleteTaxonomyItem: (category: TaxonomyKey, value: string) => void;
   updateAPropos: (next: ContenuAPropos) => void;
   updateMaisonsEdition: (next: MaisonEdition[]) => void;
+  updateDossiers: (next: DossierEditorial[]) => void;
   replaceAllData: (next: BibliothequeData) => void;
   mergeImportedBooks: (books: Livre[], mode: 'merge' | 'replace') => number;
   resetLocalDraft: () => void;
@@ -178,6 +182,11 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
         ? data.maisonsEdition
         : DEFAULT_PUBLISHERS,
     [data.maisonsEdition],
+  );
+
+  const dossiers = useMemo(
+    () => (Array.isArray(data.dossiers) ? data.dossiers : DEFAULT_DOSSIERS),
+    [data.dossiers],
   );
 
   const addBook = (bookInput: Omit<Livre, 'id'> & {id?: string}): Livre => {
@@ -326,6 +335,14 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
     }));
   };
 
+  const updateDossiers = (next: DossierEditorial[]) => {
+    const cleaned = next.map((d, idx) => sanitizeDossier(d, idx));
+    commitDraft((prev) => ({
+      ...prev,
+      dossiers: cleaned,
+    }));
+  };
+
   const replaceAllData = (next: BibliothequeData) => {
     commitDraft(() => next);
   };
@@ -396,6 +413,8 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
       maisonsEditionOverride:
         inMemoryDraft.maisonsEditionOverride ??
         fromStorage.draft.maisonsEditionOverride,
+      dossiersOverride:
+        inMemoryDraft.dossiersOverride ?? fromStorage.draft.dossiersOverride,
       misAJourLe: inMemoryDraft.misAJourLe ?? fromStorage.draft.misAJourLe,
     };
 
@@ -409,6 +428,7 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
         publishedData,
         taxonomy,
         maisonsEdition,
+        dossiers,
         hasLocalDraft,
         isLoading,
         addBook,
@@ -420,6 +440,7 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
         deleteTaxonomyItem,
         updateAPropos,
         updateMaisonsEdition,
+        updateDossiers,
         replaceAllData,
         mergeImportedBooks,
         resetLocalDraft,

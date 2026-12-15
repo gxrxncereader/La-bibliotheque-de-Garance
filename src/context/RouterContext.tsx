@@ -41,6 +41,7 @@ function parseInitialRoute(): RouteState {
     if (segments[0] === 'nouveautes') return {page: 'nouveautes'};
     if (segments[0] === 'grimoire') return {page: 'grimoire'};
     if (segments[0] === 'editeurs') return {page: 'editeurs'};
+    if (segments[0] === 'coulisses') return {page: 'coulisses'};
     if (segments[0] === 'a-propos') return {page: 'a-propos'};
     if (segments[0] === 'admin') return {page: 'admin'};
     return {page: 'accueil'};
@@ -72,6 +73,9 @@ function parseInitialRoute(): RouteState {
   }
   if (pathname.endsWith('editeurs.html') || dataPage === 'editeurs') {
     return {page: 'editeurs'};
+  }
+  if (pathname.endsWith('coulisses.html') || dataPage === 'coulisses') {
+    return {page: 'coulisses'};
   }
   if (pathname.endsWith('a-propos.html') || dataPage === 'a-propos') {
     return {page: 'a-propos'};

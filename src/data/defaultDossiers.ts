@@ -472,8 +472,6 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
               'Paris Librairies',
               'Librairies 93',
               'Librest',
-              'Ready, Set, Romance !',
-              'Syndicat de la librairie française',
             ],
           },
         ],
@@ -678,6 +676,20 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
             valeur: 'Romance / Romantasy',
             elements: ['Librairie Comptoir du Rêve Romantasy'],
           },
+          {
+            titre: 'Tours (37000)',
+            valeur: 'Romance / Romantasy',
+            elements: [
+              'Serpent de Lune — 6-8 rue des Trois Écritoires (Romance, romantasy, fantasy et dark romance)',
+            ],
+          },
+          {
+            titre: 'Valence (26000)',
+            valeur: 'Romance / Romantasy',
+            elements: [
+              'Romance Librairie - Café — 4 rue Saunière (Librairie-café dédiée à la romance)',
+            ],
+          },
 
           // --- IMAGINAIRE ---
           {
@@ -691,9 +703,44 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
             elements: ['Mollat / Station Ausone'],
           },
           {
+            titre: 'Cherbourg-en-Cotentin (50100)',
+            valeur: 'Imaginaire',
+            elements: [
+              'Librairie Verusmor — 6 rue des Fossés (SF, fantasy, fantastique, polar — neuf & occasion)',
+            ],
+          },
+          {
+            titre: 'Dijon (21000)',
+            valeur: 'Imaginaire',
+            elements: [
+              'Ciel Rouge — 62 rue Jean-Jacques Rousseau (Fantastique, SF, fantasy — neuf & occasion, cinéma, musique)',
+            ],
+          },
+          {
+            titre: 'Épinal (88000)',
+            valeur: 'Imaginaire',
+            elements: [
+              'L’Octopus — 15 av. du Maréchal de Lattre de Tassigny (BD, comics, mangas + rayon SF/fantasy)',
+            ],
+          },
+          {
+            titre: 'Foix (09000)',
+            valeur: 'Imaginaire',
+            elements: [
+              'L’Imaginarium — 16 rue Labistour (SF, fantasy, fantastique + BD/manga/comics)',
+            ],
+          },
+          {
             titre: 'Grenoble (38000)',
             valeur: 'Imaginaire',
             elements: ['Omerveilles (La librairie de l’Imaginaire)'],
+          },
+          {
+            titre: 'Lannion (22300)',
+            valeur: 'Imaginaire',
+            elements: [
+              'Le Griffon d’Or — 3 rue Duguesclin (100 % imaginaire : fantasy, SF, fantastique, contes)',
+            ],
           },
           {
             titre: 'Lille (59000)',
@@ -703,12 +750,21 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
           {
             titre: 'Limoges (87000)',
             valeur: 'Imaginaire',
-            elements: ['Le Passage / Paul'],
+            elements: [
+              'Le Bestiaire de Paul — 2 rue Adrien Dubouché (Fantasy, SF, fantastique — français & anglais)',
+            ],
           },
           {
             titre: 'Lyon (69000)',
             valeur: 'Imaginaire',
             elements: ['Trollune (La Boutique de l’Imaginaire)'],
+          },
+          {
+            titre: 'Marseille (13000)',
+            valeur: 'Imaginaire',
+            elements: [
+              'Les Voix des Chapitres — 31 cours Julien (Fantasy, SF, fantastique, polar, mangas, comics)',
+            ],
           },
           {
             titre: 'Nantes (44000)',
@@ -732,9 +788,37 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
             elements: ['Critic'],
           },
           {
+            titre: 'Rouen (76000)',
+            valeur: 'Imaginaire',
+            elements: [
+              'Les Grimoires de Morgane — 74 rue de la République (Fantastique, fantasy, SF, ésotérisme + salon de thé)',
+            ],
+          },
+          {
+            titre: 'Thionville (57100)',
+            valeur: 'Imaginaire',
+            elements: [
+              'L’Antre Temps — 5 rue de Strasbourg (Jeux de société/rôle + rayon SFFF)',
+            ],
+          },
+          {
+            titre: 'Toulouse (31000)',
+            valeur: 'Imaginaire',
+            elements: [
+              'Librairie Série B — 16 rue Sainte-Ursule (SF, fantasy, fantastique, polar — VF & VO)',
+            ],
+          },
+          {
             titre: 'Tours (37000)',
             valeur: 'Imaginaire',
             elements: ['Imaginaute'],
+          },
+          {
+            titre: 'Voiron (38500)',
+            valeur: 'Imaginaire',
+            elements: [
+              'Librairie Au Librius — 24 rue Dode (BD, manga, comics + rayon SF/fantasy — neuf & occasion)',
+            ],
           },
         ],
       },

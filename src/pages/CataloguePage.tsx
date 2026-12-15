@@ -1,5 +1,5 @@
 import React, {useEffect, useMemo, useState} from 'react';
-import {Building2, Feather, RotateCcw, Search, SlidersHorizontal, X} from 'lucide-react';
+import {BookMarked, Building2, Feather, RotateCcw, Search, SlidersHorizontal, X} from 'lucide-react';
 import {BookCard} from '../components/BookCard';
 import {WaxSealHeartIcon} from '../components/WaxSealBadge';
 import {GrimoireAstrolabeDivider} from '../components/ornaments/EngravedDividers';
@@ -10,11 +10,12 @@ import {useRouter} from '../context/RouterContext';
 import {useSEO} from '../hooks/useSEO';
 import {SPICY_LEVELS} from '../data/defaultLibrary';
 import {getPublisherMatchTerms} from '../data/defaultPublishers';
-import {CatalogueFilters} from '../types/library';
+import {BookFormatFilter, CatalogueFilters} from '../types/library';
 import {
   countCoupDeCoeurOption,
   countFacetOption,
   countFantasyFrancophoneOption,
+  countFormatOption,
   countSpicyOption,
   EMPTY_FILTERS,
   filterBooks,
@@ -80,6 +81,8 @@ export function CataloguePage() {
   );
 
   const hasPublisherFilter = Boolean(filters.editeurs && filters.editeurs.length > 0);
+  const activeFormat: BookFormatFilter = filters.format ?? 'tous';
+  const hasFormatFilter = activeFormat !== 'tous';
 
   const hasActiveFilters = Boolean(
     filters.recherche.trim() ||
@@ -90,6 +93,7 @@ export function CataloguePage() {
       filters.geographie.length > 0 ||
       filters.creatures.length > 0 ||
       filters.spicy !== null ||
+      hasFormatFilter ||
       filters.coupDeCoeurUniquement ||
       filters.fantasyFrancophoneUniquement ||
       hasPublisherFilter ||
@@ -104,6 +108,7 @@ export function CataloguePage() {
     filters.geographie.length +
     filters.creatures.length +
     (filters.spicy !== null ? 1 : 0) +
+    (hasFormatFilter ? 1 : 0) +
     (filters.coupDeCoeurUniquement ? 1 : 0) +
     (filters.fantasyFrancophoneUniquement ? 1 : 0) +
     (hasPublisherFilter ? 1 : 0) +
@@ -117,6 +122,15 @@ export function CataloguePage() {
 
   const fantasyFrancophoneCount = useMemo(
     () => countFantasyFrancophoneOption(data.livres, filters),
+    [data.livres, filters],
+  );
+
+  const formatCounts = useMemo(
+    () => ({
+      tous: countFormatOption(data.livres, filters, 'tous'),
+      oneshot: countFormatOption(data.livres, filters, 'oneshot'),
+      saga: countFormatOption(data.livres, filters, 'saga'),
+    }),
     [data.livres, filters],
   );
 
@@ -138,6 +152,13 @@ export function CataloguePage() {
     setFilters((prev) => ({
       ...prev,
       spicy: prev.spicy === level ? null : level,
+    }));
+  };
+
+  const setFormatFilter = (format: BookFormatFilter) => {
+    setFilters((prev) => ({
+      ...prev,
+      format: prev.format === format && format !== 'tous' ? 'tous' : format,
     }));
   };
 
@@ -296,6 +317,61 @@ export function CataloguePage() {
           </span>
         </button>
       </div>
+
+      {/* Format / Type d'ouvrage */}
+      <fieldset className="border-b border-[#DFD6C3] pb-5">
+        <legend className="font-display text-base font-semibold text-[#141A24]">
+          Format
+        </legend>
+        <div className="mt-3 space-y-1.5">
+          {(
+            [
+              {
+                id: 'tous',
+                label: 'Tous les formats',
+                count: formatCounts.tous,
+              },
+              {
+                id: 'oneshot',
+                label: 'One-shot',
+                count: formatCounts.oneshot,
+              },
+              {
+                id: 'saga',
+                label: 'Sagas & Duologies',
+                count: formatCounts.saga,
+              },
+            ] as const
+          ).map((option) => {
+            const isSelected = activeFormat === option.id;
+            const isZero = !isSelected && option.count === 0;
+            return (
+              <button
+                key={option.id}
+                type="button"
+                onClick={() => setFormatFilter(option.id)}
+                aria-pressed={isSelected}
+                className={`flex w-full min-h-[38px] items-center justify-between gap-2 px-3 py-1.5 text-left font-serif text-sm transition-colors cursor-pointer border ${
+                  isSelected
+                    ? 'border-[#152238] bg-[#152238] text-[#F8F5EE] font-medium'
+                    : isZero
+                      ? 'border-transparent text-[#141A24]/35 hover:border-[#DFD6C3]'
+                      : 'border-transparent bg-[#F8F5EE] text-[#141A24]/90 hover:border-[#C8A252]/65 hover:bg-[#F1ECE1]'
+                }`}
+              >
+                <span className="truncate">{option.label}</span>
+                <span
+                  className={`text-xs tabular-nums shrink-0 ${
+                    isSelected ? 'text-[#DFC07A]' : 'text-[#7A6B4F]'
+                  }`}
+                >
+                  {option.count}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </fieldset>
 
       {renderMultiFacetSection('Genres', 'genres', taxonomy.genres, 'burgundy', true)}
       {renderMultiFacetSection('Public', 'publics', taxonomy.publics, 'midnight')}
@@ -523,6 +599,28 @@ export function CataloguePage() {
                     </span>
                   </button>
 
+                  <button
+                    type="button"
+                    onClick={() => setFormatFilter('oneshot')}
+                    aria-pressed={activeFormat === 'oneshot'}
+                    title="Afficher uniquement les romans indépendants (one-shot)"
+                    className={`inline-flex min-h-[36px] items-center gap-2 rounded-full border px-3.5 py-1.5 font-serif text-xs font-medium transition-colors cursor-pointer whitespace-nowrap ${
+                      activeFormat === 'oneshot'
+                        ? 'border-[#C8A252] bg-[#152238] text-[#F8F5EE]'
+                        : 'border-[#152238]/35 bg-[#FAF7F0] text-[#152238] hover:border-[#152238] hover:bg-[#152238]/10'
+                    }`}
+                  >
+                    <BookMarked className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                    <span>One-shot</span>
+                    <span
+                      className={`tabular-nums ${
+                        activeFormat === 'oneshot' ? 'text-[#DFC07A]' : 'text-[#7A6B4F]'
+                      }`}
+                    >
+                      ({formatCounts.oneshot})
+                    </span>
+                  </button>
+
                   {hasActiveFilters && (
                     <button
                       type="button"
@@ -541,6 +639,20 @@ export function CataloguePage() {
                   className="flex flex-wrap items-center gap-2"
                   aria-label="Filtres actifs"
                 >
+                  {hasFormatFilter && (
+                    <button
+                      type="button"
+                      onClick={() => setFormatFilter('tous')}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-[#C8A252] bg-[#152238] px-3 py-1 font-serif text-xs text-[#F8F5EE] hover:bg-[#1F3150] cursor-pointer"
+                    >
+                      <BookMarked className="h-3.5 w-3.5 text-[#DFC07A]" aria-hidden="true" />
+                      <span>
+                        Format : {activeFormat === 'oneshot' ? 'One-shot' : 'Sagas & Duologies'}
+                      </span>
+                      <X className="h-3 w-3 text-[#DFC07A]" aria-hidden="true" />
+                    </button>
+                  )}
+
                   {filters.coupDeCoeurUniquement && (
                     <button
                       type="button"

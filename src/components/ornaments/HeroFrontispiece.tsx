@@ -374,7 +374,7 @@ function FrameCornerFiligree({className = ''}: {className?: string}) {
  */
 export function HeroFrontispiece({children}: {children: React.ReactNode}) {
   return (
-    <div className="relative mx-auto max-w-6xl px-4 sm:px-8 pt-10 pb-14 sm:pt-14 sm:pb-22 lg:pt-18 lg:pb-26">
+    <div className="relative mx-auto max-w-6xl px-4 sm:px-8 pt-7 pb-10 sm:pt-10 sm:pb-14 lg:pt-11 lg:pb-16">
       {/* Fine Golden Constellations across the midnight sky */}
       <HeroConstellations />
 
@@ -438,7 +438,7 @@ export function HeroFrontispiece({children}: {children: React.ReactNode}) {
 
       {/* Fine Celestial / Botanical Filigree Frame around the Central Hero Block */}
       <div className="relative z-10 mx-auto max-w-3xl">
-        <div className="relative rounded-[28px] border border-[#C8A252]/32 bg-[#0A1221]/42 px-5 py-8 sm:px-11 sm:py-11 shadow-[0_24px_60px_-28px_rgba(4,8,16,0.78),inset_0_0_48px_rgba(200,162,82,0.05)] backdrop-blur-[1.5px]">
+        <div className="relative rounded-[28px] border border-[#C8A252]/32 bg-[#0A1221]/42 px-5 py-6 sm:px-10 sm:py-8 shadow-[0_24px_60px_-28px_rgba(4,8,16,0.78),inset_0_0_48px_rgba(200,162,82,0.05)] backdrop-blur-[1.5px]">
           {/* Inner subtle hairline border */}
           <div
             aria-hidden="true"

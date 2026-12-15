@@ -14,6 +14,7 @@ import {
 import {
   BibliothequeData,
   BindingMotif,
+  BookFormatFilter,
   CatalogueFilters,
   Livre,
   TaxonomiePersonnalisee,
@@ -35,6 +36,7 @@ export const EMPTY_FILTERS: CatalogueFilters = {
   geographie: [],
   creatures: [],
   spicy: null,
+  format: 'tous',
   coupDeCoeurUniquement: false,
   fantasyFrancophoneUniquement: false,
   editeurs: [],
@@ -277,6 +279,8 @@ export function filterBooks(livres: Livre[], filters: CatalogueFilters): Livre[]
     if (filters.spicy !== null) {
       if (normalizeSpicyLevel(livre.spicy ?? 0) !== filters.spicy) return false;
     }
+    if (filters.format === 'oneshot' && !isOneShotBook(livre)) return false;
+    if (filters.format === 'saga' && isOneShotBook(livre)) return false;
     if (filters.coupDeCoeurUniquement && !livre.coupDeCoeur) return false;
     if (filters.fantasyFrancophoneUniquement && !livre.fantasyFrancophone) return false;
     if (filters.editeurs && filters.editeurs.length > 0) {
@@ -353,6 +357,18 @@ export function countFantasyFrancophoneOption(
   const probe: CatalogueFilters = {
     ...filters,
     fantasyFrancophoneUniquement: true,
+  };
+  return filterBooks(livres, probe).length;
+}
+
+export function countFormatOption(
+  livres: Livre[],
+  filters: CatalogueFilters,
+  format: BookFormatFilter,
+): number {
+  const probe: CatalogueFilters = {
+    ...filters,
+    format,
   };
   return filterBooks(livres, probe).length;
 }
@@ -478,6 +494,13 @@ export function getBookExplicitSerie(livre: Livre): string | undefined {
     cleanSerieLabel(livre.serie) ||
     cleanSerieLabel(livre.infosComplementaires?.serie)
   );
+}
+
+/**
+ * Returns true when a book is a standalone novel (one-shot) belonging to no series.
+ */
+export function isOneShotBook(livre: Livre): boolean {
+  return !getBookExplicitSerie(livre);
 }
 
 export function getBookTomeNumber(livre: Livre): number | undefined {

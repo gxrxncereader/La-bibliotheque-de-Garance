@@ -10,6 +10,7 @@ interface BookCardProps {
   subtitleNote?: string;
   showDate?: boolean;
   shape?: 'classic' | 'arch';
+  compact?: boolean;
 }
 
 let activeHoveredBookCount = 0;
@@ -31,6 +32,7 @@ export function BookCard({
   subtitleNote,
   showDate = false,
   shape = 'classic',
+  compact = false,
 }: BookCardProps) {
   const {openBook, hrefFor} = useRouter();
   const isHoveredRef = useRef(false);
@@ -81,9 +83,11 @@ export function BookCard({
       <a
         href={hrefFor('livre', livre.id)}
         onClick={handleClick}
-        className="flex flex-1 flex-col focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C8A252]"
+        className={`flex flex-1 flex-col focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C8A252] ${
+          compact ? 'mx-auto w-full max-w-[196px]' : ''
+        }`}
       >
-        <div className="book-stage-3d relative">
+        <div className="book-stage-3d relative w-full">
           {/* Local fairy twinkle sparkles appearing softly around the cover on hover */}
           <svg
             viewBox="0 0 16 16"
@@ -110,18 +114,22 @@ export function BookCard({
           </svg>
 
           <div className="book-tilt-3d rounded-[8px]">
-            <BookCover livre={livre} size="md" shape={shape} />
+            <BookCover livre={livre} size={compact ? 'sm' : 'md'} shape={shape} />
           </div>
         </div>
 
         {/* Clean editorial metadata on parchment ground */}
-        <div className="mt-4 flex flex-1 flex-col">
-          <div className="flex items-center justify-between gap-2">
-            <p className="font-serif text-xs text-[#4E1D2B] truncate">
+        <div className={`flex flex-1 flex-col ${compact ? 'mt-3' : 'mt-4'}`}>
+          <div className="flex items-center justify-between gap-1.5">
+            <p
+              className={`font-serif text-[#4E1D2B] truncate ${
+                compact ? 'text-[11px]' : 'text-xs'
+              }`}
+            >
               <span className="font-medium">{livre.genrePrincipal}</span>
               {livre.editeur && (
                 <>
-                  <span aria-hidden="true" className="mx-1.5 text-[#C8A252]">
+                  <span aria-hidden="true" className="mx-1 text-[#C8A252]">
                     ·
                   </span>
                   <span className="text-[#4A5362]">{livre.editeur}</span>
@@ -133,28 +141,48 @@ export function BookCard({
             )}
           </div>
 
-          <h3 className="mt-1.5 font-display text-lg sm:text-[19px] font-semibold leading-snug text-[#141A24] group-hover:text-[#4E1D2B] transition-colors line-clamp-2">
+          <h3
+            className={`font-display font-semibold leading-snug text-[#141A24] group-hover:text-[#4E1D2B] transition-colors line-clamp-2 ${
+              compact ? 'mt-1 text-[15px] sm:text-base' : 'mt-1.5 text-lg sm:text-[19px]'
+            }`}
+          >
             {livre.titre}
           </h3>
 
-          <p className="mt-1 font-serif text-sm italic text-[#4A5362] line-clamp-1">
+          <p
+            className={`font-serif italic text-[#4A5362] line-clamp-1 ${
+              compact ? 'mt-0.5 text-xs sm:text-[13px]' : 'mt-1 text-sm'
+            }`}
+          >
             {publicAuthor}
           </p>
 
           {subtitleNote ? (
-            <p className="mt-2.5 border-t border-[#DFD6C3] pt-2 font-serif text-xs text-[#4A5362] line-clamp-2">
+            <p
+              className={`border-t border-[#DFD6C3] font-serif text-[#4A5362] line-clamp-2 ${
+                compact ? 'mt-2 pt-1.5 text-[11px]' : 'mt-2.5 pt-2 text-xs'
+              }`}
+            >
               {subtitleNote}
             </p>
           ) : (
             conciseHighlights.length > 0 && (
-              <p className="mt-2.5 border-t border-[#DFD6C3] pt-2 font-serif text-xs text-[#4A5362] line-clamp-1">
+              <p
+                className={`border-t border-[#DFD6C3] font-serif text-[#4A5362] line-clamp-1 ${
+                  compact ? 'mt-2 pt-1.5 text-[11px]' : 'mt-2.5 pt-2 text-xs'
+                }`}
+              >
                 {conciseHighlights.join(' · ')}
               </p>
             )
           )}
 
           {showDate && (
-            <p className="mt-1.5 font-serif text-[11px] text-[#7A6B4F] tabular-nums">
+            <p
+              className={`font-serif text-[#7A6B4F] tabular-nums ${
+                compact ? 'mt-1 text-[10.5px]' : 'mt-1.5 text-[11px]'
+              }`}
+            >
               Ajouté le {formatFrenchDate(livre.dateAjout)}
             </p>
           )}

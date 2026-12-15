@@ -95,6 +95,7 @@ function parseFiltersFromParams(params: URLSearchParams): Partial<CatalogueFilte
   const coupsDeCoeurRaw = params.get('coupsdecoeur');
   const francophoneRaw = params.get('francophone');
   const editeurParam = params.get('editeur');
+  const formatParam = params.get('format');
   const tag = params.get('tag');
 
   if (q) preset.recherche = q;
@@ -116,6 +117,9 @@ function parseFiltersFromParams(params: URLSearchParams): Partial<CatalogueFilte
   }
   if (editeurParam) {
     preset.editeurNom = editeurParam;
+  }
+  if (formatParam === 'oneshot' || formatParam === 'saga') {
+    preset.format = formatParam;
   }
   if (tag) preset.tags = [tag];
   return preset;
@@ -143,6 +147,9 @@ function buildHash(page: PageId, options?: {bookId?: string; cataloguePreset?: P
       params.set('editeur', p.editeurNom);
     } else if (p?.editeurs?.[0]) {
       params.set('editeur', p.editeurs[0]);
+    }
+    if (p?.format === 'oneshot' || p?.format === 'saga') {
+      params.set('format', p.format);
     }
     if (p?.tags?.[0]) params.set('tag', p.tags[0]);
     const qs = params.toString();

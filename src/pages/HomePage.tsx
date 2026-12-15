@@ -1,5 +1,5 @@
 import React, {useMemo, useState} from 'react';
-import {ArrowRight, BookOpen, Feather, Search, Sparkles} from 'lucide-react';
+import {ArrowRight, BookMarked, BookOpen, Feather, Search, Sparkles} from 'lucide-react';
 import {BookCard} from '../components/BookCard';
 import {WaxSealHeartIcon} from '../components/WaxSealBadge';
 import {
@@ -23,7 +23,12 @@ import {
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
 import {useSEO} from '../hooks/useSEO';
-import {getBookGenres, getBookPublics, normalizeText} from '../utils/libraryEngine';
+import {
+  getBookGenres,
+  getBookPublics,
+  isOneShotBook,
+  normalizeText,
+} from '../utils/libraryEngine';
 
 type ShelfTabId = 'genres' | 'tropes' | 'ambiances' | 'geographie' | 'creatures';
 
@@ -118,15 +123,20 @@ export function HomePage() {
     [data.livres],
   );
 
+  const oneShotCount = useMemo(
+    () => data.livres.filter((l) => isOneShotBook(l)).length,
+    [data.livres],
+  );
+
   const featuredBooks = useMemo(() => {
     const selected = data.livres.filter((l) => l.selection);
-    return (selected.length > 0 ? selected : data.livres).slice(0, 4);
+    return (selected.length > 0 ? selected : data.livres).slice(0, 5);
   }, [data.livres]);
 
   const latestBooks = useMemo(() => {
     return [...data.livres]
       .sort((a, b) => (b.dateAjout || '').localeCompare(a.dateAjout || ''))
-      .slice(0, 4);
+      .slice(0, 5);
   }, [data.livres]);
 
   const countBy = useMemo(() => {
@@ -253,7 +263,7 @@ export function HomePage() {
 
             <HeroEditorialFlourishBottom />
 
-            <p className="mx-auto mt-6 max-w-2xl font-serif text-base sm:text-lg leading-relaxed text-[#EAE3D2]/90">
+            <p className="mx-auto mt-4 max-w-2xl font-serif text-sm sm:text-base leading-relaxed text-[#EAE3D2]/90">
               Explorez les rayonnages par genres, tropes, ambiances et géographie pour
               trouver votre prochaine lecture envoûtante.
             </p>
@@ -261,7 +271,7 @@ export function HomePage() {
             {/* Working integrated search bar */}
             <form
               onSubmit={handleSearchSubmit}
-              className="mx-auto mt-8 max-w-xl"
+              className="mx-auto mt-6 max-w-xl"
               role="search"
               aria-label="Rechercher dans la bibliothèque"
             >
@@ -293,14 +303,14 @@ export function HomePage() {
             </form>
 
             {/* Primary CTA + Playful Random Book Discovery Button */}
-            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-3.5">
               <a
                 href={hrefFor('catalogue')}
                 onClick={(e) => {
                   e.preventDefault();
                   navigate('catalogue');
                 }}
-                className="inline-flex min-h-[48px] items-center gap-2.5 rounded-full border border-[#DFC07A] bg-[#C8A252] px-7 py-3 font-serif text-sm font-semibold tracking-wide text-[#0D1626] shadow-[0_8px_24px_-8px_rgba(200,162,82,0.55)] hover:bg-[#DFC07A] transition-all duration-200 whitespace-nowrap"
+                className="inline-flex min-h-[44px] items-center gap-2.5 rounded-full border border-[#DFC07A] bg-[#C8A252] px-6 py-2.5 font-serif text-sm font-semibold tracking-wide text-[#0D1626] shadow-[0_8px_24px_-8px_rgba(200,162,82,0.55)] hover:bg-[#DFC07A] transition-all duration-200 whitespace-nowrap"
               >
                 <span>Explorer le catalogue</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -310,14 +320,14 @@ export function HomePage() {
                 type="button"
                 onClick={handleRandomBook}
                 disabled={data.livres.length === 0}
-                className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-[#DFC07A]/80 bg-gradient-to-r from-[#1B3B2B] via-[#224A36] to-[#1B3B2B] px-6 py-3 font-serif text-sm font-medium tracking-wide text-[#F5E1A8] shadow-[0_8px_22px_-8px_rgba(27,59,43,0.75)] hover:border-[#F2DCA2] hover:from-[#244D39] hover:to-[#244D39] hover:text-[#FFF8E4] disabled:opacity-45 transition-all duration-200 whitespace-nowrap cursor-pointer"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-[#DFC07A]/80 bg-gradient-to-r from-[#1B3B2B] via-[#224A36] to-[#1B3B2B] px-6 py-2.5 font-serif text-sm font-medium tracking-wide text-[#F5E1A8] shadow-[0_8px_22px_-8px_rgba(27,59,43,0.75)] hover:border-[#F2DCA2] hover:from-[#244D39] hover:to-[#244D39] hover:text-[#FFF8E4] disabled:opacity-45 transition-all duration-200 whitespace-nowrap cursor-pointer"
               >
                 <Sparkles className="h-4 w-4 text-[#DFC07A]" aria-hidden="true" />
                 <span>Une lecture au hasard ✨</span>
               </button>
             </div>
 
-            <div className="mt-5">
+            <div className="mt-4">
               <a
                 href={hrefFor('nouveautes')}
                 onClick={(e) => {
@@ -338,15 +348,15 @@ export function HomePage() {
 
       {/* 2. LES COUPS DE CŒUR DE GARANCE — AUTOMATICALLY HIDDEN WHEN NO BOOK IS MARKED */}
       {favoriteBooks.length > 0 && (
-        <section className="parchment-paper-surface pt-14 pb-6 sm:pt-18 sm:pb-10">
+        <section className="parchment-paper-surface pt-8 pb-5 sm:pt-10 sm:pb-7">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
               <div>
                 <p className="inline-flex items-center gap-2 font-serif text-xs italic tracking-[0.14em] text-[#4E1D2B]">
                   <WaxSealHeartIcon className="h-4 w-4" />
                   <span>Mes ouvrages préférés</span>
                 </p>
-                <h2 className="mt-1.5 font-display text-3xl sm:text-4xl font-semibold text-[#141A24]">
+                <h2 className="mt-1 font-display text-2xl sm:text-3xl font-semibold text-[#141A24]">
                   Les Coups de cœur{' '}
                   <span className="italic font-normal text-[#4E1D2B]">de Garance</span>
                 </h2>
@@ -361,9 +371,9 @@ export function HomePage() {
               </button>
             </div>
 
-            <div className="mt-10 grid grid-cols-2 gap-x-5 gap-y-10 sm:gap-x-8 lg:grid-cols-4">
-              {favoriteBooks.slice(0, 4).map((livre) => (
-                <BookCard key={livre.id} livre={livre} shape="arch" />
+            <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 sm:gap-x-5">
+              {favoriteBooks.slice(0, 5).map((livre) => (
+                <BookCard key={livre.id} livre={livre} shape="arch" compact />
               ))}
             </div>
           </div>
@@ -371,16 +381,16 @@ export function HomePage() {
       )}
 
       {/* 3. SÉLECTION DE LA BIBLIOTHÈQUE — FAIRY-ARCH FRAMED FEATURED BOOKS */}
-      <section className="parchment-paper-surface py-16 sm:py-22">
+      <section className="parchment-paper-surface py-9 sm:py-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <DragonCrestDivider tone="ink" className="mb-8" />
+          <DragonCrestDivider tone="ink" className="mb-5" />
 
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
             <div>
               <p className="font-serif text-xs italic tracking-[0.14em] text-[#4E1D2B]">
                 Ouvrages mis en lumière
               </p>
-              <h2 className="mt-1.5 font-display text-3xl sm:text-4xl font-semibold text-[#141A24]">
+              <h2 className="mt-1 font-display text-2xl sm:text-3xl font-semibold text-[#141A24]">
                 Sélection{' '}
                 <span className="italic font-normal text-[#1B3B2B]">
                   de la bibliothèque
@@ -400,24 +410,24 @@ export function HomePage() {
             </a>
           </div>
 
-          <div className="mt-12 grid grid-cols-2 gap-x-5 gap-y-12 sm:gap-x-8 lg:grid-cols-4">
+          <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 sm:gap-x-5">
             {featuredBooks.map((livre) => (
-              <BookCard key={livre.id} livre={livre} shape="arch" />
+              <BookCard key={livre.id} livre={livre} shape="arch" compact />
             ))}
           </div>
         </div>
       </section>
 
       {/* 4. INDEX DES RAYONNAGES — AIRY THEMATIC TABS & BOTANICAL SEAL LABELS */}
-      <section className="parchment-warm-surface border-y border-[#DFD6C3] py-16 sm:py-22">
+      <section className="parchment-warm-surface border-y border-[#DFD6C3] py-10 sm:py-14">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <CrownFolioDivider tone="burgundy" className="mb-8" />
+          <CrownFolioDivider tone="burgundy" className="mb-5" />
 
           <div className="mx-auto max-w-2xl text-center">
             <p className="font-serif text-xs italic tracking-[0.14em] text-[#1B3B2B]">
               Index des rayonnages
             </p>
-            <h2 className="mt-1.5 font-display text-3xl sm:text-4xl font-semibold text-[#141A24]">
+            <h2 className="mt-1 font-display text-2xl sm:text-3xl font-semibold text-[#141A24]">
               Entrer par{' '}
               <span className="italic font-normal text-[#4E1D2B]">
                 genres, tropes
@@ -544,20 +554,31 @@ export function HomePage() {
                 <span className="font-medium">Fantasy francophone</span>
                 <span className="text-xs opacity-75 tabular-nums">{francophoneCount}</span>
               </button>
+
+              <button
+                type="button"
+                onClick={() => openCatalogueWith({format: 'oneshot'})}
+                title="Romans indépendants se lisant en un seul tome"
+                className="inline-flex min-h-[38px] items-center gap-2 rounded-full border border-[#4E1D2B]/40 bg-[#FAF7F0] px-4 py-1.5 font-serif text-xs sm:text-sm text-[#4E1D2B] hover:border-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer whitespace-nowrap"
+              >
+                <BookMarked className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                <span className="font-medium">One-shot</span>
+                <span className="text-xs opacity-75 tabular-nums">{oneShotCount}</span>
+              </button>
             </div>
           </div>
         </div>
       </section>
 
       {/* 5. DERNIERS AJOUTS — LIGHT PARCHMENT */}
-      <section className="parchment-paper-surface py-16 sm:py-22">
+      <section className="parchment-paper-surface py-9 sm:py-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
             <div>
               <p className="font-serif text-xs italic tracking-[0.14em] text-[#1B3B2B]">
                 Registre chronologique
               </p>
-              <h2 className="mt-1.5 font-display text-3xl sm:text-4xl font-semibold text-[#141A24]">
+              <h2 className="mt-1 font-display text-2xl sm:text-3xl font-semibold text-[#141A24]">
                 Derniers <span className="italic font-normal text-[#4E1D2B]">ajouts</span>
               </h2>
             </div>
@@ -574,16 +595,16 @@ export function HomePage() {
             </a>
           </div>
 
-          <div className="mt-10 grid grid-cols-2 gap-x-5 gap-y-10 sm:gap-x-8 lg:grid-cols-4">
+          <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 sm:gap-x-5">
             {latestBooks.map((livre) => (
-              <BookCard key={livre.id} livre={livre} showDate />
+              <BookCard key={livre.id} livre={livre} showDate compact />
             ))}
           </div>
         </div>
       </section>
 
       {/* 6. LA BIBLIOTHÈQUE, SA CRÉATRICE & INSTAGRAM */}
-      <section className="parchment-warm-surface border-t border-[#DFD6C3] py-16 sm:py-24">
+      <section className="parchment-warm-surface border-t border-[#DFD6C3] py-10 sm:py-14">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
             {/* Editorial Ivory Manuscript Block */}

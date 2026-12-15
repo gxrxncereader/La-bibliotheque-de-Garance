@@ -100,6 +100,8 @@ export interface BibliothequeData {
   livres: Livre[];
 }
 
+export type BookFormatFilter = 'tous' | 'oneshot' | 'saga';
+
 export interface CatalogueFilters {
   recherche: string;
   genres: string[];
@@ -109,6 +111,7 @@ export interface CatalogueFilters {
   geographie: string[];
   creatures: string[];
   spicy: number | null;
+  format?: BookFormatFilter;
   coupDeCoeurUniquement?: boolean;
   fantasyFrancophoneUniquement?: boolean;
   editeurs?: string[];

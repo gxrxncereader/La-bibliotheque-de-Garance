@@ -1,5 +1,9 @@
 import React, {useEffect, useMemo, useState} from 'react';
-import {ArrowLeft, Compass, Feather} from 'lucide-react';
+import {ArrowLeft, BookMarked, Compass, Feather} from 'lucide-react';
+import {
+  BloodAndAshReadingGuide,
+  isBloodAndAshUniverseBook,
+} from '../components/BloodAndAshReadingGuide';
 import {BookCard} from '../components/BookCard';
 import {BookCover} from '../components/BookCover';
 import {WaxSealHeartIcon} from '../components/WaxSealBadge';
@@ -26,6 +30,7 @@ import {
   getSagaBooks,
   getSimilarBooks,
   getUniverseSagaBooks,
+  isOneShotBook,
 } from '../utils/libraryEngine';
 import {
   fetchOfficialBookSummary,
@@ -199,6 +204,8 @@ export function BookDetailPage() {
   const geographie = livre.geographie ?? [];
   const info = livre.infosComplementaires ?? {};
   const displaySerie = getBookExplicitSerie(livre) ?? sagaCollection?.serieNom;
+  const isOneShot = isOneShotBook(livre);
+  const showBloodAndAshGuide = isBloodAndAshUniverseBook(livre);
   const displayTomeNum = getBookTomeNumber(livre);
   const displayTome =
     displayTomeNum !== undefined
@@ -216,7 +223,11 @@ export function BookDetailPage() {
     {label: 'Maison d’édition', value: livre.editeur},
     {label: 'Niveau Spicy', value: spicyMeta.description},
     {label: 'Ajouté le', value: formatFrenchDate(livre.dateAjout)},
-    ...(displaySerie ? [{label: 'Série / Saga', value: displaySerie}] : []),
+    ...(displaySerie
+      ? [{label: 'Série / Saga', value: displaySerie}]
+      : isOneShot
+        ? [{label: 'Type d’ouvrage', value: 'One-shot (roman indépendant)'}]
+        : []),
     ...(livre.univers && !displaySerie
       ? [{label: 'Univers', value: livre.univers}]
       : []),
@@ -368,6 +379,22 @@ export function BookDetailPage() {
                   >
                     <Feather className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                     <span>Plume francophone</span>
+                  </button>
+                </>
+              )}
+              {isOneShot && (
+                <>
+                  <span aria-hidden="true" className="text-[#C8A252]">
+                    ·
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => openCatalogueWith({format: 'oneshot'})}
+                    title="Roman indépendant se lisant en un seul tome"
+                    className="inline-flex items-center gap-1.5 border border-[#C8A252]/65 bg-[#FCFBF7] px-2.5 py-0.5 font-serif text-xs font-medium text-[#152238] hover:border-[#152238] hover:bg-[#152238] hover:text-[#F8F5EE] transition-colors cursor-pointer"
+                  >
+                    <BookMarked className="h-3 w-3 shrink-0" aria-hidden="true" />
+                    <span>One-shot</span>
                   </button>
                 </>
               )}
@@ -665,6 +692,11 @@ export function BookDetailPage() {
           </div>
         </div>
       </article>
+
+      {/* Intertwined Reading Order Editorial Guide for Blood and Ash / Flesh and Fire */}
+      {showBloodAndAshGuide && (
+        <BloodAndAshReadingGuide currentBook={livre} allBooks={data.livres} />
+      )}
 
       {/* Ordered Saga Timeline Section: "Les autres tomes de la saga" */}
       {sagaCollection && sagaCollection.volumes.length > 1 && (

@@ -54571,6 +54571,1279 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
+    },
+    {
+      "id": "the-bewitching",
+      "titre": "The Bewitching",
+      "auteur": "Silvia Moreno-Garcia",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a6/3e/45/a63e45cf-a866-9a15-b1cb-8f4c9c360b0a/9791028126339-001-x.jpeg/600x900bb.jpg",
+      "resume": "« Quand j'étais une jeune femme, les sorcières existaient encore. »\n\nC'est ainsi que Nana Alba commençait les histoires qu'elle racontait à son arrière-petite-fille Minerva - et que celle-ci n'a jamais oubliées. C'est peut-être pour cette raison que Minerva s'est lancée dans une thèse sur l'histoire de la littérature d'horreur, en axant ses travaux sur la vie de Beatrice Tremblay, une obscure autrice d'histoires macabres.\n\nAu cours de ses recherches, Minerva découvre que le plus célèbre roman de Tremblay est inspiré d'une histoire vraie. Au cours de la Grande Dépression, alors qu'elle était étudiante dans l'université même que fréquentera Minerva des décennies plus tard, Beatrice Tremblay se mit à nourrir une véritable obsession pour sa camarade de chambre, magnifique et éthérée, mystérieusement disparue un jour dans des circonstances inexpliquées.\n\nAlors que Minerva s'immerge de plus en plus profondément dans le manuscrit de Tremblay, elle commence à éprouver un étrange sentiment : la force sinistre rôdant dans le sillage de Beatrice Tremblay et de la disparue n'a peut-être pas quitté le campus. Pire, tous ces événements étranges et perturbants forment comme un écho lointain aux récits terrifiants de Nana Alba sur son enfance dans le Mexique du début du vingtième siècle. Comme ce jour d'absolue terreur où elle avait rencontré une sorcière.\n\nPeu à peu, une pensée s'impose dans l'esprit de Minerva. L'ombre qui planait sur les vies de son arrière-grand-mère et de Beatrice Tremblay menace désormais ses propres jours.\n\nSi la carrière universitaire est un chemin ardu, ne devient-il pas mortel si l'on y croise une sorcière ?",
+      "editeur": "Bragelonne",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791028126339"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "la-bibliotheque-des-possibles",
+      "titre": "La Bibliothèque des possibles",
+      "auteur": "Kate Quinn",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/06/f1/93/06f19310-f23c-475e-8776-834670dd89a3/9782387211972-001-x.jpeg/600x900bb.jpg",
+      "resume": "Sans les bibliothèques, je serais probablement morte. Ce sont des sanctuaires. Si vous privez cette bibliothèque de sa capacité à offrir refuge, je ne sais pas ce qui se produira. Mais je peux vous assurer d'une chose : rien de bon. Car tous les tyrans du monde, depuis le saccage de la bibliothèque d'Alexandrie jusqu'à aujourd'hui, ont affermi leur pouvoir en s'en prenant au savoir.\n\nBallottée de foyers en foyers, Alix a retenu une leçon de son enfance : contrairement aux gens, les livres ne vous trahissent jamais. Enchaînant trois petits boulots pour joindre les deux bouts, Alix se réfugie, chaque soir, dans la bibliothèque publique de Boston. Jusqu'au jour où elle franchit une porte dérobée et rencontre la Bibliothécaire : la gardienne d'un lieu mystérieux où les âmes désespérées s'évadent vers une autre vie... à l'intérieur de leurs livres favoris.\n\nMais avant qu'Alix puisse élire domicile dans les pages de sa nouvelle existence, un ennemi venu de l'ombre surgit et menace l'existence même de cette bibliothèque. Aidée par un séduisant styliste, Alix fuit à travers les salons Régence de Jane Austen, les ruelles mal famées de Sherlock Holmes, les fêtes de Gatsby le Magnifique, tandis que, inexorable, le danger se rapproche...",
+      "editeur": "Hauteville",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Low Fantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 1,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782387211972"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "a-fate-so-cold-tome-1",
+      "titre": "A Fate so Cold",
+      "auteur": "Amanda Foody et C. L. Herman",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/01/3a/78/013a786a-f926-09c2-fd4c-969bb6f4f944/9782408071035-001-x.jpeg/600x900bb.jpg",
+      "resume": "Domenic Barrow et Ellery Caldwell n'ont rien en commun. Le premier est tout aussi charmant que mystérieux, tandis que la seconde est l'élève favorite de l'Académie de l'Ordre. Et elle est plus que jamais motivée à endosser le rôle de celle qui sauvera Alderland du cataclysme de l'hiver.\n\nMais quand Valmorion, la plus puissante baguette magique de l'été, désigne Domenic pour être l'Élu, afin de combattre les terribles monstres et tempêtes qui s'abattent tous les ans sur le pays, Ellery est désemparée. Elle n'a plus qu'une solution : se lancer dans la fabrication d'une nouvelle baguette pour devenir elle-même Élue.\n\nCe nouveau pouvoir bouleverse l'équilibre des saisons, et l'hiver s'annonce plus redoutable que jamais. Pour y faire face, Domenic et Ellery doivent unir leurs forces. Mais alors qu'ils se rapprochent et que des sentiments naissent entre eux, il se pourrait bien que leurs baguettes en aient décidé autrement...",
+      "editeur": "Milan",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Dark Academia"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "A Fate so Cold",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782408071035"
+      },
+      "serie": "A Fate so Cold",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "les-secrets-de-silver-shores-tome-1-l-ombre-du-nord",
+      "titre": "Les Secrets de Silver Shores, tome 1 : L'Ombre du Nord",
+      "auteur": "Emma Noyes",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5f/b7/36/5fb73625-a9a6-f5ef-1486-f47dea84630e/9782226510617.jpg/600x900bb.jpg",
+      "resume": "À Silver Shores, petite ville tranquille nichée sur les rives du lac Michigan, Charlie n’est plus que l’ombre d’elle-même depuis la mort de sa sœur jumelle. Mais quand un élève de son lycée disparaît dans la forêt, laissant derrière lui une paire de chaussures et d’étranges symboles gravés sur un arbre, elle décide de mener sa propre enquête.\n\nSes recherches la conduisent vers Elias Everhart, un nouvel élève aussi fascinant qu’insaisissable. Elias a un secret. Plus d’un, même. Ce qu’elle ignore encore, c’est que la vérité la plongera dans un univers caché, dans lequel la magie côtoie des créatures fabuleuses. Un monde dangereux, où son cœur sera mis à l’épreuve… et où son premier amour pourrait bien s’avérer voué à l’échec.",
+      "editeur": "Albin Michel Jeunesse",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Small Town",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Les Secrets de Silver Shores",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782226510617"
+      },
+      "serie": "Les Secrets de Silver Shores",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "de-l-autre-cote-de-la-legende-morgane",
+      "titre": "De l'autre côté de la légende : Morgane",
+      "auteur": "Leslie Tanguy",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ab/f6/25/abf625b9-b260-9f21-85f9-753fd7a3ce6d/9782383497189.jpg/600x900bb.jpg",
+      "resume": "Pour l'honneur de sa famille brisée, elle est prête à faire plier le destin et à embraser un royaume.\n\nSur les falaises de Tintagel, l'enfance de Morgane vole en éclats le jour où le roi Uther Pendragon trahit son père et détruit sa famille. Devenue la puissante maîtresse du Val, Morgane n'a plus qu'une obsession : la vengeance. Pour panser les blessures de ceux qu'elle a tant aimés, elle s'engage dans une lutte implacable contre la lignée des Pendragon. Entre passions interdites, alliances politiques et secrets d'État, elle tisse sa toile pour mener Camelot et la Table ronde au bord de l'implosion.\n\nJusqu'où irez-vous par fidélité envers les vôtres ? Entre haine et rédemption, entrez dans la légende de la Dame du Val.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Low Fantasy",
+      "tags": [
+        "Medieval Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782383497189"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "cartomanciens",
+      "titre": "Cartomanciens",
+      "auteur": "Pierre Grimbert",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/06/38/5a/06385ab3-af90-66d8-d53b-9cefe1a6aaa4/0004365497.jpg/600x900bb.jpg",
+      "resume": "Après l'attaque d'un léviathan, Wardën et quelques rescapés échouent sur Syrial, le mythique Continent sans retour. Enchaînés, blessés, perdus dans une nature hostile peuplée de créatures mortelles, ils n'ont qu'un objectif : survivre assez longtemps pour trouver une issue.\n\nMais Syrial n'est pas seulement un enfer sauvage. C'est aussi la terre des Syrianiens, un peuple mystérieux maîtrisant une magie oubliée depuis des millénaires : la cartomancie. Lorsque Wardën croise la route de Tarasnee, une jeune cartomancienne en quête d'une créature légendaire, deux cultures que tout oppose entrent en collision.\n\nSur ce continent convoité par les factions d'Olydri, chaque secret a un prix. Entre survie, trahisons et ambitions, Wardën devra choisir.",
+      "editeur": "Olydri",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "univers": "Olydri",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "hierarchie-tome-1-the-will-of-the-many",
+      "titre": "Hiérarchie, tome 1 : The Will of the Many",
+      "auteur": "James Islington",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6e/b1/3b/6eb13bac-e66a-6a50-50fc-9216838c8e5c/cover.jpg/600x900bb.jpg",
+      "resume": "Ils m’appellent Vis Telimus.\nIls croient que j’ai eu la chance d’être adopté par un sénateur et envoyé à l’Académie pour rejoindre l’élite.\nCelle-ci exploite l’énergie mentale des castes inférieures, leur Volonté, pour se doter de talents extraordinaires et maintenir l’ordre social.\nAinsi la Hiérarchie a-t-elle conquis le monde.\n\nMais la vérité, c'est que je suis venu résoudre un meurtre. Chercher une arme légendaire. Révéler des secrets qui pourraient déchirer la République.\nJamais je ne céderai ma Volonté à ceux qui ont exécuté ma véritable famille.\n\nPour survivre, je dois faire semblant d’être des leurs, gravir les échelons, trouver des alliés, et échapper aux factions qui veulent me contrôler.\nS’ils découvrent qui je suis vraiment, je suis perdu.",
+      "editeur": "Elder Craft",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Dark Academia",
+        "Épique",
+        "Antique"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Hiérarchie",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "Hiérarchie",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "hierarchie-tome-2-la-force-d-un-peu",
+      "titre": "Hiérarchie, tome 2 : La Force d'un peu",
+      "auteur": "James Islington",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8b/22/33/8b2233f3-0ff5-90fd-b775-3d048d0b1bcd/cover.jpg/600x900bb.jpg",
+      "resume": "La Hiérarchie m'appelle encore Vis Telimus. Ils croient toujours qu'ils savent qui je suis. Mais cela n'a sans doute plus aucune importance.\n\nJ'ai gagné le Iudicium, mais j'ai tout perdu. Je ne suis plus unique. Quelque chose, au-delà du Labyrinthe, m'a brisé… et recréé.\nNous sommes trois. Trois versions de moi-même. Trois vies. Trois mondes.\n\nPour survivre, je dois me cacher.\nIntriguer. Combattre. Tuer.\nGuérir. Faire confiance. Mentir.\nEncore. Et encore.\nJe suis aimé ; je suis haï ; je suis seul.\n\nMais une chose est certaine : si je ne comprends pas ce qui m’est arrivé... le Cataclysme détruira tout.\nEt je suis peut-être le seul à pouvoir l’arrêter.",
+      "editeur": "Elder Craft",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Antique"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Hiérarchie",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782380241105"
+      },
+      "serie": "Hiérarchie",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "le-cycle-des-secrets-tome-1-les-marches-des-geants",
+      "titre": "Le Cycle des secrets, tome 1 : Les Marches des géants",
+      "auteur": "Manon Fargetton",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/1e/39/db/1e39db8f-811d-20a6-bdad-12688e2262bd/9782075219341.jpg/600x900bb.jpg",
+      "resume": "Dans la cité d’Aletheia, Lora appartient au clan des marins et tente de trouver sa place dans des jeux politiques troubles, entre trahisons et complots meurtriers. Mais dans l’ombre, un autre danger menace Aletheia : les magiciens se mènent une lutte sans merci. Équinoxe, la plus ambitieuse de tous, a reçu ses redoutables dons d’un masque millénaire. Un soir, Équinoxe entre en contact avec Lora. Elle a un secret à lui révéler…\n\nCastes, amours impossibles, illusions, alliances et transgressions au cœur d’un univers sombre et fascinant.",
+      "editeur": "Gallimard Jeunesse",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Maritime"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Sirènes & Tritons",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Le Cycle des secrets",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782075219341"
+      },
+      "serie": "Le Cycle des secrets",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "le-cycle-des-secrets-tome-2-le-don-des-geants",
+      "titre": "Le Cycle des secrets, tome 2 : Le Don des géants",
+      "auteur": "Manon Fargetton",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/77/0f/27/770f2767-1d27-2772-4f0c-8080397c84cb/9782075236980.jpg/600x900bb.jpg",
+      "resume": "Veillez sur vos secrets !\n\nTandis que la flotte de l’Empire ennemi harcèle Aletheia, les mages du monde entier convergent vers la cité-État. Myst, l’espionne du roi, découvre ce qui les attire : l’Astre, précieux artefact qui donne pouvoirs et immortalité, détenu par Équinoxe. La ténébreuse magicienne, en s’emparant des secrets les mieux cachés, ne cesse d’accroître sa puissance.\n\nPour échapper à son emprise, la jeune Lora va devoir consentir à un terrible sacrifice… en même temps qu’elle découvre le lien mystérieux qui l’unit aux hommes-poissons.",
+      "editeur": "Gallimard Jeunesse",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Maritime"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Sirènes & Tritons",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Le Cycle des secrets",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782075236980"
+      },
+      "serie": "Le Cycle des secrets",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "le-cycle-des-secrets-tome-3-le-palais-des-geants",
+      "titre": "Le Cycle des secrets, tome 3 : Le Palais des géants",
+      "auteur": "Manon Fargetton",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f1/e1/36/f1e136a2-aa70-7de9-7b89-c7a260d36182/9782075248082.jpg/600x900bb.jpg",
+      "resume": "« Ce sont les histoires qui ordonnent le monde. Voulez-vous tisser celle-ci avec moi ? »\n\nLe masque millénaire est devenu l’objet d’un combat sans merci. À Aletheia, la magicienne Équinoxe se prépare à l’affrontement final contre les derniers mages survivants, à commencer par le vieux Kêl qui menace de détruire l’équilibre du monde. Pour le préserver, Équinoxe doit à tout prix percer les secrets des géants.\n\nMais Lora et Myst sont déterminées à chasser la magicienne. D’autant qu’un nouveau péril menace la cité-État : l’invasion de monstrueuses créatures marines, les ara-kas...",
+      "editeur": "Gallimard Jeunesse",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Maritime"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Sirènes & Tritons",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Le Cycle des secrets",
+        "tome": "3",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782075248082"
+      },
+      "serie": "Le Cycle des secrets",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "zal",
+      "titre": "Zal",
+      "auteur": "Laëtitia Danae",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0a/ab/6a/0aab6a7f-fce1-25e5-98fc-81e76178729a/cover.jpg/600x900bb.jpg",
+      "resume": "Zal est une djinn éthérée. De loin, elle observe, fascinée, les dagnirs capturer des djinns pour leurs expériences, sans jamais s’en mêler.\nPourquoi s’en soucierait-elle ? Après tout, ses semblables ne se préoccupent que de leur propre soif de liberté.\n\nEshan Maddy, descendant de la lignée déchue des sultans, s’apprête à intégrer le Haut Sanatorium et aspire officiellement à rejoindre les rangs des Grands Artisans. À moins que ses véritables ambitions ne soient plus floues ?\n\nMais si chacun ne s’intéresse qu’à ses désirs personnels, qui peut bien s’opposer à l’oppression de tout un peuple ?",
+      "editeur": "Plume Blanche",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
+        "Monde arabe & Perse"
+      ],
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "magie-dragons-et-autres-calamites",
+      "titre": "Magie, dragons et autres calamités",
+      "auteur": "Louisa Masters",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/99/17/01/991701bd-ff95-cccc-2c06-41f19ab5a54c/cover.jpg/600x900bb.jpg",
+      "resume": "Thalon Clairargent est mage, professeur malgré lui, et doté d’un talent rare pour s’attirer des ennuis. Quand une pierre divine et sentiente le désigne pour sauver le monde d’une invasion de zombies, il se retrouve à traverser un continent hostile avec sa sœur dragonnière, un guérisseur beaucoup trop séduisant, un garde royal au cœur tendre et un cheval qui le déteste.\n\nMais cette quête pleine d’humour se transforme en épopée : entre trahisons politiques, deuil, révélations sur sa propre nature et une romance qui prend son temps, Thalon va devoir accepter d’être le héros qu’il n’a jamais voulu devenir.",
+      "editeur": "Éditions Elysande",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Humoristique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dragons",
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "le-miroir-aux-esprits",
+      "titre": "Le Miroir aux esprits",
+      "auteur": "Roshani Chokshi",
+      "couverture": "",
+      "resume": "Un voyage magique (et culinaire) vers le royaume des morts.\n\nCorazon a hâte de commencer enfin sa formation babaylan (guérisseuse mystique et guide spirituelle) sous l'égide de sa puissante tutrice, tante Tina. Dès que sa magie s'éveillera, Corazon prévoit de ramener ses parents d'entre les morts et de ne plus avoir à s'en remettre uniquement à une clé d'âme pour permettre à leurs fantômes de lui rendre visite tous les samedis soir.\n\nMais lorsqu'un esprit vengeur dérobe le précieux sésame de Corazon, l'équilibre fragile entre le monde des humains et celui des esprits se retrouve tout chamboulé. Tante Tina lui annonce que, pour voir s'éveiller sa magie, Corazon devra d'abord apaiser ce fantôme en confectionnant une nouvelle clé d'âme.\n\nAccompagnée de Saso, son anito et gecko de compagnie, Corazon s'embarque dans une quête à travers les royaumes des esprits. Mais ils devront agir vite, car si le fantôme traverse le miroir aux esprits, tout espoir sera perdu.",
+      "editeur": "Saxo",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Low Fantasy",
+      "tags": [
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family"
+      ],
+      "ambiances": [
+        "Féerique"
+      ],
+      "geographie": [
+        "Asie du Sud-Est"
+      ],
+      "creatures": [
+        "Fantômes & Esprits",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782385700102"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "the-dagger-and-the-flame-tome-1-the-dagger-and-the-flame",
+      "titre": "The Dagger and the Flame, tome 1 : The Dagger and the Flame",
+      "auteur": "Catherine Doyle",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7f/82/e3/7f82e35f-3caa-4e11-3f57-025b31ba33c3/9791036391330-001-x.jpeg/600x900bb.jpg",
+      "resume": "Un jeu de vengeance mortel, où la plus dangereuse des erreurs pourrait bien être de tomber amoureux...\n\nÀ Phantasma, la magie de l'Ombre est une denrée rare et mortelle, contrôlée par deux guildes ennemies : les Capes et les Dagues - voleurs et assassins. Lorsqu'elle assiste au meurtre de sa mère, Séraphine fuit pour sauver sa vie et trouve refuge auprès de l'ordre des Capes.\n\nPersuadée que les Dagues sont responsables de la mort de sa mère, Séra n'a plus qu'un but : se venger. Pourtant rien ne pourrait la préparer au moment où elle fera enfin face à Ransom, héritier de l'ordre des Dagues. Et si sa seule mission à lui est de tuer Séra, l'étrange magie qui émane de la jeune fille menace de compromettre ses plans...",
+      "editeur": "Bayard Jeunesse",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "The Dagger and the Flame",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9791036391330"
+      },
+      "serie": "The Dagger and the Flame",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "the-dagger-and-the-flame-tome-2-the-rebel-and-the-rose",
+      "titre": "The Dagger and the Flame, tome 2 : The Rebel and the Rose",
+      "auteur": "Catherine Doyle",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/48/f0/3e/48f03e71-c39c-a296-d900-d029c1f1f9e6/9791043801464-001-x.jpeg/600x900bb.jpg",
+      "resume": "« La Ville de Phantasma est restée trop longtemps dans l'ombre. Il est temps de la libérer. »\n\nExilée auprès de l'Ordre des Flammes, Séraphine lutte pour maîtriser ses pouvoirs naissants, avec lesquels elle espère libérer le monde de l'ombre. Mais le destin la rappelle à Phantasma - et à l'assassin qui hante ses rêves.\n\nDu côté de l'Ordre des Dagues, Ransom Hale s'efforce d'être à la hauteur de ses nouvelles responsabilités, mais se perd peu à peu dans son rôle. Héritier de l'ombre, il ne peut se défaire du souvenir de la lumineuse Séraphine. Contraints de collaborer sur ordre du roi, les retrouvailles entre Séra et Ransom sont douces-amères et mettent à l'épreuve leurs convictions.\n\nPourtant, il faut agir, car des bouleversements s'annoncent pour le royaume de Valterre : la rébellion gronde, un prince dangereux gagne en puissance, et une ancienne prophétie refait surface...",
+      "editeur": "Bayard Jeunesse",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "The Dagger and the Flame",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9791043801464"
+      },
+      "serie": "The Dagger and the Flame",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "l-empire-des-ecailles-tome-1",
+      "titre": "L'Empire des écailles, tome 1",
+      "auteur": "Lisa Schneider",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/07/51/15/075115a5-8e11-b2e0-13e8-efbcf53ecf07/cover.jpg/600x900bb.jpg",
+      "resume": "En vingt ans, Muu n’a connu que les steppes de Tom Zai. Depuis toute petite, elle vibre à l’unisson avec les chevaux qu’elle élève.\nUn lien unique entre le monde animal et elle. Là où elle y voit un fardeau d’autres jugent ce don dangereux.\n\nPoussée par cette voix qui gronde en son sein, elle fuit le malheur qui s’abat sur sa vie pour rejoindre Long Zhi Guo. L’Empire semble cacher ses plus lourds secrets sur cette île austère et militaire.\n\nPourtant, c’est là, bien loin de ses prairies natales que Muu renonce au nomadisme pour toucher du doigt le dernier rêve qui lui reste : chevaucher un dragon.\nSon dragon.",
+      "editeur": "Plume Blanche",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Adulte"
+      ],
+      "tropes": [
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
+        "Asie de l'Est"
+      ],
+      "creatures": [
+        "Dragons"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "L'Empire des écailles",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "L'Empire des écailles",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "ce-royaume-tisse-tome-4-every-spiral-of-fate",
+      "titre": "Ce royaume tissé, tome 4 : Every Spiral of Fate",
+      "auteur": "Tahereh Mafi",
+      "couverture": "",
+      "resume": "",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Slow Burn",
+        "Enemies to Lovers",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "geographie": [
+        "Monde arabe & Perse"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Démons & Anges"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Ce royaume tissé",
+        "tome": "4",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782378768621"
+      },
+      "serie": "Ce royaume tissé",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "faebound-tome-2-la-malediction-des-faes",
+      "titre": "Faebound, tome 2 : La Malédiction des faës",
+      "auteur": "Saara El-Arifi",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/4f/92/21/4f922168-2438-b22c-5251-f11a2e54950e/9782378768386.jpg/600x900bb.jpg",
+      "resume": "Vaut-il mieux vivre maudit ou mourir libre ?\n\nYeeran est peut-être née pour faire la guerre, mais rien n'aurait pu la préparer à l'amour. Alors qu'elle a avoué ses sentiments à la reine Furi, son devoir envers sa tribu refait surface. Contre l'avis de tous, elle part prévenir son ancienne cheffe et amante du danger que représente la magie des faës.\n\nLettle refuse de quitter Mosima sans Rayan qui, en tant que nouveau roi, est lié à la terre. Elle se lance alors à corps perdu dans les recherches pour tenter de délivrer les faës de la malédiction qui les retient prisonnières. Mais lorsqu'elle est la cible d'une tentative d'assassinat, elle comprend que, dans l'ombre, d'anciennes tensions ne demandent qu'à éclater au grand jour.\n\nAlors que la méfiance et le ressentiment menacent plus que jamais les terres des faës, les deux sœurs parviendront-elles à réunir leurs mondes avant qu'ils ne s'entre-détruisent ?",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Faebound",
+        "tome": "2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782378768386"
+      },
+      "serie": "Faebound",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "faebound-tome-3-la-terre-des-faes",
+      "titre": "Faebound, tome 3 : La Terre des faës",
+      "auteur": "Saara El-Arifi",
+      "couverture": "",
+      "resume": "",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Faebound",
+        "tome": "3",
+        "anneeParution": "2027",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782387420183"
+      },
+      "serie": "Faebound",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "rachel-morgan-tome-1-sorciere-pour-l-echafaud",
+      "titre": "Rachel Morgan, tome 1 : Sorcière pour l'échafaud",
+      "auteur": "Kim Harrison",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/18/f1/10/18f11076-7cc1-323d-0d73-a919ce23d579/9791038107007.jpg/600x900bb.jpg",
+      "resume": "L’indépendance a un prix, et pour Rachel Morgan, ce prix sera la mort. À moins qu’elle ne fasse ses preuves, et vite.\n\nToutes les créatures de la nuit se rassemblent dans les Hollows de Cincinnati, pour s’y cacher, rôder, faire la fête… et se nourrir. Les vampires règnent sur les ténèbres dans un monde de prédateurs truffé de dangers inimaginables, et c’est le boulot de Rachel Morgan de maintenir tout ce petit monde civilisé.\n\nChasseuse de primes et sorcière dont le sex-appeal est à la hauteur de son mauvais caractère, elle est bien décidée à les arrêter, vivants, morts ou… morts-vivants.",
+      "editeur": "MxM Bookmark",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Vampires",
+        "Démons & Anges",
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Rachel Morgan",
+        "tome": "1",
+        "anneeParution": "2022",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038107007"
+      },
+      "serie": "Rachel Morgan",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "rachel-morgan-tome-2-le-bon-la-brute-et-le-mort-vivant",
+      "titre": "Rachel Morgan, tome 2 : Le Bon, la Brute et le Mort-vivant",
+      "auteur": "Kim Harrison",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/54/9b/eb/549beb42-b7c4-4765-253b-de26e807e9da/9791038104327.jpg/600x900bb.jpg",
+      "resume": "Les vampires et les démons, je gère. Mais les tueurs en série ? Très peu pour moi.\n\nAprès avoir racheté sa liberté auprès de son ancien employeur, Rachel Morgan, sorcière sexy et chasseuse de primes maintenant indépendante, rôde dans les rues de Cincinnati à la recherche des créatures criminelles de la nuit. Quand la police humaine lui demande d’enquêter sur une affaire de meurtres, Rachel est tentée de refuser, car elle pourrait être liée à Trent Kalamack, avec qui elle a un passif notoire.\n\nMais, dans la mesure où le coupable possède des goûts très précis et s’en prend aux experts en magie noire, la nécessité l’emporte sur la méfiance et Rachel se lance à la poursuite d’un tueur en série redoutable, secondée de ses fidèles acolytes, le pixie Jenks et sa colocataire vampire Ivy.\n\nMais, cette fois-ci, Rachel aura de la chance si elle s’en tire en un seul morceau.",
+      "editeur": "MxM Bookmark",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Vampires",
+        "Démons & Anges",
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Rachel Morgan",
+        "tome": "2",
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038104327"
+      },
+      "serie": "Rachel Morgan",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "rachel-morgan-tome-3-sorciere-blanche-coeur-noir",
+      "titre": "Rachel Morgan, tome 3 : Sorcière blanche, cœur noir",
+      "auteur": "Kim Harrison",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/32/2d/69/322d694b-8670-6b2b-cca7-d2f001dad770/9791038121447.jpg/600x900bb.jpg",
+      "resume": "Pactiser avec les démons devrait être interdit. Et c’est moi qui le dis.\n\nIl n’y a pas de sorcière plus coriace, plus sexy ou plus tordue que Rachel Morgan dans tout Cincinnati. La preuve ? Elle a déjà risqué son âme et sa vie amoureuse pour mettre les criminels de la nuit en prison.\n\nEntre deux boulots, elle est occupée à se défendre contre la soif de sang d’Ivy, sa coloc, à empêcher Jenks, son partenaire, d’apprendre un terrible secret et à résister aux avances d’un vampire diablement séduisant.\n\nRachel doit aussi prendre position dans la guerre qui fait rage à Cincinnati depuis qu’elle a aidé à jeter l’ex-parrain de la ville derrière les barreaux. Surtout qu’elle a conclu un marché avec un puissant démon pour y parvenir, et ça risque de lui coûter cher.\nEt, justement, son « maître » vient chercher son dû…",
+      "editeur": "MxM Bookmark",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Vampires",
+        "Démons & Anges",
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Rachel Morgan",
+        "tome": "3",
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038121447"
+      },
+      "serie": "Rachel Morgan",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "rachel-morgan-tome-4-pour-une-poignee-de-charmes",
+      "titre": "Rachel Morgan, tome 4 : Pour une poignée de charmes",
+      "auteur": "Kim Harrison",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/1f/92/34/1f92343a-2a50-dacd-304f-15bf8896c53c/9791038125612.jpg/600x900bb.jpg",
+      "resume": "Les créatures nocturnes et démoniaques qui rôdent à Cincinnati détestent la sorcière et chasseuse de primes Rachel Morgan.\n\nSa nouvelle renommée en matière de magie noire fait tourner les têtes des humains comme des vampires, et ils ont bien l’intention de la posséder, de coucher avec elle, ou de la tuer... Et pas forcément dans cet ordre.\n\nEn plus, Nick, un mortel qui a aimé et abandonné Rachel, est de retour, rattrapé par les secrets de son passé. Des bêtes sauvages sont prêtes à tout, même détruire les Hollows et tous ceux qui s’y trouvent, pour obtenir ce qu’il cache. Forcée de faire profil bas au risque de subir la colère d’un démon vengeur, Rachel doit quand même agir... et vite. La meute se rassemble pour la première fois depuis un millénaire afin de semer le chaos et régner sur le monde.\n\nEt soudain, c’est bien plus que l’âme de Rachel qui est en jeu.",
+      "editeur": "MxM Bookmark",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Vampires",
+        "Démons & Anges",
+        "Faes & Fées",
+        "Loups-garous"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Rachel Morgan",
+        "tome": "4",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038125612"
+      },
+      "serie": "Rachel Morgan",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "rachel-morgan-tome-5-et-pour-quelques-demons-de-plus",
+      "titre": "Rachel Morgan, tome 5 : Et pour quelques démons de plus",
+      "auteur": "Kim Harrison",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cf/43/2d/cf432d13-862a-a268-3620-e28ab704fa61/9791038144545.jpg/600x900bb.jpg",
+      "resume": "Toute action a un prix.\n\nRachel Morgan a beau côtoyer de très près les vampires, jusqu’à présent, elle avait toujours réussi à éviter les ennuis. Mais un tueur en série arpente les Hollows, fait des victimes sans vergogne, et déclenche une guerre de gangs chez les Intras.\n\nGrâce à un artefact ancien qu’elle possède secrètement, Rachel pourrait mettre un terme aux meurtres… et risquer de causer une bataille sanglante entre toutes les créatures surnaturelles de Cincinnati. Quand le maître vampire Piscary est libéré et que le démon Algaliarept ose se montrer en plein jour, même Rachel Morgan doit renoncer à se cacher…",
+      "editeur": "MxM Bookmark",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Vampires",
+        "Démons & Anges",
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Rachel Morgan",
+        "tome": "5",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038144545"
+      },
+      "serie": "Rachel Morgan",
+      "tome": 5,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "rachel-morgan-tome-6-les-hurlements-du-demon",
+      "titre": "Rachel Morgan, tome 6 : Les Hurlements du démon",
+      "auteur": "Kim Harrison",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/38/72/d0/3872d01c-40fe-361f-3cfa-43fcd55e5e3c/9791038144552.jpg/600x900bb.jpg",
+      "resume": "Pour sauver ses amis, Rachel a fait l’impensable : elle a volontairement utilisé une magie démonique interdite. Et maintenant, ses péchés reviennent la hanter.\n\nTandis que Rachel cherche la vérité autour d’un meurtre terrifiant, une menace plus grande encore se profile, car le démon Algaliarept ne reculera devant rien pour s’emparer d’elle. Sans oublier la découverte d’un secret de famille stupéfiant qui lui fait remettre toute sa vie en question. Pour pouvoir vivre libre, Rachel doit se rendre de son plein gré dans l’au-delà démonique à la recherche d’un savoir ancien perdu depuis longtemps.\n\nMais quand on danse avec les démons, on met son âme en jeu... et certaines limites ne devraient jamais être franchies.",
+      "editeur": "MxM Bookmark",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Vampires",
+        "Démons & Anges",
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Rachel Morgan",
+        "tome": "6",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038144552"
+      },
+      "serie": "Rachel Morgan",
+      "tome": 6,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "les-enfants-de-salem-tome-1-les-ailes-du-monarque",
+      "titre": "Les Enfants de Salem, tome 1 : Les Ailes du monarque",
+      "auteur": "Blandine Brat",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8e/f6/21/8ef62154-70ff-a058-2c4c-81124b6e3c14/9791038169258.jpg/600x900bb.jpg",
+      "resume": "Un pouvoir interdit. Une Alliance imposée. Et tout à perdre.\n\nElijah a toujours été à contre-courant, une différence qu’il affiche comme une force devant son coven en leur révélant ses talents pour la sorcellerie, un domaine exclusivement réservé aux femmes ! Plus transgressif encore : il se réveille le lendemain de cette révélation avec une Alliance, un lien sacré censé unir une sorcière et un métamorphe.\n\nEntre son apprentissage de la magie et son enquête pour découvrir l’identité du responsable de cette Alliance involontaire, Elijah devra rester sur ses gardes. Car le monde des mages cache de lourds secrets, ses pouvoirs attisent les convoitises et pourraient bien conduire son coven à sa fin.",
+      "editeur": "MxM Bookmark",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Forced Proximity",
+        "Soulmates",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Dark Academia"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Métamorphes"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Enfants de Salem",
+        "tome": "1",
+        "anneeParution": "2027",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038169258"
+      },
+      "serie": "Les Enfants de Salem",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "les-protecteurs-de-l-ombre-tome-1-le-guerrier-brise",
+      "titre": "Les Protecteurs de l'ombre, tome 1 : Le Guerrier brisé",
+      "auteur": "Jocelynn Drake et Rinda Elliott",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/46/77/7d/46777dba-6210-c1a7-5610-6ece24dc8423/9791038168534.jpg/600x900bb.jpg",
+      "resume": "Face aux dangers d’un monde inconnu, l’amour est la meilleure défense.\n\nLa vie de Clay Green bascule le jour où une vieille folle armée d’un fusil le sauve et lui parle de monstres, de déesses et d’une fraternité secrète. Selon elle, Clay serait doté du pouvoir de la terre et devrait retrouver ses « frères » perdus pour contrer une invasion de créatures qui menacent de tout détruire.\n\nDane Briggs, brisé par la disparition de sa famille, se noie dans le travail pour oublier. Pourtant, quand Clay débarque à sa porte, couvert de sang et à l’article de la mort, il relègue tout au second plan. Une aura de mystère et de danger enveloppe Clay et les individus qui le rejoignent. Le plus sage serait de fuir. Mais leur attirance irrésistible se transforme vite en baisers brûlants et l’en empêche.\n\nMême sans comprendre ce qu’il se passe, il sait que Clay a besoin de lui. Et il est prêt à tout pour l’aider, quitte à avoir une nouvelle fois le cœur brisé.",
+      "editeur": "MxM Bookmark",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Found Family",
+        "Forced Proximity"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Protecteurs de l'ombre",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038168534"
+      },
+      "serie": "Les Protecteurs de l'ombre",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-protecteurs-de-l-ombre-tome-2-le-guerrier-sauvage",
+      "titre": "Les Protecteurs de l'ombre, tome 2 : Le Guerrier sauvage",
+      "auteur": "Jocelynn Drake et Rinda Elliott",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/af/ff/16/afff16ad-627b-e2d6-1581-c2202ed91c7c/9791038169555.jpg/600x900bb.jpg",
+      "resume": "Que se passe-t-il lorsque Baer dévoile son immense secret, une histoire de monstres et de magie, à un parfait inconnu ? Le chaos.\n\nCertes, Wiley n’aurait jamais dû monter dans la Jeep de Baer. Mais pour sa défense, Baer est terriblement séduisant. Et drôle. Et d’une douceur désarmante. Et a-t-il déjà précisé qu’il est terriblement séduisant ?\n\nToute sa vie, Wiley a rêvé de super-héros et d’une existence pleine d’action. Il ne s’attendait simplement pas à se retrouver happé dans un monde peuplé de monstres et de déesses.\n\nWiley est prêt à tout pour rester auprès de cette fraternité magique et les aider dans leur combat. Il aurait seulement aimé être l’âme sœur de Baer.",
+      "editeur": "MxM Bookmark",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Found Family",
+        "Grumpy / Sunshine"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Protecteurs de l'ombre",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038169555"
+      },
+      "serie": "Les Protecteurs de l'ombre",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-protecteurs-de-l-ombre-tome-3-le-guerrier-aveugle",
+      "titre": "Les Protecteurs de l'ombre, tome 3 : Le Guerrier aveugle",
+      "auteur": "Jocelynn Drake et Rinda Elliott",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/67/43/9f/67439f24-5556-3287-df23-92e41b64b8a1/9791038169876.jpg/600x900bb.jpg",
+      "resume": "Grey Ackles, le Tisseur d’âmes, se sent inutile. Un fardeau qui met ses frères en danger.\n\nLe dernier affrontement contre les Pestilents lui a coûté sa vue et ses pouvoirs, et désormais, il dépend de Cort, son thérapeute en rééducation visuelle, pour réapprendre à vivre au quotidien. Mais à mesure qu’il se rapproche de Cort, Grey se surprend à vouloir récupérer ses pouvoirs pour une tout autre raison : comment savoir si l’homme dont il tombe amoureux est vraiment son âme sœur ?\n\nCort Newton trouve qu’il se passe des choses vraiment étranges dans cette maison. Des grimoires de sorts, des armes à feu... et une girafe dans le jardin ? Mais aussi étrange que tout cela puisse paraître, Cort n’abandonnera pas cet écrivain grincheux.\n\nS’adapter à une cécité soudaine est difficile pour tout le monde, mais Grey semble avoir des raisons bien plus profondes de vouloir retrouver la vue à tout prix. Cort aimerait simplement qu’il accepte de se confier. Malgré tous les secrets de Grey, Cort n’a jamais été attiré par un homme comme il l’est par lui, et il fera tout pour le protéger.",
+      "editeur": "MxM Bookmark",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Found Family",
+        "Grumpy / Sunshine",
+        "Forced Proximity"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Protecteurs de l'ombre",
+        "tome": "3",
+        "anneeParution": "2027",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038169876"
+      },
+      "serie": "Les Protecteurs de l'ombre",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     }
   ]
 }

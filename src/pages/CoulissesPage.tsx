@@ -154,7 +154,7 @@ function BookstoreDirectoryBlock({
               0,
             )}{' '}
             boutiques · {entries.length}{' '}
-            {entries.length > 1 ? 'villes / arrondissements' : 'ville'}
+            {entries.length > 1 ? 'villes' : 'ville'}
           </span>
         </div>
 

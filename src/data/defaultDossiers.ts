@@ -587,6 +587,7 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
             elements: [
               'Black Spell (Librairie Romance)',
               'Chez Cheshire',
+              'Momie Romances',
               'Omie Romances Lyon',
             ],
           },
@@ -616,19 +617,13 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
             elements: ['L’Envolée Librairie'],
           },
           {
-            titre: 'Paris (75005)',
+            titre: 'Paris',
             valeur: 'Romance / Romantasy',
-            elements: ['Plan Cœur (Librairie & café)'],
-          },
-          {
-            titre: 'Paris (75006)',
-            valeur: 'Romance / Romantasy',
-            elements: ['Gibert Romance'],
-          },
-          {
-            titre: 'Paris (75010)',
-            valeur: 'Romance / Romantasy',
-            elements: ['Fox Garden (Librairie romance et romantasy)'],
+            elements: [
+              'Fox Garden (Librairie romance et romantasy)',
+              'Gibert Romance',
+              'Plan Cœur (Librairie & café)',
+            ],
           },
           {
             titre: 'Pau (64000)',
@@ -651,9 +646,17 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
             elements: ['Le Coin de Mnémosyne (Librairie – Café)'],
           },
           {
+            titre: 'Saumur (49400)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Violet’s Bookshop (Romance / Fantasy)'],
+          },
+          {
             titre: 'Strasbourg (67000)',
             valeur: 'Romance / Romantasy',
-            elements: ['Librairie Indépendante Escapade'],
+            elements: [
+              'Librairie Indépendante Escapade',
+              'Nina Librairie (Romance)',
+            ],
           },
           {
             titre: 'Talence (33400)',
@@ -664,6 +667,11 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
             titre: 'Thonon-les-Bains (74200)',
             valeur: 'Romance / Romantasy',
             elements: ['Mots & Moka (Café Librairie)'],
+          },
+          {
+            titre: 'Toulon (83000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['La Romantiquaire (Romance)'],
           },
           {
             titre: 'Toulouse (31000)',
@@ -690,7 +698,7 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
           {
             titre: 'Lille (59000)',
             valeur: 'Imaginaire',
-            elements: ['Le Bestiaire'],
+            elements: ['Le Bestiaire', 'Les Quatre Chemins'],
           },
           {
             titre: 'Limoges (87000)',
@@ -708,19 +716,15 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
             elements: ['Librairie L’Atalante'],
           },
           {
-            titre: 'Paris (75005)',
+            titre: 'Paris',
             valeur: 'Imaginaire',
-            elements: ['Le Nuage Vert (Librairie de l’Imaginaire)'],
-          },
-          {
-            titre: 'Paris (75006)',
-            valeur: 'Imaginaire',
-            elements: ['Gibert Joseph'],
-          },
-          {
-            titre: 'Paris (75010)',
-            valeur: 'Imaginaire',
-            elements: ['La Dimension Fantastique'],
+            elements: [
+              'Gibert Joseph',
+              'Jonas Images et Imaginaire',
+              'La Croisée des Mondes',
+              'La Dimension Fantastique',
+              'Le Nuage Vert (Librairie de l’Imaginaire)',
+            ],
           },
           {
             titre: 'Rennes (35000)',
@@ -899,7 +903,8 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
         liste: [
           {
             titre: 'Groupe Guy Trédaniel',
-            valeur: 'CA : 37,15 M€',
+            valeur: 'Holding Trédaniel Participation (CA 2024 : 19,3 millions d’€)',
+            detail: 'Exploitant notamment Nisha et cætera.',
             elements: ['Nisha et cætera'],
           },
           {
@@ -959,7 +964,7 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
           },
           {
             titre: 'Maisons indépendantes Romance & Romantasy',
-            valeur: '26 maisons répertoriées',
+            valeur: '25 maisons répertoriées',
             detail:
               'Cliquez sur les maisons soulignées en doré pour ouvrir leurs romans présents dans le catalogue.',
             elements: [
@@ -978,7 +983,6 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
               'Éditions Elixyria',
               'Plumes du Web',
               'Éditions Rebelle',
-              'L’Encre du Cœur',
               'Éditions Salammbô',
               'Éditions Sharon Kena',
               'Éditions Octoquill',
@@ -995,14 +999,14 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
       },
       {
         id: 'independants-imaginaire-adulte',
-        titreSection: 'Littérature générale & Imaginaire adulte (indépendants)',
+        titreSection: 'Maisons indépendantes Imaginaire adulte',
         presentation: 'liste',
         contenu:
           'Des maisons indépendantes de référence qui font vivre la fantasy adulte, la science-fiction, le fantastique et la littérature de l’imaginaire.',
         liste: [
           {
-            titre: 'Maisons indépendantes Imaginaire adulte & Littérature',
-            valeur: '21 maisons répertoriées',
+            titre: 'Maisons indépendantes Imaginaire adulte',
+            valeur: '20 maisons répertoriées',
             elements: [
               'ActuSF',
               'Éditions de L’Atalante',
@@ -1017,7 +1021,6 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
               'Éditions aux Forges de Vulcain',
               'Éditions Dystopia',
               'Éditions du Gros Caillou',
-              'Éditions Gallmeister',
               'Les Mondes Flottants',
               'Éditions Mnémos',
               'Monsieur Toussaint Louverture',

@@ -1,16 +1,20 @@
 import React, {useMemo, useState} from 'react';
 import {
+  ArrowLeft,
   BookOpen,
   Building2,
   Check,
   Download,
   Edit3,
   Eye,
+  EyeOff,
   Feather,
   FileSpreadsheet,
   FileText,
+  KeyRound,
   Layers,
   Lock,
+  LogOut,
   Plus,
   RefreshCw,
   RotateCcw,
@@ -63,6 +67,18 @@ type AdminTab =
   | 'import-export'
   | 'a-propos';
 
+// Mot de passe d'accès à l'interface d'administration (modifiez la valeur ci-dessous)
+const ADMIN_PASSWORD = 'Garance2026!';
+const ADMIN_SESSION_KEY = 'pmnr_admin_unlocked_v1';
+
+function readAdminSessionUnlocked(): boolean {
+  try {
+    return window.sessionStorage.getItem(ADMIN_SESSION_KEY) === 'true';
+  } catch {
+    return false;
+  }
+}
+
 const TAXONOMY_META: {key: TaxonomyKey; label: string; singular: string}[] = [
   {key: 'genres', label: 'Genres', singular: 'un genre'},
   {key: 'publics', label: 'Public', singular: 'un public'},
@@ -104,6 +120,13 @@ export function AdminPage() {
     getExportableData,
   } = useLibrary();
   const {navigate, openBook, openCatalogueWith} = useRouter();
+
+  const [isUnlocked, setIsUnlocked] = useState<boolean>(() =>
+    readAdminSessionUnlocked(),
+  );
+  const [passwordInput, setPasswordInput] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
+  const [authError, setAuthError] = useState('');
 
   const [activeTab, setActiveTab] = useState<AdminTab>('livres');
   const [search, setSearch] = useState('');
@@ -317,6 +340,143 @@ export function AdminPage() {
     reader.readAsDataURL(file);
   };
 
+  const handleUnlockSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (passwordInput === ADMIN_PASSWORD) {
+      try {
+        window.sessionStorage.setItem(ADMIN_SESSION_KEY, 'true');
+      } catch {
+        // Ignore storage restrictions and keep unlocked in component state
+      }
+      setIsUnlocked(true);
+      setPasswordInput('');
+      setAuthError('');
+      return;
+    }
+    setAuthError('Mot de passe incorrect. Veuillez réessayer.');
+    setPasswordInput('');
+  };
+
+  const handleLockAdmin = () => {
+    try {
+      window.sessionStorage.removeItem(ADMIN_SESSION_KEY);
+    } catch {
+      // Ignore storage restrictions
+    }
+    setIsUnlocked(false);
+    setPasswordInput('');
+    setAuthError('');
+  };
+
+  if (!isUnlocked) {
+    return (
+      <div className="min-h-[82vh] parchment-paper-surface flex flex-col">
+        <section className="midnight-header-surface border-b border-[#C8A252]/35 py-12 sm:py-14 text-center text-[#F8F5EE]">
+          <div className="mx-auto max-w-xl px-4">
+            <p className="font-serif text-xs italic tracking-[0.18em] text-[#DFC07A]">
+              Accès protégé
+            </p>
+            <h1 className="mt-2 font-display text-3xl sm:text-4xl font-semibold text-[#F8F5EE]">
+              Administration{' '}
+              <span className="italic font-normal text-[#DFC07A]">
+                de la bibliothèque
+              </span>
+            </h1>
+            <KeyAndVinesDivider tone="gold" className="mt-6 opacity-85" />
+          </div>
+        </section>
+
+        <section className="flex-1 flex items-center justify-center px-4 py-12 sm:py-16">
+          <div className="w-full max-w-md rounded-[22px] border border-[#C8A252]/65 bg-[#FCFBF7] p-7 sm:p-9 shadow-[0_18px_40px_-24px_rgba(13,22,38,0.28),inset_0_0_0_5px_rgba(248,245,238,0.88),inset_0_0_0_6px_rgba(200,162,82,0.2)]">
+            <div className="flex flex-col items-center text-center">
+              <div className="flex h-12 w-12 items-center justify-center rounded-full border border-[#C8A252]/70 bg-[#0D1626] text-[#DFC07A]">
+                <KeyRound className="h-5 w-5" aria-hidden="true" />
+              </div>
+              <h2 className="mt-4 font-display text-2xl font-semibold text-[#141A24]">
+                Espace réservé
+              </h2>
+              <p className="mt-2 font-serif text-sm leading-relaxed text-[#4A5362]">
+                Saisissez le mot de passe pour accéder à la gestion du catalogue,
+                des maisons d’édition et des dossiers.
+              </p>
+            </div>
+
+            <form onSubmit={handleUnlockSubmit} className="mt-6 space-y-4">
+              <div>
+                <label
+                  htmlFor="admin-password-input"
+                  className="block font-display text-sm font-semibold text-[#141A24]"
+                >
+                  Mot de passe
+                </label>
+                <div className="relative mt-1.5">
+                  <input
+                    id="admin-password-input"
+                    type={showPassword ? 'text' : 'password'}
+                    autoComplete="current-password"
+                    autoFocus
+                    required
+                    value={passwordInput}
+                    onChange={(e) => {
+                      setPasswordInput(e.target.value);
+                      if (authError) setAuthError('');
+                    }}
+                    placeholder="Entrez votre mot de passe…"
+                    className="h-11 w-full rounded-[10px] border border-[#DFD6C3] bg-white pl-3.5 pr-11 font-serif text-sm text-[#141A24] placeholder:text-[#4A5362]/55 focus:border-[#C8A252] focus:outline-none"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setShowPassword((v) => !v)}
+                    aria-label={
+                      showPassword
+                        ? 'Masquer le mot de passe'
+                        : 'Afficher le mot de passe'
+                    }
+                    className="absolute right-2.5 top-1/2 -translate-y-1/2 inline-flex h-8 w-8 items-center justify-center text-[#7A6B4F] hover:text-[#141A24] cursor-pointer"
+                  >
+                    {showPassword ? (
+                      <EyeOff className="h-4 w-4" aria-hidden="true" />
+                    ) : (
+                      <Eye className="h-4 w-4" aria-hidden="true" />
+                    )}
+                  </button>
+                </div>
+              </div>
+
+              {authError && (
+                <div
+                  role="alert"
+                  className="rounded-[10px] border border-[#4E1D2B]/40 bg-[#4E1D2B]/8 px-3.5 py-2.5 font-serif text-xs text-[#4E1D2B]"
+                >
+                  {authError}
+                </div>
+              )}
+
+              <button
+                type="submit"
+                className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-[10px] border border-[#0D1626] bg-[#0D1626] px-5 py-2.5 font-serif text-sm font-medium text-[#F8F5EE] hover:bg-[#1B3B2B] hover:border-[#1B3B2B] transition-colors cursor-pointer"
+              >
+                <Lock className="h-4 w-4 text-[#DFC07A]" aria-hidden="true" />
+                <span>Déverrouiller l’administration</span>
+              </button>
+            </form>
+
+            <div className="mt-6 border-t border-[#DFD6C3] pt-4 text-center">
+              <button
+                type="button"
+                onClick={() => navigate('accueil')}
+                className="inline-flex items-center gap-1.5 font-serif text-xs text-[#7A6B4F] hover:text-[#4E1D2B] transition-colors cursor-pointer"
+              >
+                <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Retourner à la bibliothèque</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+    );
+  }
+
   return (
     <div className="min-h-screen bg-[#F8F5EE] text-[#141A24]">
       {/* Midnight Blue Admin Header */}
@@ -354,6 +514,16 @@ export function AdminPage() {
               >
                 <Plus className="h-4 w-4" aria-hidden="true" />
                 <span>Ajouter un livre</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={handleLockAdmin}
+                title="Verrouiller l’espace d’administration"
+                className="inline-flex min-h-[44px] items-center gap-1.5 border border-[#C8A252]/40 bg-[#09101D]/70 px-3.5 py-2 font-serif text-xs text-[#EAE3D2]/85 hover:border-[#DFC07A] hover:text-[#DFC07A] transition-colors cursor-pointer whitespace-nowrap"
+              >
+                <LogOut className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Verrouiller / Déconnexion</span>
               </button>
             </div>
           </div>

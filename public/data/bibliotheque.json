@@ -1841,10 +1841,9 @@
       "dateAjout": "2026-12-04",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "Dark Fantasy",
         "High Fantasy",
-        "Adulte",
-        "Faës"
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -1859,7 +1858,8 @@
       "ambiances": [
         "Gothique",
         "Féerique",
-        "Automnale"
+        "Automnale",
+        "Mythologie nordique"
       ],
       "geographie": [],
       "creatures": [
@@ -1867,12 +1867,12 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
-        "serie": "Cour de Corbeaux et de Ruine",
-        "tome": "Tome 1",
+        "serie": "Reine de l'ombre",
+        "tome": "1",
         "langue": "Français",
         "publicCible": "Adulte"
       },
-      "serie": "Cour de Corbeaux et de Ruine",
+      "serie": "Reine de l'ombre",
       "tome": 1,
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -1890,10 +1890,9 @@
       "dateAjout": "2026-12-03",
       "genrePrincipal": "Romantasy",
       "tags": [
-        "Dark Fantasy",
         "High Fantasy",
-        "Adulte",
-        "Faës"
+        "Dark Fantasy",
+        "Adulte"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -1907,7 +1906,8 @@
       "ambiances": [
         "Gothique",
         "Féerique",
-        "Épique"
+        "Épique",
+        "Mythologie nordique"
       ],
       "geographie": [],
       "creatures": [
@@ -1915,8 +1915,8 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
-        "serie": "Cour de Corbeaux et de Ruine",
-        "tome": "Tome 2 (Série)",
+        "serie": "Reine de l'ombre",
+        "tome": "2",
         "langue": "Français",
         "publicCible": "Adulte"
       },
@@ -1924,7 +1924,9 @@
       "fantasyFrancophone": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne"
+      "motifReliure": "couronne",
+      "serie": "Reine de l'ombre",
+      "tome": 2
     },
     {
       "id": "servante-de-terre",
@@ -25252,15 +25254,18 @@
       ],
       "spicy": 1,
       "infosComplementaires": {
-        "tome": "Tome 1",
+        "tome": "1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "serie": "The Dragon Spirit"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon"
+      "motifReliure": "dragon",
+      "serie": "The Dragon Spirit",
+      "tome": 1
     },
     {
       "id": "quand-tonne-le-dragon",
@@ -25295,15 +25300,18 @@
       ],
       "spicy": 1,
       "infosComplementaires": {
-        "tome": "Tome 2",
+        "tome": "2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "serie": "The Dragon Spirit"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon"
+      "motifReliure": "dragon",
+      "serie": "The Dragon Spirit",
+      "tome": 2
     },
     {
       "id": "anji-tueuse-de-roi",

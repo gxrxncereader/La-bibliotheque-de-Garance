@@ -1,5 +1,5 @@
 import React, {useState} from 'react';
-import {ArrowRight, Edit3} from 'lucide-react';
+import {ArrowRight} from 'lucide-react';
 import {
   CrownFolioDivider,
   KeyAndVinesDivider,
@@ -7,12 +7,10 @@ import {
 import {IlluminatedDropCap} from '../components/ornaments/IlluminatedDropCap';
 import {MidnightArchTransition} from '../components/ornaments/MidnightArchTransition';
 import {useLibrary} from '../context/LibraryContext';
-import {useRouter} from '../context/RouterContext';
 import {useSEO} from '../hooks/useSEO';
 
 export function AboutPage() {
   const {data} = useLibrary();
-  const {navigate, hrefFor} = useRouter();
   const [portraitFailed, setPortraitFailed] = useState(false);
 
   useSEO({
@@ -127,27 +125,17 @@ export function AboutPage() {
                       />
                     </svg>
                     <p className="font-display text-sm italic text-[#DFC07A]">
-                      Emplacement portrait
+                      Pick My Next Read
                     </p>
-                      <p className="mt-2 font-serif text-xs leading-relaxed text-[#EAE3D2]/75">
-                          Ajoutez ultérieurement votre photo depuis l’onglet « Page À propos
-                          » de l’Administration.
-                        </p>
                       </div>
                     )}
                   </div>
                 </div>
               </div>
-
-              {apropos.portraitLegende && (
-                <p className="mt-4 font-serif text-xs italic text-[#4A5362]">
-                  {apropos.portraitLegende}
-                </p>
-              )}
             </div>
 
-            {/* Instagram & Customization Quick Actions */}
-            <div className="folio-frame-dark bg-[#0D1626] p-6 space-y-5 text-[#F8F5EE]">
+            {/* Instagram Quick Action */}
+            <div className="folio-frame-dark bg-[#0D1626] p-6 text-[#F8F5EE]">
               <div>
                 <h2 className="font-display text-lg font-semibold text-[#DFC07A]">
                   Retrouver Garance
@@ -167,24 +155,6 @@ export function AboutPage() {
                 >
                   <span>{apropos.instagramHandle || '@gxrxnce_reader'}</span>
                   <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                </a>
-              </div>
-
-              <div className="border-t border-[#C8A252]/25 pt-5">
-                <p className="font-serif text-xs text-[#EAE3D2]/75">
-                  Vous êtes la créatrice du site ? Personnalisez librement ces textes et
-                  ajoutez votre portrait sans toucher au code.
-                </p>
-                <a
-                  href={hrefFor('admin')}
-                  onClick={(e) => {
-                    e.preventDefault();
-                    navigate('admin');
-                  }}
-                  className="mt-3 inline-flex items-center gap-2 font-serif text-xs text-[#DFC07A] hover:text-[#F8F5EE] underline underline-offset-4"
-                >
-                  <Edit3 className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>Personnaliser cette page dans l’Administration</span>
                 </a>
               </div>
             </div>

@@ -181,16 +181,6 @@ export function Layout({children}: {children: React.ReactNode}) {
                 {data.livres.length}{' '}
                 {data.livres.length > 1 ? 'ouvrages répertoriés' : 'ouvrage répertorié'}
               </span>
-              <span aria-hidden="true" className="text-[#C8A252]/40">
-                ·
-              </span>
-              <a
-                href={hrefFor('admin')}
-                onClick={(e) => handleNav(e, 'admin')}
-                className="text-[#EAE3D2]/55 hover:text-[#DFC07A] transition-colors"
-              >
-                Administration
-              </a>
             </div>
           </div>
         </div>

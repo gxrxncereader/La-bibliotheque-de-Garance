@@ -43,7 +43,11 @@ interface EditableSection {
 const PRESENTATION_OPTIONS: {value: DossierSectionPresentation; label: string}[] = [
   {value: 'texte', label: 'Texte éditorial'},
   {value: 'groupes', label: 'Cartes acteurs / groupes (CA, imprints)'},
-  {value: 'liste', label: 'Liste structurée (maisons, librairies, règles)'},
+  {value: 'liste', label: 'Liste structurée (maisons, étapes, règles)'},
+  {
+    value: 'annuaire',
+    label: 'Annuaire filtrable (librairies par ville / code postal)',
+  },
   {value: 'encadre', label: 'Encadré éditorial (nuance, sources, rappel)'},
 ];
 
@@ -94,7 +98,7 @@ export function DossierFormModal({
             titre: item.titre,
             valeur: item.valeur ?? '',
             detail: item.detail ?? '',
-            elementsRaw: (item.elements ?? []).join(', '),
+            elementsRaw: (item.elements ?? []).join('\n'),
           })),
         }))
       : [createEmptySection(0)],
@@ -242,7 +246,7 @@ export function DossierFormModal({
             const valeur = item.valeur.trim();
             const detail = item.detail.trim();
             const elements = item.elementsRaw
-              .split(/[\n,]/)
+              .split(/\r?\n/)
               .map((el) => el.trim())
               .filter(Boolean);
             if (!itemTitre && !detail && elements.length === 0) return null;
@@ -623,7 +627,9 @@ export function DossierFormModal({
                         <div className="border-t border-[#DFD6C3] pt-4 space-y-3">
                           <div className="flex flex-wrap items-center justify-between gap-2">
                             <p className="font-display text-xs font-semibold text-[#152238]">
-                              Liste structurée / Cartes associées ({section.liste.length})
+                              {section.presentation === 'annuaire'
+                                ? `Entrées de l’annuaire des librairies (${section.liste.length})`
+                                : `Liste structurée / Cartes associées (${section.liste.length})`}
                             </p>
                             <button
                               type="button"
@@ -631,7 +637,11 @@ export function DossierFormModal({
                               className="inline-flex h-8 items-center gap-1 border border-[#152238] bg-[#152238] px-2.5 font-serif text-xs text-[#F8F5EE] hover:bg-[#1B3B2B] cursor-pointer"
                             >
                               <Plus className="h-3 w-3" aria-hidden="true" />
-                              <span>Ajouter un élément</span>
+                              <span>
+                                {section.presentation === 'annuaire'
+                                  ? 'Ajouter une ville / librairie'
+                                  : 'Ajouter un élément'}
+                              </span>
                             </button>
                           </div>
 
@@ -654,7 +664,11 @@ export function DossierFormModal({
                                           e.target.value,
                                         )
                                       }
-                                      placeholder="Titre (ex. Hachette Livre, Relay, Librairie…)"
+                                      placeholder={
+                                        section.presentation === 'annuaire'
+                                          ? 'Ville (code postal) — ex. Bordeaux (33000)'
+                                          : 'Titre (ex. Hachette Livre, Les Relay…)'
+                                      }
                                       className="h-9 flex-1 min-w-[180px] border border-[#DFD6C3] bg-white px-2.5 font-serif text-xs font-semibold text-[#141A24] focus:border-[#C8A252] focus:outline-none"
                                     />
                                     <input
@@ -668,8 +682,12 @@ export function DossierFormModal({
                                           e.target.value,
                                         )
                                       }
-                                      placeholder="Chiffre / Étiquette (ex. 1,35 Md€)"
-                                      className="h-9 w-full sm:w-52 border border-[#DFD6C3] bg-white px-2.5 font-serif text-xs text-[#4E1D2B] focus:border-[#C8A252] focus:outline-none"
+                                      placeholder={
+                                        section.presentation === 'annuaire'
+                                          ? 'Romance / Romantasy ou Imaginaire'
+                                          : 'Chiffre / Étiquette (ex. CA : 1,35 Md€)'
+                                      }
+                                      className="h-9 w-full sm:w-56 border border-[#DFD6C3] bg-white px-2.5 font-serif text-xs text-[#4E1D2B] focus:border-[#C8A252] focus:outline-none"
                                     />
                                     <button
                                       type="button"
@@ -681,24 +699,26 @@ export function DossierFormModal({
                                     </button>
                                   </div>
 
-                                  <textarea
-                                    rows={2}
-                                    value={item.detail}
-                                    onChange={(e) =>
-                                      handleUpdateListeItem(
-                                        sIdx,
-                                        iIdx,
-                                        'detail',
-                                        e.target.value,
-                                      )
-                                    }
-                                    placeholder="Explication ou contexte (facultatif)…"
-                                    className="w-full border border-[#DFD6C3] bg-white p-2 font-serif text-xs leading-relaxed text-[#141A24] focus:border-[#C8A252] focus:outline-none"
-                                  />
+                                  {section.presentation !== 'annuaire' && (
+                                    <textarea
+                                      rows={2}
+                                      value={item.detail}
+                                      onChange={(e) =>
+                                        handleUpdateListeItem(
+                                          sIdx,
+                                          iIdx,
+                                          'detail',
+                                          e.target.value,
+                                        )
+                                      }
+                                      placeholder="Explication ou contexte (facultatif)…"
+                                      className="w-full border border-[#DFD6C3] bg-white p-2 font-serif text-xs leading-relaxed text-[#141A24] focus:border-[#C8A252] focus:outline-none"
+                                    />
+                                  )}
 
                                   <div>
-                                    <input
-                                      type="text"
+                                    <textarea
+                                      rows={section.presentation === 'annuaire' ? 2 : 3}
                                       value={item.elementsRaw}
                                       onChange={(e) =>
                                         handleUpdateListeItem(
@@ -708,8 +728,12 @@ export function DossierFormModal({
                                           e.target.value,
                                         )
                                       }
-                                      placeholder="Maisons / labels / sous-éléments séparés par des virgules (ex. Bragelonne, Rageot, Hachette Romans…)"
-                                      className="h-9 w-full border border-[#DFD6C3] bg-white px-2.5 font-serif text-xs text-[#4A5362] focus:border-[#C8A252] focus:outline-none"
+                                      placeholder={
+                                        section.presentation === 'annuaire'
+                                          ? 'Une librairie par ligne (ex. Books Apothecary)'
+                                          : 'Un élément / label par ligne (ex. Bragelonne, Rageot…)'
+                                      }
+                                      className="w-full border border-[#DFD6C3] bg-white p-2 font-serif text-xs leading-relaxed text-[#4A5362] focus:border-[#C8A252] focus:outline-none"
                                     />
                                   </div>
                                 </div>

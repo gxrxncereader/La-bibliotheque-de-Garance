@@ -21,6 +21,7 @@ const VALID_PRESENTATIONS = new Set<DossierSectionPresentation>([
   'groupes',
   'liste',
   'encadre',
+  'annuaire',
 ]);
 
 export function sanitizeDossier(
@@ -30,7 +31,7 @@ export function sanitizeDossier(
   const titre =
     typeof raw.titre === 'string' && raw.titre.trim()
       ? raw.titre.trim()
-      : `Dossier ${idx + 1}`;
+      : 'Dossier éditorial';
   const id =
     typeof raw.id === 'string' && raw.id.trim()
       ? raw.id.trim()
@@ -54,14 +55,18 @@ export function sanitizeDossier(
         .filter((s): s is DossierSection => Boolean(s && typeof s === 'object'))
         .map((s, sIdx) => {
           const titreSection =
-            typeof s.titreSection === 'string' ? s.titreSection.trim() : `Section ${sIdx + 1}`;
+            typeof s.titreSection === 'string' && s.titreSection.trim()
+              ? s.titreSection.trim()
+              : `Section ${sIdx + 1}`;
           const presentation: DossierSectionPresentation =
             s.presentation && VALID_PRESENTATIONS.has(s.presentation)
               ? s.presentation
               : 'texte';
           const liste: DossierListeItem[] = Array.isArray(s.liste)
             ? s.liste
-                .filter((item): item is DossierListeItem => Boolean(item && typeof item === 'object'))
+                .filter((item): item is DossierListeItem =>
+                  Boolean(item && typeof item === 'object'),
+                )
                 .map((item) => {
                   const elements = Array.isArray(item.elements)
                     ? item.elements.map((el) => String(el).trim()).filter(Boolean)
@@ -77,7 +82,12 @@ export function sanitizeDossier(
                     ...(elements.length > 0 ? {elements} : {}),
                   };
                 })
-                .filter((item) => item.titre || item.detail || (item.elements && item.elements.length > 0))
+                .filter(
+                  (item) =>
+                    item.titre ||
+                    item.detail ||
+                    (item.elements && item.elements.length > 0),
+                )
             : [];
 
           return {
@@ -97,7 +107,10 @@ export function sanitizeDossier(
     id,
     titre,
     sousTitre: typeof raw.sousTitre === 'string' ? raw.sousTitre.trim() : '',
-    badge: typeof raw.badge === 'string' && raw.badge.trim() ? raw.badge.trim() : 'Dossier éditorial',
+    badge:
+      typeof raw.badge === 'string' && raw.badge.trim()
+        ? raw.badge.trim()
+        : 'Dossier éditorial',
     dateMiseAJour:
       typeof raw.dateMiseAJour === 'string' && raw.dateMiseAJour.trim()
         ? raw.dateMiseAJour.trim()
@@ -108,103 +121,711 @@ export function sanitizeDossier(
 }
 
 export const DEFAULT_DOSSIERS: DossierEditorial[] = [
+  // =========================================================================
+  // 1. LA LOI LANG : LE PETIT GUIDE DU PRIX DU LIVRE
+  // =========================================================================
+  {
+    id: 'loi-lang-prix-unique',
+    titre: 'La loi Lang : Le petit guide du prix du livre',
+    sousTitre:
+      'Les coulisses du livre, de sa publication à son arrivée entre vos mains',
+    badge: 'Loi Lang · Prix unique du livre',
+    dateMiseAJour: '2026-12-15',
+    chiffresCles: [
+      {
+        valeur: '10 août 1981',
+        libelle: 'Promulgation de la loi Lang',
+        precision: 'Entrée en vigueur le 1er janvier 1982',
+      },
+      {
+        valeur: '-5 % max',
+        libelle: 'Remise autorisée en magasin',
+        precision: 'Ex. : 20 € → 19 € max en librairie ou retrait magasin',
+      },
+      {
+        valeur: '3 € min.',
+        libelle: 'Livraison sous 35 €',
+        precision: 'Décret du 7 octobre 2023 (sans remise de 5 % à domicile)',
+      },
+      {
+        valeur: 'Gratuit',
+        libelle: 'Commande à l’unité en librairie',
+        precision: 'Service légal obligatoire chez tous les libraires',
+      },
+    ],
+    sections: [
+      {
+        id: 'introduction-loi-lang',
+        titreSection: 'Introduction : pourquoi le prix unique existe-t-il ?',
+        presentation: 'texte',
+        contenu:
+          'Avant 1981, les prix des livres pouvaient varier d’un vendeur à l’autre : on connaissait d’abord un système de prix conseillé, puis l’arrêté « Monory » en 1979 instaurant la liberté tarifaire. Face au risque de voir les grandes enseignes casser les prix sur les meilleures ventes et menacer la survie des librairies indépendantes, la loi Lang est promulguée le 10 août 1981 (entrée en vigueur le 1er janvier 1982).\n\nSon principe est simple : c’est l’éditeur (ou l’importateur) qui fixe le prix de vente public d’un livre neuf, et tous les détaillants doivent le respecter partout en France — que vous achetiez en librairie indépendante, à la Fnac ou sur Amazon.',
+      },
+      {
+        id: 'regle-prix-unique-remise-5',
+        titreSection: 'La règle du prix unique et la remise de 5 %',
+        presentation: 'liste',
+        contenu:
+          'La loi encadre précisément les remises autorisées et les frais de port afin d’éviter une concurrence déloyale entre le commerce en ligne et les librairies physiques.',
+        liste: [
+          {
+            titre: 'En magasin : remise maximale de 5 %',
+            valeur: 'Exemple : 20 € → 19 € minimum',
+            detail:
+              'Un détaillant peut accorder au maximum 5 % de remise en magasin sur le prix fixé par l’éditeur. Pour un roman fixé à 20 €, la remise maximale est de 1 €, soit 19 € après remise.',
+          },
+          {
+            titre: 'Livraison à domicile (réforme de 2021 et décret du 7 octobre 2023)',
+            valeur: '3 € min. sous 35 € · Sans remise de 5 %',
+            detail:
+              'Pour un livre neuf expédié à domicile (sans retrait en magasin), la remise de 5 % est interdite (le livre reste à 20 €) et la livraison gratuite est interdite : frais de port minimum de 3 € pour toute commande inférieure à 35 € (soit 23 € minimum pour un livre à 20 €), et frais strictement supérieurs à 0 € dès 35 €.',
+          },
+          {
+            titre: 'Retrait en magasin (Click & Collect)',
+            valeur: 'Gratuit · Remise de 5 % possible',
+            detail:
+              'En revanche, une commande retirée directement en magasin ou en librairie peut bénéficier de la gratuité des frais et de la remise maximale de 5 %.',
+          },
+        ],
+      },
+      {
+        id: 'exceptions-et-autres-formats',
+        titreSection: 'Exceptions et autres formats',
+        presentation: 'liste',
+        contenu:
+          'Quelques exceptions sont expressément prévues par la loi, et le régime diffère selon qu’il s’agit d’un livre d’occasion, d’un livre audio ou d’un livre numérique.',
+        liste: [
+          {
+            titre: 'Collectivités & bibliothèques',
+            valeur: 'Remise jusqu’à 9 %',
+            detail:
+              'Une remise plafonnée à 9 % est autorisée pour les achats de certaines collectivités publiques et bibliothèques.',
+          },
+          {
+            titre: 'Livres scolaires',
+            valeur: 'Prix libre',
+            detail:
+              'Les ouvrages scolaires achetés par les établissements, collectivités ou associations habilitées bénéficient d’une liberté tarifaire.',
+          },
+          {
+            titre: 'Soldes en librairie',
+            valeur: '+2 ans d’édition & +6 mois sans réassort',
+            detail:
+              'Les soldes au-delà de 5 % ne sont autorisés que si le livre est édité depuis plus de 2 ans ET sans aucun réassort chez le détaillant depuis plus de 6 mois.',
+          },
+          {
+            titre: 'Livre d’occasion et livre audio',
+            valeur: 'Prix libre',
+            detail:
+              'Le prix des livres d’occasion (seconde main) et des livres audio est librement fixé par le vendeur.',
+          },
+          {
+            titre: 'Livre numérique homothétique (loi du 26 mai 2011)',
+            valeur: 'Prix fixé par l’éditeur · Sans remise de 5 %',
+            detail:
+              'Pour le livre numérique homothétique (version numérique d’un livre papier ou éditée comme telle), le prix est fixé par l’éditeur, sans aucune remise de 5 % autorisée.',
+          },
+        ],
+      },
+      {
+        id: 'qui-se-cache-derriere-un-livre',
+        titreSection: 'Qui se cache derrière un livre ? (Le parcours en 6 étapes)',
+        presentation: 'groupes',
+        contenu:
+          'Entre l’idée initiale d’un roman et le moment où vous tournez sa première page, six grands acteurs interviennent tout au long de la chaîne du livre. Précision : les petites structures indépendantes peuvent gérer elles-mêmes une partie de leur diffusion ou de leur distribution.',
+        liste: [
+          {
+            titre: '1. L’auteur / l’autrice',
+            valeur: 'Création',
+            detail: 'Imagine et écrit le contenu du livre.',
+          },
+          {
+            titre: '2. L’éditeur',
+            valeur: 'Édition & prix public',
+            detail:
+              'Sélectionne le manuscrit, accompagne sa création, coordonne sa fabrication et fixe son prix public.',
+          },
+          {
+            titre: '3. Le diffuseur',
+            valeur: 'Présentation',
+            detail:
+              'Présente les livres aux libraires et leur fait découvrir les nouveautés et les catalogues.',
+          },
+          {
+            titre: '4. Le distributeur',
+            valeur: 'Logistique',
+            detail:
+              'Stocke les livres, prépare les commandes et organise leur acheminement.',
+          },
+          {
+            titre: '5. Le libraire',
+            valeur: 'Conseil & vente',
+            detail:
+              'Sélectionne les ouvrages, conseille les lecteurs, organise ses rayons et vend les livres.',
+          },
+          {
+            titre: '6. Le lecteur',
+            valeur: 'Destination finale',
+            detail:
+              'Et finalement, le livre arrive entre vos mains — prêt à commencer une nouvelle aventure.',
+          },
+        ],
+      },
+      {
+        id: 'repartition-prix-livre',
+        titreSection: 'Où va votre argent ? (La répartition du prix d’un livre)',
+        presentation: 'liste',
+        contenu:
+          'Le prix affiché au dos d’un livre ne revient pas intégralement à la librairie : il rémunère l’ensemble des métiers nécessaires pour imaginer, imprimer, faire connaître, transporter et conseiller l’ouvrage.',
+        liste: [
+          {
+            titre: 'Les 6 postes rémunérés par le prix d’un livre',
+            valeur: 'Une chaîne collective',
+            elements: [
+              'Création (auteurs, traducteurs, illustrateurs…)',
+              'Fabrication (papier, impression, façonnage…)',
+              'Édition (travail éditorial, direction artistique, communication…)',
+              'Diffusion (présentation et commercialisation)',
+              'Distribution (stockage, préparation et transport)',
+              'Librairie (salaires, loyer, charges, gestion des stocks et conseil)',
+            ],
+          },
+          {
+            titre: 'Idée reçue à déconstruire',
+            valeur: 'Remise ≠ bénéfice net',
+            detail:
+              'La remise professionnelle accordée à une librairie n’est pas son bénéfice net : elle sert avant tout à financer toutes ses charges fixes (salaires des libraires, loyer, énergie, assurances, gestion des stocks et animation du lieu).',
+          },
+        ],
+      },
+      {
+        id: 'disponibilite-et-commande-librairie',
+        titreSection: 'Disponibilité et commande en librairie (les 5 étapes)',
+        presentation: 'liste',
+        contenu:
+          'Un livre absent des rayons n’est pas forcément introuvable. La loi impose d’ailleurs à tout libraire de proposer gratuitement un service de commande à l’unité.',
+        liste: [
+          {
+            titre: 'Les 4 statuts possibles d’un livre',
+            valeur: 'Comprendre les stocks',
+            elements: [
+              'En rayon',
+              'En stock (pas encore mis en rayon)',
+              'Disponible chez le fournisseur',
+              'Épuisé / Indisponible',
+            ],
+          },
+          {
+            titre: 'Les 5 étapes d’une commande à l’unité',
+            valeur: 'Service gratuit obligatoire',
+            detail:
+              '1. Vous demandez (titre ou ISBN) → 2. Le libraire vérifie la disponibilité → 3. Il commande auprès de son fournisseur → 4. Le livre voyage via le distributeur → 5. Vous le récupérez en librairie.',
+          },
+          {
+            titre: '3 petites choses à savoir',
+            valeur: 'Bons réflexes lecteur',
+            elements: [
+              '1. Un livre peut être indisponible chez un vendeur et disponible ailleurs (les stocks ne sont pas communs).',
+              '2. Le livre d’occasion n’est pas soumis au prix unique.',
+              '3. Une librairie ne peut pas tout avoir en rayon par manque d’espace, mais peut commander n’importe quel titre disponible de maison indépendante.',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'pour-aller-plus-loin-loi-lang',
+        titreSection: 'Pour aller plus loin',
+        presentation: 'encadre',
+        contenu:
+          'Pour approfondir les textes officiels et les chiffres clés de l’économie du livre en France, voici les principales références institutionnelles et professionnelles :',
+        liste: [
+          {
+            titre: 'Loi du 10 août 1981',
+            valeur: 'Texte fondateur',
+            detail:
+              'Loi relative au prix du livre instituant le prix unique sur tout le territoire.',
+          },
+          {
+            titre: 'Ministère de la Culture',
+            valeur: 'Rubrique « Économie du livre »',
+            detail:
+              'Fiches pratiques, chiffres annuels du secteur et explications sur la chaîne du livre.',
+          },
+          {
+            titre: 'Syndicat de la librairie française (SLF)',
+            valeur: 'Guide officiel',
+            detail:
+              'Le guide du SLF sur l’économie des librairies indépendantes et le prix unique.',
+          },
+          {
+            titre: 'Légifrance',
+            valeur: 'Arrêté du 4 avril 2023',
+            detail:
+              'Texte officiel fixant le tarif minimal de livraison de 3 € pour les commandes de livres neufs inférieures à 35 €.',
+          },
+        ],
+      },
+    ],
+  },
+
+  // =========================================================================
+  // 2. OÙ ACHÈTES-TU TES LIVRES : FOCUS LIBRAIRIE
+  // =========================================================================
+  {
+    id: 'focus-librairie',
+    titre: 'Où achètes-tu tes livres : Focus librairie',
+    sousTitre:
+      'Ce qui se cache derrière tes achats de livres et l’annuaire des boutiques spécialisées',
+    badge: 'Focus librairie · Guide lecteur',
+    dateMiseAJour: '2026-12-15',
+    chiffresCles: [
+      {
+        valeur: '420 M',
+        libelle: 'D’exemplaires achetés / an',
+        precision: 'Avec TVA réduite à 5,5 % et prix unique partout en France',
+      },
+      {
+        valeur: '3 000+',
+        libelle: 'Librairies indépendantes',
+        precision: 'Dont 400 à Paris — 1er circuit avec 40 % de parts de marché',
+      },
+      {
+        valeur: '~1 %',
+        libelle: 'Marge nette moyenne',
+        precision: 'L’un des commerces les moins rentables (solde négatif)',
+      },
+      {
+        valeur: '15 %',
+        libelle: 'Part de marché d’Amazon',
+        precision: 'Parmi 75 000 nouveautés annuelles, sans conseil humain',
+      },
+    ],
+    sections: [
+      {
+        id: 'le-constat-bulletin-de-vote',
+        titreSection: 'Le constat : ton lieu d’achat est un bulletin de vote',
+        presentation: 'texte',
+        contenu:
+          'En France, on achète 420 millions d’exemplaires chaque année. Grâce au prix unique du livre (et à une TVA réduite à 5,5 %), un livre neuf coûte exactement la même chose partout.\n\nTon lieu d’achat ne change donc pas ce que tu paies, mais il décide directement de l’écosystème que tu finances : ton passage en caisse est un véritable bulletin de vote pour l’avenir de l’édition et de la diversité littéraire.',
+      },
+      {
+        id: 'grands-circuits-distribution',
+        titreSection: 'Les grands circuits de distribution',
+        presentation: 'groupes',
+        contenu:
+          'Derrière les points de vente les plus connus des gares, centres commerciaux et sites marchands se déploient de puissants groupes industriels et financiers.',
+        liste: [
+          {
+            titre: 'Les Relay',
+            valeur: 'Lagardère / Vincent Bolloré',
+            detail:
+              'Propriétés du groupe Lagardère (contrôlé par Vincent Bolloré), avec contrat d’exclusivité SNCF (~500 gares) et RATP (140 stations). Le livre y est minoritaire au profit des best-sellers des grands groupes et formats poche.',
+          },
+          {
+            titre: 'La Fnac',
+            valeur: '28,5 % Kretinsky · OPA Fnac Darty',
+            detail:
+              'Daniel Kretinsky, propriétaire à 100 % d’Editis (2e groupe d’édition français), détient 28,5 % de Fnac Darty avec une OPA pour le contrôler totalement — réunissant potentiellement le 1er vendeur de livres (~1 000 magasins) et le 2e éditeur du pays.',
+          },
+          {
+            titre: 'Amazon',
+            valeur: '15 % des parts de marché',
+            detail:
+              'Sans conseil humain, parmi 75 000 nouveautés annuelles, un éditeur indépendant sans budget publicitaire est mathématiquement invisible.',
+          },
+          {
+            titre: 'Cultura & Decitre / Furet du Nord',
+            valeur: 'Mulliez & groupe Nosoli',
+            detail:
+              'Cultura (2e vendeur de France) appartient à l’Association Familiale Mulliez. Decitre et Furet du Nord (groupe Nosoli, 27 librairies, 600 salariés) ont été placés en redressement judiciaire, réduisant la place du livre au profit des jeux et de la papeterie.',
+          },
+          {
+            titre: 'Les librairies des grands groupes (concentration verticale)',
+            valeur: 'Madrigall · Média-Participations · Actes Sud · Albin Michel',
+            detail:
+              'Plusieurs grands groupes d’édition exploitent directement leurs propres enseignes de librairies vitrines à travers la France.',
+            elements: [
+              'Madrigall : Le Divan, Le Divan Perché, Librairie Gallimard, Librairie de Paris, Librairie Compagnie, Librairie Delamain (Paris) ; Le Hall du Livre (Nancy) ; Librairie Kléber (Strasbourg)',
+              'Média-Participations : La Procure (Paris)',
+              'Actes Sud : Librairie Actes Sud (Paris et Arles)',
+              'Albin Michel : Librairie Albin Michel (Paris), Librairie Nouvelle (Orléans), Librairie Grand Forum (Besançon), Librairie du Mau (Châlons-en-Champagne), Librairie Anecdotes (Limoges), Au Vent des Mots (Lorient), Librairie Confluence (Sarreguemines), Nouvelles Impressions (Dinard)',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'librairies-independantes-plateformes',
+        titreSection: 'Les librairies indépendantes & plateformes solidaires',
+        presentation: 'liste',
+        contenu:
+          'On compte plus de 3 000 librairies indépendantes en France (dont 400 à Paris) : elles constituent le 1er circuit de vente avec 40 % de parts de marché. La France détient le record mondial de librairies indépendantes par habitant, mais c’est l’un des commerces les moins rentables (~1 % de marge moyenne) et le solde ouvertures/fermetures est devenu négatif.',
+        liste: [
+          {
+            titre: 'Plateformes solidaires pour commander en ligne chez un indépendant',
+            valeur: 'Réservation & commande en ligne',
+            detail:
+              'Vérifiez la disponibilité en temps réel, réservez gratuitement en librairie ou faites-vous livrer directement par un libraire indépendant.',
+            elements: [
+              'Librairiesindependantes.com',
+              'Place des Libraires',
+              'Leslibraires.fr',
+              'Paris Librairies',
+              'Librairies 93',
+              'Librest',
+              'Ready, Set, Romance !',
+              'Syndicat de la librairie française',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'annuaire-librairies-specialisees',
+        titreSection:
+          'Annuaire des librairies spécialisées Romance / Romantasy & Imaginaire',
+        presentation: 'annuaire',
+        contenu:
+          'Recherchez une ville, un code postal ou le nom d’une boutique pour trouver une librairie spécialisée Romance / Romantasy ou Imaginaire près de chez vous.',
+        liste: [
+          // --- ROMANCE / ROMANTASY ---
+          {
+            titre: 'Albi (81000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Story Time Café'],
+          },
+          {
+            titre: 'Amplepuis (69550)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Morguelune'],
+          },
+          {
+            titre: 'Angers (49100)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Les Grimoires de Lorphé (Librairie & Café)'],
+          },
+          {
+            titre: 'Annecy (74000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Librairie 9e Quai Romance'],
+          },
+          {
+            titre: 'Annoeullin (59112)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Lady Bakery (Salon de thé événementiel)'],
+          },
+          {
+            titre: 'Bordeaux (33000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Book Lovers'],
+          },
+          {
+            titre: 'Caen (14000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Chapitre 2'],
+          },
+          {
+            titre: 'Carvin (62220)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Les Mille Vies (Librairie Café Refuge)'],
+          },
+          {
+            titre: 'Chalon-sur-Saône (71100)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Les Sorcières Pastel (Librairie Café)'],
+          },
+          {
+            titre: 'Chasseneuil-du-Poitou (86360)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Le Grenier des Chimères'],
+          },
+          {
+            titre: 'Clermont-Ferrand (63000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Librairie Les Dryades Rêveuses (Romance & Imaginaire)'],
+          },
+          {
+            titre: 'Dijon (21000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Chez Mamie'],
+          },
+          {
+            titre: 'Dunkerque (59240)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Le Vol Des Mots (Librairie / salon de thé spécialisée romance)'],
+          },
+          {
+            titre: 'Entraigues (84320)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Café librairie Autour de la romance (Safe place)'],
+          },
+          {
+            titre: 'Grenoble (38000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Omie Romances Grenoble'],
+          },
+          {
+            titre: 'La Rochelle (17000)',
+            valeur: 'Romance / Romantasy',
+            elements: [
+              'Books Apothecary',
+              'L’Atelier des Romances (Librairie Artisanat)',
+              'Le Dragon Rêveur',
+            ],
+          },
+          {
+            titre: 'Laon (02000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Aya Books'],
+          },
+          {
+            titre: 'Lille (59000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Aux Grimoires Romantiques'],
+          },
+          {
+            titre: 'Lyon (69002)',
+            valeur: 'Romance / Romantasy',
+            elements: [
+              'Black Spell (Librairie Romance)',
+              'Chez Cheshire',
+              'Omie Romances Lyon',
+            ],
+          },
+          {
+            titre: 'Marguerittes (30320)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Au Cœur des Mots (Librairie Romance)'],
+          },
+          {
+            titre: 'Metz (57000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Sestra’s Books & Coffee'],
+          },
+          {
+            titre: 'Montpellier (34000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Ici, Tout Romance', 'La Bouquetière'],
+          },
+          {
+            titre: 'Morlaix (29600)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Montroulez eBook'],
+          },
+          {
+            titre: 'Nice (06000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['L’Envolée Librairie'],
+          },
+          {
+            titre: 'Paris (75005)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Plan Cœur (Librairie & café)'],
+          },
+          {
+            titre: 'Paris (75006)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Gibert Romance'],
+          },
+          {
+            titre: 'Paris (75010)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Fox Garden (Librairie romance et romantasy)'],
+          },
+          {
+            titre: 'Pau (64000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Lectures Entre Nous'],
+          },
+          {
+            titre: 'Perpignan (66000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Bookine', 'Gajelice Romance'],
+          },
+          {
+            titre: 'Rouen (76000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['L’Encre du Cœur Librairie'],
+          },
+          {
+            titre: 'Saint-Laurent-de-la-Salanque (66250)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Le Coin de Mnémosyne (Librairie – Café)'],
+          },
+          {
+            titre: 'Strasbourg (67000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Librairie Indépendante Escapade'],
+          },
+          {
+            titre: 'Talence (33400)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Librairie Café Bloom Book (Romance & Romantasy)'],
+          },
+          {
+            titre: 'Thonon-les-Bains (74200)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Mots & Moka (Café Librairie)'],
+          },
+          {
+            titre: 'Toulouse (31000)',
+            valeur: 'Romance / Romantasy',
+            elements: ['Librairie Comptoir du Rêve Romantasy'],
+          },
+
+          // --- IMAGINAIRE ---
+          {
+            titre: 'Arras (62000)',
+            valeur: 'Imaginaire',
+            elements: ['Legendarium'],
+          },
+          {
+            titre: 'Bordeaux (33000)',
+            valeur: 'Imaginaire',
+            elements: ['Mollat / Station Ausone'],
+          },
+          {
+            titre: 'Grenoble (38000)',
+            valeur: 'Imaginaire',
+            elements: ['Omerveilles (La librairie de l’Imaginaire)'],
+          },
+          {
+            titre: 'Lille (59000)',
+            valeur: 'Imaginaire',
+            elements: ['Le Bestiaire'],
+          },
+          {
+            titre: 'Limoges (87000)',
+            valeur: 'Imaginaire',
+            elements: ['Le Passage / Paul'],
+          },
+          {
+            titre: 'Lyon (69000)',
+            valeur: 'Imaginaire',
+            elements: ['Trollune (La Boutique de l’Imaginaire)'],
+          },
+          {
+            titre: 'Nantes (44000)',
+            valeur: 'Imaginaire',
+            elements: ['Librairie L’Atalante'],
+          },
+          {
+            titre: 'Paris (75005)',
+            valeur: 'Imaginaire',
+            elements: ['Le Nuage Vert (Librairie de l’Imaginaire)'],
+          },
+          {
+            titre: 'Paris (75006)',
+            valeur: 'Imaginaire',
+            elements: ['Gibert Joseph'],
+          },
+          {
+            titre: 'Paris (75010)',
+            valeur: 'Imaginaire',
+            elements: ['La Dimension Fantastique'],
+          },
+          {
+            titre: 'Rennes (35000)',
+            valeur: 'Imaginaire',
+            elements: ['Critic'],
+          },
+          {
+            titre: 'Tours (37000)',
+            valeur: 'Imaginaire',
+            elements: ['Imaginaute'],
+          },
+        ],
+      },
+    ],
+  },
+
+  // =========================================================================
+  // 3. LA CARTE DE L'ÉDITION : QUI POSSÈDE QUOI EN FRANCE ?
+  // =========================================================================
   {
     id: 'carte-edition-france',
     titre: 'La carte de l’édition : Qui possède quoi en France ?',
     sousTitre:
-      'Des grands groupes internationaux aux maisons indépendantes de l’imaginaire et de la romantasy : décryptage clair de l’architecture du marché français du livre.',
+      'La réalité financière de nos étagères (Données 2025 / Classement Livres Hebdo 2026)',
     badge: 'Données 2025 · Livres Hebdo 2026',
     dateMiseAJour: '2026-12-15',
     chiffresCles: [
       {
         valeur: '~10 000',
         libelle: 'Éditeurs en France',
-        precision: 'Structurés en 3 niveaux : Groupe, Maison et Collection',
+        precision: 'Structurés en 3 niveaux : Groupe / Maison / Collection',
       },
       {
         valeur: '75 %',
-        libelle: 'Part des 5 grands groupes',
-        precision: 'Le top 10 concentre 87 % du chiffre d’affaires du marché',
+        libelle: 'Contrôlés par 5 groupes',
+        precision: 'Le top 10 en détient 87 %, ne laissant que 13 % aux indépendants',
       },
       {
         valeur: '13 %',
         libelle: 'Part des indépendants',
-        precision: 'Des milliers de maisons de toutes tailles et spécialités',
+        precision: 'Des milliers de maisons créatives et spécialisées',
       },
       {
         valeur: '80 %',
         libelle: 'Des flux chez 5 distributeurs',
-        precision: 'Logistique, diffusion et approvisionnement des librairies',
+        precision: 'Stockage, préparation et acheminement vers les librairies',
       },
     ],
     sections: [
       {
         id: 'architecture-3-niveaux',
-        titreSection: 'Comprendre les 3 niveaux : Groupe, Maison et Collection',
+        titreSection: 'Introduction : 3 niveaux et un marché très concentré',
         presentation: 'texte',
         contenu:
-          'On recense environ 10 000 éditeurs en France, mais la réalité du marché s’organise autour de trois étages bien distincts : le Groupe (structure financière et industrielle qui détient le capital), la Maison d’édition (qui porte un catalogue et une équipe éditoriale) et la Collection ou le Label (qui identifie un genre précis, comme la romantasy, le young adult ou le poche).\n\nCette organisation explique une forte concentration économique : les 5 plus grands groupes représentent 75 % du marché français du livre, le top 10 atteint 87 %, laissant environ 13 % aux maisons indépendantes. Côté logistique, 5 grands distributeurs assurent à eux seuls près de 80 % des flux de livres acheminés chaque année vers les points de vente.',
+          'On dénombre environ 10 000 éditeurs en France, organisés selon 3 niveaux : le Groupe, la Maison d’édition et la Collection (ou label).\n\nLes 5 plus grands groupes contrôlent 75 % du marché, le top 10 en détient 87 %, ne laissant que 13 % aux indépendants. Côté logistique, 5 distributeurs contrôlent à eux seuls 80 % des flux de livres.',
       },
       {
         id: 'les-geants-2025',
-        titreSection: 'Les géants de l’édition (CA 2025)',
+        titreSection: 'Les géants de l’édition française (CA 2025)',
         presentation: 'groupes',
         contenu:
-          'Les trois mastodontes de l’édition française regroupent une part majeure des maisons généralistes, jeunesse, poche et imaginaire que l’on croise chaque semaine sur les tables des libraires.',
+          'Les trois géants historiques concentrent un grand nombre de maisons et de collections phares en fantasy, romantasy, jeunesse et format poche.',
         liste: [
           {
             titre: 'Hachette Livre',
-            valeur: '1,35 Md€ France · 3,001 Md€ Monde',
+            valeur: 'CA : 1,35 Md€ France / 3,001 Md€ Monde',
             detail:
-              'Premier groupe d’édition en France et poids lourd mondial, très présent en fantasy, romantasy, jeunesse et poche.',
+              'Premier groupe d’édition en France et acteur mondial majeur, présent sur l’ensemble des genres de l’imaginaire, de la romance et de la jeunesse.',
             elements: [
               'Le Livre de Poche',
               'Rageot',
               'Hachette Romans',
-              'Larousse',
-              'Comet and Sparks',
-              'Bragelonne',
-              'Big Bang',
-              'Milady',
-              'Castelmore',
-              'Hauteville',
+              'Larousse (Comet and Sparks)',
+              'Bragelonne (Big Bang, Milady, Castelmore, Hauteville)',
               'Didier Jeunesse',
-              'BMR',
-              'Yra',
+              'BMR (Yra)',
               'HLAB',
             ],
           },
           {
             titre: 'Editis',
-            valeur: '850 M€',
+            valeur: 'CA : 850 M€',
             detail:
-              'Deuxième groupe français, doté de catalogues phares en young adult, romance, poche et imaginaire.',
+              'Deuxième groupe d’édition français, incontournable en young adult, romance, poche et littérature de l’imaginaire.',
             elements: [
-              'Pocket',
-              'Pocket Romance',
+              'Pocket (Pocket Romance)',
               'Pocket Jeunesse',
               'Slalom',
               '10/18',
               '404 Éditions',
               'Chatterley',
-              'L’Archipel',
-              'New Rules',
-              'Robert Laffont',
-              'Collection R',
+              'L’Archipel (New Rules)',
+              'Robert Laffont (Collection R)',
               'Nathan',
             ],
           },
           {
             titre: 'Média-Participations',
-            valeur: '617 M€',
+            valeur: 'CA : 617 M€',
             detail:
-              'Acteur majeur de la bande dessinée, de la littérature et de la fiction jeunesse/imaginaire.',
+              'Acteur de premier plan en bande dessinée, fiction jeunesse, imaginaire et littérature générale.',
             elements: [
-              'Seuil',
-              'Verso',
+              'Seuil (Verso)',
               'Fleurus',
-              'Éditions de La Martinière',
-              'La Martinière Fiction Jeunesse',
+              'Éditions de La Martinière (La Martinière Fiction Jeunesse)',
             ],
           },
         ],
@@ -214,64 +835,57 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
         titreSection: 'Les autres grands groupes (CA 2025)',
         presentation: 'groupes',
         contenu:
-          'Derrière le trio de tête, plusieurs groupes patrimoniaux ou familiaux structurent le paysage littéraire, avec de nombreuses marques dédiées à la fantasy et à la romance.',
+          'Plusieurs groupes familiaux ou patrimoniaux occupent une place décisive sur les rayons fantasy, romance, romantasy et jeunesse.',
         liste: [
           {
             titre: 'Madrigall',
-            valeur: '684 M€',
+            valeur: 'CA : 684 M€',
             detail:
-              'Troisième groupe français (maison mère de Gallimard et Flammarion), très actif en imaginaire classique et romantasy.',
+              'Groupe familial réunissant Gallimard, Flammarion et plusieurs labels majeurs d’imaginaire et de romantasy.',
             elements: [
-              'Gallimard',
-              'Folio SF',
-              'Olympe',
+              'Gallimard (Folio SF, Olympe)',
               'Flammarion',
               'Pygmalion',
               'J’ai Lu',
-              'Calix',
+              'Calix (fusion J’ai Lu / Pygmalion)',
               'Casterman',
             ],
           },
           {
             titre: 'Albin Michel',
-            valeur: '272 M€',
+            valeur: 'CA : 272 M€',
             detail:
-              'Maison familiale historique développant plusieurs labels de littérature de genre, d’imaginaire et de romance.',
+              'Maison historique indépendante qui développe un pôle dynamique en imaginaire, romantasy et littérature féminine.',
             elements: [
+              'Albin Michel',
               'Nox',
               'Éditions Jouvence',
               'Château d’Âmes',
-              'Éditions Leduc',
-              'Charleston',
-              'Nami',
+              'Éditions Leduc (Charleston, Nami)',
             ],
           },
           {
             titre: 'Groupe Glénat',
-            valeur: '125,28 M€',
+            valeur: 'CA : 125,28 M€',
             detail:
-              'Pilier du manga et de la bande dessinée, également propriétaire du pôle romance et romantasy Hugo Publishing.',
+              'Poids lourd de la BD et du manga, également propriétaire du groupe Hugo Publishing.',
             elements: [
               'Glénat',
-              'Hugo Publishing',
-              'Hugo New Romance',
-              'Stardust',
-              'Neotoon',
-              'Hugo Romantasy',
+              'Hugo Publishing (Hugo New Romance, Stardust, Neotoon, Hugo Romantasy)',
             ],
           },
           {
             titre: 'Groupe Auzou',
-            valeur: '69,8 M€',
+            valeur: 'CA : 69,8 M€',
             detail:
-              'Spécialiste jeunesse et young adult, incluant Gulf Stream Éditeur (1,9 M€ de CA).',
-            elements: ['Auzou', 'Gulf Stream Éditeur'],
+              'Acteur majeur de la jeunesse et du young adult, maison mère de Gulf Stream Éditeur (1,9 M€ en 2025).',
+            elements: ['Auzou', 'Gulf Stream Éditeur (1,9 M€ en 2025)'],
           },
           {
             titre: 'Groupe City',
-            valeur: '36 M€',
+            valeur: 'CA : 36 M€',
             detail:
-              'Maison dynamique très présente en romantasy, fantasy accessible et littérature grand public.',
+              'Groupe actif en romantasy, fiction contemporaine et littérature grand public.',
             elements: ['Éditions Korrigan', 'Eden Éditions', 'Vibes', 'Éditions City'],
           },
         ],
@@ -281,49 +895,41 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
         titreSection: 'Les indépendants moyens & spécialisés (CA 2025)',
         presentation: 'groupes',
         contenu:
-          'Ces groupes intermédiaires et maisons spécialisées occupent une place centrale dans l’écosystème de la fantasy, du young adult et de la romantasy en France.',
+          'Des maisons intermédiaires et structures spécialisées qui pèsent fortement sur nos étagères fantasy, YA et romantasy.',
         liste: [
           {
             titre: 'Groupe Guy Trédaniel',
-            valeur: '37,15 M€',
-            detail: 'Groupe indépendant abritant notamment le label Nisha et cætera.',
+            valeur: 'CA : 37,15 M€',
             elements: ['Nisha et cætera'],
           },
           {
             titre: 'Groupe Eyrolles',
-            valeur: '37,15 M€',
-            detail: 'Groupe indépendant diversifié dans la fiction et l’imaginaire avec Solleyre.',
+            valeur: 'CA : 37,15 M€',
             elements: ['Solleyre'],
           },
           {
             titre: 'AC Media',
-            valeur: '25 M€',
-            detail: 'Groupe incontournable de l’imaginaire young adult, du manga et de la pop culture.',
+            valeur: 'CA : 25 M€',
             elements: ['Lumen', 'Mana Books', 'Ki-oon'],
           },
           {
             titre: 'HarperCollins France',
-            valeur: '22,4 M€',
-            detail: 'Filiale française du groupe international HarperCollins, figure historique de la romance.',
+            valeur: 'CA : 22,4 M€',
             elements: ['&H', 'Harlequin', 'HarperCollins'],
           },
           {
             titre: 'Michel Lafon',
-            valeur: '21,6 M€',
-            detail: 'Maison indépendante grand public publiant régulièrement fantasy, YA et best-sellers.',
+            valeur: 'CA : 21,6 M€',
             elements: ['Michel Lafon'],
           },
           {
             titre: 'Multimedia Press',
             valeur: 'CA non communiqué',
-            detail: 'Éditeur spécialiste de la romance et de la romantasy francophone et traduite.',
             elements: ['Éditions Addictives', 'Addictasy', 'Adonia', 'Addictives Poche'],
           },
           {
             titre: 'Eilean Books',
             valeur: 'En redressement judiciaire',
-            detail:
-              'Structure éditoriale regroupant plusieurs labels phares de la fantasy collector et de la romantasy, placée en redressement judiciaire.',
             elements: [
               'De Saxus',
               'Éditions Saxo',
@@ -342,20 +948,20 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
         titreSection: 'Maisons indépendantes Romance & Romantasy',
         presentation: 'liste',
         contenu:
-          'Véritable laboratoire créatif de la romance, de la romantasy et de l’urban fantasy, la scène indépendante française brille par son audace éditoriale, ses plumes francophones et le soin porté aux éditions collectors.',
+          'La scène indépendante est un moteur créatif essentiel de la romance et de la romantasy francophone, réputée pour sa proximité avec son lectorat et ses éditions soignées.',
         liste: [
           {
             titre: 'Zoom : Éditions Bookmark',
-            valeur: 'Focus objets-livres & collectors',
+            valeur: 'Focus objets-livres',
             detail:
-              'Maison indépendante reconnue pour le soin exceptionnel apporté à la fabrication de ses ouvrages : dorure à chaud, jaspages illustrés, pelliculage soft-touch et éditions reliées collectors. Elle déploie plusieurs labels identitaires (MxM, Moonlight, Lost Kingdom).',
+              'Dorure à chaud, jaspages, soft-touch, reliés collectors ; labels MxM, Moonlight et Lost Kingdom.',
             elements: ['Éditions Bookmark', 'MxM', 'Moonlight', 'Lost Kingdom'],
           },
           {
-            titre: 'Panorama des maisons indépendantes Romance & Romantasy',
+            titre: 'Maisons indépendantes Romance & Romantasy',
             valeur: '26 maisons répertoriées',
             detail:
-              'Cliquez sur une maison soulignée en doré pour ouvrir directement ses romans présents dans le catalogue.',
+              'Cliquez sur les maisons soulignées en doré pour ouvrir leurs romans présents dans le catalogue.',
             elements: [
               'Black Ink Éditions',
               'Butterfly Éditions',
@@ -392,13 +998,11 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
         titreSection: 'Littérature générale & Imaginaire adulte (indépendants)',
         presentation: 'liste',
         contenu:
-          'Aux côtés de la romantasy, des maisons indépendantes passionnées font vivre depuis des décennies la fantasy littéraire, l’epic fantasy, la dark fantasy, la science-fiction et les littératures de l’imaginaire exigeantes.',
+          'Des maisons indépendantes de référence qui font vivre la fantasy adulte, la science-fiction, le fantastique et la littérature de l’imaginaire.',
         liste: [
           {
-            titre: 'Maisons indépendantes d’Imaginaire & Littérature',
-            valeur: '21 maisons phares',
-            detail:
-              'Des catalogues emblématiques qui défendent les voix singulières, les traductions soignées et la bibliodiversité.',
+            titre: 'Maisons indépendantes Imaginaire adulte & Littérature',
+            valeur: '21 maisons répertoriées',
             elements: [
               'ActuSF',
               'Éditions de L’Atalante',
@@ -427,266 +1031,10 @@ export const DEFAULT_DOSSIERS: DossierEditorial[] = [
       },
       {
         id: 'sources-et-nuance',
-        titreSection: 'Sources & Nuance',
+        titreSection: 'Nuance & Sources',
         presentation: 'encadre',
         contenu:
-          'Aucune culpabilisation à avoir dans vos lectures : appartenir à un grand groupe n’enlève rien à la passion ni à l’autonomie éditoriale réelle de maisons emblématiques comme Bragelonne, Rageot ou Pocket Jeunesse. Connaître cette cartographie permet simplement d’éclairer le paysage du livre, de repérer les filiations entre labels et de découvrir aussi la richesse des maisons indépendantes.\n\nSources : Livres Hebdo — Classement 2026 des 100 premiers éditeurs français (données d’exercice 2025).',
-      },
-    ],
-  },
-  {
-    id: 'ou-va-ton-argent',
-    titre: 'Où va vraiment ton argent ?',
-    sousTitre:
-      'Ce qui se cache derrière tes achats de livres : concentration des réseaux, grandes enseignes, géants du e-commerce et librairies indépendantes.',
-    badge: 'Économie du livre · Guide lecteur',
-    dateMiseAJour: '2026-12-15',
-    chiffresCles: [
-      {
-        valeur: '420 M',
-        libelle: 'D’exemplaires vendus / an',
-        precision: 'Un marché culturel massif partout en France',
-      },
-      {
-        valeur: '3 000+',
-        libelle: 'Librairies indépendantes',
-        precision: 'Assurent environ 40 % des ventes de livres',
-      },
-      {
-        valeur: '~1 %',
-        libelle: 'Marge nette moyenne',
-        precision: 'Rentabilité fragile des librairies indépendantes',
-      },
-      {
-        valeur: '15 %',
-        libelle: 'Part de marché d’Amazon',
-        precision: 'Poids majeur sur la vente de livres en ligne',
-      },
-    ],
-    sections: [
-      {
-        id: 'prix-unique-bulletin-de-vote',
-        titreSection: 'Le prix unique comme bulletin de vote',
-        presentation: 'texte',
-        contenu:
-          'Chaque année, environ 420 millions d’exemplaires de livres sont achetés en France. Grâce à la loi sur le prix unique, un roman neuf coûte le même prix partout : en librairie indépendante, en grande surface culturelle, en gare ou sur Internet.\n\nCela signifie que ton lieu d’achat ne change pas le prix du livre… mais détermine directement à quel acteur revient la marge commerciale (environ 30 à 40 % du prix public hors taxes) et quel modèle économique tu choisis de soutenir. Chaque passage en caisse devient ainsi un véritable bulletin de vote culturel.',
-      },
-      {
-        id: 'grands-reseaux-distribution',
-        titreSection: 'Réseaux de transport, grandes enseignes et plateformes',
-        presentation: 'groupes',
-        contenu:
-          'Derrière les façades familières des gares, centres commerciaux et sites marchands se cachent de grands groupes industriels, financiers ou médiatiques.',
-        liste: [
-          {
-            titre: 'Relay',
-            valeur: 'Lagardère / Bolloré',
-            detail:
-              'Acteur ultra-dominant des lieux de transit grâce à une exclusivité historique couvrant environ 500 gares SNCF et 140 stations RATP.',
-          },
-          {
-            titre: 'Fnac',
-            valeur: 'Groupe Fnac Darty',
-            detail:
-              'Premier vendeur de livres en France, marqué par l’arrivée de Daniel Kretinsky (également propriétaire du groupe d’édition Editis) et son OPA sur Fnac Darty — illustrant une intégration poussée entre édition et distribution.',
-          },
-          {
-            titre: 'Amazon',
-            valeur: '15 % du marché du livre',
-            detail:
-              'Poids lourd de la commande en ligne. Son fonctionnement algorithmique met prioritairement en avant les best-sellers et les espaces sponsorisés, renforçant l’invisibilité des maisons indépendantes et des catalogues de fonds.',
-          },
-          {
-            titre: 'Cultura & Decitre / Furet du Nord',
-            valeur: 'Grandes surfaces culturelles',
-            detail:
-              'Cultura appartient à l’association familiale Mulliez. De leur côté, Decitre et le Furet du Nord (groupe Nosoli, placé en redressement judiciaire) témoignent de la fragilité économique des grandes chaînes physiques.',
-          },
-          {
-            titre: 'Librairies des grands groupes',
-            valeur: 'Réseaux intégrés',
-            detail:
-              'Plusieurs grands groupes d’édition exploitent directement leurs propres enseignes de librairies vitrines.',
-            elements: [
-              'Madrigall (Librairies Gallimard / Flammarion)',
-              'Média-Participations',
-              'Actes Sud',
-              'Albin Michel',
-            ],
-          },
-        ],
-      },
-      {
-        id: 'librairies-independantes-plateformes',
-        titreSection: 'Les 3 000+ librairies indépendantes & plateformes solidaires',
-        presentation: 'liste',
-        contenu:
-          'Avec plus de 3 000 établissements sur le territoire, les librairies indépendantes représentent environ 40 % du marché français du livre. Malgré ce rôle essentiel pour la bibliodiversité et le conseil, leur marge nette moyenne tourne autour de 1 % seulement — la plus faible de tous les commerces de détail.\n\nBonne nouvelle : même pour commander en ligne ou vérifier la disponibilité d’un roman autour de chez soi, il existe des portails collectifs qui relient directement tes commandes aux stocks réels des libraires indépendants.',
-        liste: [
-          {
-            titre: 'Plateformes de commande en librairie indépendante',
-            valeur: 'Retrait gratuit ou livraison',
-            detail:
-              'Ces portails permettent de vérifier la disponibilité en temps réel dans les librairies près de chez toi, de réserver gratuitement en Click & Collect ou de commander à distance.',
-            elements: ['leslibraires.fr', 'Place des Libraires', 'Paris Librairies'],
-          },
-        ],
-      },
-      {
-        id: 'annuaire-librairies-specialisees',
-        titreSection: 'Annuaire de librairies spécialisées Romance / Romantasy & Imaginaire',
-        presentation: 'liste',
-        contenu:
-          'Pour dénicher des pépites d’éditeurs indépendants, des éditions collectors ou des conseils pointus en fantasy et romantasy, les librairies spécialisées sont des trésors précieux.',
-        liste: [
-          {
-            titre: 'Librairies spécialisées Romance & Romantasy',
-            valeur: 'Cocon dédié aux littératures romanesques',
-            detail:
-              'Des librairies entièrement dédiées à la romance, à la romantasy et au new adult, mettant particulièrement en valeur les maisons indépendantes et les éditions collectors.',
-            elements: [
-              'Librairie La Nuit des Temps (Rennes)',
-              'The Romance Bookstore (Paris)',
-              'Librairie L’Écume des Pages / rayons Romantasy dédiés',
-              'Librairies indépendantes labellisées LIR avec rayon Romantasy',
-            ],
-          },
-          {
-            titre: 'Librairies spécialisées Imaginaire (Fantasy, SF & Fantastique)',
-            valeur: 'Repères incontournables en France',
-            detail:
-              'Des institutions tenues par des passionnés de littératures de l’imaginaire, où les cycles de high fantasy, dark fantasy, cozy fantasy et micro-éditeurs tiennent le haut de l’affiche.',
-            elements: [
-              'Librairie Scylla (Paris 12e)',
-              'Librairie L’Atalante (Nantes)',
-              'Librairie Trollune (Lyon)',
-              'Librairie Omerveilles (Grenoble)',
-              'Librairie Série B (Toulouse)',
-              'Librairie Mollat — rayon Imaginaire (Bordeaux)',
-              'Librairie Le Nuage Vert (Paris 5e)',
-            ],
-          },
-        ],
-      },
-    ],
-  },
-  {
-    id: 'loi-lang-prix-unique',
-    titre: 'Pourquoi ton livre coûte-t-il le même prix partout ?',
-    sousTitre:
-      'De l’arrêté Monory de 1979 à la loi Lang de 1981 et aux frais de port en ligne de 2023 : les règles concrètes du prix unique du livre en France.',
-    badge: 'Loi Lang · 1981 → Aujourd’hui',
-    dateMiseAJour: '2026-12-15',
-    chiffresCles: [
-      {
-        valeur: '10 août 1981',
-        libelle: 'Promulgation de la loi Lang',
-        precision: 'Entrée en vigueur le 1er janvier 1982',
-      },
-      {
-        valeur: '-5 % max',
-        libelle: 'Remise autorisée en magasin',
-        precision: 'Ex. : un livre à 20 € ne peut descendre sous 19 €',
-      },
-      {
-        valeur: '3 € min.',
-        libelle: 'Frais de port sous 35 €',
-        precision: 'En vigueur depuis octobre 2023 vs retrait gratuit en magasin',
-      },
-      {
-        valeur: '0 %',
-        libelle: 'Remise sur le livre numérique',
-        precision: 'Loi de 2011 sur le prix unique du livre numérique homothétique',
-      },
-    ],
-    sections: [
-      {
-        id: 'avant-1981-arrete-monory',
-        titreSection: 'Avant 1981 : l’arrêté Monory (1979) et la guerre des prix',
-        presentation: 'texte',
-        contenu:
-          'En 1979, l’arrêté Monory supprime le prix conseillé et instaure le régime du prix net libre. Les grandes surfaces et enseignes comme la Fnac se lancent alors dans une guerre des rabais (jusqu’à -20 % sur les best-sellers) pour attirer les clients.\n\nConséquence immédiate : les librairies de proximité ne peuvent plus rivaliser sur les titres les plus vendus qui finançaient leur fonds, menaçant la survie du réseau indépendant et la diversité éditoriale. C’est en réponse à cette crise qu’est votée la loi Lang du 10 août 1981, entrée en vigueur le 1er janvier 1982.',
-      },
-      {
-        id: 'regles-loi-lang',
-        titreSection: 'Les grands principes de la loi Lang au quotidien',
-        presentation: 'liste',
-        contenu:
-          'Le mécanisme de la loi Lang est conçu pour protéger à la fois le lecteur (un prix transparent et identique sur tout le territoire) et la richesse de l’offre culturelle.',
-        liste: [
-          {
-            titre: 'Un prix fixé par l’éditeur',
-            valeur: 'Imprimé au dos du livre',
-            detail:
-              'L’éditeur (ou l’importateur) fixe librement un prix unique de vente au public. Aucun détaillant ne peut vendre le livre neuf plus cher ni casser son prix au-delà du cadre légal.',
-          },
-          {
-            titre: 'Remise maximale de -5 % en magasin',
-            valeur: 'Exemple : 20 € → 19 €',
-            detail:
-              'Un libraire ou une enseigne peut accorder une remise maximale de 5 % sur le prix éditeur (souvent créditée sur une carte de fidélité). Un roman affiché à 20 € peut donc être vendu au minimum 19 € neuf.',
-          },
-          {
-            titre: 'Livraison en ligne encadrée depuis octobre 2023',
-            valeur: '3 € minimum sous 35 €',
-            detail:
-              'Depuis octobre 2023 (loi Darcos), les frais de port sont obligatoirement d’au moins 3 € pour toute commande en ligne de livres neufs inférieure à 35 € (et peuvent passer à 0,01 € dès 35 € d’achat). En revanche, le retrait en magasin (Click & Collect) reste totalement gratuit, quel que soit le montant.',
-          },
-        ],
-      },
-      {
-        id: 'exceptions-legales',
-        titreSection: 'Les exceptions légales prévues par la loi',
-        presentation: 'liste',
-        contenu:
-          'La loi encadre strictement quelques situations particulières où un rabais plus important est autorisé.',
-        liste: [
-          {
-            titre: 'Collectivités & bibliothèques',
-            valeur: 'Jusqu’à 9 % de remise',
-            detail:
-              'L’État, les collectivités territoriales et les bibliothèques publiques peuvent bénéficier d’une remise plafonnée à 9 % pour leurs achats de livres non scolaires.',
-          },
-          {
-            titre: 'Livres scolaires',
-            valeur: 'Remise libre',
-            detail:
-              'Les achats de manuels scolaires réalisés par les établissements, associations de parents d’élèves ou collectivités ne sont pas soumis au plafond de 5 %.',
-          },
-          {
-            titre: 'Soldes autorisés sous double condition',
-            valeur: '+2 ans & +6 mois sans réassort',
-            detail:
-              'Un libraire ne peut solder un livre neuf que si l’ouvrage est paru depuis plus de 2 ans ET que son dernier approvisionnement chez ce libraire date de plus de 6 mois.',
-          },
-        ],
-      },
-      {
-        id: 'autres-formats-occasion-audio-numerique',
-        titreSection: 'Occasion, livre audio et livre numérique : ce qui change',
-        presentation: 'encadre',
-        contenu:
-          'Le régime du prix unique varie selon le support et l’état de l’ouvrage. Voici les règles applicables aux autres formats que le livre papier neuf :',
-        liste: [
-          {
-            titre: 'Livres d’occasion',
-            valeur: 'Prix totalement libre',
-            detail:
-              'La loi Lang concerne exclusivement le livre neuf. Bouquinistes, librairies d’occasion et plateformes de seconde main fixent librement leurs tarifs.',
-          },
-          {
-            titre: 'Livres audio',
-            valeur: 'Prix libre',
-            detail:
-              'Les livres audio (physiques ou numériques, achat à l’unité ou abonnement) ne relèvent pas du prix unique du livre papier.',
-          },
-          {
-            titre: 'Livres numériques (e-books)',
-            valeur: 'Loi de 2011 · Sans remise de 5 %',
-            detail:
-              'Les livres numériques homothétiques (version numérique d’un livre papier ou éditée comme telle) obéissent également au prix unique fixé par l’éditeur depuis la loi du 26 mai 2011 — mais sans la possibilité d’appliquer la remise de 5 %.',
-          },
-        ],
+          'Aucune culpabilisation : l’appartenance à un grand groupe n’empêche pas l’autonomie éditoriale réelle et la passion d’équipes comme Bragelonne. Cette cartographie sert avant tout à mieux comprendre le paysage du livre en France et à faire aussi rayonner les maisons indépendantes.\n\nSources : Livres Hebdo — Classement 2026 des 100 premiers éditeurs français.',
       },
     ],
   },

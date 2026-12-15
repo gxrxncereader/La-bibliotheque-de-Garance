@@ -104,7 +104,12 @@ export interface DossierListeItem {
   elements?: string[];
 }
 
-export type DossierSectionPresentation = 'texte' | 'groupes' | 'liste' | 'encadre';
+export type DossierSectionPresentation =
+  | 'texte'
+  | 'groupes'
+  | 'liste'
+  | 'encadre'
+  | 'annuaire';
 
 export interface DossierSection {
   id: string;

@@ -7,8 +7,12 @@ import {
   Building2,
   Compass,
   Info,
+  MapPin,
   Scale,
+  Search,
+  Sparkles,
   Store,
+  X,
 } from 'lucide-react';
 import {
   CrownFolioDivider,
@@ -23,10 +27,8 @@ import {
   matchesAnyPublisherTerm,
 } from '../data/defaultPublishers';
 import {buildAbsoluteSiteUrl, useSEO} from '../hooks/useSEO';
-import {DossierEditorial, DossierSection} from '../types/library';
+import {DossierEditorial, DossierListeItem, DossierSection} from '../types/library';
 import {formatFrenchDate, normalizeText} from '../utils/libraryEngine';
-
-const ROMAN_NUMERALS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
 
 interface PublisherLookupResult {
   count: number;
@@ -34,17 +36,323 @@ interface PublisherLookupResult {
   terms: string[];
 }
 
-function getDossierIcon(dossierId: string, index: number) {
-  if (dossierId.includes('carte') || index === 0) {
-    return <Building2 className="h-4 w-4 shrink-0" aria-hidden="true" />;
-  }
-  if (dossierId.includes('argent') || index === 1) {
-    return <Store className="h-4 w-4 shrink-0" aria-hidden="true" />;
-  }
-  if (dossierId.includes('lang') || index === 2) {
+type BookstoreSpecialtyFilter = 'tous' | 'romance' | 'imaginaire';
+
+function getDossierIcon(dossierId: string) {
+  const id = dossierId.toLowerCase();
+  if (id.includes('lang') || id.includes('prix')) {
     return <Scale className="h-4 w-4 shrink-0" aria-hidden="true" />;
   }
+  if (id.includes('librair') || id.includes('argent')) {
+    return <Store className="h-4 w-4 shrink-0" aria-hidden="true" />;
+  }
+  if (id.includes('carte') || id.includes('edition')) {
+    return <Building2 className="h-4 w-4 shrink-0" aria-hidden="true" />;
+  }
   return <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" />;
+}
+
+function classifyBookstoreSpecialty(
+  item: DossierListeItem,
+): 'romance' | 'imaginaire' {
+  const norm = normalizeText(item.valeur ?? '');
+  if (norm.includes('imaginaire') && !norm.includes('romance')) {
+    return 'imaginaire';
+  }
+  return 'romance';
+}
+
+function BookstoreDirectoryBlock({
+  items,
+}: {
+  items: DossierListeItem[];
+}) {
+  const [query, setQuery] = useState('');
+  const [specialty, setSpecialty] = useState<BookstoreSpecialtyFilter>('tous');
+
+  const counts = useMemo(() => {
+    let romanceShops = 0;
+    let imaginaireShops = 0;
+    for (const item of items) {
+      const shopCount = Math.max(1, item.elements?.length ?? 0);
+      if (classifyBookstoreSpecialty(item) === 'imaginaire') {
+        imaginaireShops += shopCount;
+      } else {
+        romanceShops += shopCount;
+      }
+    }
+    return {
+      total: romanceShops + imaginaireShops,
+      romance: romanceShops,
+      imaginaire: imaginaireShops,
+    };
+  }, [items]);
+
+  const filteredItems = useMemo(() => {
+    const q = normalizeText(query);
+    return items.filter((item) => {
+      const kind = classifyBookstoreSpecialty(item);
+      if (specialty !== 'tous' && kind !== specialty) return false;
+      if (!q) return true;
+      const haystack = normalizeText(
+        [
+          item.titre,
+          item.valeur ?? '',
+          item.detail ?? '',
+          ...(item.elements ?? []),
+        ].join(' '),
+      );
+      return haystack.includes(q);
+    });
+  }, [items, query, specialty]);
+
+  const romanceEntries = useMemo(
+    () =>
+      filteredItems.filter(
+        (item) => classifyBookstoreSpecialty(item) === 'romance',
+      ),
+    [filteredItems],
+  );
+
+  const imaginaireEntries = useMemo(
+    () =>
+      filteredItems.filter(
+        (item) => classifyBookstoreSpecialty(item) === 'imaginaire',
+      ),
+    [filteredItems],
+  );
+
+  const visibleShopCount = useMemo(
+    () =>
+      filteredItems.reduce(
+        (acc, item) => acc + Math.max(1, item.elements?.length ?? 0),
+        0,
+      ),
+    [filteredItems],
+  );
+
+  const renderGroupGrid = (
+    heading: string,
+    entries: DossierListeItem[],
+    tone: 'romance' | 'imaginaire',
+  ) => {
+    if (entries.length === 0) return null;
+    const isRomance = tone === 'romance';
+    return (
+      <div className="space-y-3.5">
+        <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#DFD6C3] pb-2">
+          <h4
+            className={`font-display text-lg sm:text-xl font-semibold ${
+              isRomance ? 'text-[#4E1D2B]' : 'text-[#1B3B2B]'
+            }`}
+          >
+            {heading}
+          </h4>
+          <span className="font-serif text-xs text-[#7A6B4F] tabular-nums">
+            {entries.reduce(
+              (acc, item) => acc + Math.max(1, item.elements?.length ?? 0),
+              0,
+            )}{' '}
+            boutiques · {entries.length}{' '}
+            {entries.length > 1 ? 'villes / arrondissements' : 'ville'}
+          </span>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+          {entries.map((entry, idx) => (
+            <article
+              key={`${tone}-${entry.titre}-${idx}`}
+              className="rounded-[14px] border border-[#DFD6C3] bg-[#FCFBF7] p-4 flex flex-col justify-between hover:border-[#C8A252]/80 transition-colors"
+            >
+              <div>
+                <div className="flex items-start justify-between gap-2">
+                  <h5 className="inline-flex items-start gap-1.5 font-display text-[15px] font-semibold leading-snug text-[#141A24]">
+                    <MapPin
+                      className={`mt-0.5 h-3.5 w-3.5 shrink-0 ${
+                        isRomance ? 'text-[#4E1D2B]' : 'text-[#1B3B2B]'
+                      }`}
+                      aria-hidden="true"
+                    />
+                    <span>{entry.titre}</span>
+                  </h5>
+                </div>
+
+                {entry.elements && entry.elements.length > 0 ? (
+                  <ul className="mt-2.5 space-y-1.5 border-t border-[#DFD6C3]/70 pt-2.5">
+                    {entry.elements.map((shop, sIdx) => (
+                      <li
+                        key={`${shop}-${sIdx}`}
+                        className="font-serif text-xs sm:text-[13px] leading-snug text-[#2B3340]"
+                      >
+                        {shop}
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  entry.detail && (
+                    <p className="mt-2 font-serif text-xs text-[#4A5362]">
+                      {entry.detail}
+                    </p>
+                  )
+                )}
+              </div>
+
+              <p
+                className={`mt-3 pt-2 border-t border-[#DFD6C3]/50 font-serif text-[11px] font-medium ${
+                  isRomance ? 'text-[#4E1D2B]/85' : 'text-[#1B3B2B]/85'
+                }`}
+              >
+                {entry.valeur ||
+                  (isRomance ? 'Romance / Romantasy' : 'Imaginaire')}
+              </p>
+            </article>
+          ))}
+        </div>
+      </div>
+    );
+  };
+
+  return (
+    <div className="space-y-6 pt-1">
+      {/* Search & Specialty Filter Bar */}
+      <div className="rounded-[18px] border border-[#C8A252]/55 bg-[#FAF7F0] p-4 sm:p-5 space-y-4">
+        <div className="flex flex-col lg:flex-row lg:items-center gap-3">
+          {/* Quick city / postal code search */}
+          <div className="relative flex-1">
+            <Search
+              className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-[#9E7D38]"
+              aria-hidden="true"
+            />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Rechercher par ville, code postal ou librairie (ex. Paris, Lyon, 33000)…"
+              aria-label="Rechercher une librairie par ville, code postal ou nom"
+              className="h-11 w-full rounded-[10px] border border-[#DFD6C3] bg-white pl-10 pr-9 font-serif text-sm text-[#141A24] placeholder:text-[#4A5362]/65 focus:border-[#C8A252] focus:outline-none"
+            />
+            {query && (
+              <button
+                type="button"
+                onClick={() => setQuery('')}
+                aria-label="Effacer la recherche"
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 inline-flex h-7 w-7 items-center justify-center text-[#7A6B4F] hover:text-[#4E1D2B] cursor-pointer"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            )}
+          </div>
+
+          {/* Specialty filter segmented buttons */}
+          <div
+            role="group"
+            aria-label="Filtrer par spécialité de librairie"
+            className="flex flex-wrap items-center gap-1.5"
+          >
+            {[
+              {
+                id: 'tous' as BookstoreSpecialtyFilter,
+                label: 'Toutes',
+                count: counts.total,
+              },
+              {
+                id: 'romance' as BookstoreSpecialtyFilter,
+                label: 'Romance / Romantasy',
+                count: counts.romance,
+              },
+              {
+                id: 'imaginaire' as BookstoreSpecialtyFilter,
+                label: 'Imaginaire',
+                count: counts.imaginaire,
+              },
+            ].map((opt) => {
+              const active = specialty === opt.id;
+              return (
+                <button
+                  key={opt.id}
+                  type="button"
+                  onClick={() => setSpecialty(opt.id)}
+                  aria-pressed={active}
+                  className={`inline-flex h-11 items-center gap-1.5 rounded-[10px] border px-3.5 font-serif text-xs sm:text-[13px] transition-colors cursor-pointer whitespace-nowrap ${
+                    active
+                      ? opt.id === 'imaginaire'
+                        ? 'border-[#1B3B2B] bg-[#1B3B2B] text-[#F8F5EE] font-medium'
+                        : 'border-[#4E1D2B] bg-[#4E1D2B] text-[#F8F5EE] font-medium'
+                      : 'border-[#DFD6C3] bg-white text-[#141A24] hover:border-[#C8A252]'
+                  }`}
+                >
+                  <span>{opt.label}</span>
+                  <span
+                    className={`tabular-nums text-[11px] ${
+                      active ? 'text-[#DFC07A]' : 'text-[#7A6B4F]'
+                    }`}
+                  >
+                    ({opt.count})
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        <div className="flex flex-wrap items-center justify-between gap-2 font-serif text-xs text-[#4A5362]">
+          <span className="tabular-nums">
+            {visibleShopCount}{' '}
+            {visibleShopCount > 1 ? 'librairies trouvées' : 'librairie trouvée'}
+            {query.trim() ? ` pour « ${query.trim()} »` : ''}
+          </span>
+          {(query || specialty !== 'tous') && (
+            <button
+              type="button"
+              onClick={() => {
+                setQuery('');
+                setSpecialty('tous');
+              }}
+              className="text-[#4E1D2B] underline underline-offset-4 hover:text-[#141A24] cursor-pointer"
+            >
+              Réinitialiser les filtres
+            </button>
+          )}
+        </div>
+      </div>
+
+      {/* Results */}
+      {filteredItems.length === 0 ? (
+        <div className="rounded-[18px] border border-[#DFD6C3] bg-[#FCFBF7] p-8 text-center">
+          <p className="font-display text-lg font-semibold text-[#141A24]">
+            Aucune librairie trouvée pour « {query.trim()} »
+          </p>
+          <p className="mt-1.5 font-serif text-sm text-[#4A5362]">
+            Essayez avec un autre nom de ville, un début de code postal (ex. 75, 69,
+            33) ou réinitialisez le filtre.
+          </p>
+          <button
+            type="button"
+            onClick={() => {
+              setQuery('');
+              setSpecialty('tous');
+            }}
+            className="mt-4 inline-flex min-h-[40px] items-center gap-1.5 rounded-[10px] border border-[#0D1626] bg-[#0D1626] px-4 py-2 font-serif text-xs text-[#F8F5EE] hover:bg-[#1B3B2B] hover:border-[#1B3B2B] cursor-pointer"
+          >
+            Afficher tout l’annuaire
+          </button>
+        </div>
+      ) : (
+        <div className="space-y-8">
+          {renderGroupGrid(
+            'Librairies spécialisées Romance / Romantasy',
+            romanceEntries,
+            'romance',
+          )}
+          {renderGroupGrid(
+            'Librairies spécialisées en Imaginaire',
+            imaginaireEntries,
+            'imaginaire',
+          )}
+        </div>
+      )}
+    </div>
+  );
 }
 
 export function CoulissesPage() {
@@ -75,9 +383,9 @@ export function CoulissesPage() {
         {
           '@type': 'CollectionPage',
           '@id': `${pageUrl}#collection`,
-          name: 'Coulisses du livre — Édition française, librairies et loi Lang',
+          name: 'Coulisses du livre — Loi Lang, librairies spécialisées et carte de l’édition en France',
           description:
-            'Dossiers éditoriaux sur la carte de l’édition en France, l’économie de l’achat de livres et la loi Lang sur le prix unique.',
+            'Dossiers éditoriaux sur la loi Lang et le prix unique du livre, les circuits d’achat avec annuaire des librairies Romance/Romantasy et Imaginaire, et la carte de l’édition en France.',
           url: pageUrl,
           inLanguage: 'fr-FR',
         },
@@ -103,9 +411,9 @@ export function CoulissesPage() {
 
   useSEO({
     title:
-      'Coulisses du livre — Carte de l’édition, librairies & loi Lang | Pick My Next Read',
+      'Coulisses du livre — Loi Lang, Focus librairie & Carte de l’édition | Pick My Next Read',
     description:
-      'Comprenez qui possède quoi dans l’édition française (CA 2025), où va votre argent à l’achat d’un roman et comment fonctionne la loi Lang sur le prix unique du livre.',
+      'Comprenez la loi Lang et le prix unique du livre, explorez l’annuaire des librairies spécialisées Romance/Romantasy et Imaginaire, et découvrez qui possède quoi dans l’édition française.',
     path: 'coulisses.html',
     type: 'article',
     jsonLd: coulissesJsonLd,
@@ -120,16 +428,18 @@ export function CoulissesPage() {
       if (!key) return null;
       if (cache.has(key)) return cache.get(key) ?? null;
 
-      // Clean parenthetical hints when checking publisher names
+      // Strip parenthetical clarifications (e.g. "Bragelonne (Big Bang, ...)" -> "Bragelonne")
       const cleaned = rawLabel.replace(/\s*\([^)]*\)\s*/g, '').trim();
       const cleanedNorm = normalizeText(cleaned);
 
-      // 1. Check direct match against maisonsEdition (exact name, associated terms, or label name)
+      // 1. Direct match against maisonsEdition
       const matchedMaison = maisonsEdition.find((m) => {
         if (normalizeText(m.nom) === cleanedNorm) return true;
         if (m.labels.some((l) => normalizeText(l.nom) === cleanedNorm)) return true;
         if (
-          (m.editeursAssocies ?? []).some((alias) => normalizeText(alias) === cleanedNorm)
+          (m.editeursAssocies ?? []).some(
+            (alias) => normalizeText(alias) === cleanedNorm,
+          )
         ) {
           return true;
         }
@@ -137,7 +447,6 @@ export function CoulissesPage() {
       });
 
       if (matchedMaison) {
-        // If user clicked a specific imprint/label (e.g. "Milady" or "Sabran"), filter tightly by that term when it has books, else by the parent house
         const exactLabelCount = data.livres.filter((l) =>
           matchesAnyPublisherTerm(l.editeur, [cleaned]),
         ).length;
@@ -167,9 +476,15 @@ export function CoulissesPage() {
       // 2. Fallback: direct match on livre.editeur in the live catalog
       const directTerms = [cleaned];
       const strippedEditions = cleaned
-        .replace(/^(?:éditions?|editions?|collection)\s+(?:du\s+|de\s+la\s+|de\s+l['’]|des\s+|d['’]|de\s+)?/i, '')
+        .replace(
+          /^(?:éditions?|editions?|collection)\s+(?:du\s+|de\s+la\s+|de\s+l['’]|des\s+|d['’]|de\s+)?/i,
+          '',
+        )
         .trim();
-      if (strippedEditions.length >= 3 && normalizeText(strippedEditions) !== cleanedNorm) {
+      if (
+        strippedEditions.length >= 3 &&
+        normalizeText(strippedEditions) !== cleanedNorm
+      ) {
         directTerms.push(strippedEditions);
       }
 
@@ -214,15 +529,17 @@ export function CoulissesPage() {
               editeurNom: match.editeurNom,
             })
           }
-          title={`Voir les ${match.count} ${match.count > 1 ? 'romans' : 'roman'} de ${match.editeurNom} dans le catalogue`}
-          className="group/pub inline-flex items-center gap-1.5 border-b border-[#C8A252] bg-[#FAF7F0] px-2.5 py-1 font-serif text-xs sm:text-[13px] text-[#141A24] hover:border-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer"
+          title={`Voir les ${match.count} ${
+            match.count > 1 ? 'romans' : 'roman'
+          } de ${match.editeurNom} dans le catalogue`}
+          className="group/pub inline-flex items-center gap-1.5 border-b border-[#C8A252] bg-[#FAF7F0] px-2.5 py-1 font-serif text-xs sm:text-[13px] text-[#141A24] hover:border-[#4E1D2B] hover:bg-[#4E1D2B] hover:text-[#F8F5EE] transition-colors cursor-pointer text-left"
         >
           <span className="font-medium">{element}</span>
           <span className="text-[11px] tabular-nums text-[#7A6B4F] group-hover/pub:text-[#DFC07A]">
             ({match.count})
           </span>
           <ArrowUpRight
-            className="h-3 w-3 text-[#9E7D38] group-hover/pub:text-[#DFC07A]"
+            className="h-3 w-3 shrink-0 text-[#9E7D38] group-hover/pub:text-[#DFC07A]"
             aria-hidden="true"
           />
         </button>
@@ -256,7 +573,7 @@ export function CoulissesPage() {
     ));
   };
 
-  const renderSection = (section: DossierSection, sectionIdx: number, dossierId: string) => {
+  const renderSection = (section: DossierSection, dossierId: string) => {
     const presentation = section.presentation ?? 'texte';
     const enablePublisherLinks = dossierId === 'carte-edition-france';
 
@@ -281,7 +598,7 @@ export function CoulissesPage() {
               )}
 
               {section.liste && section.liste.length > 0 && (
-                <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {section.liste.map((item, idx) => (
                     <div
                       key={`${item.titre}-${idx}`}
@@ -319,16 +636,17 @@ export function CoulissesPage() {
         className="scroll-mt-24 space-y-5"
       >
         <div className="border-b border-[#DFD6C3] pb-3">
-          <p className="font-serif text-[11px] italic tracking-[0.14em] text-[#7A6B4F]">
-            {String(sectionIdx + 1).padStart(2, '0')}. Chapitre
-          </p>
-          <h3 className="mt-1 font-display text-2xl sm:text-[1.75rem] font-semibold text-[#141A24]">
+          <h3 className="font-display text-2xl sm:text-[1.75rem] font-semibold text-[#141A24]">
             {section.titreSection}
           </h3>
         </div>
 
         {section.contenu && (
           <div className="max-w-3xl">{renderParagraphs(section.contenu)}</div>
+        )}
+
+        {presentation === 'annuaire' && section.liste && section.liste.length > 0 && (
+          <BookstoreDirectoryBlock items={section.liste} />
         )}
 
         {presentation === 'groupes' && section.liste && section.liste.length > 0 && (
@@ -433,22 +751,22 @@ export function CoulissesPage() {
               <span className="italic font-normal text-[#DFC07A]">du livre</span>
             </h1>
             <p className="mt-4 font-serif text-sm sm:text-base leading-relaxed text-[#EAE3D2]/88">
-              Qui détient les maisons d’édition en France ? Où va réellement le prix d’un
-              roman ? Pourquoi un livre coûte-t-il le même prix partout ? Trois dossiers
-              documentés pour mieux comprendre les coulisses de vos lectures.
+              Comment fonctionne la loi Lang ? Où acheter ses romans et trouver une
+              librairie spécialisée ? Qui possède réellement les maisons d’édition en
+              France ? Explorez nos guides documentés sur les coulisses de vos lectures.
             </p>
           </div>
 
           <GrimoireAstrolabeDivider tone="gold" className="mt-7" />
 
-          {/* Dossier Selector Tabs */}
+          {/* Dossier Selector Tabs — strictly NO numbering ("Dossier 1/2/3") */}
           {dossiers.length > 0 && (
             <div
               role="tablist"
-              aria-label="Choisir un dossier des Coulisses du livre"
+              aria-label="Choisir un sujet des Coulisses du livre"
               className="mt-7 grid grid-cols-1 md:grid-cols-3 gap-3"
             >
-              {dossiers.map((dossier, idx) => {
+              {dossiers.map((dossier) => {
                 const isActive = dossier.id === activeDossier?.id;
                 return (
                   <button
@@ -463,16 +781,15 @@ export function CoulissesPage() {
                         : 'border-[#C8A252]/35 bg-[#09101D]/65 text-[#EAE3D2]/85 hover:border-[#DFC07A]/75 hover:bg-[#152238]/75'
                     }`}
                   >
-                    <div className="flex items-center justify-between gap-2 text-[11px] font-serif">
-                      <span className="inline-flex items-center gap-1.5 italic text-[#DFC07A]">
-                        {getDossierIcon(dossier.id, idx)}
-                        <span>Dossier {ROMAN_NUMERALS[idx] ?? idx + 1}</span>
-                      </span>
-                      <span className="text-[#EAE3D2]/65 truncate">{dossier.badge}</span>
+                    <div className="flex items-center gap-2 text-[11px] font-serif text-[#DFC07A]">
+                      {getDossierIcon(dossier.id)}
+                      <span className="italic truncate">{dossier.badge}</span>
                     </div>
                     <p
-                      className={`mt-2 font-display text-base font-semibold leading-snug ${
-                        isActive ? 'text-[#F8F5EE]' : 'text-[#EAE3D2] group-hover:text-[#F8F5EE]'
+                      className={`mt-2.5 font-display text-base font-semibold leading-snug ${
+                        isActive
+                          ? 'text-[#F8F5EE]'
+                          : 'text-[#EAE3D2] group-hover:text-[#F8F5EE]'
                       }`}
                     >
                       {dossier.titre}
@@ -491,10 +808,11 @@ export function CoulissesPage() {
         {!activeDossier ? (
           <div className="folio-frame-light bg-[#FCFBF7] p-12 text-center">
             <h2 className="font-display text-2xl font-semibold text-[#141A24]">
-              Aucun dossier disponible pour le moment
+              Aucun contenu disponible pour le moment
             </h2>
             <p className="mt-2 font-serif text-sm text-[#4A5362]">
-              Ajoutez ou rétablissez les dossiers depuis l’espace Administration.
+              Ajoutez ou rétablissez les dossiers depuis l’onglet Coulisses du livre de
+              l’Administration.
             </p>
           </div>
         ) : (
@@ -502,7 +820,9 @@ export function CoulissesPage() {
             {/* Editorial Magazine Lead Header */}
             <header className="rounded-[22px] border border-[#C8A252]/60 bg-[#FCFBF7] p-6 sm:p-10 shadow-[0_16px_36px_-24px_rgba(13,22,38,0.22),inset_0_0_0_5px_rgba(248,245,238,0.88),inset_0_0_0_6px_rgba(200,162,82,0.2)]">
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-serif text-xs text-[#4E1D2B]">
-                <span className="font-semibold tracking-wide">{activeDossier.badge}</span>
+                <span className="font-semibold tracking-wide">
+                  {activeDossier.badge}
+                </span>
                 <span aria-hidden="true" className="text-[#C8A252]">
                   ·
                 </span>
@@ -545,17 +865,20 @@ export function CoulissesPage() {
                 </div>
               )}
 
-              {/* Quick Chapter Summary Links */}
+              {/* Quick Section Summary Links */}
               {activeDossier.sections.length > 2 && (
                 <nav
-                  aria-label="Sommaire du dossier"
-                  className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 border-t border-[#DFD6C3]/80 pt-4 font-serif text-xs text-[#4A5362]"
+                  aria-label="Sommaire"
+                  className="mt-6 flex flex-wrap items-center gap-x-3.5 gap-y-2 border-t border-[#DFD6C3]/80 pt-4 font-serif text-xs text-[#4A5362]"
                 >
                   <span className="inline-flex items-center gap-1 font-medium text-[#152238]">
-                    <Compass className="h-3.5 w-3.5 text-[#C8A252]" aria-hidden="true" />
-                    <span>Sommaire :</span>
+                    <Compass
+                      className="h-3.5 w-3.5 text-[#C8A252]"
+                      aria-hidden="true"
+                    />
+                    <span>Accès rapide :</span>
                   </span>
-                  {activeDossier.sections.map((section, idx) => (
+                  {activeDossier.sections.map((section) => (
                     <a
                       key={section.id}
                       href={`#section-${section.id}`}
@@ -567,7 +890,7 @@ export function CoulissesPage() {
                       }}
                       className="hover:text-[#4E1D2B] underline decoration-[#C8A252]/60 underline-offset-4 transition-colors"
                     >
-                      {idx + 1}. {section.titreSection}
+                      {section.titreSection}
                     </a>
                   ))}
                 </nav>
@@ -576,7 +899,10 @@ export function CoulissesPage() {
 
             {activeDossier.id === 'carte-edition-france' && (
               <div className="flex items-center gap-2.5 rounded-[14px] border border-[#C8A252]/45 bg-[#FAF7F0] px-4 py-3 font-serif text-xs sm:text-sm text-[#4A5362]">
-                <ArrowUpRight className="h-4 w-4 shrink-0 text-[#4E1D2B]" aria-hidden="true" />
+                <Sparkles
+                  className="h-4 w-4 shrink-0 text-[#4E1D2B]"
+                  aria-hidden="true"
+                />
                 <span>
                   Astuce : les éditeurs soulignés en doré avec un compteur renvoient
                   directement vers leurs romans disponibles dans le catalogue.
@@ -586,14 +912,14 @@ export function CoulissesPage() {
 
             {/* Magazine Sections */}
             <div className="space-y-12">
-              {activeDossier.sections.map((section, idx) =>
-                renderSection(section, idx, activeDossier.id),
+              {activeDossier.sections.map((section) =>
+                renderSection(section, activeDossier.id),
               )}
             </div>
 
             <CrownFolioDivider tone="burgundy" className="pt-4" />
 
-            {/* Previous / Next Dossier Navigation */}
+            {/* Previous / Next Subject Navigation (no numbering) */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {prevDossier ? (
                 <button
@@ -603,7 +929,7 @@ export function CoulissesPage() {
                 >
                   <span className="inline-flex items-center gap-1.5 font-serif text-xs italic text-[#7A6B4F]">
                     <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-                    <span>Dossier précédent</span>
+                    <span>Lecture précédente</span>
                   </span>
                   <span className="mt-1.5 font-display text-lg font-semibold text-[#141A24]">
                     {prevDossier.titre}
@@ -620,7 +946,7 @@ export function CoulissesPage() {
                   className="flex flex-col items-end rounded-[16px] border border-[#DFD6C3] bg-[#FCFBF7] p-5 text-right hover:border-[#C8A252] transition-colors cursor-pointer"
                 >
                   <span className="inline-flex items-center gap-1.5 font-serif text-xs italic text-[#7A6B4F]">
-                    <span>Dossier suivant</span>
+                    <span>Continuer la lecture</span>
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </span>
                   <span className="mt-1.5 font-display text-lg font-semibold text-[#141A24]">

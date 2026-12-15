@@ -395,7 +395,7 @@ export function AdminPage() {
               },
               {
                 id: 'dossiers' as AdminTab,
-                label: `Dossiers & Coulisses (${dossiers.length})`,
+                label: `Coulisses du livre (${dossiers.length})`,
               },
               {id: 'categories' as AdminTab, label: 'Catégories & Tags'},
               {id: 'import-export' as AdminTab, label: 'Import & Export (JSON / CSV)'},
@@ -800,19 +800,17 @@ export function AdminPage() {
             </div>
 
             <div className="divide-y divide-[#DFD6C3] border border-[#DFD6C3] bg-[#FCFBF7]">
-              {dossiers.map((dossier, idx) => (
+              {dossiers.map((dossier) => (
                 <div
                   key={dossier.id}
                   className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 p-5 hover:bg-[#F1ECE1]/65 transition-colors"
                 >
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2 font-serif text-xs text-[#4E1D2B]">
-                      <span className="inline-flex items-center gap-1 font-medium">
+                      <span className="inline-flex items-center gap-1 font-medium text-[#152238]">
                         <BookOpen className="h-3.5 w-3.5 text-[#C8A252]" aria-hidden="true" />
-                        <span>Dossier {String(idx + 1).padStart(2, '0')}</span>
+                        <span>{dossier.badge}</span>
                       </span>
-                      <span aria-hidden="true" className="text-[#C8A252]">·</span>
-                      <span className="text-[#152238] font-medium">{dossier.badge}</span>
                       <span aria-hidden="true" className="text-[#C8A252]">·</span>
                       <span className="text-[#4A5362]">{dossier.dateMiseAJour}</span>
                       <span aria-hidden="true" className="text-[#C8A252]">·</span>

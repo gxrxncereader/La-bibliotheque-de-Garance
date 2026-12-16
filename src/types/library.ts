@@ -10,6 +10,19 @@ export type BindingMotif =
 
 export type SpicyLevel = 0 | 1 | 2 | 3;
 
+export type OfficialGeographie =
+  | 'Afrique du Nord & Égypte'
+  | 'Moyen-Orient'
+  | 'Perse & Asie centrale'
+  | "Afrique de l'Ouest"
+  | "Afrique de l'Est"
+  | "Asie de l'Est"
+  | 'Asie du Sud'
+  | 'Asie du Sud-Est'
+  | 'Amérique du Sud'
+  | 'Celte & Arthurienne'
+  | "Europe de l'Est & Slave";
+
 export interface InfosComplementaires {
   serie?: string;
   tome?: string;

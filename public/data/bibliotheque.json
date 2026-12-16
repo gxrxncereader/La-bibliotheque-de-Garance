@@ -57,9 +57,10 @@
       "Antique"
     ],
     "geographie": [
-      "Monde arabe & Perse",
+      "Afrique du Nord & Égypte",
+      "Moyen-Orient",
+      "Perse & Asie centrale",
       "Afrique de l'Ouest",
-      "Afrique du Nord",
       "Afrique de l'Est",
       "Asie de l'Est",
       "Asie du Sud",
@@ -3012,7 +3013,7 @@
         "Mythologie égyptienne"
       ],
       "geographie": [
-        "Afrique du Nord"
+        "Afrique du Nord & Égypte"
       ],
       "creatures": [],
       "spicy": 0,
@@ -3797,7 +3798,7 @@
         "Antique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Moyen-Orient"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -4369,7 +4370,7 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Moyen-Orient"
       ],
       "creatures": [
         "Démons & Anges",
@@ -4913,9 +4914,7 @@
         "Épique"
       ],
       "geographie": [
-        "Afrique de l'Ouest",
-        "Afrique du Nord",
-        "Monde arabe & Perse"
+        "Afrique de l'Ouest"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -4960,9 +4959,7 @@
         "Épique"
       ],
       "geographie": [
-        "Afrique de l'Ouest",
-        "Afrique du Nord",
-        "Monde arabe & Perse"
+        "Afrique de l'Ouest"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -5007,9 +5004,7 @@
         "Épique"
       ],
       "geographie": [
-        "Afrique de l'Ouest",
-        "Afrique du Nord",
-        "Monde arabe & Perse"
+        "Afrique de l'Ouest"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -5614,7 +5609,7 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -5660,7 +5655,7 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -5706,7 +5701,7 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -7408,7 +7403,7 @@
         "Antique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -8286,7 +8281,7 @@
         "Antique"
       ],
       "geographie": [
-        "Afrique du Nord"
+        "Afrique du Nord & Égypte"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -9365,7 +9360,7 @@
         "Gothique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -12273,8 +12268,8 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse",
-        "Afrique du Nord"
+        "Afrique du Nord & Égypte",
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -12319,8 +12314,8 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse",
-        "Afrique du Nord"
+        "Afrique du Nord & Égypte",
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -12363,8 +12358,8 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse",
-        "Afrique du Nord"
+        "Afrique du Nord & Égypte",
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -14643,7 +14638,7 @@
         "Antique"
       ],
       "geographie": [
-        "Afrique du Nord"
+        "Afrique du Nord & Égypte"
       ],
       "creatures": [
         "Sorcières & Mages"
@@ -16851,8 +16846,7 @@
         "Épique"
       ],
       "geographie": [
-        "Afrique du Nord",
-        "Monde arabe & Perse"
+        "Afrique du Nord & Égypte"
       ],
       "creatures": [
         "Sorcières & Mages"
@@ -16893,8 +16887,7 @@
         "Épique"
       ],
       "geographie": [
-        "Afrique du Nord",
-        "Monde arabe & Perse"
+        "Afrique du Nord & Égypte"
       ],
       "creatures": [
         "Sorcières & Mages"
@@ -18890,7 +18883,7 @@
         "Antique"
       ],
       "geographie": [
-        "Afrique du Nord"
+        "Afrique du Nord & Égypte"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -18934,7 +18927,7 @@
         "Antique"
       ],
       "geographie": [
-        "Afrique du Nord"
+        "Afrique du Nord & Égypte"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -25010,7 +25003,7 @@
         "Épique"
       ],
       "geographie": [
-        "Afrique du Nord"
+        "Afrique du Nord & Égypte"
       ],
       "creatures": [],
       "spicy": 0,
@@ -26408,7 +26401,7 @@
         "Antique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -26455,7 +26448,7 @@
         "Antique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -26503,7 +26496,7 @@
         "Antique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -26551,7 +26544,7 @@
         "Antique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -31372,7 +31365,7 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Moyen-Orient"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -31418,7 +31411,7 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Moyen-Orient"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -31770,8 +31763,8 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse",
-        "Afrique du Nord"
+        "Afrique du Nord & Égypte",
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -31815,8 +31808,7 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse",
-        "Afrique de l'Est"
+        "Moyen-Orient"
       ],
       "creatures": [
         "Démons & Anges",
@@ -31862,7 +31854,7 @@
         "Féerique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Moyen-Orient"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -38208,7 +38200,8 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Moyen-Orient",
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Sorcières & Mages",
@@ -45502,9 +45495,7 @@
         "Gothique",
         "Épique"
       ],
-      "geographie": [
-        "Afrique du Nord"
-      ],
+      "geographie": [],
       "creatures": [
         "Démons & Anges"
       ],
@@ -46774,7 +46765,7 @@
         "Gothique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Démons & Anges",
@@ -47834,7 +47825,7 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Moyen-Orient"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -47877,7 +47868,7 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Moyen-Orient"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -47920,7 +47911,7 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Moyen-Orient"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",
@@ -47964,7 +47955,7 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Moyen-Orient"
       ],
       "creatures": [
         "Dieux & Créatures mythiques"
@@ -48006,7 +47997,7 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Moyen-Orient"
       ],
       "creatures": [
         "Dieux & Créatures mythiques"
@@ -48049,7 +48040,7 @@
         "Épique"
       ],
       "geographie": [
-        "Asie de l'Est"
+        "Perse & Asie centrale"
       ],
       "creatures": [],
       "spicy": 0,
@@ -52552,7 +52543,7 @@
         "Antique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Sorcières & Mages"
@@ -52634,8 +52625,7 @@
         "Mythologie égyptienne"
       ],
       "geographie": [
-        "Afrique du Nord",
-        "Monde arabe & Perse"
+        "Afrique du Nord & Égypte"
       ],
       "creatures": [
         "Démons & Anges",
@@ -55038,7 +55028,7 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Démons & Anges",
@@ -55286,7 +55276,7 @@
         "Épique"
       ],
       "geographie": [
-        "Monde arabe & Perse"
+        "Perse & Asie centrale"
       ],
       "creatures": [
         "Dieux & Créatures mythiques",

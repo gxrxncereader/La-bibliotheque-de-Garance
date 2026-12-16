@@ -1,5 +1,5 @@
 import rawData from '../../public/data/bibliotheque.json';
-import {BibliothequeData, SpicyLevel} from '../types/library';
+import {BibliothequeData, OfficialGeographie, SpicyLevel} from '../types/library';
 
 export const OFFICIAL_GENRES: readonly string[] = [
   'High Fantasy',
@@ -59,10 +59,11 @@ export const OFFICIAL_AMBIANCES: readonly string[] = [
   'Antique',
 ] as const;
 
-export const OFFICIAL_GEOGRAPHIE: readonly string[] = [
-  'Monde arabe & Perse',
+export const OFFICIAL_GEOGRAPHIE: readonly OfficialGeographie[] = [
+  'Afrique du Nord & Égypte',
+  'Moyen-Orient',
+  'Perse & Asie centrale',
   "Afrique de l'Ouest",
-  'Afrique du Nord',
   "Afrique de l'Est",
   "Asie de l'Est",
   'Asie du Sud',

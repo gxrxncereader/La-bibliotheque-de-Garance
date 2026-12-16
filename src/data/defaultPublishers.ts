@@ -62,7 +62,7 @@ export const DEFAULT_PUBLISHERS: MaisonEdition[] = [
       {
         nom: 'Big Bang',
         description:
-          'Collection contemporaine mêlant young adult, new adult et fantasy moderne aux intrigues rythmées et immersives.',
+          'Collection dédiée à la littérature Young Adult, proposant des récits de fantasy, de fantastique et de science-fiction destinés aux adolescents et jeunes adultes.',
       },
       {
         nom: 'Castelmore',
@@ -77,22 +77,22 @@ export const DEFAULT_PUBLISHERS: MaisonEdition[] = [
     nom: 'De Saxus',
     categorie: 'romantasy',
     description:
-      'Maison incontournable de la fantasy contemporaine et de la romantasy, reconnue pour ses éditions reliées à jaspage soigné, ses grands succès internationaux et ses univers sombres, mythologiques ou romanesques.',
+      'Maison incontournable de la fantasy contemporaine et de la romantasy, reconnue pour ses éditions reliées à jaspage soigné, ses grands succès internationaux et ses univers sombres ou mythologiques.',
     labels: [
       {
         nom: 'Sabran',
         description:
-          'Label orienté vers la romantasy, la fantasy atmosphérique, les histoires d’amour intenses et les récits gothiques.',
+          'Label de fantasy adulte consacré aux réécritures, aux récits mythologiques ainsi qu’aux contes et légendes revisités.',
       },
       {
-        nom: 'Pal',
+        nom: 'PAL',
         description:
-          'Collection mettant à l’honneur la fantasy moderne, la science-fiction et des romans d’imaginaire à forte identité.',
+          'Label de format poche rééditant les titres phares du catalogue d’imaginaire et de romantasy.',
       },
       {
         nom: 'Roncière',
         description:
-          'Label consacré aux univers sombres, au folklore, à la dark fantasy et aux récits envoûtants aux accents mythologiques.',
+          'Label consacré aux univers sombres, au folklore, à la dark fantasy et aux récits aux accents mythologiques.',
       },
     ],
     editeursAssocies: [
@@ -100,6 +100,7 @@ export const DEFAULT_PUBLISHERS: MaisonEdition[] = [
       'Éditions De Saxus',
       'Sabran',
       'Éditions Sabran',
+      'PAL',
       'Pal',
       'Éditions Pal',
       'Roncière',
@@ -111,17 +112,17 @@ export const DEFAULT_PUBLISHERS: MaisonEdition[] = [
     nom: 'Éditions Bookmark',
     categorie: 'romantasy',
     description:
-      'Maison dynamique très présente dans l’imaginaire romanesque, l’urban fantasy et la romantasy, qui décline son catalogue en plusieurs labels identitaires allant du young adult aux romances surnaturelles adultes.',
+      'Maison dynamique très présente dans l’imaginaire, l’urban fantasy et la romantasy, qui décline son catalogue en plusieurs labels allant du young adult aux romances surnaturelles adultes.',
     labels: [
       {
         nom: 'Teen Spirit',
         description:
-          'Collection young adult dédiée à la fantasy adolescente, aux académies magiques et aux aventures romanesques.',
+          'Collection young adult dédiée à la fantasy adolescente, aux académies magiques et aux récits d’aventure.',
       },
       {
         nom: 'Infinity',
         description:
-          'Label spécialisé en urban fantasy, romantasy adulte et récits surnaturels aux intrigues haletantes.',
+          'Label spécialisé en urban fantasy, romantasy adulte et récits surnaturels.',
       },
       {
         nom: 'MxM Bookmark',
@@ -149,7 +150,7 @@ export const DEFAULT_PUBLISHERS: MaisonEdition[] = [
     nom: 'Éditions Olympe',
     categorie: 'romantasy',
     description:
-      'Maison indépendante française consacrée à la fantasy, à la romantasy et aux univers mythologiques, qui met en lumière de nouvelles plumes francophones dans des ouvrages travaillés avec passion.',
+      'Maison consacrée à la fantasy, à la romantasy et aux univers mythologiques, proposant principalement des traductions de sagas d’imaginaire.',
     labels: [],
     editeursAssocies: ['Éditions Olympe', 'Olympe'],
   },
@@ -158,7 +159,7 @@ export const DEFAULT_PUBLISHERS: MaisonEdition[] = [
     nom: 'Lumen',
     categorie: 'jeunesse',
     description:
-      'Maison spécialisée en littérature young adult et imaginaire, célèbre pour ses grandes sagas de fantasy, ses dystopies haletantes et ses univers magiques portés par des éditions élégantes.',
+      'Maison spécialisée en littérature young adult et imaginaire, reconnue pour ses grandes sagas de fantasy.',
     labels: [],
     editeursAssocies: ['Lumen', 'Lumen Éditions', 'Éditions Lumen'],
   },
@@ -219,17 +220,22 @@ export const DEFAULT_PUBLISHERS: MaisonEdition[] = [
     nom: 'Hugo Roman / Stardust',
     categorie: 'romantasy',
     description:
-      'Acteur majeur de la romance et de l’imaginaire contemporain, Hugo publie via son label Stardust certains des plus grands phénomènes de romantasy et de fantasy romanesque en versions brochées et collector.',
+      'Acteur majeur de la romance et de l’imaginaire contemporain, Hugo publie à travers ses différents labels des titres de romantasy, de fantasy Young Adult et de littérature contemporaine.',
     labels: [
       {
         nom: 'Stardust',
         description:
-          'Label 100 % imaginaire dédié à la romantasy, à la fantasy épique romanesque et aux sagas phares du BookTok.',
+          'Label Young Adult de Hugo Publishing consacré à la fantasy et au fantastique.',
       },
       {
         nom: 'Hugo Roman',
         description:
-          'Catalogue général accueillant romans contemporains, new romance et récits teintés de fantastique ou de magie.',
+          'Catalogue accueillant de la littérature contemporaine, de la romance et des récits teintés de fantastique.',
+      },
+      {
+        nom: 'Hugo Romantasy',
+        description:
+          'Label adulte et New Adult consacré à la romantasy et aux univers de fantasy où la romance occupe une place centrale.',
       },
     ],
     editeursAssocies: [
@@ -237,6 +243,7 @@ export const DEFAULT_PUBLISHERS: MaisonEdition[] = [
       'Hugo Roman',
       'Stardust',
       'Hugo Stardust',
+      'Hugo Romantasy',
       'Hugo Publishing',
       'Hugo New Romance',
       'Hugo Poche',
@@ -274,16 +281,16 @@ export const DEFAULT_PUBLISHERS: MaisonEdition[] = [
     nom: 'Plume Blanche',
     categorie: 'specialise',
     description:
-      'Maison indépendante consacrée aux littératures de l’imaginaire francophones — fantasy, romantasy, fantastique et steampunk — réputée pour son accompagnement éditorial et ses couvertures raffinées.',
+      'Maison indépendante consacrée aux littératures de l’imaginaire francophones : fantasy, romantasy, fantastique et steampunk.',
     labels: [],
     editeursAssocies: ['Plume Blanche', 'Plume Blanche Éditions', 'Éditions Plume Blanche'],
   },
   {
     id: 'rivka',
     nom: 'Rivka',
-    categorie: 'romantasy',
+    categorie: 'jeunesse',
     description:
-      'Maison dédiée aux romances de l’imaginaire, à la romantasy et aux univers fantastiques intenses, mettant l’accent sur des intrigues passionnées et des éditions soignées.',
+      'Maison dédiée à la littérature Young Adult d’imaginaire, mettant à l’honneur des univers fantastiques et de fantasy pour adolescents et jeunes adultes, où la romance n’est pas au premier plan.',
     labels: [],
     editeursAssocies: ['Rivka', 'Éditions Rivka', 'Rivka Éditions'],
   },
@@ -301,7 +308,7 @@ export const DEFAULT_PUBLISHERS: MaisonEdition[] = [
     nom: 'Addictasy',
     categorie: 'romantasy',
     description:
-      'Label imaginaire consacré à la romantasy, à la fantasy romanesque et aux univers magiques passionnés, mêlant coups de cœur francophones et traductions addictives.',
+      'Label imaginaire consacré à la romantasy et à la fantasy, réunissant des auteurs francophones et des traductions.',
     labels: [],
     editeursAssocies: ['Addictasy', 'Éditions Addictasy'],
   },
@@ -310,7 +317,7 @@ export const DEFAULT_PUBLISHERS: MaisonEdition[] = [
     nom: 'Yra (BMR)',
     categorie: 'romantasy',
     description:
-      'Label imaginaire issu de l’univers BMR (Hachette), dédié à la romantasy, à la fantasy sombre ou féerique et aux romances fantastiques à fort souffle émotionnel.',
+      'Label imaginaire issu de l’univers BMR (Hachette), dédié à la romantasy, à la fantasy sombre ou féerique et aux romances fantastiques.',
     labels: [
       {
         nom: 'BMR',
@@ -325,22 +332,25 @@ export const DEFAULT_PUBLISHERS: MaisonEdition[] = [
     nom: "J'ai Lu",
     categorie: 'generaliste',
     description:
-      'Acteur historique du livre de poche en fantasy, romantasy et science-fiction, qui rend accessibles les grandes sagas de l’imaginaire et développe aussi une forte offre grand format avec son label Calix.',
-    labels: [
-      {
-        nom: 'Calix',
-        description:
-          'Label grand format d’imaginaire de J’ai Lu dédié à la romantasy, à la cozy fantasy, aux récits mythologiques et aux grands succès internationaux et francophones.',
-      },
-    ],
-    editeursAssocies: ["J'ai Lu", 'J’ai Lu', 'Calix', 'Éditions Calix', "J'ai Lu / Calix"],
+      'Acteur historique du livre de poche en fantasy, romantasy et science-fiction, qui rend accessibles les grandes sagas de l’imaginaire.',
+    labels: [],
+    editeursAssocies: ["J'ai Lu", 'J’ai Lu'],
+  },
+  {
+    id: 'calix',
+    nom: 'Calix',
+    categorie: 'romantasy',
+    description:
+      'Maison d’édition dédiée aux littératures de l’imaginaire et à la romantasy, créée conjointement par les maisons J’ai Lu et Pygmalion.',
+    labels: [],
+    editeursAssocies: ['Calix', 'Éditions Calix', "J'ai Lu / Calix"],
   },
   {
     id: 'pygmalion',
     nom: 'Pygmalion',
     categorie: 'generaliste',
     description:
-      'Maison historique à l’origine de la publication française de cycles légendaires de high et d’epic fantasy, toujours présente sur les grandes sagas romanesques et médiévales.',
+      'Maison historique à l’origine de la publication française de cycles légendaires de high et d’epic fantasy, toujours présente sur les grandes sagas de fantasy médiévale et épique.',
     labels: [],
     editeursAssocies: ['Pygmalion', 'Éditions Pygmalion'],
   },
@@ -427,14 +437,8 @@ export const DEFAULT_PUBLISHERS: MaisonEdition[] = [
     nom: 'Pocket Jeunesse',
     categorie: 'jeunesse',
     description:
-      'Maison incontournable du catalogue jeunesse et young adult (PKJ), à l’origine de nombreuses grandes sagas de fantasy, de dystopie et de romantasy devenues cultes auprès de plusieurs générations de lecteurs.',
-    labels: [
-      {
-        nom: 'PKJ',
-        description:
-          'Sigle emblématique de Pocket Jeunesse, omniprésent sur les grands cycles de fantasy adolescente et young adult.',
-      },
-    ],
+      'Maison incontournable du catalogue jeunesse et young adult (PKJ), à l’origine de nombreuses grandes sagas de fantasy, de dystopie et de romantasy.',
+    labels: [],
     editeursAssocies: ['Pocket Jeunesse', 'PKJ'],
   },
 ];

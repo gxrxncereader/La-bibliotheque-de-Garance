@@ -316,7 +316,7 @@ export function HomePage() {
 
             <p className="mx-auto mt-4 max-w-2xl font-serif text-sm sm:text-base leading-relaxed text-[#EAE3D2]/90">
               Explorez les rayonnages par genres, tropes, ambiances et géographie pour
-              trouver votre prochaine lecture envoûtante.
+              trouver votre prochaine lecture.
             </p>
 
             {/* Working integrated search bar */}
@@ -724,23 +724,20 @@ export function HomePage() {
                 </p>
               </div>
 
-              {/* Instagram-feed inspired 3-square thumbnail mini-grid (fully clickable to Instagram) */}
+              {/* Instagram-feed inspired 3 vertical book covers (fully clickable to Instagram) */}
               <div className="my-6 space-y-4">
                 {recentFavoriteMosaic.length > 0 && (
                   <a
                     href={data.aPropos.instagramUrl || 'https://www.instagram.com/gxrxnce_reader/'}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`Voir le feed Instagram ${data.aPropos.instagramHandle || '@gxrxnce_reader'}`}
+                    aria-label={`Voir le compte Instagram ${data.aPropos.instagramHandle || '@gxrxnce_reader'}`}
                     className="group/feed block focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C8A252]"
                   >
-                    <div className="mb-2.5 flex items-center justify-between gap-2 font-serif text-[11px] italic tracking-[0.06em] text-[#DFC07A]/90">
+                    <div className="mb-2.5 flex items-center gap-2 font-serif text-[11px] italic tracking-[0.06em] text-[#DFC07A]/90">
                       <span className="inline-flex items-center gap-1.5">
                         <WaxSealHeartIcon className="h-3.5 w-3.5 shrink-0" />
                         <span>Aperçu des lectures</span>
-                      </span>
-                      <span className="not-italic text-[10.5px] text-[#EAE3D2]/70 group-hover/feed:text-[#DFC07A] transition-colors">
-                        Voir le feed →
                       </span>
                     </div>
 
@@ -748,9 +745,9 @@ export function HomePage() {
                       {recentFavoriteMosaic.map((livre) => (
                         <div
                           key={livre.id}
-                          className="group/tile relative aspect-square overflow-hidden rounded-[8px] border border-[#C8A252]/60 bg-[#152238] p-[2px] shadow-[0_10px_22px_-12px_rgba(0,0,0,0.75)] transition-transform duration-200 group-hover/feed:-translate-y-0.5"
+                          className="group/tile relative aspect-[2/3] overflow-hidden rounded border border-[#C8A252]/60 bg-[#152238] p-[2px] shadow-[0_10px_22px_-12px_rgba(0,0,0,0.75)] transition-transform duration-200 group-hover/feed:-translate-y-0.5"
                         >
-                          <div className="relative h-full w-full overflow-hidden rounded-[6px] bg-[#09101D]">
+                          <div className="relative h-full w-full overflow-hidden rounded-[3px] bg-[#09101D]">
                             {livre.couverture ? (
                               <img
                                 src={livre.couverture}

@@ -67,7 +67,7 @@ const GRIMOIRE_ENTRIES: readonly GrimoireEntry[] = [
     nom: 'Low Fantasy',
     famille: 'reel',
     definition:
-      'À l’inverse de la High Fantasy, la Low Fantasy ancre son récit dans notre monde réel — contemporain ou historique — où la magie, les créatures ou le surnaturel font irruption de manière secrète ou mesurée.',
+      'À l’inverse de la High Fantasy, la Low Fantasy ancre son récit dans notre monde réel, contemporain ou historique, où la magie, les créatures ou le surnaturel font irruption de manière secrète ou mesurée.',
     atmosphere:
       'Intimiste, réaliste et pleine de mystère, là où le merveilleux effleure le quotidien sans effacer les repères connus.',
     marqueurs: [
@@ -121,7 +121,7 @@ const GRIMOIRE_ENTRIES: readonly GrimoireEntry[] = [
     nom: 'Cozy Fantasy',
     famille: 'mondes',
     definition:
-      'Refuge doux et réconfortant de l’imaginaire, la Cozy Fantasy privilégie les enjeux du quotidien — tenir une librairie enchantée, ouvrir un salon de thé ou cultiver un jardin magique — loin des guerres apocalyptiques.',
+      'Refuge doux et réconfortant de l’imaginaire, la Cozy Fantasy privilégie les enjeux du quotidien (tenir une librairie enchantée, ouvrir un salon de thé ou cultiver un jardin magique), loin des guerres apocalyptiques.',
     atmosphere:
       'Chaleureuse, apaisante et lumineuse, comme une tasse fumante lue sous un plaid au coin du feu.',
     marqueurs: [
@@ -249,7 +249,7 @@ const GRIMOIRE_ENTRIES: readonly GrimoireEntry[] = [
     nom: 'Victorian Fantasy',
     famille: 'epoques',
     definition:
-      'La Victorian Fantasy puise dans les contrastes fascinants de l’ère victorienne — entre opulence aristocratique, bas-fonds inquiétants, progrès scientifiques et fascination pour l’occulte.',
+      'La Victorian Fantasy puise dans les contrastes de l’ère victorienne, entre opulence aristocratique, bas-fonds inquiétants, progrès scientifiques et fascination pour l’occulte.',
     atmosphere:
       'Élégante, ombrageuse et dramatique, drapée de velours, de dentelle sombre et de secrets de famille.',
     marqueurs: [
@@ -267,7 +267,7 @@ const GRIMOIRE_ENTRIES: readonly GrimoireEntry[] = [
     nom: 'Dystopie',
     famille: 'epoques',
     definition:
-      'La Dystopie dépeint une société oppressante, fracturée ou totalitaire — parfois mêlée de pouvoirs ou d’épreuves mortelles — contre laquelle des héroïnes et héros se soulèvent pour conquérir leur liberté.',
+      'La Dystopie dépeint une société oppressante, fracturée ou totalitaire, parfois mêlée de pouvoirs ou d’épreuves mortelles, contre laquelle des héroïnes et héros se soulèvent pour conquérir leur liberté.',
     atmosphere:
       'Tendue, rebelle et urgente, animée par la survie, la résistance et l’espoir face à l’injustice.',
     marqueurs: [
@@ -320,7 +320,7 @@ const GRIMOIRE_ENTRIES: readonly GrimoireEntry[] = [
 ];
 
 const FAMILY_FILTERS: {id: GrimoireFamily; label: string}[] = [
-  {id: 'tous', label: 'Toutes les planches (15)'},
+  {id: 'tous', label: 'Tous les sous-genres (15)'},
   {id: 'mondes', label: 'Mondes imaginaires'},
   {id: 'reel', label: 'Monde réel & urbain'},
   {id: 'epoques', label: 'Époques & esthétiques'},
@@ -528,7 +528,7 @@ export function GrimoirePage() {
     title:
       'Le Grimoire des sous-genres de la Fantasy (Romantasy, High Fantasy, Cozy, Dark Academia...) | Pick My Next Read',
     description:
-      'Découvrez les définitions illustrées de 15 sous-genres de la fantasy : High Fantasy, Low Fantasy, Romantasy, Dark Fantasy, Cozy Fantasy, Urban Fantasy, Gaslamp et Steampunk.',
+      'Découvrez les définitions détaillées de 15 sous-genres de la fantasy : High Fantasy, Low Fantasy, Romantasy, Dark Fantasy, Cozy Fantasy, Urban Fantasy, Gaslamp et Steampunk.',
     path: 'grimoire',
     jsonLd: grimoireJsonLd,
   });
@@ -567,9 +567,9 @@ export function GrimoirePage() {
             <span className="italic font-normal text-[#DFC07A]">des sous-genres</span>
           </h1>
           <p className="mx-auto mt-4 max-w-2xl font-serif text-sm sm:text-base leading-relaxed text-[#EAE3D2]/85">
-            Quinze planches illustrées pour apprivoiser les nuances de la fantasy — de la
-            High Fantasy à la Gaslamp, de la Cozy Fantasy à la Bit-Lit — et ouvrir d’un
-            clic les rayonnages correspondants.
+            Quinze fiches détaillées pour explorer les nuances de la fantasy, de la High
+            Fantasy à la Gaslamp, de la Cozy Fantasy à la Bit-Lit, et ouvrir d’un clic
+            les rayonnages correspondants.
           </p>
 
           <GrimoireAstrolabeDivider tone="gold" className="mt-7" />
@@ -608,7 +608,7 @@ export function GrimoirePage() {
       <section className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pt-10 pb-4">
         <div className="rounded-[20px] border border-[#C8A252]/45 bg-[#FAF7F0]/90 px-5 py-4 text-center">
           <p className="font-serif text-xs italic text-[#4A5362]">
-            Accès rapide aux planches affichées
+            Accès rapide aux sous-genres
           </p>
           <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
             {visibleEntries.map((entry) => (
@@ -621,11 +621,8 @@ export function GrimoirePage() {
                     .getElementById(`planche-${entry.id}`)
                     ?.scrollIntoView({behavior: 'smooth', block: 'start'});
                 }}
-                className="inline-flex min-h-[34px] items-center gap-1.5 rounded-full border border-[#DFD6C3] bg-[#F8F5EE] px-3 py-1 font-serif text-xs text-[#141A24] hover:border-[#C8A252] hover:text-[#4E1D2B] transition-colors whitespace-nowrap"
+                className="inline-flex min-h-[34px] items-center rounded-full border border-[#DFD6C3] bg-[#F8F5EE] px-3 py-1 font-serif text-xs text-[#141A24] hover:border-[#C8A252] hover:text-[#4E1D2B] transition-colors whitespace-nowrap"
               >
-                <span className="text-[10px] italic text-[#7A6B4F]">
-                  {entry.roman.replace('Planche ', '')}.
-                </span>
                 <span>{entry.nom}</span>
               </a>
             ))}
@@ -735,7 +732,7 @@ export function GrimoirePage() {
         <div className="mt-14 text-center">
           <CrownFolioDivider tone="ink" className="mb-8 opacity-80" />
           <p className="mx-auto max-w-xl font-serif text-sm text-[#4A5362]">
-            Un même roman peut appartenir à plusieurs familles à la fois — par exemple une{' '}
+            Un même roman peut appartenir à plusieurs familles à la fois, par exemple une{' '}
             <span className="italic text-[#4E1D2B]">Romantasy</span> au cœur d’un univers{' '}
             <span className="italic text-[#1B3B2B]">Victorian</span> ou{' '}
             <span className="italic text-[#152238]">High Fantasy</span>. Combinez-les

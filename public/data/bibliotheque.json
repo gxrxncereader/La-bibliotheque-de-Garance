@@ -34991,7 +34991,6 @@
         "Found Family"
       ],
       "ambiances": [
-        "Hivernale",
         "Épique"
       ],
       "geographie": [
@@ -35036,7 +35035,6 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Hivernale",
         "Épique"
       ],
       "geographie": [
@@ -35560,7 +35558,7 @@
       "serie": "La Couronne d’aubépine",
       "tome": 1,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -35603,7 +35601,7 @@
       "serie": "La Couronne d’aubépine",
       "tome": 2,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -35803,7 +35801,6 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Automnale",
         "Épique"
       ],
       "geographie": [
@@ -35933,9 +35930,7 @@
         "Morally Grey",
         "Slow Burn"
       ],
-      "ambiances": [
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages"
@@ -35977,9 +35972,7 @@
         "Morally Grey",
         "Slow Burn"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Démons & Anges",
@@ -35996,7 +35989,7 @@
       "serie": "Darkless",
       "tome": 1,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -36022,9 +36015,7 @@
         "Slow Burn",
         "Found Family"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Démons & Anges",
@@ -36041,7 +36032,7 @@
       "serie": "Darkless",
       "tome": 2,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -36067,7 +36058,6 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -36086,7 +36076,7 @@
       "serie": "Darkless",
       "tome": 3,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -36113,8 +36103,7 @@
       ],
       "ambiances": [
         "Mythologie nordique",
-        "Dark Academia",
-        "Hivernale"
+        "Dark Academia"
       ],
       "geographie": [],
       "creatures": [
@@ -36157,7 +36146,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -36201,8 +36189,7 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Gothique",
-        "Automnale"
+        "Gothique"
       ],
       "geographie": [],
       "creatures": [
@@ -36368,8 +36355,6 @@
         "Young Adult"
       ],
       "tropes": [
-        "Enemies to Lovers",
-        "Slow Burn",
         "Forbidden Love"
       ],
       "ambiances": [
@@ -36416,13 +36401,9 @@
       "tropes": [
         "Enemies to Lovers",
         "Forced Proximity",
-        "Morally Grey",
-        "Slow Burn"
+        "Morally Grey"
       ],
-      "ambiances": [
-        "Gothique",
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [
         "Europe de l'Est & Slave"
       ],
@@ -36464,15 +36445,10 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
         "Morally Grey",
-        "Slow Burn",
         "Found Family"
       ],
-      "ambiances": [
-        "Gothique",
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [
         "Europe de l'Est & Slave"
       ],
@@ -36738,9 +36714,7 @@
         "Soulmates",
         "Small Town"
       ],
-      "ambiances": [
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Loups-garous",
@@ -36784,9 +36758,7 @@
         "Soulmates",
         "Small Town"
       ],
-      "ambiances": [
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Loups-garous",
@@ -36829,9 +36801,7 @@
         "Soulmates",
         "Small Town"
       ],
-      "ambiances": [
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Loups-garous",
@@ -37149,8 +37119,7 @@
       "tropes": [
         "Found Family",
         "Soulmates",
-        "Morally Grey",
-        "Slow Burn"
+        "Morally Grey"
       ],
       "ambiances": [
         "Épique"
@@ -37485,8 +37454,7 @@
         "Small Town"
       ],
       "ambiances": [
-        "Cozy",
-        "Automnale"
+        "Cozy"
       ],
       "geographie": [],
       "creatures": [
@@ -38440,8 +38408,7 @@
       "tropes": [
         "Enemies to Lovers",
         "Forbidden Love",
-        "Morally Grey",
-        "Slow Burn"
+        "Morally Grey"
       ],
       "ambiances": [
         "Épique",
@@ -38934,8 +38901,7 @@
       ],
       "tropes": [
         "Found Family",
-        "Morally Grey",
-        "Enemies to Lovers"
+        "Morally Grey"
       ],
       "ambiances": [
         "Épique"
@@ -38977,8 +38943,7 @@
       ],
       "tropes": [
         "Found Family",
-        "Morally Grey",
-        "Enemies to Lovers"
+        "Morally Grey"
       ],
       "ambiances": [
         "Épique"
@@ -39020,8 +38985,7 @@
       ],
       "tropes": [
         "Found Family",
-        "Morally Grey",
-        "Enemies to Lovers"
+        "Morally Grey"
       ],
       "ambiances": [
         "Épique"

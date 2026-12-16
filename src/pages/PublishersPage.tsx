@@ -24,27 +24,27 @@ const CATEGORY_ACCENTS: Record<
 > = {
   specialise: {
     label: 'Imaginaire & Spécialisée',
-    textClass: 'text-[#1B3B2B]',
-    badgeBorder: 'border-[#1B3B2B]/30 bg-[#1B3B2B]/8 text-[#1B3B2B]',
-    accentBar: 'from-[#1B3B2B]/35 via-[#C8A252]/70 to-transparent',
+    textClass: 'text-[#1B4332]',
+    badgeBorder: 'border-[#1B4332]/30 bg-[#1B4332]/8 text-[#1B4332]',
+    accentBar: 'from-[#1B4332]/40 via-[#C8A252]/75 to-transparent',
   },
   romantasy: {
     label: 'Romantasy & New Adult',
-    textClass: 'text-[#4E1D2B]',
-    badgeBorder: 'border-[#4E1D2B]/30 bg-[#4E1D2B]/8 text-[#4E1D2B]',
-    accentBar: 'from-[#4E1D2B]/35 via-[#C8A252]/70 to-transparent',
+    textClass: 'text-[#735217]',
+    badgeBorder: 'border-[#735217]/30 bg-[#C8A252]/12 text-[#735217]',
+    accentBar: 'from-[#735217]/40 via-[#C8A252]/75 to-transparent',
   },
   jeunesse: {
     label: 'Jeunesse & Young Adult',
-    textClass: 'text-[#152238]',
-    badgeBorder: 'border-[#152238]/30 bg-[#152238]/8 text-[#152238]',
-    accentBar: 'from-[#152238]/35 via-[#C8A252]/70 to-transparent',
+    textClass: 'text-[#1E4A36]',
+    badgeBorder: 'border-[#1E4A36]/30 bg-[#1E4A36]/8 text-[#1E4A36]',
+    accentBar: 'from-[#1E4A36]/40 via-[#C8A252]/75 to-transparent',
   },
   generaliste: {
     label: 'Grande maison & Poche',
-    textClass: 'text-[#7A5922]',
-    badgeBorder: 'border-[#9E7D38]/35 bg-[#C8A252]/12 text-[#6F521D]',
-    accentBar: 'from-[#9E7D38]/40 via-[#C8A252]/75 to-transparent',
+    textClass: 'text-[#735217]',
+    badgeBorder: 'border-[#735217]/35 bg-[#C8A252]/12 text-[#6B4D15]',
+    accentBar: 'from-[#735217]/45 via-[#C8A252]/80 to-transparent',
   },
 };
 
@@ -94,7 +94,7 @@ export function PublishersPage() {
       "Maisons d'édition de l'imaginaire & labels Fantasy en France | Pick My Next Read",
     description:
       "Explorez les maisons d'édition de l'imaginaire, labels Fantasy, Romantasy et Young Adult en France : Bragelonne, De Saxus, Lumen, Rageot, Gulf Stream, Bookmark et plus.",
-    path: 'editeurs.html',
+    path: 'editeurs',
   });
 
   const publisherStats = useMemo(() => {
@@ -109,9 +109,11 @@ export function PublishersPage() {
     return {counts, totalLabels};
   }, [data.livres, maisonsEdition]);
 
+  // Filter and sort so houses with multiple labels/collections appear first,
+  // followed by compact independent houses to eliminate visual gaps.
   const filteredPublishers = useMemo(() => {
     const query = normalizeText(searchQuery);
-    return maisonsEdition.filter((publisher) => {
+    const matching = maisonsEdition.filter((publisher) => {
       if (selectedCategory !== 'tous' && publisher.categorie !== selectedCategory) {
         return false;
       }
@@ -126,6 +128,10 @@ export function PublishersPage() {
       );
       return haystack.includes(query);
     });
+
+    const withLabels = matching.filter((p) => p.labels.length > 0);
+    const withoutLabels = matching.filter((p) => p.labels.length === 0);
+    return [...withLabels, ...withoutLabels];
   }, [maisonsEdition, selectedCategory, searchQuery]);
 
   const scrollToPublisher = (id: string) => {
@@ -315,7 +321,7 @@ export function PublishersPage() {
             </button>
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-7 sm:gap-8">
+          <div className="columns-1 md:columns-2 gap-6">
             {filteredPublishers.map((publisher) => {
               const count = publisherStats.counts.get(publisher.id) ?? 0;
               const accent = CATEGORY_ACCENTS[publisher.categorie];
@@ -324,7 +330,7 @@ export function PublishersPage() {
                 <article
                   key={publisher.id}
                   id={`editeur-${publisher.id}`}
-                  className="group scroll-mt-24 relative flex flex-col justify-between rounded-[22px] border border-[#C8A252]/55 bg-[#FCFBF7] p-6 sm:p-8 shadow-[0_14px_34px_-22px_rgba(13,22,38,0.22),inset_0_0_0_4px_rgba(248,245,238,0.88),inset_0_0_0_5px_rgba(200,162,82,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#C8A252] hover:shadow-[0_22px_42px_-22px_rgba(13,22,38,0.32),0_0_0_1px_rgba(200,162,82,0.35)]"
+                  className="group break-inside-avoid mb-6 inline-flex w-full flex-col justify-between scroll-mt-24 relative rounded-[22px] border border-[#C8A252]/55 bg-[#FCFBF7] p-6 sm:p-8 shadow-[0_14px_34px_-22px_rgba(13,22,38,0.22),inset_0_0_0_4px_rgba(248,245,238,0.88),inset_0_0_0_5px_rgba(200,162,82,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#C8A252] hover:shadow-[0_22px_42px_-22px_rgba(13,22,38,0.32),0_0_0_1px_rgba(200,162,82,0.35)]"
                 >
                   <div>
                     {/* Top Row: Engraved Emblem + Publisher Title & Editorial Family */}
@@ -336,7 +342,7 @@ export function PublishersPage() {
                         />
                         <div className="min-w-0">
                           <p
-                            className={`font-serif text-[11px] italic tracking-[0.12em] ${accent.textClass}`}
+                            className={`font-serif text-xs font-semibold tracking-[0.08em] ${accent.textClass}`}
                           >
                             {accent.label}
                           </p>
@@ -346,7 +352,7 @@ export function PublishersPage() {
                         </div>
                       </div>
 
-                      <span className="shrink-0 font-serif text-xs text-[#7A6B4F] tabular-nums pt-1">
+                      <span className="shrink-0 font-serif text-xs font-medium text-[#6B5733] tabular-nums pt-1">
                         {count} {count > 1 ? 'romans' : 'roman'}
                       </span>
                     </div>
@@ -403,7 +409,7 @@ export function PublishersPage() {
                   <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[#DFD6C3]/90 pt-4">
                     <div className="inline-flex items-center gap-2 font-serif text-xs text-[#4A5362]">
                       <BookOpen
-                        className="h-3.5 w-3.5 text-[#9E7D38]"
+                        className="h-3.5 w-3.5 text-[#735217]"
                         aria-hidden="true"
                       />
                       <span className="tabular-nums">
@@ -413,17 +419,28 @@ export function PublishersPage() {
                       </span>
                     </div>
 
-                    <button
-                      type="button"
-                      onClick={() => handleExplorePublisher(publisher)}
-                      className="inline-flex min-h-[38px] items-center gap-1.5 rounded-full border border-[#0D1626] bg-[#0D1626] px-4 py-1.5 font-serif text-xs font-medium text-[#F8F5EE] hover:border-[#4E1D2B] hover:bg-[#4E1D2B] transition-colors cursor-pointer whitespace-nowrap"
-                    >
-                      <span>Explorer le catalogue de cet éditeur</span>
-                      <ArrowRight
-                        className="h-3.5 w-3.5 text-[#DFC07A]"
-                        aria-hidden="true"
-                      />
-                    </button>
+                    {count > 0 ? (
+                      <button
+                        type="button"
+                        onClick={() => handleExplorePublisher(publisher)}
+                        className="inline-flex min-h-[38px] items-center gap-1.5 rounded-full border border-[#0D1626] bg-[#0D1626] px-4 py-1.5 font-serif text-xs font-medium text-[#F8F5EE] hover:border-[#4E1D2B] hover:bg-[#4E1D2B] transition-colors cursor-pointer whitespace-nowrap"
+                      >
+                        <span>Explorer le catalogue de cet éditeur</span>
+                        <ArrowRight
+                          className="h-3.5 w-3.5 text-[#DFC07A]"
+                          aria-hidden="true"
+                        />
+                      </button>
+                    ) : (
+                      <button
+                        type="button"
+                        disabled
+                        aria-disabled="true"
+                        className="inline-flex min-h-[38px] items-center gap-1.5 rounded-full border border-[#DFD6C3] bg-[#F1ECE1] px-4 py-1.5 font-serif text-xs italic text-[#6B5D47] cursor-not-allowed whitespace-nowrap"
+                      >
+                        <span>Prochainement au catalogue</span>
+                      </button>
+                    )}
                   </div>
                 </article>
               );

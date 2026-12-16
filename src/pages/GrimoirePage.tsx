@@ -482,7 +482,7 @@ export function GrimoirePage() {
   const [family, setFamily] = useState<GrimoireFamily>('tous');
 
   const grimoireJsonLd = useMemo(() => {
-    const grimoireUrl = buildAbsoluteSiteUrl('grimoire.html');
+    const grimoireUrl = buildAbsoluteSiteUrl('grimoire');
     return {
       '@context': 'https://schema.org',
       '@graph': [
@@ -529,7 +529,7 @@ export function GrimoirePage() {
       'Le Grimoire des sous-genres de la Fantasy (Romantasy, High Fantasy, Cozy, Dark Academia...) | Pick My Next Read',
     description:
       'Découvrez les définitions illustrées de 15 sous-genres de la fantasy : High Fantasy, Low Fantasy, Romantasy, Dark Fantasy, Cozy Fantasy, Urban Fantasy, Gaslamp et Steampunk.',
-    path: 'grimoire.html',
+    path: 'grimoire',
     jsonLd: grimoireJsonLd,
   });
 

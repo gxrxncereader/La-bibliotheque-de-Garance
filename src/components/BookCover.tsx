@@ -369,20 +369,26 @@ export function BookCover({
     >
       {hasRealCover ? (
         <>
-          <img
-            src={effectiveCoverUrl}
-            alt={`Couverture de ${livre.titre}`}
-            loading={size === 'lg' ? 'eager' : 'lazy'}
-            referrerPolicy="no-referrer"
-            onLoad={(e) => {
-              // Guard against tiny broken/blank placeholder pixels (< 10px wide)
-              if (e.currentTarget.naturalWidth < 10 || e.currentTarget.naturalHeight < 10) {
-                handleImageFailure();
-              }
-            }}
-            onError={handleImageFailure}
-            className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
-          />
+          <div className={isArch ? 'h-full w-full bg-[#0D1626] pt-[4.5%] px-[2.5%] pb-[1%]' : 'h-full w-full'}>
+            <img
+              src={effectiveCoverUrl}
+              alt={`Couverture de ${livre.titre}`}
+              loading={size === 'lg' ? 'eager' : 'lazy'}
+              referrerPolicy="no-referrer"
+              onLoad={(e) => {
+                // Guard against tiny broken/blank placeholder pixels (< 10px wide)
+                if (e.currentTarget.naturalWidth < 10 || e.currentTarget.naturalHeight < 10) {
+                  handleImageFailure();
+                }
+              }}
+              onError={handleImageFailure}
+              className={`h-full w-full object-cover transition-transform duration-300 ${
+                isArch
+                  ? 'object-top rounded-t-[26%] rounded-b-[2px] group-hover:scale-[1.03]'
+                  : 'object-center group-hover:scale-[1.03]'
+              }`}
+            />
+          </div>
           <div
             className="pointer-events-none absolute inset-y-0 left-0 w-4 bg-gradient-to-r from-black/45 via-white/10 to-transparent"
             aria-hidden="true"

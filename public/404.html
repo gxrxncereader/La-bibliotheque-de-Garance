@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Pick My Next Read — Redirection…</title>
+    <script>
+      // Single Page Apps for GitHub Pages (supports /PickMyNextRead basename & root)
+      (function () {
+        var l = window.location;
+        var isProjectSubpath =
+          l.pathname === '/PickMyNextRead' ||
+          l.pathname.indexOf('/PickMyNextRead/') === 0;
+        var pathSegmentsToKeep = isProjectSubpath ? 1 : 0;
+        var segments = l.pathname.split('/');
+        var base = segments.slice(0, 1 + pathSegmentsToKeep).join('/');
+        var routePath = segments
+          .slice(1 + pathSegmentsToKeep)
+          .join('/')
+          .replace(/&/g, '~and~');
+        var query = l.search
+          ? '&' + l.search.slice(1).replace(/&/g, '~and~')
+          : '';
+        l.replace(
+          l.protocol +
+            '//' +
+            l.hostname +
+            (l.port ? ':' + l.port : '') +
+            base +
+            '/?/' +
+            routePath +
+            query +
+            l.hash
+        );
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

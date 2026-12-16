@@ -97,8 +97,8 @@ export function BookDetailPage() {
   }, [livre, officialSummary]);
 
   const bookSeoPath = livre
-    ? `livre.html?id=${encodeURIComponent(livre.id)}`
-    : 'livre.html';
+    ? `livre/${encodeURIComponent(livre.id)}`
+    : 'catalogue';
 
   const bookJsonLd = useMemo(() => {
     if (!livre) return null;

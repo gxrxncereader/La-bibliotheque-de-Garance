@@ -62,12 +62,35 @@ export function BookCard({
     }
   };
 
-  // Limit displayed descriptive tags under each card to 2–3 max for airy editorial balance
-  const conciseHighlights = [
-    ...livre.ambiances.slice(0, 1),
-    ...(livre.geographie ?? []).slice(0, 1),
-    ...livre.tropes.slice(0, 2),
-  ].slice(0, 3);
+  // Limit displayed descriptive tags under each card to at most 2 concise tags
+  // preferring short labels so tags stay readable without mid-word truncation
+  const candidateHighlights = Array.from(
+    new Set([
+      ...(livre.ambiances ?? []),
+      ...(livre.geographie ?? []),
+      ...(livre.tropes ?? []),
+    ]),
+  )
+    .map((tag) => tag.trim())
+    .filter(Boolean);
+
+  const shortFirst = [
+    ...candidateHighlights.filter((tag) => tag.length <= 20),
+    ...candidateHighlights.filter((tag) => tag.length > 20),
+  ];
+
+  const conciseHighlights: string[] = [];
+  let charBudget = compact ? 30 : 38;
+  for (const tag of shortFirst) {
+    if (conciseHighlights.length >= 2) break;
+    if (conciseHighlights.length === 0) {
+      conciseHighlights.push(tag);
+      charBudget -= tag.length;
+    } else if (tag.length + 3 <= charBudget) {
+      conciseHighlights.push(tag);
+      break;
+    }
+  }
 
   const handleClick = (e: React.MouseEvent) => {
     e.preventDefault();
@@ -142,7 +165,7 @@ export function BookCard({
           </div>
 
           <h3
-            className={`font-display font-semibold leading-snug text-[#141A24] group-hover:text-[#4E1D2B] transition-colors line-clamp-2 ${
+            className={`font-display font-semibold leading-[1.28] text-[#141A24] group-hover:text-[#4E1D2B] transition-colors line-clamp-2 ${
               compact ? 'mt-1 text-[14.5px] sm:text-[15px]' : 'mt-1.5 text-lg sm:text-[19px]'
             }`}
           >
@@ -167,13 +190,22 @@ export function BookCard({
             </p>
           ) : (
             conciseHighlights.length > 0 && (
-              <p
-                className={`border-t border-[#DFD6C3] font-serif text-[#4A5362] line-clamp-1 ${
-                  compact ? 'mt-2 pt-1.5 text-[11px] leading-snug' : 'mt-2.5 pt-2 text-xs'
+              <div
+                className={`border-t border-[#DFD6C3] font-serif text-[#4A5362] flex flex-wrap items-center gap-x-1.5 gap-y-0.5 ${
+                  compact ? 'mt-2 pt-1.5 text-[11px] leading-snug' : 'mt-2.5 pt-2 text-xs leading-snug'
                 }`}
               >
-                {conciseHighlights.join(' · ')}
-              </p>
+                {conciseHighlights.map((tag, idx) => (
+                  <React.Fragment key={tag}>
+                    {idx > 0 && (
+                      <span aria-hidden="true" className="text-[#C8A252]">
+                        ·
+                      </span>
+                    )}
+                    <span className="truncate max-w-full">{tag}</span>
+                  </React.Fragment>
+                ))}
+              </div>
             )
           )}
 

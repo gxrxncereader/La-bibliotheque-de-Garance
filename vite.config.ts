@@ -5,8 +5,12 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(({command}) => {
+  const base =
+    process.env.VITE_BASE_PATH ||
+    (command === 'build' ? '/PickMyNextRead/' : '/');
+
   return {
-    base: command === 'build' ? './' : '/',
+    base,
     plugins: [
       react(),
       tailwindcss(),
@@ -30,14 +34,6 @@ export default defineConfig(({command}) => {
       rollupOptions: {
         input: {
           main: path.resolve(__dirname, 'index.html'),
-          catalogue: path.resolve(__dirname, 'catalogue.html'),
-          livre: path.resolve(__dirname, 'livre.html'),
-          nouveautes: path.resolve(__dirname, 'nouveautes.html'),
-          grimoire: path.resolve(__dirname, 'grimoire.html'),
-          editeurs: path.resolve(__dirname, 'editeurs.html'),
-          coulisses: path.resolve(__dirname, 'coulisses.html'),
-          aPropos: path.resolve(__dirname, 'a-propos.html'),
-          admin: path.resolve(__dirname, 'admin.html'),
         },
       },
     },

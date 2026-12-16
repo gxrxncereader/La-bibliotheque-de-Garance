@@ -6,7 +6,7 @@
     <title>Pick My Next Read — Trouvez votre prochaine lecture Fantasy &amp; Romantasy par tropes et ambiances</title>
     <meta
       name="description"
-      content="Trouvez votre prochaine lecture Fantasy, Romantasy, Young Adult et imaginaire francophone en filtrant plus de 1 100 romans par tropes, créatures et ambiances."
+      content="Trouvez votre prochaine lecture Fantasy, Romantasy, Young Adult et imaginaire francophone en filtrant plus de 1 300 romans par tropes, créatures et ambiances."
     />
     <meta
       name="keywords"
@@ -21,7 +21,7 @@
     />
     <meta
       property="og:description"
-      content="Trouvez votre prochaine lecture Fantasy, Romantasy, Young Adult et imaginaire francophone en filtrant plus de 1 100 romans par tropes, créatures et ambiances."
+      content="Trouvez votre prochaine lecture Fantasy, Romantasy, Young Adult et imaginaire francophone en filtrant plus de 1 300 romans par tropes, créatures et ambiances."
     />
     <meta property="og:url" content="https://gxrxncereader.github.io/PickMyNextRead/" />
     <meta property="og:type" content="website" />
@@ -36,7 +36,7 @@
     />
     <meta
       name="twitter:description"
-      content="Trouvez votre prochaine lecture Fantasy, Romantasy, Young Adult et imaginaire francophone en filtrant plus de 1 100 romans par tropes, créatures et ambiances."
+      content="Trouvez votre prochaine lecture Fantasy, Romantasy, Young Adult et imaginaire francophone en filtrant plus de 1 300 romans par tropes, créatures et ambiances."
     />
 
     <!-- Schema.org WebSite -->
@@ -50,16 +50,39 @@
         "description": "Catalogue littéraire de recommandation de romans Fantasy, Romantasy, Young Adult et imaginaire francophone filtrables par tropes, créatures, géographies et ambiances.",
         "potentialAction": {
           "@type": "SearchAction",
-          "target": "https://gxrxncereader.github.io/PickMyNextRead/catalogue.html?q={search_term_string}",
+          "target": "https://gxrxncereader.github.io/PickMyNextRead/catalogue?q={search_term_string}",
           "query-input": "required name=search_term_string"
         }
       }
     </script>
 
+    <!-- GitHub Pages SPA HTML5 routing restoration (pairs with public/404.html) -->
+    <script>
+      (function (l) {
+        if (l.search && l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          var basePath = l.pathname.endsWith('/')
+            ? l.pathname.slice(0, -1)
+            : l.pathname;
+          window.history.replaceState(
+            null,
+            null,
+            basePath + decoded + l.hash
+          );
+        }
+      })(window.location);
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&subset=latin,latin-ext&display=swap"
       rel="stylesheet"
     />
   </head>

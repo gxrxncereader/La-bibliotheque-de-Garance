@@ -93,7 +93,7 @@ export function AdminPage() {
   useSEO({
     title: 'Administration — Pick My Next Read',
     description: "Espace d'administration du catalogue Pick My Next Read.",
-    path: 'admin.html',
+    path: 'admin',
     robots: 'noindex, nofollow',
   });
 

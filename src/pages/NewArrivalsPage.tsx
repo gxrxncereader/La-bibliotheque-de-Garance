@@ -14,7 +14,7 @@ export function NewArrivalsPage() {
     title: 'Derniers ajouts Fantasy & Romantasy | Pick My Next Read',
     description:
       'Découvrez les derniers romans Fantasy, Romantasy, Dark Fantasy, Cozy Fantasy et Young Adult ajoutés dans les rayonnages de Pick My Next Read.',
-    path: 'nouveautes.html',
+    path: 'nouveautes',
   });
 
   const latestBooks = useMemo(() => {

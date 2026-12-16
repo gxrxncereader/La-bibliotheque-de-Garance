@@ -1,4 +1,5 @@
-import React, {createContext, useCallback, useContext, useEffect, useState} from 'react';
+import React, {createContext, useCallback, useContext, useEffect, useMemo} from 'react';
+import {useLocation, useNavigate} from 'react-router-dom';
 import {CatalogueFilters, PageId} from '../types/library';
 import {EMPTY_FILTERS} from '../utils/libraryEngine';
 
@@ -10,7 +11,10 @@ export interface RouteState {
 
 interface RouterContextValue {
   route: RouteState;
-  navigate: (page: PageId, options?: {bookId?: string; cataloguePreset?: Partial<CatalogueFilters>}) => void;
+  navigate: (
+    page: PageId,
+    options?: {bookId?: string; cataloguePreset?: Partial<CatalogueFilters>},
+  ) => void;
   openBook: (bookId: string) => void;
   openCatalogueWith: (preset: Partial<CatalogueFilters>) => void;
   hrefFor: (page: PageId, bookId?: string) => string;
@@ -18,72 +22,20 @@ interface RouterContextValue {
 
 const RouterContext = createContext<RouterContextValue | null>(null);
 
-function parseInitialRoute(): RouteState {
-  const hash = window.location.hash.replace(/^#\/?/, '');
-
-  if (hash) {
-    const [pathPart, queryPart] = hash.split('?');
-    const segments = pathPart.split('/').filter(Boolean);
-    const params = new URLSearchParams(queryPart ?? '');
-
-    if (segments[0] === 'catalogue') {
-      return {
-        page: 'catalogue',
-        cataloguePreset: parseFiltersFromParams(params),
-      };
+export function getRouterBasename(): string {
+  if (typeof window !== 'undefined') {
+    if (
+      window.location.pathname === '/PickMyNextRead' ||
+      window.location.pathname.startsWith('/PickMyNextRead/')
+    ) {
+      return '/PickMyNextRead';
     }
-    if (segments[0] === 'livre') {
-      return {
-        page: 'livre',
-        bookId: segments[1] ? decodeURIComponent(segments[1]) : params.get('id') ?? undefined,
-      };
-    }
-    if (segments[0] === 'nouveautes') return {page: 'nouveautes'};
-    if (segments[0] === 'grimoire') return {page: 'grimoire'};
-    if (segments[0] === 'editeurs') return {page: 'editeurs'};
-    if (segments[0] === 'coulisses') return {page: 'coulisses'};
-    if (segments[0] === 'a-propos') return {page: 'a-propos'};
-    if (segments[0] === 'admin') return {page: 'admin'};
-    return {page: 'accueil'};
   }
-
-  // Fallback to HTML entry page attribute or pathname (supports direct catalogue.html / livre.html?id=...)
-  const rootEl = document.getElementById('root');
-  const dataPage = rootEl?.dataset.page as PageId | undefined;
-  const pathname = window.location.pathname.toLowerCase();
-  const searchParams = new URLSearchParams(window.location.search);
-
-  if (pathname.endsWith('catalogue.html') || dataPage === 'catalogue') {
-    return {
-      page: 'catalogue',
-      cataloguePreset: parseFiltersFromParams(searchParams),
-    };
+  const viteBase = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '');
+  if (viteBase && viteBase !== '.' && viteBase.startsWith('/')) {
+    return viteBase;
   }
-  if (pathname.endsWith('livre.html') || dataPage === 'livre') {
-    return {
-      page: 'livre',
-      bookId: searchParams.get('id') ?? undefined,
-    };
-  }
-  if (pathname.endsWith('nouveautes.html') || dataPage === 'nouveautes') {
-    return {page: 'nouveautes'};
-  }
-  if (pathname.endsWith('grimoire.html') || dataPage === 'grimoire') {
-    return {page: 'grimoire'};
-  }
-  if (pathname.endsWith('editeurs.html') || dataPage === 'editeurs') {
-    return {page: 'editeurs'};
-  }
-  if (pathname.endsWith('coulisses.html') || dataPage === 'coulisses') {
-    return {page: 'coulisses'};
-  }
-  if (pathname.endsWith('a-propos.html') || dataPage === 'a-propos') {
-    return {page: 'a-propos'};
-  }
-  if (pathname.endsWith('admin.html') || dataPage === 'admin') {
-    return {page: 'admin'};
-  }
-  return {page: 'accueil'};
+  return '';
 }
 
 function parseFiltersFromParams(params: URLSearchParams): Partial<CatalogueFilters> {
@@ -129,10 +81,13 @@ function parseFiltersFromParams(params: URLSearchParams): Partial<CatalogueFilte
   return preset;
 }
 
-function buildHash(page: PageId, options?: {bookId?: string; cataloguePreset?: Partial<CatalogueFilters>}): string {
-  if (page === 'accueil') return '#/';
-  if (page === 'livre' && options?.bookId) {
-    return `#/livre/${encodeURIComponent(options.bookId)}`;
+export function buildCleanPath(
+  page: PageId,
+  options?: {bookId?: string; cataloguePreset?: Partial<CatalogueFilters>},
+): string {
+  if (page === 'accueil') return '/';
+  if (page === 'livre') {
+    return options?.bookId ? `/livre/${encodeURIComponent(options.bookId)}` : '/livre';
   }
   if (page === 'catalogue') {
     const params = new URLSearchParams();
@@ -157,42 +112,96 @@ function buildHash(page: PageId, options?: {bookId?: string; cataloguePreset?: P
     }
     if (p?.tags?.[0]) params.set('tag', p.tags[0]);
     const qs = params.toString();
-    return qs ? `#/catalogue?${qs}` : '#/catalogue';
+    return qs ? `/catalogue?${qs}` : '/catalogue';
   }
-  return `#/${page}`;
+  return `/${page}`;
+}
+
+function parseLocationToRoute(
+  pathname: string,
+  search: string,
+  locationState: unknown,
+): RouteState {
+  const segments = pathname.replace(/^\/+|\/+$/g, '').split('/').filter(Boolean);
+  const first = (segments[0] ?? '').toLowerCase().replace(/\.html$/, '');
+  const params = new URLSearchParams(search);
+  const statePreset =
+    locationState &&
+    typeof locationState === 'object' &&
+    'cataloguePreset' in locationState
+      ? (locationState as {cataloguePreset?: Partial<CatalogueFilters>}).cataloguePreset
+      : undefined;
+
+  if (first === 'catalogue') {
+    const fromParams = parseFiltersFromParams(params);
+    const hasQueryParams = Object.keys(fromParams).length > 0;
+    const mergedPreset = statePreset
+      ? {...EMPTY_FILTERS, ...fromParams, ...statePreset}
+      : hasQueryParams
+        ? {...EMPTY_FILTERS, ...fromParams}
+        : undefined;
+    return {
+      page: 'catalogue',
+      cataloguePreset: mergedPreset,
+    };
+  }
+
+  if (first === 'livre') {
+    const rawId = segments[1]
+      ? decodeURIComponent(segments.slice(1).join('/'))
+      : params.get('id') ?? undefined;
+    return {
+      page: 'livre',
+      bookId: rawId,
+    };
+  }
+
+  if (first === 'nouveautes') return {page: 'nouveautes'};
+  if (first === 'grimoire') return {page: 'grimoire'};
+  if (first === 'editeurs') return {page: 'editeurs'};
+  if (first === 'coulisses') return {page: 'coulisses'};
+  if (first === 'a-propos') return {page: 'a-propos'};
+  if (first === 'admin') return {page: 'admin'};
+  return {page: 'accueil'};
 }
 
 export function RouterProvider({children}: {children: React.ReactNode}) {
-  const [route, setRoute] = useState<RouteState>(() => parseInitialRoute());
+  const location = useLocation();
+  const rrNavigate = useNavigate();
+  const basename = useMemo(() => getRouterBasename(), []);
 
+  // Automatically upgrade legacy hash URLs (#/livre/..., #/catalogue?...) to clean HTML5 URLs
   useEffect(() => {
-    const onHashChange = () => {
-      setRoute(parseInitialRoute());
-      window.scrollTo({top: 0, behavior: 'instant' as ScrollBehavior});
-    };
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
-  }, []);
+    const rawHash = location.hash;
+    if (!rawHash || !rawHash.startsWith('#/')) return;
+    const cleaned = rawHash.slice(1);
+    const target = cleaned.startsWith('/') ? cleaned : `/${cleaned}`;
+    rrNavigate(target, {replace: true});
+  }, [location.hash, rrNavigate]);
+
+  // Scroll cleanly to top on pathname change
+  useEffect(() => {
+    window.scrollTo({top: 0, behavior: 'instant' as ScrollBehavior});
+  }, [location.pathname]);
+
+  const route = useMemo(
+    () => parseLocationToRoute(location.pathname, location.search, location.state),
+    [location.pathname, location.search, location.state],
+  );
 
   const navigate = useCallback(
     (
       page: PageId,
       options?: {bookId?: string; cataloguePreset?: Partial<CatalogueFilters>},
     ) => {
-      const nextHash = buildHash(page, options);
-      if (window.location.hash !== nextHash) {
-        window.location.hash = nextHash;
-      }
-      setRoute({
-        page,
-        bookId: options?.bookId,
-        cataloguePreset: options?.cataloguePreset
-          ? {...EMPTY_FILTERS, ...options.cataloguePreset}
-          : undefined,
-      });
+      const nextPath = buildCleanPath(page, options);
+      const nextState = options?.cataloguePreset
+        ? {cataloguePreset: {...EMPTY_FILTERS, ...options.cataloguePreset}}
+        : undefined;
+      rrNavigate(nextPath, {state: nextState});
       window.scrollTo({top: 0, behavior: 'smooth'});
     },
-    [],
+    [rrNavigate],
   );
 
   const openBook = useCallback(
@@ -209,9 +218,14 @@ export function RouterProvider({children}: {children: React.ReactNode}) {
     [navigate],
   );
 
-  const hrefFor = useCallback((page: PageId, bookId?: string): string => {
-    return buildHash(page, {bookId});
-  }, []);
+  const hrefFor = useCallback(
+    (page: PageId, bookId?: string): string => {
+      const cleanPath = buildCleanPath(page, {bookId});
+      if (!basename) return cleanPath;
+      return cleanPath === '/' ? `${basename}/` : `${basename}${cleanPath}`;
+    },
+    [basename],
+  );
 
   return (
     <RouterContext.Provider

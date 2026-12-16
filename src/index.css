@@ -14,7 +14,7 @@
   --color-ink: #141A24;
   --color-ink-muted: #4A5362;
 
-  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-display: "Playfair Display", "Lora", Georgia, "Times New Roman", serif;
   --font-serif: "Lora", Georgia, "Times New Roman", serif;
 }
 
@@ -22,7 +22,7 @@
   html {
     background-color: #F8F5EE;
     color: #141A24;
-    font-family: "Lora", Georgia, serif;
+    font-family: var(--font-serif);
     scroll-behavior: smooth;
   }
 
@@ -34,7 +34,8 @@
   }
 
   h1, h2, h3, h4, .font-display {
-    font-family: "Playfair Display", Georgia, serif;
+    font-family: var(--font-display);
+    font-kerning: normal;
     text-wrap: balance;
   }
 
@@ -92,7 +93,7 @@
 
 /* Fairy-tale arched / gentle ogive frame with double aged-gold hairline */
 .fairy-arch-outer {
-  border-radius: 48% 48% 10px 10px / 22% 22% 10px 10px;
+  border-radius: 44% 44% 10px 10px / 17.5% 17.5% 10px 10px;
   border: 1.5px solid rgba(200, 162, 82, 0.78);
   padding: 5px;
   background: linear-gradient(165deg, rgba(252, 250, 245, 0.96) 0%, rgba(241, 236, 225, 0.92) 100%);
@@ -103,7 +104,7 @@
 }
 
 .fairy-arch-inner {
-  border-radius: 46% 46% 6px 6px / 20.5% 20.5% 6px 6px;
+  border-radius: 42% 42% 6px 6px / 16% 16% 6px 6px;
   border: 1px solid rgba(200, 162, 82, 0.52);
   overflow: hidden;
 }

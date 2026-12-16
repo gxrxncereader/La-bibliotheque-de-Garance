@@ -17,7 +17,7 @@ export function AboutPage() {
     title: 'À propos de Pick My Next Read — Catalogue littéraire imaginaire',
     description:
       "Découvrez l'histoire de Pick My Next Read, un catalogue littéraire indépendant dédié à la recommandation de romans Fantasy, Romantasy et imaginaire francophone.",
-    path: 'a-propos.html',
+    path: 'a-propos',
   });
 
   const apropos = data.aPropos;

@@ -6,7 +6,9 @@ import {
   BookOpen,
   Building2,
   Compass,
+  Globe,
   Info,
+  Instagram,
   MapPin,
   Scale,
   Search,
@@ -21,6 +23,7 @@ import {
 import {MidnightArchTransition} from '../components/ornaments/MidnightArchTransition';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
+import {parseBookstoreEntry} from '../data/bookstoreDirectoryMeta';
 import {
   countBooksForPublisher,
   getPublisherMatchTerms,
@@ -158,7 +161,7 @@ function BookstoreDirectoryBlock({
           </span>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {entries.map((entry, idx) => (
             <article
               key={`${tone}-${entry.titre}-${idx}`}
@@ -178,15 +181,56 @@ function BookstoreDirectoryBlock({
                 </div>
 
                 {entry.elements && entry.elements.length > 0 ? (
-                  <ul className="mt-2.5 space-y-1.5 border-t border-[#DFD6C3]/70 pt-2.5">
-                    {entry.elements.map((shop, sIdx) => (
-                      <li
-                        key={`${shop}-${sIdx}`}
-                        className="font-serif text-xs sm:text-[13px] leading-snug text-[#2B3340]"
-                      >
-                        {shop}
-                      </li>
-                    ))}
+                  <ul className="mt-2.5 space-y-3 border-t border-[#DFD6C3]/70 pt-2.5 divide-y divide-[#DFD6C3]/50">
+                    {entry.elements.map((shopRaw, sIdx) => {
+                      const shop = parseBookstoreEntry(shopRaw, entry.titre);
+                      return (
+                        <li
+                          key={`${shopRaw}-${sIdx}`}
+                          className={sIdx > 0 ? 'pt-2.5' : ''}
+                        >
+                          <p className="font-display text-[13.5px] font-semibold leading-snug text-[#141A24]">
+                            {shop.name}
+                          </p>
+                          {shop.specialty && (
+                            <p className="mt-0.5 font-serif text-[11.5px] italic leading-snug text-[#4A5362]">
+                              {shop.specialty}
+                            </p>
+                          )}
+                          <a
+                            href={shop.mapsUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="mt-1 inline-flex items-start gap-1 font-serif text-[11.5px] leading-snug text-[#2B3340] hover:text-[#4E1D2B] underline decoration-[#C8A252]/45 underline-offset-2 transition-colors"
+                          >
+                            <span>{shop.address ?? `${entry.titre} · Voir l’adresse`}</span>
+                          </a>
+
+                          <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 font-serif text-[11px]">
+                            <a
+                              href={shop.instagramUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1 text-[#4E1D2B] hover:text-[#141A24] transition-colors"
+                            >
+                              <Instagram className="h-3 w-3 shrink-0 text-[#9E7D38]" aria-hidden="true" />
+                              <span>Instagram</span>
+                              <ArrowUpRight className="h-2.5 w-2.5 shrink-0 opacity-75" aria-hidden="true" />
+                            </a>
+                            <a
+                              href={shop.websiteUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1 text-[#152238] hover:text-[#4E1D2B] transition-colors"
+                            >
+                              <Globe className="h-3 w-3 shrink-0 text-[#9E7D38]" aria-hidden="true" />
+                              <span>{shop.hasDirectWebsite ? 'Site web' : 'Infos & site'}</span>
+                              <ArrowUpRight className="h-2.5 w-2.5 shrink-0 opacity-75" aria-hidden="true" />
+                            </a>
+                          </div>
+                        </li>
+                      );
+                    })}
                   </ul>
                 ) : (
                   entry.detail && (
@@ -376,7 +420,7 @@ export function CoulissesPage() {
   }, [dossiers, activeDossier]);
 
   const coulissesJsonLd = useMemo(() => {
-    const pageUrl = buildAbsoluteSiteUrl('coulisses.html');
+    const pageUrl = buildAbsoluteSiteUrl('coulisses');
     return {
       '@context': 'https://schema.org',
       '@graph': [
@@ -414,7 +458,7 @@ export function CoulissesPage() {
       'Coulisses du livre — Loi Lang, Focus librairie & Carte de l’édition | Pick My Next Read',
     description:
       'Comprenez la loi Lang et le prix unique du livre, explorez l’annuaire des librairies spécialisées Romance/Romantasy et Imaginaire, et découvrez qui possède quoi dans l’édition française.',
-    path: 'coulisses.html',
+    path: 'coulisses',
     type: 'article',
     jsonLd: coulissesJsonLd,
   });
@@ -762,9 +806,10 @@ export function CoulissesPage() {
           {/* Dossier Selector Tabs — strictly NO numbering ("Dossier 1/2/3") */}
           {dossiers.length > 0 && (
             <div
+              id="coulisses-guides-sommaire"
               role="tablist"
               aria-label="Choisir un sujet des Coulisses du livre"
-              className="mt-7 grid grid-cols-1 md:grid-cols-3 gap-3"
+              className="mt-7 grid grid-cols-1 md:grid-cols-3 gap-3 scroll-mt-24"
             >
               {dossiers.map((dossier) => {
                 const isActive = dossier.id === activeDossier?.id;
@@ -919,7 +964,7 @@ export function CoulissesPage() {
 
             <CrownFolioDivider tone="burgundy" className="pt-4" />
 
-            {/* Previous / Next Subject Navigation (no numbering) */}
+            {/* Previous / Next Subject Navigation (balanced left & right) */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {prevDossier ? (
                 <button
@@ -936,10 +981,29 @@ export function CoulissesPage() {
                   </span>
                 </button>
               ) : (
-                <div className="hidden sm:block" />
+                <button
+                  type="button"
+                  onClick={() => {
+                    const summaryEl = document.getElementById('coulisses-guides-sommaire');
+                    if (summaryEl) {
+                      summaryEl.scrollIntoView({behavior: 'smooth', block: 'center'});
+                    } else {
+                      window.scrollTo({top: 0, behavior: 'smooth'});
+                    }
+                  }}
+                  className="flex flex-col items-start rounded-[16px] border border-[#DFD6C3] bg-[#FCFBF7] p-5 text-left hover:border-[#C8A252] transition-colors cursor-pointer"
+                >
+                  <span className="inline-flex items-center gap-1.5 font-serif text-xs italic text-[#7A6B4F]">
+                    <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span>Sommaire des dossiers</span>
+                  </span>
+                  <span className="mt-1.5 font-display text-lg font-semibold text-[#141A24]">
+                    Retour au sommaire des guides
+                  </span>
+                </button>
               )}
 
-              {nextDossier && (
+              {nextDossier ? (
                 <button
                   type="button"
                   onClick={() => handleSelectDossier(nextDossier.id)}
@@ -951,6 +1015,27 @@ export function CoulissesPage() {
                   </span>
                   <span className="mt-1.5 font-display text-lg font-semibold text-[#141A24]">
                     {nextDossier.titre}
+                  </span>
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => {
+                    const summaryEl = document.getElementById('coulisses-guides-sommaire');
+                    if (summaryEl) {
+                      summaryEl.scrollIntoView({behavior: 'smooth', block: 'center'});
+                    } else {
+                      window.scrollTo({top: 0, behavior: 'smooth'});
+                    }
+                  }}
+                  className="flex flex-col items-end rounded-[16px] border border-[#DFD6C3] bg-[#FCFBF7] p-5 text-right hover:border-[#C8A252] transition-colors cursor-pointer"
+                >
+                  <span className="inline-flex items-center gap-1.5 font-serif text-xs italic text-[#7A6B4F]">
+                    <span>Sommaire des dossiers</span>
+                    <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+                  </span>
+                  <span className="mt-1.5 font-display text-lg font-semibold text-[#141A24]">
+                    Retour au sommaire des guides
                   </span>
                 </button>
               )}

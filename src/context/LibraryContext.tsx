@@ -97,7 +97,11 @@ export function LibraryProvider({children}: {children: React.ReactNode}) {
   useEffect(() => {
     let active = true;
 
-    fetch('./data/bibliotheque.json', {cache: 'no-store'})
+    const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+      ? import.meta.env.BASE_URL
+      : `${import.meta.env.BASE_URL}/`;
+
+    fetch(`${baseUrl}data/bibliotheque.json`, {cache: 'no-store'})
       .then((res) => (res.ok ? res.json() : null))
       .then((json) => {
         if (!active || !json) return;

@@ -54,15 +54,15 @@ function generateSitemap() {
 
   const todayIso = new Date().toISOString().slice(0, 10);
 
-  // Pages principales accessibles en HTTP 200 sur GitHub Pages (sans fragment #)
+  // URLs HTML5 propres (sans fragment # ni extension .html)
   const staticPages = [
     {path: '', changefreq: 'weekly', priority: '1.0', lastmod: todayIso},
-    {path: 'catalogue.html', changefreq: 'weekly', priority: '0.9', lastmod: todayIso},
-    {path: 'nouveautes.html', changefreq: 'weekly', priority: '0.8', lastmod: todayIso},
-    {path: 'grimoire.html', changefreq: 'monthly', priority: '0.8', lastmod: todayIso},
-    {path: 'editeurs.html', changefreq: 'monthly', priority: '0.8', lastmod: todayIso},
-    {path: 'coulisses.html', changefreq: 'monthly', priority: '0.8', lastmod: todayIso},
-    {path: 'a-propos.html', changefreq: 'monthly', priority: '0.6', lastmod: todayIso},
+    {path: 'catalogue', changefreq: 'weekly', priority: '0.9', lastmod: todayIso},
+    {path: 'nouveautes', changefreq: 'weekly', priority: '0.8', lastmod: todayIso},
+    {path: 'grimoire', changefreq: 'monthly', priority: '0.8', lastmod: todayIso},
+    {path: 'editeurs', changefreq: 'monthly', priority: '0.8', lastmod: todayIso},
+    {path: 'coulisses', changefreq: 'monthly', priority: '0.8', lastmod: todayIso},
+    {path: 'a-propos', changefreq: 'monthly', priority: '0.6', lastmod: todayIso},
   ];
 
   const entries = staticPages.map((page) =>
@@ -89,7 +89,7 @@ function generateSitemap() {
 
     entries.push(
       buildUrlEntry({
-        loc: `${SITE_URL}livre.html?id=${encodeURIComponent(id)}`,
+        loc: `${SITE_URL}livre/${encodeURIComponent(id)}`,
         lastmod,
         changefreq: 'monthly',
         priority: '0.7',
@@ -110,7 +110,7 @@ function generateSitemap() {
   fs.writeFileSync(SITEMAP_OUTPUT_PATH, xml, 'utf8');
 
   console.log(
-    `[sitemap] public/sitemap.xml généré avec succès (${staticPages.length} pages principales + ${bookCount} fiches livres = ${entries.length} URLs).`,
+    `[sitemap] public/sitemap.xml généré avec succès (${staticPages.length} pages principales + ${bookCount} fiches livres = ${entries.length} URLs propres HTML5).`,
   );
 }
 

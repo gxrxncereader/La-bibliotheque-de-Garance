@@ -1,6 +1,7 @@
 import React, {useMemo, useState} from 'react';
 import {ArrowRight, BookMarked, BookOpen, Feather, Search, Sparkles} from 'lucide-react';
 import {BookCard} from '../components/BookCard';
+import {BookCover} from '../components/BookCover';
 import {WaxSealHeartIcon} from '../components/WaxSealBadge';
 import {
   CrownFolioDivider,
@@ -109,7 +110,7 @@ export function HomePage() {
     title:
       'Pick My Next Read — Trouvez votre prochaine lecture Fantasy & Romantasy par tropes et ambiances',
     description:
-      'Trouvez votre prochaine lecture Fantasy, Romantasy, Young Adult et imaginaire francophone en filtrant plus de 1 100 romans par tropes, créatures et ambiances.',
+      'Trouvez votre prochaine lecture Fantasy, Romantasy, Young Adult et imaginaire francophone en filtrant plus de 1 300 romans par tropes, créatures et ambiances.',
     path: '',
   });
 
@@ -117,6 +118,27 @@ export function HomePage() {
     () => data.livres.filter((l) => l.coupDeCoeur),
     [data.livres],
   );
+
+  const recentFavoriteMosaic = useMemo(() => {
+    const sortedFavorites = [...favoriteBooks].sort((a, b) =>
+      (b.dateAjout || '').localeCompare(a.dateAjout || ''),
+    );
+    if (sortedFavorites.length >= 3) {
+      return sortedFavorites.slice(0, 3);
+    }
+    const chosenIds = new Set(sortedFavorites.map((b) => b.id));
+    const fallback = data.livres.filter((b) => !chosenIds.has(b.id));
+    return [...sortedFavorites, ...fallback].slice(0, 3);
+  }, [favoriteBooks, data.livres]);
+
+  const catalogStatLabel = useMemo(() => {
+    const total = data.livres.length;
+    if (total >= 100) {
+      const floored = Math.floor(total / 100) * 100;
+      return `+ de ${floored.toLocaleString('fr-FR')} romans référencés`;
+    }
+    return `${total.toLocaleString('fr-FR')} ${total > 1 ? 'romans référencés' : 'roman référencé'}`;
+  }, [data.livres.length]);
 
   const francophoneCount = useMemo(
     () => data.livres.filter((l) => l.fantasyFrancophone).length,
@@ -133,10 +155,40 @@ export function HomePage() {
     return (selected.length > 0 ? selected : data.livres).slice(0, 5);
   }, [data.livres]);
 
+  // Diversify the 5 homepage "Derniers ajouts": max 1 book per saga AND per author
   const latestBooks = useMemo(() => {
-    return [...data.livres]
-      .sort((a, b) => (b.dateAjout || '').localeCompare(a.dateAjout || ''))
-      .slice(0, 5);
+    const sorted = [...data.livres].sort((a, b) =>
+      (b.dateAjout || '').localeCompare(a.dateAjout || ''),
+    );
+    const picked: typeof sorted = [];
+    const seenAuthors = new Set<string>();
+    const seenSeries = new Set<string>();
+
+    for (const livre of sorted) {
+      if (picked.length >= 5) break;
+      const authorKey = normalizeText(livre.auteur || '');
+      const serieKey = normalizeText(livre.infosComplementaires?.serie || '');
+
+      if (authorKey && seenAuthors.has(authorKey)) continue;
+      if (serieKey && seenSeries.has(serieKey)) continue;
+
+      picked.push(livre);
+      if (authorKey) seenAuthors.add(authorKey);
+      if (serieKey) seenSeries.add(serieKey);
+    }
+
+    if (picked.length < 5) {
+      const pickedIds = new Set(picked.map((b) => b.id));
+      for (const livre of sorted) {
+        if (picked.length >= 5) break;
+        if (!pickedIds.has(livre.id)) {
+          picked.push(livre);
+          pickedIds.add(livre.id);
+        }
+      }
+    }
+
+    return picked;
   }, [data.livres]);
 
   const countBy = useMemo(() => {
@@ -650,52 +702,84 @@ export function HomePage() {
             </div>
 
             {/* Midnight Blue & Brass Instagram Companion Card */}
-            <div className="lg:col-span-4 folio-frame-dark bg-[#0D1626] p-7 sm:p-9 flex flex-col justify-between text-[#F8F5EE]">
+            <div className="lg:col-span-4 folio-frame-dark bg-[#0D1626] p-7 sm:p-8 flex flex-col justify-between text-[#F8F5EE]">
               <div>
-                <p className="font-serif text-xs italic tracking-[0.14em] text-[#DFC07A]">
-                  Carnet de lectures
-                </p>
-                <h3 className="mt-1.5 font-display text-2xl font-semibold text-[#F8F5EE]">
+                <div className="flex items-center justify-between gap-3">
+                  <p className="font-serif text-xs italic tracking-[0.14em] text-[#DFC07A]">
+                    Carnet de lectures
+                  </p>
+                  <svg
+                    viewBox="0 0 36 36"
+                    fill="none"
+                    className="h-8 w-8 shrink-0"
+                    aria-hidden="true"
+                  >
+                    <rect
+                      x="3"
+                      y="3"
+                      width="30"
+                      height="30"
+                      rx="8"
+                      stroke="#DFC07A"
+                      strokeWidth="1.25"
+                      fill="#152238"
+                    />
+                    <circle cx="18" cy="18" r="6.5" stroke="#DFC07A" strokeWidth="1.2" />
+                    <circle cx="25.5" cy="10.5" r="1.4" fill="#DFC07A" />
+                  </svg>
+                </div>
+
+                <h3 className="mt-1 font-display text-2xl font-semibold text-[#F8F5EE]">
                   Suivre sur <span className="italic font-normal text-[#DFC07A]">Instagram</span>
                 </h3>
-                <p className="mt-4 font-serif text-sm leading-relaxed text-[#EAE3D2]/85">
+                <p className="mt-3 font-serif text-sm leading-relaxed text-[#EAE3D2]/85">
                   Retrouvez les lectures en cours, les coups de cœur fantasy et les
                   chroniques littéraires au fil des saisons.
                 </p>
               </div>
 
-              <div className="my-7 flex items-center justify-center">
-                <svg
-                  viewBox="0 0 180 86"
-                  fill="none"
-                  className="w-44 h-auto"
-                  aria-hidden="true"
-                >
-                  <path d="M12 43H54M126 43H168" stroke="#C8A252" strokeOpacity="0.6" strokeWidth="0.9" />
-                  <rect
-                    x="60"
-                    y="13"
-                    width="60"
-                    height="60"
-                    rx="14"
-                    stroke="#DFC07A"
-                    strokeWidth="1.25"
-                    fill="#152238"
-                    fillOpacity="0.8"
-                  />
-                  <rect
-                    x="65"
-                    y="18"
-                    width="50"
-                    height="50"
-                    rx="10"
-                    stroke="#C8A252"
-                    strokeOpacity="0.45"
-                    strokeWidth="0.75"
-                  />
-                  <circle cx="90" cy="43" r="13" stroke="#DFC07A" strokeWidth="1.25" />
-                  <circle cx="105" cy="28" r="2.2" fill="#DFC07A" />
-                </svg>
+              {/* Mini-mosaic of 3 recent favorite covers + dynamic catalog stat */}
+              <div className="my-5 space-y-4">
+                {recentFavoriteMosaic.length > 0 && (
+                  <div>
+                    <p className="mb-2.5 flex items-center gap-1.5 font-serif text-[11px] italic tracking-[0.06em] text-[#DFC07A]/90">
+                      <WaxSealHeartIcon className="h-3.5 w-3.5 shrink-0" />
+                      <span>Coups de cœur récents</span>
+                    </p>
+                    <div className="grid grid-cols-3 gap-2.5">
+                      {recentFavoriteMosaic.map((livre) => (
+                        <a
+                          key={livre.id}
+                          href={hrefFor('livre', livre.id)}
+                          onClick={(e) => {
+                            e.preventDefault();
+                            openBook(livre.id);
+                          }}
+                          title={`Découvrir ${livre.titre}`}
+                          className="group block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C8A252]"
+                        >
+                          <div className="overflow-hidden rounded-[6px] border border-[#C8A252]/45 bg-[#152238] shadow-[0_10px_20px_-10px_rgba(0,0,0,0.65)] transition-transform duration-200 group-hover:-translate-y-1">
+                            <BookCover
+                              livre={livre}
+                              size="sm"
+                              showWaxSeal={false}
+                              className="border-0 rounded-none"
+                            />
+                          </div>
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                <div className="flex items-center justify-between gap-2 border-y border-[#C8A252]/25 py-2.5 font-serif text-xs text-[#EAE3D2]/90">
+                  <span className="inline-flex items-center gap-1.5">
+                    <BookOpen className="h-3.5 w-3.5 text-[#DFC07A]" aria-hidden="true" />
+                    <span className="tabular-nums font-medium text-[#F8F5EE]">
+                      {catalogStatLabel}
+                    </span>
+                  </span>
+                </div>
               </div>
 
               <div>

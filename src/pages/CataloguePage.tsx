@@ -84,8 +84,8 @@ export function CataloguePage() {
     title:
       'Catalogue de romans Fantasy & Romantasy — Filtrer par tropes, créatures et ambiances | Pick My Next Read',
     description:
-      'Explorez et filtrez plus de 1 100 romans Fantasy, Romantasy, Dark Fantasy et Young Adult par tropes, créatures, géographies, ambiances et niveau spicy.',
-    path: 'catalogue.html',
+      'Explorez et filtrez plus de 1 300 romans Fantasy, Romantasy, Dark Fantasy et Young Adult par tropes, créatures, géographies, ambiances et niveau spicy.',
+    path: 'catalogue',
   });
 
   const resolvePreset = (preset?: Partial<CatalogueFilters>): CatalogueFilters => {

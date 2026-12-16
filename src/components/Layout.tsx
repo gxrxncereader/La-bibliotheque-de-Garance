@@ -1,4 +1,4 @@
-import React, {useState} from 'react';
+import React, {useEffect, useState} from 'react';
 import {Menu, X} from 'lucide-react';
 import {useLibrary} from '../context/LibraryContext';
 import {useRouter} from '../context/RouterContext';
@@ -21,6 +21,19 @@ export function Layout({children}: {children: React.ReactNode}) {
   const {data} = useLibrary();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
+  useEffect(() => {
+    setMobileMenuOpen(false);
+  }, [route.page, route.bookId]);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setMobileMenuOpen(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [mobileMenuOpen]);
+
   const handleNav = (e: React.MouseEvent, page: PageId) => {
     e.preventDefault();
     setMobileMenuOpen(false);
@@ -29,9 +42,9 @@ export function Layout({children}: {children: React.ReactNode}) {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F8F5EE] text-[#141A24]">
-      {/* Clean Editorial Top Bar in Midnight Blue & Aged Brass (Administration moved to footer) */}
+      {/* Clean Editorial Top Bar in Midnight Blue & Aged Brass */}
       <header className="sticky top-0 z-40 border-b border-[#C8A252]/35 bg-[#0D1626]/95 backdrop-blur-md">
-        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 sm:gap-8 px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 lg:gap-6 px-4 sm:px-6 lg:px-8">
           {/* Brand Wordmark */}
           <a
             href={hrefFor('accueil')}
@@ -41,10 +54,10 @@ export function Layout({children}: {children: React.ReactNode}) {
             Pick My <span className="italic font-normal text-[#DFC07A]">Next Read</span>
           </a>
 
-          {/* Primary Navigation Links */}
+          {/* Primary Desktop Navigation (7 links on lg+ so nothing ever overflows on tablet) */}
           <nav
             aria-label="Navigation principale"
-            className="hidden md:flex items-center md:gap-4 lg:gap-7"
+            className="hidden lg:flex items-center lg:gap-5 xl:gap-7"
           >
             {NAV_ITEMS.map((item) => {
               const isActive =
@@ -56,7 +69,7 @@ export function Layout({children}: {children: React.ReactNode}) {
                   href={hrefFor(item.id)}
                   onClick={(e) => handleNav(e, item.id)}
                   aria-current={isActive ? 'page' : undefined}
-                  className={`relative py-1 font-serif text-[13px] lg:text-sm tracking-wide transition-colors whitespace-nowrap shrink-0 ${
+                  className={`relative py-1 font-serif text-[13.5px] xl:text-sm tracking-wide transition-colors whitespace-nowrap shrink-0 ${
                     isActive
                       ? 'text-[#DFC07A]'
                       : 'text-[#EAE3D2]/85 hover:text-[#F8F5EE]'
@@ -74,44 +87,65 @@ export function Layout({children}: {children: React.ReactNode}) {
             })}
           </nav>
 
-          {/* Mobile Menu Toggle */}
+          {/* Mobile & Tablet Hamburger Menu Toggle */}
           <button
             type="button"
             onClick={() => setMobileMenuOpen((v) => !v)}
             aria-expanded={mobileMenuOpen}
+            aria-controls="mobile-navigation-drawer"
             aria-label={mobileMenuOpen ? 'Fermer le menu' : 'Ouvrir le menu'}
-            className="inline-flex md:hidden h-11 w-11 items-center justify-center rounded-[2px] border border-[#C8A252]/45 text-[#F8F5EE] hover:bg-[#152238] transition-colors"
+            className="inline-flex lg:hidden h-11 items-center gap-2 rounded-[6px] border border-[#C8A252]/45 bg-[#152238]/60 px-3 text-[#F8F5EE] hover:border-[#DFC07A] hover:bg-[#152238] transition-colors cursor-pointer"
           >
+            <span className="hidden sm:inline font-serif text-xs tracking-wide text-[#EAE3D2]">
+              {mobileMenuOpen ? 'Fermer' : 'Menu'}
+            </span>
             {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
         </div>
 
-        {/* Mobile Navigation Drawer */}
+        {/* Airy Mobile & Tablet Navigation Drawer */}
         {mobileMenuOpen && (
-          <nav
-            aria-label="Navigation mobile"
-            className="md:hidden border-t border-[#C8A252]/25 bg-[#0D1626] px-4 py-4 space-y-1"
-          >
-            {NAV_ITEMS.map((item) => {
-              const isActive =
-                route.page === item.id ||
-                (item.id === 'catalogue' && route.page === 'livre');
-              return (
-                <a
-                  key={item.id}
-                  href={hrefFor(item.id)}
-                  onClick={(e) => handleNav(e, item.id)}
-                  className={`flex min-h-[44px] items-center px-3 font-serif text-base transition-colors ${
-                    isActive
-                      ? 'bg-[#152238] text-[#DFC07A] border border-[#C8A252]/35'
-                      : 'text-[#EAE3D2] hover:bg-[#152238]/70'
-                  }`}
-                >
-                  {item.label}
-                </a>
-              );
-            })}
-          </nav>
+          <>
+            <div
+              aria-hidden="true"
+              onClick={() => setMobileMenuOpen(false)}
+              className="fixed inset-x-0 top-16 bottom-0 z-30 bg-[#09101D]/65 backdrop-blur-[2px] lg:hidden"
+            />
+            <nav
+              id="mobile-navigation-drawer"
+              aria-label="Navigation mobile et tablette"
+              className="relative z-40 lg:hidden border-t border-[#C8A252]/30 bg-[#0D1626] px-5 sm:px-8 py-5 shadow-[0_24px_48px_-16px_rgba(9,16,29,0.75)]"
+            >
+              <div className="mx-auto max-w-xl grid grid-cols-1 sm:grid-cols-2 gap-2">
+                {NAV_ITEMS.map((item) => {
+                  const isActive =
+                    route.page === item.id ||
+                    (item.id === 'catalogue' && route.page === 'livre');
+                  return (
+                    <a
+                      key={item.id}
+                      href={hrefFor(item.id)}
+                      onClick={(e) => handleNav(e, item.id)}
+                      aria-current={isActive ? 'page' : undefined}
+                      className={`flex min-h-[46px] items-center justify-between rounded-[8px] px-4 font-serif text-[15px] transition-colors ${
+                        isActive
+                          ? 'bg-[#152238] text-[#DFC07A] border border-[#C8A252]/45 font-medium'
+                          : 'border border-transparent text-[#EAE3D2] hover:bg-[#152238]/75 hover:text-[#F8F5EE]'
+                      }`}
+                    >
+                      <span>{item.label}</span>
+                      {isActive && (
+                        <span
+                          aria-hidden="true"
+                          className="h-1.5 w-1.5 rotate-45 bg-[#C8A252]"
+                        />
+                      )}
+                    </a>
+                  );
+                })}
+              </div>
+            </nav>
+          </>
         )}
       </header>
 
@@ -178,7 +212,7 @@ export function Layout({children}: {children: React.ReactNode}) {
             <p>© {new Date().getFullYear()} Pick My Next Read</p>
             <div className="flex items-center gap-4">
               <span className="tabular-nums">
-                {data.livres.length}{' '}
+                {data.livres.length.toLocaleString('fr-FR')}{' '}
                 {data.livres.length > 1 ? 'ouvrages répertoriés' : 'ouvrage répertorié'}
               </span>
             </div>

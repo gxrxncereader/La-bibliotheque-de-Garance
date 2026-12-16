@@ -30622,13 +30622,10 @@
         "Young Adult"
       ],
       "tropes": [
-        "Found Family",
-        "Slow Burn",
-        "Enemies to Lovers"
+        "Found Family"
       ],
       "ambiances": [
         "Gothique",
-        "Automnale",
         "Épique"
       ],
       "geographie": [
@@ -30930,14 +30927,12 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
         "Morally Grey",
         "Forbidden Love",
         "Soulmates"
       ],
       "ambiances": [
         "Féerique",
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -30976,14 +30971,11 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
-        "Slow Burn",
         "Forced Proximity",
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
-        "Automnale"
+        "Gothique"
       ],
       "geographie": [],
       "creatures": [
@@ -31028,7 +31020,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -31066,14 +31057,11 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
         "Second Chance",
-        "Slow Burn",
         "Morally Grey",
         "Forbidden Love"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -31154,9 +31142,7 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
         "Arranged Marriage",
-        "Slow Burn",
         "Morally Grey"
       ],
       "ambiances": [
@@ -31242,8 +31228,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
-        "Automnale"
+        "Gothique"
       ],
       "geographie": [],
       "creatures": [
@@ -31409,7 +31394,6 @@
         "Adulte"
       ],
       "tropes": [
-        "Slow Burn",
         "Forbidden Love",
         "Found Family"
       ],
@@ -31453,8 +31437,7 @@
       ],
       "tropes": [
         "Morally Grey",
-        "Forbidden Love",
-        "Enemies to Lovers"
+        "Forbidden Love"
       ],
       "ambiances": [
         "Épique"
@@ -31497,8 +31480,7 @@
       ],
       "tropes": [
         "Morally Grey",
-        "Forbidden Love",
-        "Enemies to Lovers"
+        "Forbidden Love"
       ],
       "ambiances": [
         "Épique"
@@ -31765,7 +31747,6 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
         "Grumpy / Sunshine",
         "Slow Burn",
         "Forced Proximity",
@@ -31774,8 +31755,7 @@
       "ambiances": [
         "Cozy",
         "Humoristique",
-        "Féerique",
-        "Automnale"
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [
@@ -31912,7 +31892,7 @@
         "anneeParution": "2026"
       },
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -31938,7 +31918,6 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -31978,13 +31957,9 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
-        "Morally Grey",
-        "Slow Burn",
-        "Forced Proximity"
+        "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -32024,13 +31999,9 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
-        "Morally Grey",
-        "Slow Burn",
-        "Forced Proximity"
+        "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -32114,7 +32085,6 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
         "Slow Burn",
         "Found Family",
         "Forbidden Love"
@@ -32158,8 +32128,6 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
-        "Slow Burn",
         "Found Family",
         "Forbidden Love"
       ],
@@ -32253,7 +32221,6 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -32298,7 +32265,6 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -32338,11 +32304,9 @@
       ],
       "tropes": [
         "Enemies to Lovers",
-        "Morally Grey",
-        "Slow Burn"
+        "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -32381,12 +32345,9 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
-        "Morally Grey",
-        "Slow Burn"
+        "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -32425,12 +32386,10 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
         "Morally Grey",
         "Second Chance"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -32517,10 +32476,7 @@
         "Morally Grey",
         "Forbidden Love"
       ],
-      "ambiances": [
-        "Gothique",
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages",
@@ -32563,8 +32519,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Maritime",
-        "Gothique"
+        "Maritime"
       ],
       "geographie": [],
       "creatures": [
@@ -32607,7 +32562,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -32727,7 +32681,6 @@
       ],
       "tropes": [
         "Found Family",
-        "Slow Burn",
         "Forbidden Love"
       ],
       "ambiances": [
@@ -32775,8 +32728,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Féerique",
-        "Gothique"
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [
@@ -32813,14 +32765,11 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
-        "Slow Burn",
         "Morally Grey",
         "Found Family"
       ],
       "ambiances": [
-        "Féerique",
-        "Gothique"
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [
@@ -32942,7 +32891,6 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
         "Forbidden Love",
         "Found Family"
       ],
@@ -33069,8 +33017,6 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
-        "Slow Burn",
         "Forbidden Love",
         "Forced Proximity"
       ],
@@ -33121,7 +33067,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Féerique"
       ],
       "geographie": [],
@@ -33159,7 +33104,6 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
         "Forced Proximity",
         "Forbidden Love",
         "Arranged Marriage",
@@ -33167,7 +33111,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Féerique"
       ],
       "geographie": [],
@@ -33210,7 +33153,6 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Automnale",
         "Épique"
       ],
       "geographie": [],
@@ -33228,7 +33170,7 @@
       "serie": "Les Flammes de la révolte",
       "tome": 1,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -33248,11 +33190,9 @@
       ],
       "tropes": [
         "Arranged Marriage",
-        "Morally Grey",
-        "Slow Burn"
+        "Morally Grey"
       ],
       "ambiances": [
-        "Automnale",
         "Épique"
       ],
       "geographie": [],
@@ -33270,7 +33210,7 @@
       "serie": "Les Flammes de la révolte",
       "tome": 2,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -33311,7 +33251,7 @@
       "serie": "La Pierre des Rois",
       "tome": 1,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -33330,10 +33270,8 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
         "Second Chance",
-        "Forced Proximity",
-        "Slow Burn"
+        "Forced Proximity"
       ],
       "ambiances": [
         "Épique"
@@ -33353,7 +33291,7 @@
       "serie": "La Pierre des Rois",
       "tome": 2,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -33484,7 +33422,7 @@
       "serie": "Le Royaume des Brumes",
       "tome": 1,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -33546,9 +33484,7 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
-        "Forbidden Love",
-        "Slow Burn"
+        "Forbidden Love"
       ],
       "ambiances": [
         "Maritime",
@@ -33633,7 +33569,6 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
         "Forced Proximity",
         "Found Family",
         "Morally Grey"
@@ -33684,9 +33619,7 @@
         "Morally Grey",
         "Slow Burn"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Faes & Fées",
@@ -33728,10 +33661,7 @@
         "Forbidden Love",
         "Morally Grey"
       ],
-      "ambiances": [
-        "Gothique",
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages",
@@ -33774,8 +33704,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Féerique",
-        "Gothique"
+        "Féerique"
       ],
       "geographie": [
         "Celte & Arthurienne"
@@ -33817,12 +33746,10 @@
       "tropes": [
         "Enemies to Lovers",
         "Forced Proximity",
-        "Slow Burn",
         "Morally Grey"
       ],
       "ambiances": [
-        "Féerique",
-        "Gothique"
+        "Féerique"
       ],
       "geographie": [
         "Celte & Arthurienne"
@@ -33861,14 +33788,11 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
         "Forced Proximity",
-        "Slow Burn",
         "Morally Grey"
       ],
       "ambiances": [
-        "Féerique",
-        "Gothique"
+        "Féerique"
       ],
       "geographie": [
         "Celte & Arthurienne"
@@ -33930,7 +33854,7 @@
       "serie": "L'Écho des promesses",
       "tome": 1,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -33954,7 +33878,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Hivernale",
         "Épique"
       ],
       "geographie": [],
@@ -33972,7 +33895,7 @@
       "serie": "L'Écho des promesses",
       "tome": 2,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -34040,7 +33963,6 @@
       ],
       "tropes": [
         "Grumpy / Sunshine",
-        "Slow Burn",
         "Morally Grey",
         "Found Family"
       ],
@@ -34085,7 +34007,6 @@
       ],
       "tropes": [
         "Grumpy / Sunshine",
-        "Slow Burn",
         "Morally Grey",
         "Found Family"
       ],
@@ -34130,14 +34051,12 @@
       "tropes": [
         "Réécriture de conte",
         "Forced Proximity",
-        "Enemies to Lovers",
         "Grumpy / Sunshine"
       ],
       "ambiances": [
         "Gothique",
         "Botanique",
-        "Féerique",
-        "Automnale"
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [
@@ -34178,15 +34097,12 @@
       ],
       "tropes": [
         "Réécriture de conte",
-        "Forced Proximity",
-        "Enemies to Lovers",
         "Grumpy / Sunshine"
       ],
       "ambiances": [
         "Gothique",
         "Botanique",
-        "Féerique",
-        "Automnale"
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [
@@ -34272,7 +34188,6 @@
         "Adulte"
       ],
       "tropes": [
-        "Enemies to Lovers",
         "Forced Proximity",
         "Fake Dating",
         "Slow Burn",
@@ -34321,7 +34236,6 @@
       ],
       "tropes": [
         "Forced Proximity",
-        "Slow Burn",
         "Forbidden Love"
       ],
       "ambiances": [
@@ -34341,7 +34255,7 @@
       "serie": "Le Royaume du Nord",
       "tome": 3.5,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
@@ -34382,7 +34296,7 @@
       "serie": "La Passeuse de mots",
       "tome": 1,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -34424,7 +34338,7 @@
       "serie": "La Passeuse de mots",
       "tome": 2,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -34467,7 +34381,7 @@
       "serie": "La Passeuse de mots",
       "tome": 3,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -34486,8 +34400,7 @@
         "Young Adult"
       ],
       "tropes": [
-        "Found Family",
-        "Slow Burn"
+        "Found Family"
       ],
       "ambiances": [
         "Épique",
@@ -34508,7 +34421,7 @@
       "serie": "La Passeuse de mots",
       "tome": 4,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -34548,7 +34461,7 @@
       "serie": "La Passeuse de mots",
       "tome": 0,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -34591,7 +34504,7 @@
       "serie": "Fleurs d'Oko",
       "tome": 1,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -34634,7 +34547,7 @@
       "serie": "Fleurs d'Oko",
       "tome": 2,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "fleur"
@@ -34675,7 +34588,7 @@
       "serie": "Allunia",
       "tome": 1,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
@@ -34716,7 +34629,7 @@
       "serie": "Allunia",
       "tome": 2,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -34741,8 +34654,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Épique",
-        "Automnale"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -34759,7 +34671,7 @@
       "serie": "Elles et le Feu",
       "tome": 2,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
@@ -34800,7 +34712,7 @@
       "serie": "Le Tribut des dieux",
       "tome": 1,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
@@ -34842,7 +34754,7 @@
       "serie": "Le Tribut des dieux",
       "tome": 2,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -34883,7 +34795,7 @@
       "serie": "La Ville sans vent",
       "tome": 1,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "cle"
@@ -34925,7 +34837,7 @@
       "serie": "La Ville sans vent",
       "tome": 2,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
@@ -34965,7 +34877,7 @@
       "serie": "Aether Dreams",
       "tome": 1,
       "coupDeCoeur": false,
-      "fantasyFrancophone": false,
+      "fantasyFrancophone": true,
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"

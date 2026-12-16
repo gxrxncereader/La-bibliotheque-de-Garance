@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "misAJourLe": "2026-12-15",
+  "misAJourLe": "2026-12-16",
   "taxonomie": {
     "genres": [
       "High Fantasy",
@@ -57124,6 +57124,1325 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
+    },
+    {
+      "id": "monstres-capitaines-tome-1-le-lien-d-eapsou",
+      "titre": "Monstres capitaines, tome 1 : Le Lien d'Eapsou",
+      "auteur": "Fanny Anthony",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/53/29/78/53297884-4b4b-d767-1703-1fb13ecfff39/9782383496793.jpg/600x900bb.jpg",
+      "resume": "Dans un monde où les divinités de l'eau, du feu et de l'électricité sont vénérées, seuls certains élus sont touchés par le Lien d'Eapsou. Choisis par des créatures marines, ils deviennent Monstres Capitaines et sont les seuls capables d'affronter la mer.\n\nLeah et Lieven, élevés chacun sur un continent différent, se lient tous les deux à un légendaire dragon de l'eau, créature aussi crainte que détestée. Une telle union n'avait pas existé depuis le premier Lien, forgé par Eapsou, le dieu des Mers, pour punir les hommes de leur brutalité. Projetés dans un univers inconnu, fait de complots, de trahisons et de terribles dangers, ces deux jeunes Monstres Capitaines que tout oppose doivent accepter un don aussi puissant que menaçant. Alors que Leah recherche le sanctuaire protecteur des dragons de l'eau avec son équipage, Lieven tente de survivre au Lien, le confrontant à une nouvelle vision du monde. Commence alors une quête sous tension pour faire éclater la vérité et s'opposer à l'ordre des Monstres Capitaines, dominé par le sanglant Xalili et sa horde de kelpies. Celui-ci est prêt à sacrifier dragons et Capitaines pour imposer sa loi sur les mers...",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dragons",
+        "Monstres",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Monstres capitaines",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782383496786"
+      },
+      "serie": "Monstres capitaines",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "la-reine-du-feu-tome-1-la-flamme-des-dragons",
+      "titre": "La Reine du feu, tome 1 : La Flamme des dragons",
+      "auteur": "Olivia Rose Darling",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c1/08/30/c1083044-3daf-8e8f-7214-62cb106b1c2c/9782385661922.jpg/600x900bb.jpg",
+      "resume": "LA VENGEANCE EST UNE PROMESSE SIGNÉE DANS LE SANG.\n\nElowen Atarah, princesse d'Imirath, était autrefois aimée, choyée et épanouie. Jusqu'à ce que son père la trahisse, l'emprisonne dans les donjons du palais et lui dérobe ses dragons.\n\nDes années plus tard, après avoir réussi à s'enfuir, elle n'a qu'une idée en tête : récupérer les créatures féroces qu'elle a perdues et se venger des violences qu'elle a subies. Qui de mieux pour l'aider que l'homme le plus redouté de tous les royaumes de Ravaryn ?\n\nCayden Veles, commandant de l'armée de Vareveth, lui propose un marché dont elle rêve depuis son exil : il l'aidera à libérer ses dragons à condition qu'elle s'engage avec lui dans la guerre contre Imirath. Et même s'il l'insupporte comme aucun autre et qu'elle n'a aucune confiance en lui, rien n'unit plus deux alliés réticents qu'un ennemi commun mortel...",
+      "editeur": "Roncière",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dragons"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Reine du feu",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782385661922"
+      },
+      "serie": "La Reine du feu",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "la-reine-du-feu-tome-2-la-colere-des-dragons",
+      "titre": "La Reine du feu, tome 2 : La Colère des dragons",
+      "auteur": "Olivia Rose Darling",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4f/dd/67/4fdd67f1-e1a6-c11e-e546-b5b329a948d2/9782385663391.jpg/600x900bb.jpg",
+      "resume": "POUR ASSOUVIR LEUR VENGEANCE, IL FAUDRA RÉGNER PAR LE FEU ET LE SANG.\n\nDe nouveau réunie avec ses dragons, Elowen se prépare à affronter son royaume natal, qui hante ses souvenirs d'enfance, aux côtés de celui qui l'a trahie. Même si leur mariage est primordial pour leur alliance contre Imirath, elle ne peut pardonner à son mari.\n\nDésormais roi de Vareveth, Cayden est prêt à tout pour prouver à son épouse que son amour est véritable. Rien n'est plus important pour lui qu'Elowen et la quête de vengeance qu'ils partagent. Ils feront payer Garrick Atarah pour ses crimes.\n\nLa guerre se profile à l'horizon, et entre diplomatie, bénédictions et prophéties, le roi et la reine de Vareveth n'envisagent qu'une seule et unique finalité : la revendication du trône d'Imirath, et la déchéance du royaume qui leur a tout pris.",
+      "editeur": "Roncière",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Second Chance",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dragons"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Reine du feu",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782385663391"
+      },
+      "serie": "La Reine du feu",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "jinx-detective-de-l-autre-monde-tome-1-enquete-et-mensonges",
+      "titre": "Jinx, détective de l'autre monde, tome 1 : Enquête et mensonges",
+      "auteur": "Heather G. Harris",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/be/33/77/be3377a4-a18c-2f54-7faf-e90520984ea3/9791038143982.jpg/600x900bb.jpg",
+      "resume": "Détecter les mensonges, on pourrait penser que c’est le don parfait pour une détective privée, mais même mes compétences bizarres risquent de ne pas suffire pour cette enquête.\n\nQuand je m’engage à retrouver une étudiante disparue, j’espère la récupérer dans un bar. Mais mon intuition me souffle que ce n’est pas une simple affaire d’universitaire fêtarde. Déjà, c’est une intello aussi sage que mère Teresa. Ensuite, je ne suis pas la seule qui la cherche ; l’implacable inspecteur Stone est également sur le coup.\n\nQuand Stone et moi sommes contraints de collaborer, il me fait basculer dans un monde magique. Un monde où mes talents dépassent de loin la simple détection de mensonges...\n\nJe dois trouver cette fille. Je dois découvrir qui a tué mes parents. Et je dois en apprendre davantage sur le séduisant, mais mystérieux Zachary Stone...",
+      "editeur": "MxM Bookmark, Moonlight",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Dragons",
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Jinx, détective de l'autre monde",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038143982"
+      },
+      "serie": "Jinx, détective de l'autre monde",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "jinx-detective-de-l-autre-monde-tome-2-la-piste-de-la-verite",
+      "titre": "Jinx, détective de l'autre monde, tome 2 : La Piste de la vérité",
+      "auteur": "Heather G. Harris",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a0/1c/d1/a01cd1ff-61f3-73fa-a35a-0df82b54ab59/9791038133914.jpg/600x900bb.jpg",
+      "resume": "Le risque quand on déterre les secrets du passé, c’est qu’on peut s’attirer quelques ennuis. Et parfois… des cadavres.\n\nEn tant que détective privée et détecteur de mensonges ambulant, les meurtres ne sont pas mon domaine de prédilection. Mais la mort de Reggie, une dryade, présente tant de similitudes avec celle de mes parents que je ne peux refuser l’affaire. Je suis si déterminée à retrouver les coupables que je serais même prête à solliciter l’aide de l’insaisissable inspecteur Stone… si seulement je savais où il est.\n\nReggie trempait dans le trafic d’une drogue létale, le Boost. Tandis que le nombre de victimes augmente, je gagne un allié inattendu bien décidé à éradiquer cette menace.\n\nMaintenant, je me retrouve avec deux meurtres à résoudre et un séduisant coéquipier sur les bras. Je dois démasquer l’assassin de Reggie, élucider la mort de mes parents et résister à Emory, le roi dragon qui ignore la signification du mot « non ».",
+      "editeur": "MxM Bookmark, Moonlight",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Dragons",
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Jinx, détective de l'autre monde",
+        "tome": "2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038133914"
+      },
+      "serie": "Jinx, détective de l'autre monde",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "jinx-detective-de-l-autre-monde-tome-3-la-malediction-des-immortels",
+      "titre": "Jinx, détective de l'autre monde, tome 3 : La Malédiction des immortels",
+      "auteur": "Heather G. Harris",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e5/af/fd/e5affd57-56ea-4185-f6fb-78bfc83e893d/9791038144019.jpg/600x900bb.jpg",
+      "resume": "Une épidémie frappe les créatures magiques, et le remède pourrait bien se trouver entre les mains de mon pire ennemi.\n\nMa meilleure amie est malade, et ce n’est pas la seule. Même les créatures immortelles tombent comme des mouches. Une mystérieuse épidémie les frappe deux par deux, à la manière d’une arche de Noé maudite. Avec Gato, nous devons identifier la source de ce fléau avant qu’il ne soit trop tard. Les parents adoptifs d’Emory font partie des victimes. Je refuse de le regarder perdre sa famille de substitution. Pas après ce que j’ai moi-même vécu.\n\nMais, pour les sauver tous, je devrai pactiser avec l’assassin de mes propres parents. Je dois trouver le responsable. Je dois trouver le remède. Et décider si je suis prête à ouvrir mon cœur à Emory. J’ignore ce qui sera le plus difficile.",
+      "editeur": "MxM Bookmark, Moonlight",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Dragons",
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Jinx, détective de l'autre monde",
+        "tome": "3",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038144019"
+      },
+      "serie": "Jinx, détective de l'autre monde",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "le-royaume-des-brumes-tome-2-les-cendres-du-corbeau",
+      "titre": "Le Royaume des Brumes, tome 2 : Les Cendres du corbeau",
+      "auteur": "Audrey Khadi",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a4/ab/99/a4ab995a-bcd2-1da4-9935-78be45956f0e/9791038137004.jpg/600x900bb.jpg",
+      "resume": "De la Terre des Brumes au royaume des Cendres, son destin est en marche.\n\nBlessée dans sa chair, incertaine dans son âme, Colombe comprend durement que la sécurité n’est qu’un sentiment illusoire, surtout dans un monde fait de mensonges, de manipulations et de pouvoirs.\n\nLa Tétrade trame quelque chose, Crow le sait mais ignore encore comment l’empêcher d’étendre ses griffes sur le territoire infernal. Alors que l’étau se resserre, il sent qu’il est temps pour lui de renouer avec ce qu’il était, afin de découvrir le dessein de l’organisation et de libérer le peuple des Brumes qui tombe peu à peu sous les attaques ennemies.\n\nTerre est en colère. Les enfants nés sur le territoire où elle règne sont menacés, enlevés et exploités à des fins funestes. Bien qu’ensommeillée par l’hiver, l’entité divine prévoit son grand réveil, son ultime éveil, et il se pourrait bien qu’une certaine Colombe ait un rôle primordial dans cela, et tant pis si elle doit y laisser ses plumes.",
+      "editeur": "MxM Bookmark, Lost Kingdom",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Le Royaume des Brumes",
+        "tome": "2",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038137004"
+      },
+      "serie": "Le Royaume des Brumes",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "le-royaume-des-brumes-tome-3-que-hurle-la-terre",
+      "titre": "Le Royaume des Brumes, tome 3 : Que hurle la terre !",
+      "auteur": "Audrey Khadi",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/08/4f/4d/084f4da5-a1b2-383b-341b-7d1c65fa60e9/9791038144644.jpg/600x900bb.jpg",
+      "resume": "Sauver les siens aura un prix... et il pourrait être plus terrible que la mort.\n\nTerre ne murmure plus, ne parle plus, aujourd’hui, elle hurle.\n\nDes paroles indistinctes qui soufflent qu’il est temps.\n\nTemps pour Colombe de découvrir son destin, de trouver son chemin et de comprendre ce qu’on attend d’elle. D’eux tous.\n\n« Ne m’entends-tu pas ? Je crie, j’agonise et je suffoque. Ne les sens-tu pas ? Ils sont terrifiés, exploités, séquestrés. Tu peux encore les sauver, tu peux tous nous sauver. Cette force en toi, tout ce que tu es, tout ce que tu as vécu t’a conduite à ce moment. Oui, Colombe de Rivon, il est grand temps que tu comprennes quelle est ta place dans ce monde, et que tu accomplisses ce pour quoi tu existes. Toutefois, le prix à payer sera bien plus élevé que n’importe quelle magie. Es-tu prête ? »",
+      "editeur": "MxM Bookmark, Lost Kingdom",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Le Royaume des Brumes",
+        "tome": "3",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038144644"
+      },
+      "serie": "Le Royaume des Brumes",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "maggie-the-undying-tome-1-this-kingdom-will-not-kill-me",
+      "titre": "Maggie the Undying, tome 1 : This Kingdom Will Not Kill Me",
+      "auteur": "Ilona Andrews",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f2/da/81/f2da81dd-50e8-b547-ce14-61b49c327840/9791038168039.jpg/600x900bb.jpg",
+      "resume": "Propulsée dans son roman préféré, elle devra en réécrire l’histoire pour espérer changer le destin de tout un royaume.\n\nLorsque Maggie se réveille nue, sale et morte de froid dans un fossé, elle comprend rapidement l’impensable : elle est à Kair Toren, une cité sombre et dangereuse qu’elle connaît par cœur. Et pour cause, elle l’a explorée des dizaines de fois à travers les tomes de sa saga favorite de dark fantasy jamais terminée.\n\nIci, les seigneurs de guerre s’affrontent, la magie corrompt, les complots font des ravages et la mort rôde à chaque coin de rue. Son seul avantage ? Ses connaissances imbattables de ce monde. Son seul espoir ? Survivre assez longtemps afin de comprendre pourquoi elle a été envoyée ici.\n\nCar si Maggie ne peut littéralement pas mourir, ceux qui l’entourent, eux, ne bénéficient pas de cette immunité. Et elle s’attache. À une dame de compagnie rebelle. À un assassin taciturne. À un soldat aussi dangereux que séduisant.\n\nTrès vite, rentrer chez elle cesse d’être sa priorité. Car Maggie sait comment cette histoire est censée se terminer : par une guerre dévastatrice. Et elle est désormais prête à tout pour sauver ceux qu’elle aime, ainsi que le royaume de Rellas, d’un destin qu’elle refuse d’accepter.",
+      "editeur": "MxM Bookmark, Lost Kingdom",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Maggie the Undying",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038168039"
+      },
+      "serie": "Maggie the Undying",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "la-couronne-maudite-tome-1-les-peches-graves-dans-leurs-os",
+      "titre": "La Couronne maudite, tome 1 : Les Péchés gravés dans leurs os",
+      "auteur": "Laura R. Samotin",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/66/f5/07/66f50731-8b55-5585-c370-19caa179df16/9791038167018.jpg/600x900bb.jpg",
+      "resume": "Dimitri Alexeyev était autrefois le tsar du Novo-Svitsevo. Aujourd’hui, il n’est plus qu’un homme brisé, qui dépérit en exil après avoir perdu une guerre civile atroce, initiée par son mari, Alexeï Balakine.\n\nEn exil avec le reste de la cour, Dimitri et son maître-espion, Vassily Sokolov, imaginent un stratagème à haut risque. Vassily va s’introduire au palais d’Alexeï sous une fausse identité pour rassembler des informations et préparer l’élimination de l’Imposteur, pendant que Dimitri cherchera une solution pour le tuer pour de bon.\n\nMais on ne tue pas Alexeï aussi facilement qu’un homme ordinaire. Grâce à une perversion de la religion ludayzite qu’il appelle la Sainte Science, Alexeï est mort et a ressuscité dans un corps immortel et indestructible ; il prétend même entendre la voix de Dieu lui-même. À présent qu’il a le pouvoir d’invoquer les créatures du royaume démoniaque, il compte assembler une armée et faire du Novo-Svitsevo le plus grand empire que la terre ait jamais connue.\n\nDimitri est déterminé à empêcher Alexeï de corrompre son pays, mais pour sauver le Novo-Svitsevo et son peuple, il va devoir renoncer à l’âme d’un mari qu’il ne parvient pas à oublier – et au maître-espion qu’il aime.",
+      "editeur": "MxM Bookmark, Lost Kingdom",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Morally Grey",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Hivernale",
+        "Épique"
+      ],
+      "geographie": [
+        "Europe de l'Est & Slave"
+      ],
+      "creatures": [
+        "Démons & Anges",
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "La Couronne maudite",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038167018"
+      },
+      "serie": "La Couronne maudite",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-cendres-divines-tome-2-un-royaume-de-griffes",
+      "titre": "Les Cendres divines, tome 2 : Un royaume de griffes",
+      "auteur": "Demi Winters",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a6/f8/29/a6f8295e-058f-a138-411c-c93713cf55a2/9782385662677.jpg/600x900bb.jpg",
+      "resume": "Deux sœurs séparées. Une magie ancienne sur le point de s'éveiller. Des vérités à découvrir, quoi qu'il en coûte.\n\nMeurtrie par un voyage éprouvant, sous le choc après avoir appris qu'elle est en réalité une princesse que tous croyaient morte, Silla fuit en compagnie de Rey, le chef impitoyable des Haches Sanglantes.\n\nTous deux doivent rallier Kalasgarde pour s'y cacher, car ils sont traqués dans tout le royaume. Mais Silla découvre rapidement que Rey lui dissimule des secrets. Coincée dans un refuge avec celui qu'elle pensait connaître, la jeune femme élabore un nouveau plan : elle doit maîtriser sa magie pour sauver sa sœur, Saga, des mains de l'Usurpateur qui a assassiné leur famille.\n\nSaga, de son côté, doit trouver la force d'œuvrer dans l'ombre, au péril de sa vie, pour déjouer les plans de la reine Signe et venir en aide à sa cadette, qu'elle pensait disparue. Parviendra-t-elle à échapper aux griffes du royaume d'Íseldur ?",
+      "editeur": "Roncière",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique",
+        "Mythologie nordique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Cendres divines",
+        "tome": "2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782385662677"
+      },
+      "serie": "Les Cendres divines",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-cendres-divines-tome-3-l-aurore-du-nord",
+      "titre": "Les Cendres divines, tome 3 : L'Aurore du Nord",
+      "auteur": "Demi Winters",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/95/9e/59/959e5968-12a4-ac12-9dc9-b11e6f00f360/9782385663452.jpg/600x900bb.jpg",
+      "resume": "Un dieu du chaos éveillé. Deux sœurs face à leur destin. Une magie qui les sauvera ou les mènera à leur fin.\n\nL'héritière perdue des Volsik est enfin revenue parmi le peuple d'Íseldur, et même avec Rey à ses côtés, la tâche qui l'attend est colossale. Silla doit gagner la loyauté des jarl du Nord pour chasser l'Usurpateur du trône et rétablir la paix dans le royaume. Mais le fragment du dieu qui vit en elle menace de ruiner tous ses plans.\n\nPendant ce temps, retenue captive sur la mystérieuse île de Zagadka, Saga se bat pour retrouver sa sœur. Seulement, lorsque l'Usurpateur s'en prend aux Zagadkian, elle est contrainte de faire un choix impossible : se battre pour l'homme qui l'a enlevée ou laisser des innocents se faire massacrer.\n\nTandis qu'une brume toxique plane sur le royaume, Silla et Saga explorent les mystères de leur magie pour détruire ce mal qui corrompt toute vie en Íseldur. Alors, l'aurore pourra de nouveau se lever sur les territoires du Nord.",
+      "editeur": "Roncière",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique",
+        "Mythologie nordique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Cendres divines",
+        "tome": "3",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782385663445"
+      },
+      "serie": "Les Cendres divines",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "twisted-fate-tome-1-ames-soeurs-et-destinee",
+      "titre": "Twisted Fate, tome 1 : Âmes sœurs et destinée",
+      "auteur": "Jen L. Grey",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f4/43/e2/f443e2b8-2b18-5902-8c97-3a8c0ece7f86/9791038136397.jpg/600x900bb.jpg",
+      "resume": "Trahie par les miens. Piégée par le destin.\n\nRejetée, maltraitée et prisonnière d’une meute qui ne veut pas de moi.\n\nJe suis une louve sans crocs, incapable de prendre ma forme animale. Faible. Impuissante. Condamnée.\n\nChaque fois que j’essaie de fuir, le chef de meute sabote mes efforts, bien décidé à me garder sous son emprise. Jusqu’au jour où ils décident d’en finir.\n\nSeule, en infériorité numérique, je me bats pour survivre. Avant eux. Des loups inconnus qui volent à mon secours. Et il y a lui. Bodey. Et cette attirance, presque surnaturelle entre nous. Mais les apparences sont trompeuses.\n\nMon passé pourrait receler des secrets bien plus grands que ce que j’imaginais… et Bodey est peut-être celui dont j’ai le plus besoin de me méfier.",
+      "editeur": "MxM Bookmark, Moonlight",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Twisted Fate",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038136397"
+      },
+      "serie": "Twisted Fate",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "twisted-fate-tome-2-l-epreuve-du-destin",
+      "titre": "Twisted Fate, tome 2 : L'Épreuve du destin",
+      "auteur": "Jen L. Grey",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/af/96/d7/af96d7ae-5738-4bcc-da4c-04bb6807f3be/9791038136403.jpg/600x900bb.jpg",
+      "resume": "Le destin a commis une erreur. Et je compte bien la réparer.\n\nOn m’a toujours considérée comme une anomalie. Une louve incapable de se lier à la meute, de se transformer, de se battre. La paria du territoire du Nord-Ouest. Pendant dix-sept ans, j’ai porté ce fardeau. Jusqu’à ce que je sois forcée de fuir.\n\nMa rencontre avec Bodey a chamboulé ma vie. Mon âme sœur. Celui dont la seule présence a réveillé en moi une magie oubliée, assez puissante pour faire de moi une reine.\n\nMais un trône attire toujours les ennemis. Afin de protéger ma nouvelle meute, je dois devenir une menace, une arme. Quelqu’un que plus personne n’osera sous-estimer. Car, désormais, tout échec signerait mon arrêt de mort.\n\nMais pour sauver Bodey et les miens, je suis prête à défier le destin en personne.",
+      "editeur": "MxM Bookmark, Moonlight",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Twisted Fate",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038136403"
+      },
+      "serie": "Twisted Fate",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "twisted-fate-tome-3-dompter-son-destin",
+      "titre": "Twisted Fate, tome 3 : Dompter son destin",
+      "auteur": "Jen L. Grey",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/69/b3/9b/69b39b08-7537-a8c2-21a7-5b52cc3f10df/9791038136410.jpg/600x900bb.jpg",
+      "resume": "Une fois de plus, mon monde a été réduit en cendres par le destin.\n\nPendant des années, j’ai vécu avec un vide glacial au fond de moi, incapable de me souvenir de la vie que j’avais avant de rejoindre la meute de mon enfance. Et au moment précis où les secrets de mon passé allaient enfin être révélés, tout a basculé.\n\nLa seule personne capable de m’aider à retrouver mes souvenirs m’a été arrachée. Et avec elle... mon âme sœur, Bodey.\n\nMais ceux qui pensaient pouvoir me briser ont commis une terrible erreur. Au cœur de ma douleur, une louve primale s’est éveillée. Sauvage. Implacable. Déterminée à récupérer ce qui m’a été volé et à protéger mon peuple à tout prix.\n\nMa détermination est inébranlable. Je ferai tout pour récupérer mon compagnon et défendre ceux qui comptent pour moi. Même si pour ça, je dois courir au-devant du danger.\n\nLes dés sont jetés et rien ni personne ne m’empêchera de faire payer ceux qui m’ont dupée.",
+      "editeur": "MxM Bookmark, Moonlight",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Forced Proximity",
+        "Found Family"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Twisted Fate",
+        "tome": "3",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038136410"
+      },
+      "serie": "Twisted Fate",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "bride-ali-hazelwood",
+      "titre": "Bride",
+      "auteur": "Ali Hazelwood",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c3/3a/0b/c33a0b79-4b9a-4940-c78e-869904f2c040/9782811238568-001-x.jpeg/600x900bb.jpg",
+      "resume": "Une dangereuse alliance entre une jeune vampyre et un loup-garou alpha.\n\nMisery Lark, la fille unique du conseiller vampyre le plus puissant du Sud-Ouest, est une paria... de nouveau. Les jours où elle vivait dans l'anonymat parmi les humains sont désormais derrière elle : on a fait appel à elle pour renforcer une alliance historique afin de maintenir la paix entre les vampyres et leurs ennemis mortels, les loups-garous, et elle n'a guère d'autre choix que d'obéir... une fois de plus.\n\nLes loups-garous sont impitoyables et imprévisibles, et leur alpha, Lowe Moreland, ne fait pas exception. Il dirige sa meute avec une autorité absolue, mais sait faire preuve de justice. Et, contrairement au conseil des vampyres, il sait aussi faire preuve d'empathie. Mais sa manière de la regarder, de suivre le moindre de ses mouvements, montre clairement qu'il n'a aucune confiance en elle. Si seulement il savait à quel point il est dans le vrai...\n\nCar Misery a ses propres raisons d'accepter ce mariage de convenance, des raisons qui n'ont rien à voir avec la politique ou les alliances, et tout à voir avec la seule chose à laquelle elle ait jamais tenu. Et elle est prête à tout pour récupérer ce qui lui appartient, même si cela signifie une vie de solitude en territoire ennemi... seule avec le loup.",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Soulmates"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Vampires",
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Bride",
+        "tome": "1",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782811238568"
+      },
+      "serie": "Bride",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "mate-ali-hazelwood",
+      "titre": "Mate",
+      "auteur": "Ali Hazelwood",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/27/cd/ef/27cdef3c-bef7-a483-40d1-391d5d4ac22d/9782811228897-001-x.jpeg/600x900bb.jpg",
+      "resume": "Serena Paris est orpheline, sans meute, et unique en son genre. En révélant son statut de première hybride humaine-louve-garou, elle était censée remédier à une division vieille de plusieurs siècles entre les espèces. À la place, elle devient une cible, la proie d'impitoyables machinations politiques entre loups-garous, vampyres et humains. Acculée par ses ennemis, elle n'a plus qu'une seule option... s'il veut bien d'elle.\n\nEn tant qu'alpha de la meute du Nord-Ouest, Koen Alexander force l'obéissance. Son autorité est si absolue que seul un fou oserait menacer sa compagne. Qu'importe que Serena ne partage pas ses sentiments : rien ne l'empêchera de la protéger.\n\nMais les vampyres et loups-garous avides de pouvoir ne sont pas les seules menaces qui pèsent sur Serena. Tôt ou tard, son passé finira par la rattraper, et Koen pourrait bien être le seul à pouvoir la sauver de l'anéantissement...",
+      "editeur": "Milady",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Vampires",
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Bride",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782811228897"
+      },
+      "serie": "Bride",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "fae-and-alchimie-tome-1-quicksilver",
+      "titre": "Fae & Alchimie, tome 1 : Quicksilver",
+      "auteur": "Callie Hart",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/4d/d4/8a/4dd48a1a-4826-25d9-3002-761945cb98f4/9782226507044.jpg/600x900bb.jpg",
+      "resume": "Dans le royaume désertique de Zilvaren où l’eau est plus précieuse que l’or, Saeris Fane survit en volant dans les réservoirs de la Reine Éternelle. Dotée de pouvoirs étranges qu’elle cache soigneusement, elle pense maîtriser sa vie de voleuse, jusqu’à ce que la garde royale l’attrape. Sur le point d’être exécutée, elle ouvre accidentellement un portail magique qui la projette dans un monde enneigé.\n\nPremière humaine à fouler les terres d’Yvélia depuis un millénaire, Saeris se retrouve liée à Kingfisher, un redoutable guerrier fae. Passé énigmatique, attitude exécrable, charisme dévastateur... il compte utiliser les pouvoirs d’Alchimiste de la jeune femme pour sauver son peuple d’une guerre ancestrale.\n\nPrise au piège, Saeris découvre que Kingfisher est à la fois son ravisseur et sa seule chance de rentrer chez elle. Mais entre ce Fae aux intentions obscures et elle naît une tension explosive : elle le déteste autant qu’elle le désire, et leur proximité ne fait qu’intensifier cette attraction dangereuse.",
+      "editeur": "Albin Michel",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey",
+        "Soulmates"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Vampires",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Fae & Alchimie",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782226507044"
+      },
+      "serie": "Fae & Alchimie",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "fae-and-alchimie-tome-2-brimstone",
+      "titre": "Fae & Alchimie, tome 2 : Brimstone",
+      "auteur": "Callie Hart",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d5/76/9c/d5769cd8-638d-6fe8-0b3a-7995f61f7364/9782226515124.jpg/600x900bb.jpg",
+      "resume": "Saeris Fane n’a jamais voulu d’une couronne. Pourtant, après les événements qui ont bouleversé Yvélia, elle est devenue reine de la Cour Sanguinaire. Désormais mi-fae, mi-vampire et liée à Kingfisher par des Liens Divins qui la désignent comme son âme sœur, elle tente d’assumer les responsabilités qui lui incombent.\n\nMais le pouvoir a un prix. Son frère, Hayden, est toujours coincé à Zilvaren où il peut mourir à tout instant. Et Saeris doit faire face à une vérité cruelle : les soleils jumeaux de son monde natal lui sont désormais fatals. Elle n’a donc d’autre choix que d’envoyer Kingfisher, accompagné de Carrion, pour le sauver à sa place.\n\nTandis que les deux hommes s’enfoncent dans les ruelles dangereuses de la Cité d’Argent, les pouvoirs d’alchimiste de Saeris se font de plus en plus instables. Et une ombre s’étend sur Yvélia, menaçant le royaume tout entier. Le temps presse. Saeris et Kingfisher devront passer l’épreuve du feu et du soufre pour espérer sauver ceux qu’ils aiment.",
+      "editeur": "Albin Michel",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Slow Burn",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Vampires",
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Fae & Alchimie",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782226515124"
+      },
+      "serie": "Fae & Alchimie",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "practical-magic-tome-1-les-ensorceleuses",
+      "titre": "Practical Magic : Les Ensorceleuses",
+      "auteur": "Alice Hoffman",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3d/17/f6/3d17f6da-a914-b228-a239-67f60c51e247/9782386433641.jpg/600x900bb.jpg",
+      "resume": "ELLES SONT SŒURS. L’UNE EST RÉSERVÉE, L’AUTRE INDOMPTABLE. MAIS RIEN NE POURRA JAMAIS LES SÉPARER.\n\nDepuis plus de deux siècles, les femmes Owens portent le poids d’une rumeur tenace : dans leur petite ville du Massachusetts, on les tient responsables de tout ce qui tourne mal. Gillian et Sally ont grandi avec cette réputation. Trop libres, trop différentes, entourées d’un parfum de magie que les autres redoutent, elles ont toujours été mises à l’écart.\n\nLeur seule envie : fuir. Alors Sally se marie, et Gillian disparaît.\n\nMais on n’échappe ni à ses racines ni aux liens du sang. Les années passent, jusqu’au jour où un drame les ramène l’une à l’autre, comme guidées par une force invisible. Car malgré les silences, les blessures et les choix qui les ont éloignées, un lien indestructible, presque surnaturel, demeure entre les deux sœurs.",
+      "editeur": "Verso",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Low Fantasy",
+      "tags": [
+        "Adulte"
+      ],
+      "tropes": [
+        "Small Town",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Botanique",
+        "Cozy"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Practical Magic",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782386433641"
+      },
+      "serie": "Practical Magic",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "practical-magic-tome-2-le-grimoire-des-ensorceleuses",
+      "titre": "Practical Magic, tome 2 : Le Grimoire des ensorceleuses",
+      "auteur": "Alice Hoffman",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/de/e8/eb/dee8eb1c-36b4-c05b-f350-982a856c7bb1/9782386434570.jpg/600x900bb.jpg",
+      "resume": "CHEZ LES OWENS, L'AMOUR A TOUJOURS ÉTÉ LE PLUS PUISSANT DES SORTILÈGES, MAIS AUSSI LE PLUS DANGEREUX.\n\nDepuis plus de trois cents ans, chaque femme Owens sait qu’aimer peut coûter la vie. Lorsqu’un jeune homme est condamné par la malédiction qui poursuit leur famille depuis des générations, Sally et Gillian comprennent qu’elles n’ont plus le choix.\n\nPour sauver celui que Kylie, la fille de Sally, aime, les deux sœurs devront renouer avec une magie qu’elles pensaient avoir laissée derrière elles et remonter jusqu’aux origines de leur lignée.\n\nMais les secrets ont toujours un prix. Et pour briser le cycle qui les hante depuis des siècles, elles devront décider jusqu’où elles sont prêtes à aller… et ce qu’elles accepteront de sacrifier.",
+      "editeur": "Verso",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Low Fantasy",
+      "tags": [
+        "Adulte"
+      ],
+      "tropes": [
+        "Small Town",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Automnale",
+        "Botanique",
+        "Cozy"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Practical Magic",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782386434570"
+      },
+      "serie": "Practical Magic",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "les-quatre-cavaliers-tome-1-pestilence",
+      "titre": "Les Quatre Cavaliers, tome 1 : Pestilence",
+      "auteur": "Laura Thalassa",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e0/f2/a4/e0f2a49a-7a30-c566-dfef-75269379ec17/9782375749401.jpg/600x900bb.jpg",
+      "resume": "Il veut détruire l'humanité. Elle va tout faire pour l'en empêcher.\n\nIls sont venus sur terre – Pestilence, Guerre, Famine et Mort. Chevauchant leurs effroyables destriers, les quatre cavaliers ont parcouru le globe, avec chacun le pouvoir d'anéantir l'humanité. Ils sont venus sur terre... pour nous éliminer tous.\n\nQuand Pestilence se dirige vers sa ville, Sara Burn n'a qu'une seule certitude : tous ceux qu'elle connaît, tous ceux qu'elle aime, vont mourir. À moins, bien sûr, que le cavalier aux traits angéliques ne soit arrêté avant.\n\nEt c'est exactement ce qu'elle espère accomplir lorsqu'elle tire sur la créature démoniaque et la jette à bas de sa monture. Dommage que personne ne l'ait informée que Pestilence ne peut être tué. Le cavalier – bien vivant et extrêmement furieux – la retient maintenant prisonnière et a hâte de la voir souffrir.\n\nPourtant, après des semaines passées à ses côtés, les sentiments qu'il éprouve pour elle, et ceux qu'elle ressent pour lui, deviennent de plus en plus confus. Sara a peut-être enfin l'opportunité de sauver le monde... mais son cœur, lui, a de fortes chances d'y rester.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dystopie",
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Quatre Cavaliers",
+        "tome": "1",
+        "anneeParution": "2019",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782375749401"
+      },
+      "serie": "Les Quatre Cavaliers",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-quatre-cavaliers-tome-2-guerre",
+      "titre": "Les Quatre Cavaliers, tome 2 : Guerre",
+      "auteur": "Laura Thalassa",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/de/1c/7a/de1c7a85-2577-4ddc-ce9c-07a85da21308/9791038100497.jpg/600x900bb.jpg",
+      "resume": "Ils sont venus sur Terre – Pestilence, Guerre, Famine et Mort. Chevauchant leurs effroyables destriers, les Quatre Cavaliers ont parcouru le globe, avec chacun le pouvoir d’anéantir l’humanité. Ils sont venus sur Terre... pour nous éliminer tous.\n\nLe jour où Jérusalem tombe, Miriam Elmahdy comprend que son existence est terminée. Les maisons brûlent, les rues sont rouges de sang, et une armée perfide massacre jusqu’au dernier résident. Il est impossible de survivre à cette tragédie – encore moins quand elle attire l’attention de Guerre lui-même. Mais quand le colossal et terrifiant Cavalier finit par la rattraper au lieu de la tuer, il la ramène avec lui, parce qu’elle est apparemment son épouse.\n\nDésormais, la jeune femme est confrontée à un avenir effroyable dans lequel elle regarde son monde brûler, une ville après l’autre. Le responsable de toutes ces atrocités n’est autre que son « mari », cet homme de toute évidence invincible, mais qui sait aussi se montrer doux et aimant – et bien déterminé à la reconquérir. Est-elle assez forte pour lui résister ?\n\nOr, s’il est une chose que Miriam a apprise, c’est qu’amour et conflit ne peuvent coexister. Le choix auquel elle doit faire face est donc incommensurable : se soumettre à Guerre et assister à la fin de l’humanité, ou tout sacrifier pour l’arrêter.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dystopie",
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Quatre Cavaliers",
+        "tome": "2",
+        "anneeParution": "2020",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038100497"
+      },
+      "serie": "Les Quatre Cavaliers",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-quatre-cavaliers-tome-3-famine",
+      "titre": "Les Quatre Cavaliers, tome 3 : Famine",
+      "auteur": "Laura Thalassa",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7d/9b/b4/7d9bb44d-b289-b2e4-fd7a-ce93f7c5a455/9791038101616.jpg/600x900bb.jpg",
+      "resume": "Ils sont venus sur Terre – Pestilence, Guerre, Famine et Mort. Chevauchant leurs effroyables destriers, les Quatre Cavaliers ont parcouru le globe, avec chacun le pouvoir d’anéantir l’humanité. Ils sont venus sur Terre... pour nous éliminer tous.\n\nAna de Silva a toujours su qu’elle mourrait jeune. Elle ne s’attendait simplement pas à ce que ce soit aux mains de Famine, l’être immortel qui l’obsède depuis qu’il l’a épargnée tant d’années auparavant. Si le Cavalier se souvient d’elle, il ne semble pas s’en soucier, car quand elle se retrouve face à lui pour la deuxième fois, il la poignarde et la laisse pour morte. Sauf que la mort ne veut pas d’elle.\n\nLa cruauté est un domaine dans lequel Famine excelle. Et comme ces salauds la méritent ! Malgré ses efforts, il ne peut oublier ce qu’ils lui ont fait. Mais quand Ana, un fantôme du passé, le rattrape et lui promet mille souffrances pour ce qu’il lui a fait subir récemment, elle le fascine suffisamment pour qu’il décide de la garder en vie. Fin. Ou pas.\n\nCertes, Ana et Famine sont attirés l’un par l’autre, mais ils restent ennemis. Rien ne peut changer ça. Pas même un premier acte de bonté, ni un deuxième. Et surtout pas quelques nuits de passion. Toutefois, quoi qu’ils soient l’un pour l’autre, s’ils n’arrêtent pas bientôt leurs petits jeux, le Ciel le fera pour eux.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dystopie",
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Second Chance",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Quatre Cavaliers",
+        "tome": "3",
+        "anneeParution": "2021",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038101616"
+      },
+      "serie": "Les Quatre Cavaliers",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-quatre-cavaliers-tome-4-mort",
+      "titre": "Les Quatre Cavaliers, tome 4 : Mort",
+      "auteur": "Laura Thalassa",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/33/8c/72/338c7223-fdbe-1f9d-2177-d580f8d6e1c1/9791038103726.jpg/600x900bb.jpg",
+      "resume": "Il est la Mort en personne ; elle est le seul être sur lequel il n’a aucune emprise.\n\nLe jour où Mort arrive dans la ville de Lazarus Gaumond et anéantit toute la population d’un seul coup, il ne s’attend pas à voir une femme encore vivante. Or, Lazarus a elle aussi un don extraordinaire : elle ne peut être tuée, ni par les humains, ni par les éléments, ni par Mort lui-même.\n\nElle est la seule âme que Mort ne reconnaît pas. La seule qu’il ne peut libérer de sa chair. Et il ne peut pas non plus ignorer l’attirance troublante qu’il éprouve pour elle. La prendre. Il le veut, désespérément. Et plus elle essaie de l’arrêter dans sa folie meurtrière, plus ce désir s’amplifie.\n\nLorsque Lazarus croise le chemin des trois autres Cavaliers, d’une situation inconcevable naît un marché désespéré : séduire Mort, sauver le monde. Une tâche ardue s’il en est, d’autant plus qu’elle est en froid avec Thanatos. Mais l’attirance que Mort éprouve pour elle est indéniable, et malgré tous ses efforts, Lazarus ne peut se défaire de cet être ancien et magnifique et de sa sombre étreinte.\n\nLa fin est arrivée. L’humanité est destinée à périr, et même les Cavaliers ne peuvent empêcher Mort d’accomplir son dessein ultime. Seule Lazarus en est capable.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dystopie",
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Quatre Cavaliers",
+        "tome": "4",
+        "anneeParution": "2022",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038103726"
+      },
+      "serie": "Les Quatre Cavaliers",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-secrets-de-l-autremonde-tome-1-le-roi-de-la-nuit",
+      "titre": "Les Secrets de l'AutreMonde, tome 1 : Le Roi de la nuit",
+      "auteur": "Laura Thalassa",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/41/e6/4b/41e64be3-6863-d317-dc92-e65240e7d68f/9791038106604.jpg/600x900bb.jpg",
+      "resume": "Le Roi de la Nuit peut vous offrir ce que vous désirez le plus au monde... mais cela a un prix...\n\nTout le monde sait que lorsqu’on a besoin d’une faveur, il faut s’adresser au Roi de la Nuit. Il peut vous obtenir tout ce que vous voulez... à condition d’en payer le prix. Et tôt ou tard, il vient toujours collecter son dû. Un seul client a échappé à cette règle. Jusqu’à maintenant.\n\nCallypso Lillis est une sirène avec un gros problème. Depuis sept ans, elle cumule les dettes magiques sous la forme de perles noires serties en bracelet autour de son poignet. Autant de faveurs qu’elle doit encore rembourser. Alors le jour où Callie découvre le Roi de la Nuit dans sa chambre, un sourire aux lèvres et les yeux étincelants, elle sait que sa vie est sur le point de changer.\n\nIl se passe quelque chose dans l’AutreMonde. Des guerriers faes disparaissent, un par un. S’il veut avoir le moindre espoir de sauver son peuple, le Roi aura besoin de l’aide de la sirène. Mais son ennemi a un goût pour les créatures exotiques, et Callie est la cible idéale.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Second Chance",
+        "Slow Burn",
+        "Soulmates",
+        "Morally Grey",
+        "Age Gap"
+      ],
+      "ambiances": [
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Sirènes & Tritons"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Secrets de l'AutreMonde",
+        "tome": "1",
+        "anneeParution": "2021",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038106604"
+      },
+      "serie": "Les Secrets de l'AutreMonde",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-secrets-de-l-autremonde-tome-2-le-chant-de-la-sirene",
+      "titre": "Les Secrets de l'AutreMonde, tome 2 : Le Chant de la sirène",
+      "auteur": "Laura Thalassa",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/84/d1/88/84d188f6-5273-2ace-bcb3-40ed5f32415f/9791038104129.jpg/600x900bb.jpg",
+      "resume": "Le mystère s’épaissit au royaume des Faës, et Callie et Des se retrouvent prisonniers d’un jeu qui s’annonce dangereux.\n\nSirène et âme sœur du Roi de la Nuit, Callypso a survécu aux griffes de Karnon, le roi fou, et à sa prison malsaine. Mais le cauchemar n’est pas terminé. Il devient de plus en plus évident que le Voleur d’Âmes est toujours en liberté.\n\nQuand une célébration entre faes propulse Callie et son compagnon, Desmond, dans le Royaume de la Flore, ils emportent leur enquête avec eux. Mais sous les lumières vives et les fleurs éblouissantes, ils découvrent qu’ils ont des problèmes plus pressants à gérer. Aucun endroit n’est plus sauvage que les grandes salles des faes, et peu importe le nombre de marchés qu’elle conclura, cela ne suffira pas à sauver Callie des intrigues royales.\n\nEt le Royaume de la Flore possède ses propres mystères. Des arbres qui saignent aux esclaves marqués, en passant par les gardes disparus, quelque chose s’éveille sur le territoire de tout ce qui pousse. Si Callie ne fait pas attention, il s’emparera de tous ceux qu’elle aime... et d’elle aussi.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Sirènes & Tritons"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Secrets de l'AutreMonde",
+        "tome": "2",
+        "anneeParution": "2022",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038104129"
+      },
+      "serie": "Les Secrets de l'AutreMonde",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-secrets-de-l-autremonde-tome-2-5-l-ascension-du-roi",
+      "titre": "Les Secrets de l'AutreMonde, tome 2.5 : L'Ascension du roi",
+      "auteur": "Laura Thalassa",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/33/a9/29/33a929d4-bdfe-3044-4c10-e61088cc2ce4/9791038103450.jpg/600x900bb.jpg",
+      "resume": "Né d’une esclave en fuite, il grandira dans la misère... et deviendra Empereur des Étoiles du Soir.\n\nAu commencement, il y avait les ténèbres.\n\nAvant qu’il ne rencontre Callie, avant qu’il ne devienne le Négociateur, il y avait Desmond Flynn, le fils bâtard d’une scribe. Un garçon né d’une mère faible, doté de très peu de magie et destiné à épouser une esclave.\n\nMais le destin lui réservait un autre sort. Jusqu’à ce que les ténèbres meurent.\n\nDes grottes arides d’Arestys au palais de Somnia, de la rue à la Terre, voici comment Desmond Flynn, un fae parti de rien, est devenu l’Empereur des Étoiles du Soir.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Sirènes & Tritons"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Secrets de l'AutreMonde",
+        "tome": "2.5",
+        "anneeParution": "2022",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038103450"
+      },
+      "serie": "Les Secrets de l'AutreMonde",
+      "tome": 2.5,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-secrets-de-l-autremonde-tome-3-le-voleur-d-ames",
+      "titre": "Les Secrets de l'AutreMonde, tome 3 : Le Voleur d'âmes",
+      "auteur": "Laura Thalassa",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b1/e2/21/b1e221b1-014e-fa1f-6e1f-ed0f451100a3/9791038121171.jpg/600x900bb.jpg",
+      "resume": "Il y a des choses pires que la mort. Des créatures qui rôdent dans l’ombre et s’infiltrent dans vos rêves. Des êtres qui ne devraient pas exister. Qui dormaient... et qui se sont réveillés.\n\nPour Callypso Lillis, la magie de fae qui coule désormais dans ses veines est à la fois une chance et une malédiction. Parce que ce qui la lie à Desmond Flynn, le Roi de la Nuit, la rend aussi vulnérable au Voleur d’âmes, un homme déterminé à détruire le monde... et Callie avec.\n\nMais le Voleur d’âmes n’est pas le seul à menacer l’Autremonde. Le père de Des est revenu d’entre les morts et veut se venger du fils qui l’a envoyé dans la tombe.\n\nDes et Callie doivent trouver un moyen d’arrêter les deux hommes, et le temps leur est compté. Parce que des forces sont à l’œuvre pour séparer les deux amants une bonne fois pour toutes... et, malheureusement pour eux, il y a désormais pire à craindre que la mort.",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Sirènes & Tritons"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Les Secrets de l'AutreMonde",
+        "tome": "3",
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791038121171"
+      },
+      "serie": "Les Secrets de l'AutreMonde",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "damnatio-memoriae-tome-1-ensorcelee",
+      "titre": "Damnatio Memoriae, tome 1 : Ensorcelée",
+      "auteur": "Laura Thalassa",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/14/4a/a8/144aa8d9-d0ac-08a9-e651-a47703d1a1c7/9782385660451.jpg/600x900bb.jpg",
+      "resume": "De la passion à la vengeance, il n'y a qu'un pas...\n\nSelene rêve d'intégrer le Chapitre de la Jusquiame Noire. Pour être admises, les candidates doivent se livrer à une quête magique, que la jeune sorcière décide de réaliser en Amérique du Sud. Lorsque son avion est détourné par une force surnaturelle, Selene puise dans ses pouvoirs afin de le faire atterrir en pleine jungle, où elle réveille par mégarde Memnon le damné, un puissant enchanteur. Celui-ci est convaincu que Selene est son épouse et qu'elle lui a jeté une malédiction deux mille ans plus tôt pour le condamner au sommeil éternel...\n\nAcceptée à la Jusquiame Noire, Selene s'efforce de laisser cette mésaventure derrière elle. Mais contre toute attente, Memnon débarque sur le campus, assoiffé de vengeance et également déterminé à lui prouver qu'ils sont faits l'un pour l'autre. Selene ne peut nier le désir ardent qu'il éveille en elle, l'ivresse qu'elle ressent à son contact... Serait-elle réellement son âme sœur ?\n\nLorsque plusieurs sorcières sont retrouvées mortes sur le campus, Selene est forcée de s'interroger : Memnon est-il responsable ou le danger réside-t-il ailleurs ?",
+      "editeur": "Roncière",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Soulmates",
+        "Age Gap",
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Dark Academia"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Damnatio Memoriae",
+        "tome": "1",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782385660451"
+      },
+      "serie": "Damnatio Memoriae",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
     }
   ]
 }

@@ -43426,9 +43426,7 @@
         "Second Chance",
         "Grumpy / Sunshine"
       ],
-      "ambiances": [
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Loups-garous",
@@ -43471,9 +43469,7 @@
         "Forbidden Love",
         "Second Chance"
       ],
-      "ambiances": [
-        "Dark Academia"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Loups-garous",
@@ -43515,10 +43511,7 @@
         "Second Chance",
         "Grumpy / Sunshine"
       ],
-      "ambiances": [
-        "Automnale",
-        "Hivernale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Loups-garous",
@@ -43560,9 +43553,7 @@
         "Second Chance",
         "Forbidden Love"
       ],
-      "ambiances": [
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Loups-garous",
@@ -43604,9 +43595,7 @@
         "Second Chance",
         "Forced Proximity"
       ],
-      "ambiances": [
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Loups-garous",
@@ -43648,10 +43637,7 @@
         "Second Chance",
         "Morally Grey"
       ],
-      "ambiances": [
-        "Gothique",
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Loups-garous",
@@ -43693,10 +43679,7 @@
         "Morally Grey",
         "Slow Burn"
       ],
-      "ambiances": [
-        "Gothique",
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [
         "Celte & Arthurienne"
       ],
@@ -43739,7 +43722,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [
@@ -43785,7 +43767,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -43829,7 +43810,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -43921,7 +43901,6 @@
       ],
       "ambiances": [
         "Mythologie grecque",
-        "Gothique",
         "Féerique"
       ],
       "geographie": [],
@@ -44061,7 +44040,6 @@
       ],
       "ambiances": [
         "Maritime",
-        "Gothique",
         "Féerique"
       ],
       "geographie": [],
@@ -44106,8 +44084,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Mythologie grecque",
-        "Gothique"
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [],
@@ -44148,8 +44125,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Mythologie grecque",
-        "Gothique"
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [],
@@ -44190,8 +44166,7 @@
         "Enemies to Lovers"
       ],
       "ambiances": [
-        "Mythologie grecque",
-        "Gothique"
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [],
@@ -44233,7 +44208,6 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -44276,7 +44250,6 @@
         "Enemies to Lovers"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -44318,7 +44291,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -44363,8 +44335,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Épique",
-        "Gothique"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -44404,8 +44375,7 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Épique",
-        "Gothique"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -44443,8 +44413,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Épique",
-        "Gothique"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -44484,9 +44453,7 @@
         "Morally Grey",
         "Slow Burn"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages",
@@ -44531,7 +44498,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -44577,7 +44543,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -44665,8 +44630,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Épique",
-        "Gothique"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -44750,8 +44714,7 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Féerique",
-        "Gothique"
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [
@@ -44877,8 +44840,7 @@
       ],
       "ambiances": [
         "Féerique",
-        "Épique",
-        "Gothique"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -44921,7 +44883,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -44969,8 +44930,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Mythologie grecque",
-        "Gothique"
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -45013,8 +44973,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Mythologie grecque",
-        "Gothique"
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -45058,8 +45017,7 @@
       ],
       "ambiances": [
         "Mythologie grecque",
-        "Épique",
-        "Gothique"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -45149,7 +45107,6 @@
       ],
       "ambiances": [
         "Mythologie grecque",
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -45196,7 +45153,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Gothique",
         "Féerique"
       ],
       "geographie": [],
@@ -45241,7 +45197,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Gothique",
         "Féerique"
       ],
       "geographie": [],
@@ -45369,9 +45324,7 @@
         "Forced Proximity",
         "Morally Grey"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Vampires"
@@ -45414,7 +45367,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -45460,7 +45412,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -45502,9 +45453,7 @@
         "Morally Grey",
         "Slow Burn"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages"
@@ -45544,9 +45493,7 @@
         "Morally Grey",
         "Slow Burn"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages"
@@ -45587,8 +45534,7 @@
       ],
       "ambiances": [
         "Féerique",
-        "Botanique",
-        "Gothique"
+        "Botanique"
       ],
       "geographie": [
         "Perse & Asie centrale"
@@ -45627,7 +45573,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -45667,7 +45612,6 @@
         "Enemies to Lovers"
       ],
       "ambiances": [
-        "Gothique",
         "Féerique"
       ],
       "geographie": [],
@@ -45709,7 +45653,6 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -45999,9 +45942,7 @@
         "Forbidden Love",
         "Slow Burn"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages"
@@ -46042,9 +45983,7 @@
         "Forced Proximity",
         "Second Chance"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages"
@@ -46170,9 +46109,7 @@
         "Soulmates",
         "Forbidden Love"
       ],
-      "ambiances": [
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [],
       "spicy": 0,
@@ -46902,9 +46839,7 @@
         "Soulmates",
         "Small Town"
       ],
-      "ambiances": [
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Loups-garous",
@@ -46947,9 +46882,7 @@
         "Forced Proximity",
         "Morally Grey"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Loups-garous",
@@ -46986,9 +46919,7 @@
         "Morally Grey",
         "Slow Burn"
       ],
-      "ambiances": [
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Démons & Anges"
@@ -47186,9 +47117,7 @@
         "Forced Proximity",
         "Forbidden Love"
       ],
-      "ambiances": [
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Monstres"
@@ -47230,9 +47159,7 @@
         "Forced Proximity",
         "Second Chance"
       ],
-      "ambiances": [
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Monstres"
@@ -47273,9 +47200,7 @@
         "Morally Grey",
         "Second Chance"
       ],
-      "ambiances": [
-        "Automnale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Monstres"

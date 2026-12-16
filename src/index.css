@@ -93,7 +93,7 @@
 
 /* Fairy-tale arched / gentle ogive frame with double aged-gold hairline */
 .fairy-arch-outer {
-  border-radius: 44% 44% 10px 10px / 17.5% 17.5% 10px 10px;
+  border-radius: 48% 48% 10px 10px / 20% 20% 10px 10px;
   border: 1.5px solid rgba(200, 162, 82, 0.78);
   padding: 5px;
   background: linear-gradient(165deg, rgba(252, 250, 245, 0.96) 0%, rgba(241, 236, 225, 0.92) 100%);
@@ -104,9 +104,19 @@
 }
 
 .fairy-arch-inner {
-  border-radius: 42% 42% 6px 6px / 16% 16% 6px 6px;
+  border-radius: 46% 46% 6px 6px / 18.5% 18.5% 6px 6px;
   border: 1px solid rgba(200, 162, 82, 0.52);
   overflow: hidden;
+  isolation: isolate;
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+}
+
+.fairy-arch-img {
+  border-radius: 46% 46% 6px 6px / 18.5% 18.5% 6px 6px;
+}
+
+.fairy-arch-tilt {
+  border-radius: 48% 48% 10px 10px / 20% 20% 10px 10px;
 }
 
 .book-spine-shadow {

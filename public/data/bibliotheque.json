@@ -55087,44 +55087,6 @@
       "motifReliure": "dragon"
     },
     {
-      "id": "le-miroir-aux-esprits",
-      "titre": "Le Miroir aux esprits",
-      "auteur": "Roshani Chokshi",
-      "couverture": "",
-      "resume": "Un voyage magique (et culinaire) vers le royaume des morts.\n\nCorazon a hâte de commencer enfin sa formation babaylan (guérisseuse mystique et guide spirituelle) sous l'égide de sa puissante tutrice, tante Tina. Dès que sa magie s'éveillera, Corazon prévoit de ramener ses parents d'entre les morts et de ne plus avoir à s'en remettre uniquement à une clé d'âme pour permettre à leurs fantômes de lui rendre visite tous les samedis soir.\n\nMais lorsqu'un esprit vengeur dérobe le précieux sésame de Corazon, l'équilibre fragile entre le monde des humains et celui des esprits se retrouve tout chamboulé. Tante Tina lui annonce que, pour voir s'éveiller sa magie, Corazon devra d'abord apaiser ce fantôme en confectionnant une nouvelle clé d'âme.\n\nAccompagnée de Saso, son anito et gecko de compagnie, Corazon s'embarque dans une quête à travers les royaumes des esprits. Mais ils devront agir vite, car si le fantôme traverse le miroir aux esprits, tout espoir sera perdu.",
-      "editeur": "Saxo",
-      "dateAjout": "2026-12-15",
-      "genrePrincipal": "Low Fantasy",
-      "tags": [
-        "Young Adult"
-      ],
-      "tropes": [
-        "Found Family"
-      ],
-      "ambiances": [
-        "Féerique"
-      ],
-      "geographie": [
-        "Asie du Sud-Est"
-      ],
-      "creatures": [
-        "Fantômes & Esprits",
-        "Sorcières & Mages"
-      ],
-      "spicy": 0,
-      "infosComplementaires": {
-        "anneeParution": "2026",
-        "langue": "Français",
-        "publicCible": "Young Adult",
-        "isbn": "9782385700102"
-      },
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "cle"
-    },
-    {
       "id": "the-dagger-and-the-flame-tome-1-the-dagger-and-the-flame",
       "titre": "The Dagger and the Flame, tome 1 : The Dagger and the Flame",
       "auteur": "Catherine Doyle",
@@ -55253,53 +55215,6 @@
       "motifReliure": "dragon"
     },
     {
-      "id": "ce-royaume-tisse-tome-4-every-spiral-of-fate",
-      "titre": "Ce royaume tissé, tome 4 : Every Spiral of Fate",
-      "auteur": "Tahereh Mafi",
-      "couverture": "",
-      "resume": "",
-      "editeur": "De Saxus",
-      "dateAjout": "2026-12-15",
-      "genrePrincipal": "Romantasy",
-      "tags": [
-        "High Fantasy",
-        "Young Adult"
-      ],
-      "tropes": [
-        "Forbidden Love",
-        "Slow Burn",
-        "Enemies to Lovers",
-        "Morally Grey"
-      ],
-      "ambiances": [
-        "Féerique",
-        "Épique"
-      ],
-      "geographie": [
-        "Perse & Asie centrale"
-      ],
-      "creatures": [
-        "Dieux & Créatures mythiques",
-        "Démons & Anges"
-      ],
-      "spicy": 0,
-      "infosComplementaires": {
-        "serie": "Ce royaume tissé",
-        "tome": "4",
-        "anneeParution": "2026",
-        "langue": "Français",
-        "publicCible": "Young Adult",
-        "isbn": "9782378768621"
-      },
-      "serie": "Ce royaume tissé",
-      "tome": 4,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "couronne"
-    },
-    {
       "id": "faebound-tome-2-la-malediction-des-faes",
       "titre": "Faebound, tome 2 : La Malédiction des faës",
       "auteur": "Saara El-Arifi",
@@ -55338,51 +55253,6 @@
       },
       "serie": "Faebound",
       "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "couronne"
-    },
-    {
-      "id": "faebound-tome-3-la-terre-des-faes",
-      "titre": "Faebound, tome 3 : La Terre des faës",
-      "auteur": "Saara El-Arifi",
-      "couverture": "",
-      "resume": "",
-      "editeur": "De Saxus",
-      "dateAjout": "2026-12-15",
-      "genrePrincipal": "Romantasy",
-      "tags": [
-        "High Fantasy",
-        "Epic Fantasy",
-        "Adulte"
-      ],
-      "tropes": [
-        "Enemies to Lovers",
-        "Forbidden Love",
-        "Forced Proximity",
-        "Slow Burn"
-      ],
-      "ambiances": [
-        "Féerique",
-        "Épique"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Faes & Fées"
-      ],
-      "spicy": 2,
-      "infosComplementaires": {
-        "serie": "Faebound",
-        "tome": "3",
-        "anneeParution": "2027",
-        "langue": "Français",
-        "publicCible": "Adulte",
-        "isbn": "9782387420183"
-      },
-      "serie": "Faebound",
-      "tome": 3,
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
@@ -56027,51 +55897,6 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
-    },
-    {
-      "id": "le-temps-de-l-acier-tome-2-gloire-au-chaos",
-      "titre": "Le Temps de l'acier, tome 2 : Gloire au chaos",
-      "auteur": "Sarah Rees Brennan",
-      "couverture": "",
-      "resume": "",
-      "editeur": "Korrigan",
-      "dateAjout": "2026-12-15",
-      "genrePrincipal": "High Fantasy",
-      "tags": [
-        "Adulte"
-      ],
-      "tropes": [
-        "Morally Grey",
-        "Found Family",
-        "Fake Dating",
-        "Enemies to Lovers"
-      ],
-      "ambiances": [
-        "Humoristique",
-        "Épique",
-        "Féerique"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Sorcières & Mages",
-        "Monstres"
-      ],
-      "spicy": 1,
-      "infosComplementaires": {
-        "serie": "Le Temps de l'acier",
-        "tome": "2",
-        "anneeParution": "2027",
-        "langue": "Français",
-        "publicCible": "Adulte",
-        "isbn": "9782385162160"
-      },
-      "serie": "Le Temps de l'acier",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "epee"
     },
     {
       "id": "le-serment-de-l-eclipse",

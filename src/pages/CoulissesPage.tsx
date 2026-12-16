@@ -161,11 +161,11 @@ function BookstoreDirectoryBlock({
           </span>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="columns-1 md:columns-2 lg:columns-3 gap-6">
           {entries.map((entry, idx) => (
             <article
               key={`${tone}-${entry.titre}-${idx}`}
-              className="rounded-[14px] border border-[#DFD6C3] bg-[#FCFBF7] p-4 flex flex-col justify-between hover:border-[#C8A252]/80 transition-colors"
+              className="break-inside-avoid mb-6 inline-flex w-full flex-col justify-between rounded-[14px] border border-[#DFD6C3] bg-[#FCFBF7] p-4 hover:border-[#C8A252]/80 transition-colors"
             >
               <div>
                 <div className="flex items-start justify-between gap-2">

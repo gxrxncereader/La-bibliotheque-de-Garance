@@ -136,7 +136,7 @@ export function BookCard({
             />
           </svg>
 
-          <div className="book-tilt-3d rounded-[8px]">
+          <div className={shape === 'arch' ? 'book-tilt-3d fairy-arch-tilt' : 'book-tilt-3d rounded-[8px]'}>
             <BookCover livre={livre} size={compact ? 'sm' : 'md'} shape={shape} />
           </div>
         </div>

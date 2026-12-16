@@ -1,7 +1,6 @@
 import React, {useMemo, useState} from 'react';
-import {ArrowRight, BookMarked, BookOpen, Feather, Search, Sparkles} from 'lucide-react';
+import {ArrowRight, BookMarked, BookOpen, Feather, Instagram, Search, Sparkles} from 'lucide-react';
 import {BookCard} from '../components/BookCard';
-import {BookCover} from '../components/BookCover';
 import {WaxSealHeartIcon} from '../components/WaxSealBadge';
 import {
   CrownFolioDivider,
@@ -708,28 +707,15 @@ export function HomePage() {
                   <p className="font-serif text-xs italic tracking-[0.14em] text-[#DFC07A]">
                     Carnet de lectures
                   </p>
-                  <svg
-                    viewBox="0 0 36 36"
-                    fill="none"
-                    className="h-8 w-8 shrink-0"
+                  <span
+                    className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[8px] border border-[#C8A252]/55 bg-[#152238] text-[#DFC07A]"
                     aria-hidden="true"
                   >
-                    <rect
-                      x="3"
-                      y="3"
-                      width="30"
-                      height="30"
-                      rx="8"
-                      stroke="#DFC07A"
-                      strokeWidth="1.25"
-                      fill="#152238"
-                    />
-                    <circle cx="18" cy="18" r="6.5" stroke="#DFC07A" strokeWidth="1.2" />
-                    <circle cx="25.5" cy="10.5" r="1.4" fill="#DFC07A" />
-                  </svg>
+                    <Instagram className="h-4 w-4" />
+                  </span>
                 </div>
 
-                <h3 className="mt-1 font-display text-2xl font-semibold text-[#F8F5EE]">
+                <h3 className="mt-1.5 font-display text-2xl font-semibold text-[#F8F5EE]">
                   Suivre sur <span className="italic font-normal text-[#DFC07A]">Instagram</span>
                 </h3>
                 <p className="mt-3 font-serif text-sm leading-relaxed text-[#EAE3D2]/85">
@@ -738,38 +724,60 @@ export function HomePage() {
                 </p>
               </div>
 
-              {/* Mini-mosaic of 3 recent favorite covers + dynamic catalog stat */}
-              <div className="my-5 space-y-4">
+              {/* Instagram-feed inspired 3-square thumbnail mini-grid (fully clickable to Instagram) */}
+              <div className="my-6 space-y-4">
                 {recentFavoriteMosaic.length > 0 && (
-                  <div>
-                    <p className="mb-2.5 flex items-center gap-1.5 font-serif text-[11px] italic tracking-[0.06em] text-[#DFC07A]/90">
-                      <WaxSealHeartIcon className="h-3.5 w-3.5 shrink-0" />
-                      <span>Coups de cœur récents</span>
-                    </p>
+                  <a
+                    href={data.aPropos.instagramUrl || 'https://www.instagram.com/gxrxnce_reader/'}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Voir le feed Instagram ${data.aPropos.instagramHandle || '@gxrxnce_reader'}`}
+                    className="group/feed block focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C8A252]"
+                  >
+                    <div className="mb-2.5 flex items-center justify-between gap-2 font-serif text-[11px] italic tracking-[0.06em] text-[#DFC07A]/90">
+                      <span className="inline-flex items-center gap-1.5">
+                        <WaxSealHeartIcon className="h-3.5 w-3.5 shrink-0" />
+                        <span>Aperçu des lectures</span>
+                      </span>
+                      <span className="not-italic text-[10.5px] text-[#EAE3D2]/70 group-hover/feed:text-[#DFC07A] transition-colors">
+                        Voir le feed →
+                      </span>
+                    </div>
+
                     <div className="grid grid-cols-3 gap-2.5">
                       {recentFavoriteMosaic.map((livre) => (
-                        <a
+                        <div
                           key={livre.id}
-                          href={hrefFor('livre', livre.id)}
-                          onClick={(e) => {
-                            e.preventDefault();
-                            openBook(livre.id);
-                          }}
-                          title={`Découvrir ${livre.titre}`}
-                          className="group block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C8A252]"
+                          className="group/tile relative aspect-square overflow-hidden rounded-[8px] border border-[#C8A252]/60 bg-[#152238] p-[2px] shadow-[0_10px_22px_-12px_rgba(0,0,0,0.75)] transition-transform duration-200 group-hover/feed:-translate-y-0.5"
                         >
-                          <div className="overflow-hidden rounded-[6px] border border-[#C8A252]/45 bg-[#152238] shadow-[0_10px_20px_-10px_rgba(0,0,0,0.65)] transition-transform duration-200 group-hover:-translate-y-1">
-                            <BookCover
-                              livre={livre}
-                              size="sm"
-                              showWaxSeal={false}
-                              className="border-0 rounded-none"
-                            />
+                          <div className="relative h-full w-full overflow-hidden rounded-[6px] bg-[#09101D]">
+                            {livre.couverture ? (
+                              <img
+                                src={livre.couverture}
+                                alt={`Couverture de ${livre.titre}`}
+                                loading="lazy"
+                                referrerPolicy="no-referrer"
+                                className="h-full w-full object-cover object-top transition-transform duration-300 group-hover/tile:scale-105"
+                              />
+                            ) : (
+                              <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-[#1D3050] to-[#09101D] p-2 text-center">
+                                <span className="font-display text-[10px] leading-tight text-[#DFC07A] line-clamp-3">
+                                  {livre.titre}
+                                </span>
+                              </div>
+                            )}
+                            {/* Subtle Instagram hover overlay */}
+                            <div
+                              aria-hidden="true"
+                              className="absolute inset-0 flex items-center justify-center bg-[#0D1626]/55 opacity-0 transition-opacity duration-200 group-hover/tile:opacity-100 group-hover/feed:opacity-100"
+                            >
+                              <Instagram className="h-5 w-5 text-[#F8F5EE] drop-shadow" />
+                            </div>
                           </div>
-                        </a>
+                        </div>
                       ))}
                     </div>
-                  </div>
+                  </a>
                 )}
 
                 <div className="flex items-center justify-between gap-2 border-y border-[#C8A252]/25 py-2.5 font-serif text-xs text-[#EAE3D2]/90">

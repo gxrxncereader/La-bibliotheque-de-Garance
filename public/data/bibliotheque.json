@@ -59535,6 +59535,1338 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "astrolabe"
+    },
+    {
+      "id": "le-miroir-et-l-eventail",
+      "titre": "Le Miroir et l'Éventail",
+      "auteur": "Floriane Soulas",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c3/33/6c/c3336c82-c7fc-8328-5ad4-e1e40495dfe8/9782700287219-001-x.jpeg/600x900bb.jpg",
+      "resume": "Hanabi vit seule à Tokyo, rejetée par sa famille d’exorcistes depuis qu’elle a perdu l’essentiel de sa magie. Mais quand sa sœur Atsumo disparaît, elle est rappelée au Sanctuaire pour la remplacer lors des Épreuves qui désigneront le prochain chef du conseil magique. Sur l’île d’Enoshima, elle découvre un monde peuplé de créatures mythologiques et menacé par les intrusions de démons.\n\nLancée sur les traces de sa sœur, Hanabi est vite confrontée à son propre passé.\n\nUne plongée au cœur d'un Japon de magie, de légendes et de secrets.",
+      "editeur": "Rageot",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [],
+      "ambiances": [],
+      "geographie": [
+        "Asie de l'Est"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Démons & Anges",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782700287219"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "le-chant-de-l-ecume",
+      "titre": "Le Chant de l'écume",
+      "auteur": "Marie Gindre",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/3d/ce/05/3dce05de-839f-eacb-9b14-40c8b50963b9/9791039591140.jpg/600x900bb.jpg",
+      "resume": "XVIIIe siècle, La Réunion.\n\nLa corde au cou, le légendaire pirate La Buse jette un cryptogramme dans la foule en criant : « Mon trésor à qui saura le comprendre ! »\n\nDes années plus tard, Agathe est bien décidée à découvrir d’où elle vient et ce qui la lie au cruel pirate. Car elle ne garde de sa naissance qu’un médaillon au code étrange… ainsi que l’écho d’une voix envoûtante venue du fin fond de l’océan.\n\nEt si elle était la seule à pouvoir mettre la main sur les diamants perdus ?\n\nSur les traces du trésor et de son propre passé, Agathe rejoint d’anciens pirates devenus contrebandiers. Osera-t-elle affronter la vérité fantastique qui se cache sous les embruns ?\n\nBientôt, le pouvoir de l’océan pourra être le sien...",
+      "editeur": "Auzou",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Low Fantasy",
+      "tags": [
+        "Young Adult"
+      ],
+      "tropes": [],
+      "ambiances": [
+        "Maritime"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 0,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9791039591140"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "la-saga-steelborn-tome-1-steelborn",
+      "titre": "La Saga Steelborn, tome 1 : Steelborn",
+      "auteur": "Taylor J. LaRue",
+      "couverture": "https://images.epagine.fr/516/9782371025516_1_75.jpg",
+      "resume": "Ne fuis devant rien ni personne, pas même la mort.\n\nLa Dague rouge. C'est sous ce nom que l'on connaît mieux Reya, la plus grande voleuse de tout l'empire. Depuis des années, la jeune femme travaille pour l'un des plus influents barons de la pègre. Mais lors de ce qui devait être son dernier grand coup, rien ne se passe comme prévu. Et pour la punir de son échec, son employeur lui lance alors un défi presque impossible à relever : rembourser sa dette en soixante jours ou voir son secret éventé.\n\nSi le temps lui est compté, le sort semble toutefois tourner en sa faveur. Se présente à elle Caelan, un guerrier immortel aux pouvoirs légendaires, qui lui propose de s'allier à lui pour partir en quête d'un remède. À la clef ? La fortune pour elle et le salut pour lui. Si l'offre est alléchante, tout autant que ce dieu vivant à la beauté si exaspérante, il y a un hic. On dit ce remède si rare que son existence tiendrait du mythe...\n\nDans un monde où tyrans et brigands font la loi, où la magie est interdite et la révolte couve, il n'est pas de plus grand danger que de vouloir goûter à la liberté et à l'amour.",
+      "editeur": "Lumen",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Enemies to Lovers",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Saga Steelborn",
+        "tome": "1",
+        "pages": 687,
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782371025516"
+      },
+      "serie": "La Saga Steelborn",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "inferia",
+      "titre": "Inferia",
+      "auteur": "Lynn Rose Thornhill",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c8/57/dd/c857dd76-abd3-0224-4f5a-1c1e7eb123e3/9782386711664.jpg/600x900bb.jpg",
+      "resume": "Lors des funérailles de sa mère, Lumen rencontre une amie de celle-ci Mary-Alice. Toutes deux vont discuter de la douleur de leur perte et le lendemain, Lumen retourne travailler. Sa patronne va lui prêter une planche de Ouija et Lumen va alors intercepter un étrange message...\n\nEn interceptant ce message, Lumen se retrouve basculée dans un autre monde : l’Inferia. Apeurée, elle cherche par tous les moyens à retrouver le monde des vivants mais elle va faire la rencontre de Saevus, un apprenti infernal.\n\nEntre les deux, la tension monte et la quête pour retrouver le monde des vivants est en marche...",
+      "editeur": "Nisha et caetera",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Urban Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782386711664"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "ceux-qu-on-implore-a-la-terre",
+      "titre": "Ceux qu'on implore à la terre",
+      "auteur": "Nell Pfeiffer",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0b/de/80/0bde800a-e0e2-1ee1-23b3-ef20ba2f5d46/9782383497318.jpg/600x900bb.jpg",
+      "resume": "L'amour peut défier la mort, mais la terre vient toujours réclamer son dû.\n\nValloncel. XVIIIe siècle. Au cœur du petit village de campagne, la mort n'est jamais loin. Euphémia a appris très tôt que chaque attachement est une promesse de deuil. Pourtant, quand une maladie fulgurante lui arrache Malonne, l'amour de sa vie, elle refuse de se plier à la fatalité. Submergée par le désespoir, Euphémia enterre Malonne sous un vieux frêne et accomplit un ancien rituel, prête à payer n'importe quel prix. Mais les prières tournent au sacrilège. Malonne revient, mais il n'est plus l'homme qu'elle aimait. Habité par une arrogance prédatrice, il semble lié à la fièvre mystérieuse qui décime le village. Alors que Valloncel sombre dans le chaos et commence à accuser des innocents, Euphémia n'a d'autre choix que de s'allier au monstre qu'elle a elle-même créé. Ensemble, ils devront s'enfoncer au cœur de la forêt pour remonter à la source du mal. Pour défaire son erreur, Euphémia aura-t-elle la force d'achever ce qu'elle a si désespérément voulu sauver ?\n\nUne tragédie gothique où, traquée par la superstition des hommes, une femme doit affronter l'insoutenable vérité : celui qu'elle a invoqué pourrait bien être l'instrument de leur destruction.",
+      "editeur": "Gulf Stream",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Monstres",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782383497318"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "cursed-covenant-tome-1-blood-bound",
+      "titre": "Cursed Covenant, tome 1 : Blood Bound",
+      "auteur": "Ellis Hunter",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6d/45/d5/6d45d5e6-f39a-773c-1d44-6f8524cc7180/9782386434853.jpg/600x900bb.jpg",
+      "resume": "Pour sauver son royaume, il faut combattre… ou mourir.\n\nAstrid a toujours su comment son histoire se terminerait. Dernière sorcière Nachstern et héritière d’Arturea, elle est condamnée par un pacte séculaire à affronter l’héritier de Vatra pour le Cœur, source de toute magie. Face à elle se dresse le prince Zryan, le plus puissant dragonnier depuis des siècles. Avec pour seules armes son familier, ses potions et son intelligence, Astrid sait qu’elle n’a aucune chance.\n\nDans la capitale de Vatra, Skylar et sa troupe itinérante profitent de l’affluence provoquée par le duel. Mais lorsque son meilleur ami disparaît, probablement enrôlé de force dans l’armée, ses recherches la rapprochent dangereusement du pouvoir.\n\nAlors que le duel approche, les destins d’Astrid et de Skylar s’entremêlent. Ensemble, elles devront affronter une rébellion grandissante, leurs propres démons et, peut-être, les personnes qu’elles aiment le plus. Car de leurs choix dépend désormais le sort de leur monde : le sauveront-elles… ou le condamneront-elles ?",
+      "editeur": "Verso",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dragons",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Cursed Covenant",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782386434853"
+      },
+      "serie": "Cursed Covenant",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
+    },
+    {
+      "id": "la-patisserie-des-ames-soeurs-tome-1",
+      "titre": "La Pâtisserie des âmes sœurs, tome 1 : La Pâtisserie des âmes sœurs",
+      "auteur": "Safa Ahmed",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3e/73/2d/3e732d8b-89e2-a7cf-d681-b053d0eb7d1e/9782221289235.jpg/600x900bb.jpg",
+      "resume": "Bienvenue à Val-des-Érables, une petite ville pleine de charme et de magie, où flotte dans l'air un parfum de poussière de fée et de biscuits enchantés ! Et où toutes sortes de créatures fantastiques vivent dans une harmonie parfaite.\n\nEnfin... presque. Maya Rêverie, sorcière et pâtissière de talent, est aussi un véritable désastre ambulant. Chargée de préparer les célèbres cookies Cupidon pour le festival des Feuilles mortes, elle n'avait qu'une seule mission : suivre la recette. Mais elle s'est trompée dans son sort, et voilà que tout le monde se met à déclarer sa flamme au hasard ! Maudite journée, d'autant qu'Orion, son ennemi juré, est de retour en ville. Sauf si ce dernier venait finalement à son secours ?",
+      "editeur": "Robert Laffont (Collection R)",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Automnale",
+        "Humoristique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "La Pâtisserie des âmes sœurs",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782221289235"
+      },
+      "serie": "La Pâtisserie des âmes sœurs",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "twin-crowns-tome-1-twin-crowns",
+      "titre": "Twin Crowns, tome 1 : Twin Crowns",
+      "auteur": "Catherine Doyle et Katherine Webber",
+      "couverture": "https://images.epagine.fr/913/9791036332913_1_75.jpg",
+      "resume": "On ne peut pas détruire la magie. Elle retrouvera toujours son chemin.\n\nWren Greenrock s'est préparée toute sa vie à usurper la place de sa sœur jumelle et monter sur le trône d'Eana. C'est le seul moyen de mettre fin à la guerre contre les sorcières, qui l'ont élevée.\n\nRose Valhart, elle, s'apprête à devenir reine, épouser le prince du royaume voisin et s'assurer un allié dans la lutte contre la magie.\n\nDans ce duel animé par la vengeance, où les secrets se révèlent et les amours impossibles fleurissent, qui obtiendra le pouvoir ?",
+      "editeur": "Bayard Jeunesse",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Arranged Marriage"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Twin Crowns",
+        "tome": "1",
+        "pages": 480,
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9791036332913"
+      },
+      "serie": "Twin Crowns",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "twin-crowns-tome-2-cursed-crowns",
+      "titre": "Twin Crowns, tome 2 : Cursed Crowns",
+      "auteur": "Catherine Doyle et Katherine Webber",
+      "couverture": "https://images.epagine.fr/920/9791036332920_1_75.jpg",
+      "resume": "Il y a une noirceur qui remue. De la magie ancienne. Une magie pervertie.\n\nWren et Rose sont enfin reines d'Eana. Mais le retour au pouvoir des sorcières ne plaît pas à tout le monde et une révolte se prépare. Si Rose souhaite entreprendre une tournée royale pour apaiser leur peuple, Wren, elle, ne pense qu'à une chose : se rendre à Gevra pour sauver leur grand-mère du cruel roi Alarik.\n\nAlors qu'une ancienne malédiction plane sur elles, les jumelles se retrouvent à nouveau séparées et face à des choix dont les conséquences pourraient s'avérer irréparables...",
+      "editeur": "Bayard Jeunesse",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Twin Crowns",
+        "tome": "2",
+        "pages": 512,
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9791036332920"
+      },
+      "serie": "Twin Crowns",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "twin-crowns-tome-3-burning-crowns",
+      "titre": "Twin Crowns, tome 3 : Burning Crowns",
+      "auteur": "Catherine Doyle et Katherine Webber",
+      "couverture": "https://images.epagine.fr/100/9791036369100_1_75.jpg",
+      "resume": "La malédiction était toujours en elle. Les ténèbres ne faisaient que commencer.\n\nWren et Alarik sont désormais liés par le sortilège de sang interdit qu'ils ont lancé. Dévorés par une malédiction, ils doivent trouver la Haute Guérisseuse s'ils veulent espérer survivre. Alors qu'ils s'élancent vers les montagnes du nord sous la garde vigilante de Tor, Rose, elle, se retrouve hantée par une ancêtre.\n\nEt la menace d'Oonagh est claire : les sœurs doivent abandonner leur trône ou se préparer à une guerre qui détruira Eana tout entière...",
+      "editeur": "Bayard Jeunesse",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Twin Crowns",
+        "tome": "3",
+        "pages": 512,
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9791036369100"
+      },
+      "serie": "Twin Crowns",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "twin-crowns-tome-4-unbroken-crowns",
+      "titre": "Twin Crowns, tome 4 : Unbroken Crowns",
+      "auteur": "Catherine Doyle et Katherine Webber",
+      "couverture": "",
+      "resume": "",
+      "editeur": "Bayard Jeunesse",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Twin Crowns",
+        "tome": "4",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "serie": "Twin Crowns",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "twin-crowns-tome-5-king-of-beasts",
+      "titre": "Twin Crowns, tome 5 : King of Beasts",
+      "auteur": "Catherine Doyle, Katherine Webber et Hayden Deterra",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/58/5c/2a/585c2aae-d9c5-705a-b41e-d3f61ecf0c99/9791043801419-001-x.jpeg/600x900bb.jpg",
+      "resume": "Seigneur de guerre, roi des Bêtes, loup solitaire... Qui saura l'apprivoiser ?\n\nDans le royaume gelé de Gevra, le roi Alarik est menacé d'invasion par le royaume de Vask. Lorsqu'il apprend que les rares soldats capables de maîtriser ses bêtes ont disparu, Alarik fait appeler Greta Iversen, une jeune dresseuse dotée d'un don exceptionnel. Arrivée du lointain îlot de Carrig pour sauver sa famille de la famine, Greta découvre un palais hostile, un roi à la colère rapide... et des animaux qu'elle comprend mieux que quiconque.\n\nMais à mesure qu'elle gagne le respect des soldats et que son lien avec les bêtes se renforce, un autre lien, plus dangereux encore, naît entre elle et Alarik. Dans un royaume au bord de l'effondrement, leurs choix feront vaciller la paix, l'héritage du trône... et leurs propres cœurs.",
+      "editeur": "Bayard Jeunesse",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Twin Crowns",
+        "tome": "5",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9791043801419"
+      },
+      "serie": "Twin Crowns",
+      "tome": 5,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "ad-astra",
+      "titre": "Ad Astra",
+      "auteur": "Émilie Chevallier",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/69/2f/ba/692fba50-792c-3369-2a2e-299458548bb1/9782488791229-001-x.jpeg/600x900bb.jpg",
+      "resume": "Pour le sauver, elle devra tous les détruire.\n\nAprès avoir survécu aux Grands Jeux d'Arena Solis, Victricia découvre que l'arène où elle a grandi, combattu et tout perdu n'est en réalité qu'un quartier du Nova Republica, un gigantesque vaisseau dérivant dans le cosmos.\n\nDévastée, Vic ne peut désormais se raccrocher qu'à une seule personne : Kaeso, son mentor et amant. Pourtant, l'homme qu'elle retrouve n'a plus rien du guerrier qu'elle aimait. Dépouillé de ses émotions, il semble hors d'atteinte.\n\nMais, Vic ne le laissera pas tomber. Elle n'a qu'une seule idée en tête : se libérer de l'emprise des puissants et, par la même occasion, sauver l'homme qu'elle aime avant qu'il ne soit trop tard. Pour cela, elle devra d'abord survivre aux Jeux Suprêmes, car la gladiature ne semble pas en avoir fini avec elle...\n\nDans cette nouvelle arène, l'amour pourrait bien devenir sa plus grande force ou signer sa perte.",
+      "editeur": "Happily Ever After",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Dystopie",
+      "tags": [
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Second Chance",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Antique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Per Arena",
+        "tome": "2",
+        "pages": 370,
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782488791212"
+      },
+      "serie": "Per Arena",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "fille-des-sables",
+      "titre": "Fille des sables",
+      "auteur": "Michèle Devernay",
+      "couverture": "https://images.epagine.fr/061/9782386181061_1_75.jpg",
+      "resume": "On lui a donné ce prénom comme une sentence. Souffre. Comme si sa vie entière était déjà écrite.\n\nDans la Vallée du Vent, les tribus nomades vivent sous l'œil du Saint-Office et sa haine de la magie. Mais dans cette vallée, il est une jeune femme que tout le monde redoute : rejetée, maudite dit-on, sans que personne daigne lui expliquer pourquoi. Alors elle choisit de leur donner raison. De faire peur. De semer le trouble.\n\nJusqu'au soir du Bal des Ardents, où tout bascule. Désormais traquée par les siens et par un Inquisiteur aussi froid que le désert est brûlant, elle n'a plus rien à perdre.\n\nElle s'appelle Souffre. Elle ne sait pas encore que c'est une promesse…",
+      "editeur": "Éditions Le Héron d'Argent",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782386181061"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "cursed-kingdoms-tome-1-the-ravens-witch",
+      "titre": "Cursed Kingdoms, tome 1 : The Ravens Witch",
+      "auteur": "Christelle Da Cruz",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/20/d9/1e/20d91e8d-74bc-c87e-76ba-c43b8811f557/cover.jpg/600x900bb.jpg",
+      "resume": "Lève la malédiction, et tu sauveras ta famille...\n\nArabella fait partie d’une famille de sorcières aussi puissantes que redoutables. Alors, quand sa sœur se fait enlever par les faës sans qu’on sache ce qui lui est arrivé, et qu’elle en revient brisée, à peine vivante, sa mère n’a qu’une seule idée en tête : la vengeance.\n\nFolle de rage, elle lance une malédiction sur le Peuple faë : désormais, et alors que les naissances y sont déjà rares, chaque enfant s’évapore quelques minutes après avoir vu le jour.\n\nSept ans plus tard, Arabella et les siens sont devenus les ennemis jurés du Peuple, tandis que sa mère a disparu. Quand la jeune sorcière échoue à contrer la malédiction et à sauver un nouveau-né du sort qui l’attend, elle est jetée aux cachots par la reine de la cour d’été, qui lui propose un marché qu’elle ne peut refuser : si elle veut sauver sa famille d’une mort certaine, elle devra retrouver sa mère et lever la malédiction. Accompagnée d'un garde et armée de son courage, Arabella se lance dans une quête épique au péril de sa vie, où chaque pas dissimule un nouveau danger, où secrets comme faux-semblants se mêlent aux mensonges. Et pour tenter de vaincre ses ennemis et libérer sa famille, elle pourrait bien compter sur la présence d'un allié aussi inattendu que mystérieux à ses côtés, un faë dont le charme ne la laisse pas insensible...",
+      "editeur": "Roncière",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Sorcières & Mages"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Cursed Kingdoms",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "Cursed Kingdoms",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "collection-cosy-fantasy-tome-1-hazel-fairwood",
+      "titre": "Collection Cosy Fantasy, tome 1 : La Fabuleuse histoire d'Hazel Fairwood : cottage, magie & chat méchant",
+      "auteur": "Elise Sardan",
+      "couverture": "https://covers.openlibrary.org/b/isbn/9782959642401-L.jpg?default=false",
+      "resume": "Un village magique. Un cottage enchanté. Un familier grognon.\n\nJe venais de fêter mes vingt-sept ans et menais une vie tranquille (certains diraient « terne »…) lorsque j’ai reçu cette lettre : mon oncle Bob est décédé et m’a légué son cottage à Spellwick-by-the-sea, le village de mon enfance.\n\nUne vieille masure paumée sur la côte anglaise ? Très peu pour moi.\n\nSauf qu’une fois sur place, je découvre quelques détails… inattendus :\nJe suis une sorcière.\nJ’ai hérité d’un chat qui parle (snob, sarcastique, et persuadé de pouvoir me donner des ordres).\nLes habitants sont bien trop accueillants (notamment Archibald, le patron du pub au sourire ravageur…).\n\nEt comme si tout cela ne suffisait pas, un fantôme décide de jouer à cache-cache avec moi et je réalise qu'une menace plane sur Spellwick...\n\nRepartir et tout oublier ? Tentant.\nRester, dépasser mes peurs et découvrir qui je suis vraiment ? Encore plus tentant…",
+      "editeur": "Auto-édition",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Small Town",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Humoristique",
+        "Maritime"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Collection Cosy Fantasy",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782959642401"
+      },
+      "serie": "Collection Cosy Fantasy",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "collection-cosy-fantasy-tome-2-miranda-stardust",
+      "titre": "Collection Cosy Fantasy, tome 2 : La Dernière chance de Miranda Stardust : luxe, sortilèges & bottes boueuses",
+      "auteur": "Elise Sardan",
+      "couverture": "https://covers.openlibrary.org/b/isbn/9782959642449-L.jpg?default=false",
+      "resume": "Une sorcière gâtée. Trente jours pour se racheter. Zéro sort futile autorisé.\n\nJe m’appelle Miranda Stardust, sorcière londonienne issue d’une lignée aussi riche qu’influente. Et oui, j’use et abuse de sortilèges pour boucler mes cheveux, éviter les embouteillages ou me protéger de la pluie — sans jamais me soucier des conséquences.\n\nMais voilà, l’Office de Surveillance des Pratiques Magiques ne voit pas d’un très bon œil mon utilisation excessive et égoïste des flux de magie, censés être partagés entre tous les êtres surnaturels… Il m’impose alors un ultimatum : prouver que je suis capable de me montrer raisonnable et altruiste en m’envoyant passer un mois à Glenhaven, un refuge pour animaux fantastiques paumé au fin fond de la Vallée des Fées… Ou perdre mes pouvoirs.\n\nPas le choix. Là-bas, loin des paillettes et de la civilisation, je suis forcée à cohabiter avec une fillette envahissante, un vieil elfe excentrique, une fée maladroite… et un patron aussi désagréable que séduisant. Mon objectif : survivre — et éviter de toucher le moindre brin d’herbe — en attendant mon retour à Londres.\n\nMais entre un refuge menacé de fermeture et des sentiments imprévus, je vais devoir choisir : reprendre ma vie dorée... ou laisser parler mon cœur ?",
+      "editeur": "Auto-édition",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Humoristique",
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Faes & Fées"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Collection Cosy Fantasy",
+        "tome": "2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782959642449"
+      },
+      "serie": "Collection Cosy Fantasy",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
+    },
+    {
+      "id": "collection-cosy-fantasy-tome-3-maggie-moonward",
+      "titre": "Collection Cosy Fantasy, tome 3 : Le Mystérieux manoir de Maggie Moonward : fantômes, stagiaire & charmant colocataire",
+      "auteur": "Elise Sardan",
+      "couverture": "https://covers.openlibrary.org/b/isbn/9782959642470-L.jpg?default=false",
+      "resume": "Une sorcière isolée. Un manoir hanté. Des colocataires imposés.\n\nÀ trente ans, toute mon existence tourne autour de mon rôle de passeuse d'âmes : j'aide les fantômes à accomplir leur dernière tâche pour qu'ils puissent partir vers l'Au-delà.\n\nEt non, je n'ai besoin de personne, merci. Je suis très bien seule, dans ma demeure familiale perdue en pleine campagne anglaise.\n\nEnfin ça, c'était avant que les membres de l'Office de Régulation des Spectres et Ectoplasmes décident de m'envoyer une sorcière stagiaire.\n\nEt puisqu'une mauvaise nouvelle n'arrive jamais seule, un homme étrange apparaît au milieu de mon salon pour réclamer mon aide.\n\nAjoutez à cela un esprit malveillant et un manoir qui n'en fait qu'à sa tête...\n\nQuelque chose me dit que ma rassurante routine ne va pas reprendre de sitôt.\n\nMettre tout ce petit monde dehors ? Tentant.\nLes laisser s'incruster ? Absolument hors de question.\nQuoi que...",
+      "editeur": "Auto-édition",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Humoristique",
+        "Automnale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Collection Cosy Fantasy",
+        "tome": "3",
+        "pages": 346,
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782959642470"
+      },
+      "serie": "Collection Cosy Fantasy",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "assoiffes-tome-5-empoisonnes",
+      "titre": "Assoiffés, tome 5 : Empoisonnés",
+      "auteur": "Tracy Wolff",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/37/10/d7/3710d7bf-2af1-8705-f2e8-1e83003d1110/9782266335744.jpg/600x900bb.jpg",
+      "resume": "Personne n'est sorti indemne de la dernière bataille. Flint est en colère contre le monde entier. Jaxon est en train de changer, je ne le reconnais plus. Et Hudson a érigé un mur entre nous que je ne suis pas sûre de pouvoir abattre un jour.\n\nLa guerre approche, à présent, alors que nous ne sommes pas prêts. Il va nous falloir une armée pour espérer gagner. Mais j'ai avant tout besoin d'éclaircissements au sujet de mes ancêtres. Des éclaircissements qui pourraient bien révéler le vrai monstre parmi nous. Et ce n'est pas peu dire, dans un monde débordant de vampires assoiffés de sang et de gargouilles immortelles, et où une antique querelle entre deux déesses fait rage.\n\nAucun d'entre nous n'a la garantie qu'il sera encore debout une fois la poussière retombée, mais si nous voulons sauver ce monde, je n'ai pas le choix. Je vais devoir embrasser toutes les parts de moi... même celles qui m'effraient le plus.",
+      "editeur": "Pocket Jeunesse",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Soulmates",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Dark Academia"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Vampires",
+        "Loups-garous",
+        "Dragons",
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Assoiffés",
+        "tome": "5",
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782266335744"
+      },
+      "serie": "Assoiffés",
+      "tome": 5,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "assoiffes-tome-6-liberes",
+      "titre": "Assoiffés, tome 6 : Libérés",
+      "auteur": "Tracy Wolff",
+      "couverture": "https://images.epagine.fr/630/9782266331630_1_75.jpg",
+      "resume": "La situation est plus désespérée que jamais. Pour sauver les élèves et les professeurs de mon lycée, j'ai conclu un marché avec Cyrus. Le roi vampire convoite la Pierre Divine, un talisman aux pouvoirs immenses, caché à la Cour des Gargouilles depuis des siècles. L'heure est également venue de me confronter aux Épreuves Insurmontables pour remporter les Larmes d'Eléos, l'unique antidote au poison qui condamne les gargouilles à une mort certaine.\n\nUne chose est sûre, je n'ai pas le droit à l'erreur si je veux me montrer digne de mon peuple et sauver le monde magique du joug de Cyrus.",
+      "editeur": "Pocket Jeunesse",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Soulmates",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Dark Academia"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Vampires",
+        "Loups-garous",
+        "Dragons",
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Assoiffés",
+        "tome": "6",
+        "pages": 595,
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782266331630"
+      },
+      "serie": "Assoiffés",
+      "tome": 6,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "assoiffes-tome-7-envoutes",
+      "titre": "Assoiffés, tome 7 : Envoûtés",
+      "auteur": "Tracy Wolff",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/30/df/e9/30dfe985-3a7c-8c80-ec1f-cc43fd884950/9782266336185.jpg/600x900bb.jpg",
+      "resume": "Grace : Après ce que j'ai vécu au lycée Katmere, rien ne devrait plus me surprendre. Pas même le monde parallèle où je viens de reprendre connaissance. Hélas, me voici prisonnière d'un lieu inconnu sur lequel plane une terrible menace, avec pour seul compagnon de captivité Hudson Vega, le frère de Jaxon. Un sociopathe. Un meurtrier. Un monstre assoiffé de sang.\n\nHudson : Grace Foster voit en moi la pire des créatures. Elle me tient pour responsable de tous les malheurs du monde. En vérité, elle ignore tout de moi. Mais connaît-elle seulement sa propre nature ? A-t-elle conscience que c'est par sa faute que nous devons partager cette prison, et qu'elle seule pourra nous en délivrer ?",
+      "editeur": "Pocket Jeunesse",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Soulmates",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Dark Academia"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Vampires",
+        "Loups-garous",
+        "Dragons",
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Assoiffés",
+        "tome": "7",
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782266336185"
+      },
+      "serie": "Assoiffés",
+      "tome": 7,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "assoiffes-tome-8-exiles",
+      "titre": "Assoiffés, tome 8 : Exilés",
+      "auteur": "Tracy Wolff",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/be/53/1c/be531c13-4b06-a564-1f7c-081ef763f48a/9782266344357.jpg/600x900bb.jpg",
+      "resume": "Après la Katmere Academy, rien ne devrait plus me surprendre. Pas même l'existence d'un monde parallèle au mien : le Royaume des Ombres. Me voilà prisonnière d'un endroit aussi dangereux qu'étranger, en compagnie du pire être surnaturel de tous les temps, monstre parmi les monstres : Hudson Vega. Il a beau être le frère de Jaxon, cela ne l'empêche pas d'être une vraie plaie. Reste à savoir si nous parviendrons à nous enfuir avant que je le tue... ou qu'il soit trop tard.\n\nGrace en est convaincue : tout est toujours ma faute. Moi je suis presque certain que cette fille est beaucoup moins humaine qu'elle ne le pense, et que c'est à cause d'elle que nous sommes coincés ici. Si nous voulons survivre et sauver nos proches, nous allons devoir faire équipe.",
+      "editeur": "Pocket Jeunesse",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Soulmates",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Dark Academia"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Vampires",
+        "Loups-garous",
+        "Dragons",
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Assoiffés",
+        "tome": "8",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782266344357"
+      },
+      "serie": "Assoiffés",
+      "tome": 8,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "assoiffes-tome-9-adores",
+      "titre": "Assoiffés, tome 9 : Adorés",
+      "auteur": "Tracy Wolff",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4d/15/10/4d1510d4-37fe-f2f6-12e5-c21afe339808/9782266347358.jpg/600x900bb.jpg",
+      "resume": "Cela fait plus de trois mois que mes amis et moi avons éliminé Cyrus. Trois mois durant lesquels mon plus gros souci a été mes examens... Mais j'aurais dû me douter que ce calme était trop beau pour durer. Maintenant, tout s'effondre.\n\nLa Cour des Vampires n'a pas de roi, la Cour des Dragons n'a pas de cœur et la Cour des Gargouilles m'a moi, une adolescente qui n'est pas de taille. Une menace gronde au moment même où le Cercle s'effondre.\n\nJe n'ai pas d'autre choix que de retourner dans le Royaume des Ombres et de conclure un accord avec la terrifiante reine qui a failli nous tuer. Mais cette fois, j'emmène mes puissants amis avec moi. Je suis inquiète car quelque chose ne va pas chez Hudson qui cache un secret.\n\nCe qui est sûr, c'est que la vie de chacun est en jeu, une fois de plus, et que j'en porte la responsabilité.",
+      "editeur": "Pocket Jeunesse",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Soulmates",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Dark Academia"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Vampires",
+        "Loups-garous",
+        "Dragons",
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Assoiffés",
+        "tome": "9",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782266347358"
+      },
+      "serie": "Assoiffés",
+      "tome": 9,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "assoiffes-tome-10-enflammes",
+      "titre": "Assoiffés, tome 10 : Enflammés",
+      "auteur": "Tracy Wolff",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/5c/1f/64/5c1f64de-5a1e-14b1-c77f-630a3dc6a422/9782266351812.jpg/600x900bb.jpg",
+      "resume": "Une nouvelle menace gronde au moment même où le Cercle s'effondre.\n\nCela fait trois mois que Grace et ses amis ont éliminé Cyrus. Mais cette période de calme était trop belle pour durer.\n\nLe groupe d'amis n'a pas d'autre choix que de retourner dans le Royaume des Ombres pour conclure un accord avec la Reine qui a bien failli les tuer. Une fois de plus, la vie de chacun est en jeu et Grace en porte la responsabilité.",
+      "editeur": "Pocket Jeunesse",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Grumpy / Sunshine",
+        "Slow Burn",
+        "Soulmates",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Dark Academia"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Vampires",
+        "Loups-garous",
+        "Dragons",
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Assoiffés",
+        "tome": "10",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782266351812"
+      },
+      "serie": "Assoiffés",
+      "tome": 10,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "la-brigade-du-surnaturel-tome-1-l-echiquier-des-dieux",
+      "titre": "La Brigade du Surnaturel, tome 1 : L’Échiquier des Dieux",
+      "auteur": "Floriane Impala",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3d/dc/69/3ddc6902-3a0a-ee83-4281-36d17bd0c3a5/cover.jpg/600x900bb.jpg",
+      "resume": "Jusqu’où iriez-vous pour sauver votre âme ?... jusqu’aux Enfers ?\n\nUne opération ratée. Une mise à pied. Un deuil insurmontable. La vie parfaitement contrôlée de Claire Defontaine, inspectrice de la BMS, est en train d’exploser en vol. Il ne manquerait plus que Satan en personne, le directeur du bureau des Âmes & Cie, la force à investiguer sur une série de meurtres surnaturels en échange de la sauvegarde de son âme. N’est-ce pas ?\n\nAlors qu’elle voudrait foncer tête baissée dans cette enquête, elle est contrainte de collaborer en proximité très rapprochée avec Keziah, un incube badineur censé lui ouvrir les portes des Limbes. Seulement, sa présence la trouble : elle n’a jamais ressenti une telle attirance de toute sa vie pour quelqu’un... ni une telle exaspération. Mais l’inspectrice ne perdra pas sa lucidité face à un démon, aussi séduisant soit-il.\n\nTraverser les Mondes, percer les secrets d’Odin, se chamailler avec un incube, affronter des golems, rencontrer l’éternelle Lilith, frayer avec un archange – tout cela serait merveilleux, si Claire n’était pas sur le point de perdre son âme. Lorsque la réalité bascule, à quoi peut-on se rattacher ? Aux promesses d’un coéquipier démoniaque ? Aux ordres de son supérieur ? Ou à son propre instinct de survie ?",
+      "editeur": "Conséquences Éditions",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Enemies to Lovers",
+        "Grumpy / Sunshine"
+      ],
+      "ambiances": [
+        "Humoristique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Brigade du Surnaturel",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "La Brigade du Surnaturel",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "nimbe",
+      "titre": "Nimbe",
+      "auteur": "Elie Hénon",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/00/c7/29/00c729e4-2a44-09ea-7bfe-9dec752784af/cover.jpg/600x900bb.jpg",
+      "resume": "Bienvenue dans la confédération de Nimbie !\n\nIci, on prie les déesses et on obéit aux Aînées. Rhéane, jeune actrice, n’attend qu’une chose : atteindre l’âge requis pour briller en société, se vanter d’avoir de splendides cheveux blancs et qu’on la débarrasse du cristal qui bridera sa magie jusqu’à ses soixante ans.\n\nSa vie bascule quand son frère est accusé de profanation et qu’il est condamné à mort. Pourquoi n’a-t-il pas droit à un procès équitable ? Leur statut de mineur fait-il d’eux des humains sacrifiables ? Pour Rhéane, il est l’heure de jouer le rôle de sa vie. Terminées les bonnes actions et la morale, elle sauvera son frère à n’importe quel prix – même celui de ses idéaux.\n\nBienvenue dans la confédération de Nimbie ! Ici, les saigneurs rôdent dans les rues, les enfants sont méprisés et privés de magie, et la vengeance monte enfin sur scène.",
+      "editeur": "Conséquences Éditions",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Dystopie",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "mirabilis",
+      "titre": "Mirabilis",
+      "auteur": "Tymlor",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f0/f6/c3/f0f6c341-ee38-5896-91d7-36f1ec5fee4e/cover.jpg/600x900bb.jpg",
+      "resume": "Le soleil se relèvera-t-il un jour ?\n\nSur l’échafaud, la dernière enchanteresse d’Ilios maudit le royaume et son époux, un roi indigne de ses ambitions qui l’a condamnée à mort. Elle en fait la promesse, le monde sera plongé dans une nuit éternelle. Pire, elle fait de sa descendante la clé de voûte de la malédiction : seule la princesse Mirabilis peut ramener l’astre du jour. Pour cela, elle devra tomber éperdument amoureuse.\n\nMais les semaines passent et son cœur reste de marbre. Les deux royaumes frontaliers entrent en guerre, les ressources s’amenuisent, les révoltes embrasent les campagnes. Loukas, prince héritier d’Afthonia n’a d’autre choix que d’ouvrir les négociations pour tenter de sauver ce qu’il reste de son peuple. À la seconde où les futurs souverains se rencontrent, le temps se suspend... mais le soleil ne se lève pas.\n\nLa prophétie aurait-elle mal été comprise ? L’enchanteresse avait-elle plusieurs coups d’avance ? Qui y gagne à laisser s’étendre la Nuit Éternelle ? Impossible de continuer à naviguer à l’aveugle au cœur de royaumes au bord du précipice. Et quand les siens la trahissent, Mirabilis doit choisir : survivre ou céder aux sombres volontés de son père.",
+      "editeur": "Conséquences Éditions",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "l-empreinte-du-demon-tome-2",
+      "titre": "L’Empreinte du démon, tome 2",
+      "auteur": "Nadège Da Rocha",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5b/ec/6c/5bec6c26-941b-3bb4-1aff-e0b7ae21f041/cover.jpg/600x900bb.jpg",
+      "resume": "« Ni les saintes ni les dieux ne pourront nous séparer »\n\nLes démons ont déferlé sur le monde – les nonnes sont désormais le dernier rempart de l’humanité. Cloîtrée au cœur de la Bibliothèque Secrète, Aster essaye de ne pas succomber au désespoir. Elle se doit de mener d’inlassables recherches pour contrer leurs ennemis même si elle ne rêve que d’une chose : plonger dans la mêlée pour sauver Wren.\n\nD’inquiétantes rumeurs circulent à propos de la nymphe des fleurs. Aurait-elle rejoint les rangs adverses ? Serait-elle la raison de tous ces carnages, de toutes ces ouvertures de failles ?\n\nCe conflit les dépasse toutes les deux. Nonnes contre chevaliers, dieux contre saintes ; et partout des créatures avides de destruction. Tiraillées jusque dans leur chair et leur esprit, Aster et Wren parviendront-elles à se retrouver ? Peut-on encore s’aimer sur les ruines d’un monde que l’on a soi-même détruit ?",
+      "editeur": "Conséquences Éditions",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [
+        "Gothique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Faes & Fées",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "L'Empreinte du démon",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "L'Empreinte du démon",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "les-cicatrices-d-altic-tome-1-que-sommeille-la-bete",
+      "titre": "Les Cicatrices d’Altic, tome 1 : Que sommeille la Bête",
+      "auteur": "Carlo Scalamandre",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/de/05/ad/de05ad2d-b8a9-7f3b-4fac-d81e5a043b88/cover.jpg/600x900bb.jpg",
+      "resume": "Comment l’approcher sans se faire mordre ?\n\nL'inspecteur Céréus Cendre n’a qu’une manière d’éviter la prison et regagner la confiance de sa hiérarchie : attraper l’assassin responsable des meurtres visant les aristocrates de la cité-état d’Altic, en pleine reconstruction après une révolution brutale. C’est sa dernière chance, et il le sait bien. Il est l’hôte de la Bête de l’Hiver, une créature ancestrale et immortelle qu’une secte a enfermée en lui et le gouvernement le préfèrerait définitivement muselé aux oubliettes.\n\nL'enquête patine et la procureure refuse de l’envoyer en solitaire sur cette mission ; Céréus est alors forcé à travailler étroitement avec un inconnu. Le problème ? Le détective qu’on lui colle entre les pattes le connaît. Intimement. Ils ont le malheur d’avoir passé une nuit ensemble, une nuit de lâcher-prise comme Céréus ne s’en octroie... jamais.\n\nAlors quand des sentiments viennent inévitablement troubler l’enquête, Céréus s’inquiète. Pour qui doit-il se battre ? Lui-même, et sa liberté ? La justice, et un peuple qui pourtant le méprise ? Ou bien Khalil Lyer et toutes les promesses qui semblent logées dans ses yeux d’ambre ?",
+      "editeur": "Conséquences Éditions",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Romantasy",
+        "Romance MM",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Second Chance",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Hivernale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Cicatrices d'Altic",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "Les Cicatrices d'Altic",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "la-brigade-du-surnaturel-tome-2-le-jardin-des-hesperides",
+      "titre": "La Brigade du Surnaturel, tome 2 : Le Jardin des Hespérides",
+      "auteur": "Floriane Impala",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0d/16/9b/0d169b98-2aa6-cda4-b6af-2b66d804d19c/cover.jpg/600x900bb.jpg",
+      "resume": "Pour sauver le monde, affronteriez-vous... votre propre passé ?\n\nSatan a révélé l’existence des êtres surnaturels aux humains. Vampires, loups-garous et humbles citoyens cohabitent dans un équilibre précaire... qui déplaît fortement à Claire Defontaine. Si elle est montée en grade au sein de la BMS, elle doit désormais affronter des menaces magiques en plein jour. Une chose au moins lui apporte un certain réconfort : elle n’a plus à côtoyer Keziah – ce traître – ni Satan – ce manipulateur.\n\nDu moins... jusqu’à ce qu’ils se présentent à elle avec une nouvelle mission : la clé du jardin des Hespérides a été volée et Claire est sommée de la retrouver. Il lui faudra apprendre à enfouir ses désirs et sa colère si elle veut empêcher les fléaux de l’apocalypse de tout ravager.\n\nProjetée dans un décor impossible, tout d’absinthe et de motifs Art déco, Claire ne sait pas comment sauver le monde quand le sien semble déjà s’être écroulé. Pourtant, elle va bien devoir faire un nouveau saut de la foi et suivre l’incube, plus loin qu’elle n’a jamais été. Bien plus loin. Et si, en aidant Satan, Claire mettait définitivement sa vie, ses amours et son futur sens dessus dessous ?",
+      "editeur": "Conséquences Éditions",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Enemies to Lovers",
+        "Second Chance"
+      ],
+      "ambiances": [
+        "Mythologie grecque",
+        "Humoristique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Vampires",
+        "Loups-garous"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Brigade du Surnaturel",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "La Brigade du Surnaturel",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "asters-tome-1-les-damnes-de-bryvas",
+      "titre": "Asters, tome 1 : Les Damnés de Bryvas",
+      "auteur": "Valia Moronoe",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/41/49/4c/41494c30-0d55-cc39-efcd-a4f151cd4af3/cover.jpg/600x900bb.jpg",
+      "resume": "Loyauté ou survie, une ville damnée doit-elle être sauvée ?\n\nÀ Bryvas, humains et asters cohabitent. Ces derniers possèdent des capacités exceptionnelles et forment de puissantes organisations criminelles qui divisent et régissent la ville, appelées Constellations.\n\nCineád n’a pas fait son retour pour rejoindre l’une d’elles, mais pour se venger. Alors lorsqu’il sauve malgré lui deux jeunes jumeaux métamorphes, ses plans déraillent. Surtout lorsque leur sœur, Kaya, commence à s’interroger sur les véritables raisons de sa présence ici : comment a-t-il obtenu les arcanes prohibés qui marbrent son visage ? L’alchimie qui se développe entre eux freinera-t-elle les desseins de violence de l’aster de feu ?\n\nThélia, elle, tente désespérément de quitter la criminalité. Mais lorsqu’elle accepte un dernier casse pour son ancien boss, elle attire l’attention de l’un des agents les plus influents de la police. Contre toute attente, celui-ci lui propose une collaboration, sans consulter sa hiérarchie. Pour qui travaille-t-il vraiment ?\n\nDans le même temps, les Constellations voient d’un mauvais œil les manigances d’un duo damné qu’elles croyaient vaincu à jamais : leur réapparition va faire des ravages inévitables à Bryvas, et personne ne semble en mesure de contrer le danger.\n\nÀ moins que...",
+      "editeur": "Conséquences Éditions",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Métamorphes",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Asters",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "Asters",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
     }
   ]
 }

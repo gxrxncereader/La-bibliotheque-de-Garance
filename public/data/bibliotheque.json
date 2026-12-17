@@ -18284,7 +18284,8 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Épique"
+        "Épique",
+        "Gothique"
       ],
       "geographie": [],
       "creatures": [
@@ -18407,7 +18408,8 @@
         "Forced Proximity",
         "Slow Burn",
         "Forbidden Love",
-        "Grumpy / Sunshine"
+        "Grumpy / Sunshine",
+        "Enemies to Lovers"
       ],
       "ambiances": [
         "Épique"
@@ -19315,7 +19317,8 @@
         "Forced Proximity",
         "Slow Burn",
         "Morally Grey",
-        "Found Family"
+        "Found Family",
+        "Grumpy / Sunshine"
       ],
       "ambiances": [
         "Épique"
@@ -19700,7 +19703,9 @@
         "Réécriture de conte",
         "Enemies to Lovers",
         "Slow Burn",
-        "Found Family"
+        "Found Family",
+        "Morally Grey",
+        "Forced Proximity"
       ],
       "ambiances": [
         "Féerique",
@@ -19905,7 +19910,9 @@
         "Enemies to Lovers",
         "Slow Burn",
         "Morally Grey",
-        "Forbidden Love"
+        "Forbidden Love",
+        "Found Family",
+        "Forced Proximity"
       ],
       "ambiances": [
         "Gothique",
@@ -19949,7 +19956,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Gothique",
         "Épique",
         "Mythologie grecque",
         "Antique"
@@ -20109,10 +20115,13 @@
       "tropes": [
         "Réécriture de conte",
         "Forced Proximity",
-        "Slow Burn"
+        "Slow Burn",
+        "Enemies to Lovers",
+        "Grumpy / Sunshine"
       ],
       "ambiances": [
-        "Féerique"
+        "Féerique",
+        "Hivernale"
       ],
       "geographie": [],
       "creatures": [
@@ -20315,7 +20324,8 @@
         "Forced Proximity",
         "Morally Grey",
         "Reverse Harem",
-        "Forbidden Love"
+        "Forbidden Love",
+        "Soulmates"
       ],
       "ambiances": [
         "Gothique"
@@ -20356,7 +20366,8 @@
         "Forced Proximity",
         "Morally Grey",
         "Reverse Harem",
-        "Forbidden Love"
+        "Forbidden Love",
+        "Soulmates"
       ],
       "ambiances": [
         "Gothique"
@@ -20395,10 +20406,12 @@
       "tropes": [
         "Slow Burn",
         "Found Family",
-        "Enemies to Lovers"
+        "Enemies to Lovers",
+        "Soulmates",
+        "Forced Proximity",
+        "Forbidden Love"
       ],
       "ambiances": [
-        "Féerique",
         "Épique"
       ],
       "geographie": [],
@@ -20432,10 +20445,11 @@
         "Adulte"
       ],
       "tropes": [
-        "Found Family"
+        "Found Family",
+        "Soulmates",
+        "Forbidden Love"
       ],
       "ambiances": [
-        "Féerique",
         "Épique"
       ],
       "geographie": [],
@@ -20711,12 +20725,10 @@
       "tropes": [
         "Arranged Marriage",
         "Enemies to Lovers",
-        "Slow Burn",
         "Forced Proximity",
         "Forbidden Love"
       ],
       "ambiances": [
-        "Féerique",
         "Épique"
       ],
       "geographie": [],
@@ -20755,7 +20767,9 @@
         "Slow Burn",
         "Found Family",
         "Enemies to Lovers",
-        "Morally Grey"
+        "Morally Grey",
+        "Forbidden Love",
+        "Grumpy / Sunshine"
       ],
       "ambiances": [
         "Hivernale",
@@ -21591,7 +21605,8 @@
         "Enemies to Lovers",
         "Arranged Marriage",
         "Forced Proximity",
-        "Slow Burn"
+        "Slow Burn",
+        "Réécriture de conte"
       ],
       "ambiances": [
         "Gothique"
@@ -21633,7 +21648,10 @@
         "Enemies to Lovers",
         "Arranged Marriage",
         "Forced Proximity",
-        "Slow Burn"
+        "Slow Burn",
+        "Réécriture de conte",
+        "Second Chance",
+        "Forbidden Love"
       ],
       "ambiances": [
         "Maritime",
@@ -21679,7 +21697,8 @@
         "Slow Burn",
         "Forced Proximity",
         "Grumpy / Sunshine",
-        "Second Chance"
+        "Second Chance",
+        "Friends to Lovers"
       ],
       "ambiances": [
         "Gothique"
@@ -21843,7 +21862,8 @@
       ],
       "ambiances": [
         "Maritime",
-        "Épique"
+        "Épique",
+        "Hivernale"
       ],
       "geographie": [],
       "creatures": [
@@ -22006,7 +22026,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Féerique",
         "Épique"
       ],
       "geographie": [],
@@ -22047,7 +22066,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Féerique",
         "Épique"
       ],
       "geographie": [],
@@ -22088,7 +22106,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Féerique",
         "Épique"
       ],
       "geographie": [],
@@ -22129,7 +22146,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Féerique",
         "Épique"
       ],
       "geographie": [],

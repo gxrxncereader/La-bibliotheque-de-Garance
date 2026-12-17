@@ -47934,7 +47934,8 @@
       ],
       "ambiances": [
         "Cozy",
-        "Automnale"
+        "Automnale",
+        "Humoristique"
       ],
       "geographie": [],
       "creatures": [
@@ -47977,7 +47978,8 @@
       ],
       "ambiances": [
         "Cozy",
-        "Automnale"
+        "Automnale",
+        "Humoristique"
       ],
       "geographie": [],
       "creatures": [
@@ -48016,10 +48018,12 @@
       "tropes": [
         "Grumpy / Sunshine",
         "Forced Proximity",
-        "Slow Burn"
+        "Slow Burn",
+        "Found Family"
       ],
       "ambiances": [
-        "Cozy"
+        "Cozy",
+        "Humoristique"
       ],
       "geographie": [],
       "creatures": [
@@ -48056,11 +48060,10 @@
         "Grumpy / Sunshine",
         "Forbidden Love",
         "Slow Burn",
-        "Morally Grey"
+        "Morally Grey",
+        "Found Family"
       ],
-      "ambiances": [
-        "Féerique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Monstres",
@@ -48285,9 +48288,7 @@
         "Forced Proximity",
         "Slow Burn"
       ],
-      "ambiances": [
-        "Féerique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Monstres"
@@ -49140,7 +49141,8 @@
         "Slow Burn",
         "Forbidden Love",
         "Morally Grey",
-        "Forced Proximity"
+        "Forced Proximity",
+        "Soulmates"
       ],
       "ambiances": [
         "Féerique",
@@ -49188,7 +49190,8 @@
         "Slow Burn",
         "Forbidden Love",
         "Morally Grey",
-        "Forced Proximity"
+        "Forced Proximity",
+        "Soulmates"
       ],
       "ambiances": [
         "Féerique",
@@ -49686,7 +49689,8 @@
         "Forbidden Love",
         "Slow Burn",
         "Forced Proximity",
-        "Morally Grey"
+        "Morally Grey",
+        "Enemies to Lovers"
       ],
       "ambiances": [],
       "geographie": [],

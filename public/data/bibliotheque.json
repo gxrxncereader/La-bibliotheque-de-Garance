@@ -24357,7 +24357,6 @@
         "Found Family"
       ],
       "ambiances": [
-        "Féerique",
         "Épique"
       ],
       "geographie": [],
@@ -24395,7 +24394,6 @@
         "Found Family"
       ],
       "ambiances": [
-        "Féerique",
         "Épique"
       ],
       "geographie": [],
@@ -24507,7 +24505,8 @@
         "Grumpy / Sunshine",
         "Slow Burn",
         "Found Family",
-        "Small Town"
+        "Small Town",
+        "Forced Proximity"
       ],
       "ambiances": [
         "Cozy",
@@ -24754,7 +24753,8 @@
       "tropes": [
         "Enemies to Lovers",
         "Found Family",
-        "Slow Burn"
+        "Slow Burn",
+        "Friends to Lovers"
       ],
       "ambiances": [
         "Féerique",
@@ -25048,11 +25048,12 @@
         "Grumpy / Sunshine",
         "Slow Burn",
         "Forced Proximity",
-        "Morally Grey"
+        "Morally Grey",
+        "Enemies to Lovers"
       ],
       "ambiances": [
         "Humoristique",
-        "Féerique"
+        "Cozy"
       ],
       "geographie": [],
       "creatures": [
@@ -25094,11 +25095,14 @@
         "Small Town",
         "Slow Burn",
         "Second Chance",
-        "Found Family"
+        "Found Family",
+        "Enemies to Lovers",
+        "Forced Proximity"
       ],
       "ambiances": [
         "Cozy",
-        "Botanique"
+        "Botanique",
+        "Automnale"
       ],
       "geographie": [],
       "creatures": [
@@ -25140,7 +25144,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Féerique",
         "Épique"
       ],
       "geographie": [],
@@ -25179,7 +25182,9 @@
         "Forced Proximity",
         "Second Chance"
       ],
-      "ambiances": [],
+      "ambiances": [
+        "Gothique"
+      ],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages"
@@ -25217,8 +25222,7 @@
         "Arranged Marriage"
       ],
       "ambiances": [
-        "Épique",
-        "Féerique"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -25292,11 +25296,11 @@
         "Enemies to Lovers",
         "Second Chance",
         "Morally Grey",
-        "Slow Burn"
+        "Slow Burn",
+        "Forbidden Love"
       ],
       "ambiances": [
-        "Mythologie grecque",
-        "Antique"
+        "Mythologie grecque"
       ],
       "geographie": [],
       "creatures": [
@@ -25332,10 +25336,7 @@
         "Forbidden Love",
         "Grumpy / Sunshine"
       ],
-      "ambiances": [
-        "Féerique",
-        "Printanière"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [],
       "spicy": 2,
@@ -25483,9 +25484,7 @@
         "Forbidden Love",
         "Slow Burn"
       ],
-      "ambiances": [
-        "Féerique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages"
@@ -25522,7 +25521,6 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Dark Academia",
         "Épique"
       ],
       "geographie": [],
@@ -26102,11 +26100,12 @@
       "tropes": [
         "Slow Burn",
         "Grumpy / Sunshine",
-        "Found Family"
+        "Found Family",
+        "Enemies to Lovers",
+        "Forced Proximity"
       ],
       "ambiances": [
-        "Gothique",
-        "Féerique"
+        "Gothique"
       ],
       "geographie": [],
       "creatures": [
@@ -26151,8 +26150,7 @@
       ],
       "ambiances": [
         "Hivernale",
-        "Cozy",
-        "Féerique"
+        "Cozy"
       ],
       "geographie": [],
       "creatures": [
@@ -26191,7 +26189,8 @@
       "tropes": [
         "Forbidden Love",
         "Forced Proximity",
-        "Slow Burn"
+        "Slow Burn",
+        "Grumpy / Sunshine"
       ],
       "ambiances": [
         "Féerique",
@@ -26268,12 +26267,12 @@
       "tropes": [
         "Grumpy / Sunshine",
         "Slow Burn",
-        "Forced Proximity"
+        "Forced Proximity",
+        "Found Family"
       ],
       "ambiances": [
         "Automnale",
-        "Gothique",
-        "Botanique"
+        "Gothique"
       ],
       "geographie": [],
       "creatures": [
@@ -26310,12 +26309,12 @@
         "Friends to Lovers",
         "Forbidden Love",
         "Slow Burn",
-        "Grumpy / Sunshine"
+        "Grumpy / Sunshine",
+        "Forced Proximity",
+        "Found Family"
       ],
       "ambiances": [
-        "Féerique",
-        "Printanière",
-        "Botanique"
+        "Printanière"
       ],
       "geographie": [],
       "creatures": [

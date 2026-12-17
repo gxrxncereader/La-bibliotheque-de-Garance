@@ -10063,7 +10063,9 @@
         "Arranged Marriage",
         "Enemies to Lovers",
         "Forced Proximity",
-        "Morally Grey"
+        "Morally Grey",
+        "Slow Burn",
+        "Soulmates"
       ],
       "ambiances": [
         "Épique"
@@ -10353,7 +10355,9 @@
       ],
       "tropes": [
         "Slow Burn",
-        "Forced Proximity"
+        "Forced Proximity",
+        "Enemies to Lovers",
+        "Found Family"
       ],
       "ambiances": [
         "Épique"
@@ -10392,7 +10396,8 @@
         "Mythologie"
       ],
       "tropes": [
-        "Second Chance"
+        "Second Chance",
+        "Found Family"
       ],
       "ambiances": [
         "Épique"
@@ -10437,8 +10442,7 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Gothique",
-        "Automnale"
+        "Gothique"
       ],
       "geographie": [],
       "creatures": [
@@ -10484,8 +10488,7 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Gothique",
-        "Automnale"
+        "Gothique"
       ],
       "geographie": [],
       "creatures": [
@@ -10798,7 +10801,8 @@
         "Enemies to Lovers",
         "Forced Proximity",
         "Grumpy / Sunshine",
-        "Forbidden Love"
+        "Forbidden Love",
+        "Slow Burn"
       ],
       "ambiances": [],
       "geographie": [],
@@ -11003,7 +11007,9 @@
       "tropes": [
         "Slow Burn",
         "Forbidden Love",
-        "Morally Grey"
+        "Morally Grey",
+        "Enemies to Lovers",
+        "Forced Proximity"
       ],
       "ambiances": [
         "Féerique",
@@ -11432,7 +11438,6 @@
         "Found Family"
       ],
       "ambiances": [
-        "Dark Academia",
         "Épique"
       ],
       "geographie": [],
@@ -11475,7 +11480,6 @@
         "Found Family"
       ],
       "ambiances": [
-        "Dark Academia",
         "Épique"
       ],
       "geographie": [],
@@ -11553,11 +11557,11 @@
       ],
       "tropes": [
         "Age Gap",
-        "Réécriture de conte"
+        "Réécriture de conte",
+        "Forbidden Love",
+        "Grumpy / Sunshine"
       ],
       "ambiances": [
-        "Botanique",
-        "Printanière",
         "Mythologie grecque"
       ],
       "geographie": [],
@@ -11599,7 +11603,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Botanique",
         "Mythologie grecque"
       ],
       "geographie": [],
@@ -12133,7 +12136,10 @@
         "Contes"
       ],
       "tropes": [
-        "Réécriture de conte"
+        "Réécriture de conte",
+        "Forced Proximity",
+        "Slow Burn",
+        "Found Family"
       ],
       "ambiances": [
         "Gothique",
@@ -12666,9 +12672,7 @@
         "Found Family",
         "Small Town"
       ],
-      "ambiances": [
-        "Hivernale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Métamorphes",
@@ -13376,9 +13380,7 @@
         "Forbidden Love",
         "Slow Burn"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Vampires",
@@ -13417,9 +13419,7 @@
         "Morally Grey",
         "Forbidden Love"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Vampires",
@@ -13933,7 +13933,8 @@
         "Slow Burn",
         "Forced Proximity",
         "Morally Grey",
-        "Grumpy / Sunshine"
+        "Grumpy / Sunshine",
+        "Enemies to Lovers"
       ],
       "ambiances": [
         "Hivernale",
@@ -14017,7 +14018,10 @@
       "tropes": [
         "Forced Proximity",
         "Morally Grey",
-        "Fake Dating"
+        "Fake Dating",
+        "Slow Burn",
+        "Enemies to Lovers",
+        "Arranged Marriage"
       ],
       "ambiances": [
         "Gothique"

@@ -36223,7 +36223,8 @@
         "Enemies to Lovers",
         "Forbidden Love",
         "Forced Proximity",
-        "Slow Burn"
+        "Slow Burn",
+        "Grumpy / Sunshine"
       ],
       "ambiances": [
         "Mythologie nordique",
@@ -36312,9 +36313,7 @@
         "Slow Burn",
         "Forced Proximity"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Vampires"
@@ -36353,9 +36352,7 @@
         "Forbidden Love",
         "Slow Burn"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Vampires",
@@ -36395,9 +36392,7 @@
         "Forbidden Love",
         "Slow Burn"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Vampires",
@@ -36437,7 +36432,8 @@
         "Soulmates",
         "Enemies to Lovers",
         "Forced Proximity",
-        "Slow Burn"
+        "Slow Burn",
+        "Fake Dating"
       ],
       "ambiances": [
         "Hivernale",
@@ -36479,7 +36475,9 @@
         "Young Adult"
       ],
       "tropes": [
-        "Forbidden Love"
+        "Forbidden Love",
+        "Enemies to Lovers",
+        "Forced Proximity"
       ],
       "ambiances": [
         "Hivernale",
@@ -36570,7 +36568,10 @@
       ],
       "tropes": [
         "Morally Grey",
-        "Found Family"
+        "Found Family",
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Grumpy / Sunshine"
       ],
       "ambiances": [],
       "geographie": [
@@ -36662,8 +36663,7 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Féerique",
-        "Gothique"
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [

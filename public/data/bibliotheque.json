@@ -1926,7 +1926,8 @@
       ],
       "ambiances": [
         "Féerique",
-        "Mythologie nordique"
+        "Mythologie nordique",
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -4506,7 +4507,8 @@
         "High Fantasy",
         "Adulte",
         "Faës",
-        "Magie"
+        "Magie",
+        "Epic Fantasy"
       ],
       "tropes": [
         "Slow Burn",
@@ -4550,7 +4552,8 @@
         "High Fantasy",
         "Adulte",
         "Faës",
-        "Intrigues politiques"
+        "Intrigues politiques",
+        "Epic Fantasy"
       ],
       "tropes": [
         "Slow Burn",
@@ -4593,7 +4596,8 @@
         "High Fantasy",
         "Adulte",
         "Faës",
-        "Intrigues politiques"
+        "Intrigues politiques",
+        "Epic Fantasy"
       ],
       "tropes": [
         "Forbidden Love",
@@ -6418,7 +6422,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Young Adult",
-        "Magie"
+        "Magie",
+        "Epic Fantasy"
       ],
       "tropes": [
         "Found Family",
@@ -10057,7 +10062,8 @@
         "High Fantasy",
         "Dark Fantasy",
         "Adulte",
-        "Mythologie"
+        "Mythologie",
+        "Epic Fantasy"
       ],
       "tropes": [
         "Arranged Marriage",
@@ -10104,7 +10110,8 @@
         "High Fantasy",
         "Dark Fantasy",
         "Adulte",
-        "Mythologie"
+        "Mythologie",
+        "Epic Fantasy"
       ],
       "tropes": [
         "Forced Proximity",
@@ -10147,7 +10154,8 @@
         "High Fantasy",
         "Dark Fantasy",
         "Adulte",
-        "Mythologie"
+        "Mythologie",
+        "Epic Fantasy"
       ],
       "tropes": [
         "Soulmates",
@@ -11438,7 +11446,8 @@
         "Found Family"
       ],
       "ambiances": [
-        "Épique"
+        "Épique",
+        "Dark Academia"
       ],
       "geographie": [],
       "creatures": [
@@ -11480,7 +11489,8 @@
         "Found Family"
       ],
       "ambiances": [
-        "Épique"
+        "Épique",
+        "Dark Academia"
       ],
       "geographie": [],
       "creatures": [
@@ -15714,7 +15724,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Adulte"
+        "Adulte",
+        "Epic Fantasy"
       ],
       "tropes": [
         "Reverse Harem",
@@ -15756,7 +15767,8 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Adulte"
+        "Adulte",
+        "Epic Fantasy"
       ],
       "tropes": [
         "Reverse Harem",
@@ -19958,7 +19970,8 @@
       "ambiances": [
         "Épique",
         "Mythologie grecque",
-        "Antique"
+        "Antique",
+        "Gothique"
       ],
       "geographie": [],
       "creatures": [
@@ -37333,7 +37346,8 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Maritime"
+        "Maritime",
+        "Épique"
       ],
       "geographie": [],
       "creatures": [],
@@ -37699,7 +37713,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Young Adult",
-        "Romantasy"
+        "Romantasy",
+        "Epic Fantasy"
       ],
       "tropes": [
         "Forbidden Love",
@@ -37738,7 +37753,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Young Adult"
+        "Young Adult",
+        "Epic Fantasy"
       ],
       "tropes": [
         "Arranged Marriage",
@@ -37779,7 +37795,8 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Romantasy",
-        "Young Adult"
+        "Young Adult",
+        "Epic Fantasy"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -37953,7 +37970,8 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Féerique"
+        "Féerique",
+        "Épique"
       ],
       "geographie": [
         "Celte & Arthurienne"
@@ -43813,7 +43831,9 @@
         "Morally Grey",
         "Slow Burn"
       ],
-      "ambiances": [],
+      "ambiances": [
+        "Épique"
+      ],
       "geographie": [
         "Celte & Arthurienne"
       ],
@@ -44586,7 +44606,9 @@
         "Morally Grey",
         "Slow Burn"
       ],
-      "ambiances": [],
+      "ambiances": [
+        "Épique"
+      ],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages",
@@ -45748,7 +45770,7 @@
         "Enemies to Lovers"
       ],
       "ambiances": [
-        "Féerique"
+        "Épique"
       ],
       "geographie": [],
       "creatures": [
@@ -58551,7 +58573,8 @@
         "Adulte"
       ],
       "tropes": [
-        "Found Family"
+        "Found Family",
+        "Enemies to Lovers"
       ],
       "ambiances": [
         "Épique"
@@ -58593,7 +58616,9 @@
       ],
       "tropes": [
         "Enemies to Lovers",
-        "Small Town"
+        "Small Town",
+        "Forced Proximity",
+        "Grumpy / Sunshine"
       ],
       "ambiances": [
         "Cozy",
@@ -58641,7 +58666,6 @@
         "Arranged Marriage"
       ],
       "ambiances": [
-        "Féerique",
         "Épique"
       ],
       "geographie": [],
@@ -58929,7 +58953,8 @@
       "tropes": [
         "Enemies to Lovers",
         "Forced Proximity",
-        "Forbidden Love"
+        "Forbidden Love",
+        "Slow Burn"
       ],
       "ambiances": [
         "Féerique",

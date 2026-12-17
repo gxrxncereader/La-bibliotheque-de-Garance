@@ -37575,10 +37575,13 @@
         "Found Family",
         "Slow Burn",
         "Grumpy / Sunshine",
-        "Small Town"
+        "Small Town",
+        "Forced Proximity",
+        "Morally Grey"
       ],
       "ambiances": [
-        "Cozy"
+        "Cozy",
+        "Humoristique"
       ],
       "geographie": [],
       "creatures": [
@@ -38399,7 +38402,8 @@
         "Enemies to Lovers",
         "Forbidden Love",
         "Morally Grey",
-        "Slow Burn"
+        "Slow Burn",
+        "Forced Proximity"
       ],
       "ambiances": [
         "Épique",
@@ -38620,11 +38624,11 @@
         "Enemies to Lovers",
         "Forced Proximity",
         "Slow Burn",
-        "Found Family"
+        "Found Family",
+        "Grumpy / Sunshine"
       ],
       "ambiances": [
-        "Épique",
-        "Féerique"
+        "Épique"
       ],
       "geographie": [
         "Asie de l'Est"
@@ -38668,11 +38672,12 @@
         "Enemies to Lovers",
         "Forbidden Love",
         "Slow Burn",
-        "Found Family"
+        "Found Family",
+        "Grumpy / Sunshine",
+        "Forced Proximity"
       ],
       "ambiances": [
-        "Épique",
-        "Féerique"
+        "Épique"
       ],
       "geographie": [
         "Asie de l'Est"

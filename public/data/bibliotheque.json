@@ -41422,7 +41422,9 @@
         "Enemies to Lovers",
         "Forced Proximity",
         "Morally Grey",
-        "Forbidden Love"
+        "Forbidden Love",
+        "Slow Burn",
+        "Soulmates"
       ],
       "ambiances": [
         "Gothique"
@@ -41685,7 +41687,9 @@
       "tropes": [
         "Forbidden Love",
         "Slow Burn",
-        "Enemies to Lovers"
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Grumpy / Sunshine"
       ],
       "ambiances": [
         "Féerique",
@@ -42836,7 +42840,7 @@
       ],
       "ambiances": [
         "Humoristique",
-        "Printanière"
+        "Cozy"
       ],
       "geographie": [
         "Celte & Arthurienne"
@@ -43173,9 +43177,7 @@
         "Slow Burn",
         "Forced Proximity"
       ],
-      "ambiances": [
-        "Dark Academia"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Métamorphes"
@@ -43216,8 +43218,7 @@
         "Found Family"
       ],
       "ambiances": [
-        "Hivernale",
-        "Dark Academia"
+        "Hivernale"
       ],
       "geographie": [],
       "creatures": [

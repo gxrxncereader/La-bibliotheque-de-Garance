@@ -56508,7 +56508,8 @@
       ],
       "ambiances": [
         "Hivernale",
-        "Épique"
+        "Épique",
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [
@@ -56554,7 +56555,8 @@
       ],
       "ambiances": [
         "Hivernale",
-        "Épique"
+        "Épique",
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [
@@ -57042,9 +57044,12 @@
         "Soulmates",
         "Age Gap",
         "Morally Grey",
-        "Slow Burn"
+        "Slow Burn",
+        "Forced Proximity"
       ],
-      "ambiances": [],
+      "ambiances": [
+        "Dark Academia"
+      ],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages"
@@ -57256,7 +57261,8 @@
         "Adulte"
       ],
       "tropes": [
-        "Forced Proximity"
+        "Forced Proximity",
+        "Enemies to Lovers"
       ],
       "ambiances": [
         "Maritime"
@@ -57520,7 +57526,8 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Maritime"
+        "Maritime",
+        "Humoristique"
       ],
       "geographie": [],
       "creatures": [
@@ -58028,7 +58035,9 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Mythologie grecque"
+        "Mythologie grecque",
+        "Automnale",
+        "Botanique"
       ],
       "geographie": [],
       "creatures": [
@@ -58351,7 +58360,9 @@
         "Low Fantasy",
         "Young Adult"
       ],
-      "tropes": [],
+      "tropes": [
+        "Found Family"
+      ],
       "ambiances": [],
       "geographie": [
         "Asie de l'Est"
@@ -58386,7 +58397,9 @@
       "tags": [
         "Young Adult"
       ],
-      "tropes": [],
+      "tropes": [
+        "Found Family"
+      ],
       "ambiances": [
         "Maritime"
       ],

@@ -46076,7 +46076,8 @@
       "tropes": [
         "Enemies to Lovers",
         "Forbidden Love",
-        "Slow Burn"
+        "Slow Burn",
+        "Fake Dating"
       ],
       "ambiances": [],
       "geographie": [],
@@ -46158,10 +46159,12 @@
         "Enemies to Lovers",
         "Forced Proximity",
         "Slow Burn",
-        "Réécriture de conte"
+        "Réécriture de conte",
+        "Fake Dating"
       ],
       "ambiances": [
-        "Féerique"
+        "Féerique",
+        "Dark Academia"
       ],
       "geographie": [],
       "creatures": [
@@ -46197,7 +46200,8 @@
       "tropes": [
         "Forbidden Love",
         "Grumpy / Sunshine",
-        "Slow Burn"
+        "Slow Burn",
+        "Enemies to Lovers"
       ],
       "ambiances": [
         "Hivernale",
@@ -47418,7 +47422,8 @@
         "Second Chance",
         "Found Family",
         "Slow Burn",
-        "Small Town"
+        "Small Town",
+        "Grumpy / Sunshine"
       ],
       "ambiances": [
         "Cozy",
@@ -47589,9 +47594,7 @@
         "Found Family",
         "Forced Proximity"
       ],
-      "ambiances": [
-        "Dark Academia"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [],
       "spicy": 0,
@@ -47629,9 +47632,7 @@
         "Slow Burn",
         "Found Family"
       ],
-      "ambiances": [
-        "Dark Academia"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [],
       "spicy": 0,

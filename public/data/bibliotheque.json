@@ -40200,10 +40200,10 @@
         "Adulte"
       ],
       "tropes": [
-        "Morally Grey"
+        "Morally Grey",
+        "Found Family"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -40247,7 +40247,6 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -40612,12 +40611,14 @@
         "Young Adult"
       ],
       "tropes": [
-        "Found Family"
+        "Found Family",
+        "Grumpy / Sunshine"
       ],
       "ambiances": [
         "Cozy",
         "Féerique",
-        "Botanique"
+        "Botanique",
+        "Humoristique"
       ],
       "geographie": [],
       "creatures": [],
@@ -40998,7 +40999,6 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Gothique",
         "Féerique"
       ],
       "geographie": [],
@@ -41033,7 +41033,8 @@
       ],
       "tropes": [
         "Morally Grey",
-        "Found Family"
+        "Found Family",
+        "Réécriture de conte"
       ],
       "ambiances": [
         "Gothique"
@@ -41378,7 +41379,8 @@
         "Enemies to Lovers",
         "Forced Proximity",
         "Morally Grey",
-        "Forbidden Love"
+        "Forbidden Love",
+        "Slow Burn"
       ],
       "ambiances": [
         "Gothique"

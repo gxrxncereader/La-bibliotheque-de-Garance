@@ -50151,7 +50151,8 @@
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique"
+        "Gothique",
+        "Maritime"
       ],
       "geographie": [],
       "creatures": [
@@ -50429,9 +50430,7 @@
         "Slow Burn",
         "Found Family"
       ],
-      "ambiances": [
-        "Hivernale"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Loups-garous",
@@ -51547,10 +51546,12 @@
         "Grumpy / Sunshine",
         "Slow Burn",
         "Small Town",
-        "Forced Proximity"
+        "Forced Proximity",
+        "Found Family"
       ],
       "ambiances": [
-        "Cozy"
+        "Cozy",
+        "Humoristique"
       ],
       "geographie": [],
       "creatures": [
@@ -51593,7 +51594,8 @@
         "Small Town"
       ],
       "ambiances": [
-        "Cozy"
+        "Cozy",
+        "Humoristique"
       ],
       "geographie": [],
       "creatures": [

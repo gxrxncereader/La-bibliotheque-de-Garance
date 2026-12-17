@@ -26561,8 +26561,7 @@
       ],
       "ambiances": [
         "Épique",
-        "Botanique",
-        "Féerique"
+        "Botanique"
       ],
       "geographie": [],
       "creatures": [
@@ -26605,8 +26604,7 @@
         "Slow Burn"
       ],
       "ambiances": [
-        "Gothique",
-        "Féerique"
+        "Gothique"
       ],
       "geographie": [],
       "creatures": [
@@ -26640,11 +26638,9 @@
       ],
       "tropes": [
         "Found Family",
-        "Slow Burn",
         "Morally Grey"
       ],
       "ambiances": [
-        "Gothique",
         "Épique"
       ],
       "geographie": [],
@@ -27035,7 +27031,10 @@
       ],
       "tropes": [
         "Second Chance",
-        "Morally Grey"
+        "Morally Grey",
+        "Forced Proximity",
+        "Slow Burn",
+        "Soulmates"
       ],
       "ambiances": [
         "Féerique",
@@ -27388,7 +27387,8 @@
       ],
       "ambiances": [
         "Féerique",
-        "Botanique"
+        "Botanique",
+        "Dark Academia"
       ],
       "geographie": [],
       "creatures": [
@@ -27739,7 +27739,8 @@
       ],
       "ambiances": [
         "Botanique",
-        "Féerique"
+        "Féerique",
+        "Maritime"
       ],
       "geographie": [],
       "creatures": [
@@ -28013,7 +28014,8 @@
       ],
       "tropes": [
         "Arranged Marriage",
-        "Forbidden Love"
+        "Forbidden Love",
+        "Réécriture de conte"
       ],
       "ambiances": [
         "Féerique",
@@ -28314,8 +28316,7 @@
         "Forced Proximity"
       ],
       "ambiances": [
-        "Humoristique",
-        "Printanière"
+        "Humoristique"
       ],
       "geographie": [],
       "creatures": [
@@ -28394,7 +28395,7 @@
       ],
       "ambiances": [
         "Cozy",
-        "Botanique"
+        "Humoristique"
       ],
       "geographie": [],
       "creatures": [
@@ -28433,7 +28434,9 @@
         "Slow Burn",
         "Found Family"
       ],
-      "ambiances": [],
+      "ambiances": [
+        "Gothique"
+      ],
       "geographie": [],
       "creatures": [
         "Dragons",
@@ -28469,10 +28472,7 @@
         "Arranged Marriage",
         "Slow Burn"
       ],
-      "ambiances": [
-        "Féerique",
-        "Printanière"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Sorcières & Mages"
@@ -28507,7 +28507,8 @@
       "tropes": [
         "Forced Proximity",
         "Morally Grey",
-        "Slow Burn"
+        "Slow Burn",
+        "Enemies to Lovers"
       ],
       "ambiances": [],
       "geographie": [],

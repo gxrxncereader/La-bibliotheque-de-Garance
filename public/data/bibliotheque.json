@@ -30721,7 +30721,10 @@
         "Young Adult"
       ],
       "tropes": [
-        "Found Family"
+        "Found Family",
+        "Slow Burn",
+        "Enemies to Lovers",
+        "Forced Proximity"
       ],
       "ambiances": [
         "Gothique",
@@ -31073,10 +31076,12 @@
       ],
       "tropes": [
         "Forced Proximity",
-        "Morally Grey"
+        "Morally Grey",
+        "Enemies to Lovers",
+        "Forbidden Love"
       ],
       "ambiances": [
-        "Gothique"
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [
@@ -31244,7 +31249,9 @@
       ],
       "tropes": [
         "Arranged Marriage",
-        "Morally Grey"
+        "Morally Grey",
+        "Enemies to Lovers",
+        "Slow Burn"
       ],
       "ambiances": [
         "Épique"
@@ -31290,8 +31297,7 @@
       ],
       "ambiances": [
         "Cozy",
-        "Féerique",
-        "Botanique"
+        "Féerique"
       ],
       "geographie": [],
       "creatures": [
@@ -31328,9 +31334,7 @@
         "Found Family",
         "Morally Grey"
       ],
-      "ambiances": [
-        "Gothique"
-      ],
+      "ambiances": [],
       "geographie": [],
       "creatures": [
         "Fantômes & Esprits",
@@ -31942,7 +31946,8 @@
         "Forbidden Love"
       ],
       "ambiances": [
-        "Féerique"
+        "Cozy",
+        "Humoristique"
       ],
       "geographie": [],
       "creatures": [
@@ -32058,7 +32063,10 @@
         "Adulte"
       ],
       "tropes": [
-        "Morally Grey"
+        "Morally Grey",
+        "Enemies to Lovers",
+        "Soulmates",
+        "Found Family"
       ],
       "ambiances": [
         "Épique"
@@ -32100,7 +32108,10 @@
         "Adulte"
       ],
       "tropes": [
-        "Morally Grey"
+        "Morally Grey",
+        "Enemies to Lovers",
+        "Soulmates",
+        "Found Family"
       ],
       "ambiances": [
         "Épique"
@@ -32575,7 +32586,9 @@
         "Slow Burn",
         "Forced Proximity",
         "Morally Grey",
-        "Forbidden Love"
+        "Forbidden Love",
+        "Enemies to Lovers",
+        "Found Family"
       ],
       "ambiances": [],
       "geographie": [],
@@ -32826,7 +32839,8 @@
         "Forced Proximity",
         "Fake Dating",
         "Slow Burn",
-        "Morally Grey"
+        "Morally Grey",
+        "Grumpy / Sunshine"
       ],
       "ambiances": [
         "Féerique"

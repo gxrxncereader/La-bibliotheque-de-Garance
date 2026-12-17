@@ -47,7 +47,7 @@ export const EMPTY_FILTERS: CatalogueFilters = {
   editeurs: [],
   editeurNom: undefined,
   tags: [],
-  tri: 'recent',
+  tri: 'auteur',
 };
 
 export function normalizeText(value: string): string {
@@ -298,17 +298,68 @@ export function filterBooks(livres: Livre[], filters: CatalogueFilters): Livre[]
   const sorted = [...filtered];
   sorted.sort((a, b) => {
     if (filters.tri === 'recent') {
-      return (b.dateAjout || '').localeCompare(a.dateAjout || '');
+      return (
+        (b.dateAjout || '').localeCompare(a.dateAjout || '') ||
+        compareBooksByAuthorSagaTome(a, b)
+      );
     }
     if (filters.tri === 'ancien') {
-      return (a.dateAjout || '').localeCompare(b.dateAjout || '');
+      return (
+        (a.dateAjout || '').localeCompare(b.dateAjout || '') ||
+        compareBooksByAuthorSagaTome(a, b)
+      );
     }
     if (filters.tri === 'titre') {
-      return a.titre.localeCompare(b.titre, 'fr', {sensitivity: 'base'});
+      return (
+        (a.titre || '').localeCompare(b.titre || '', 'fr', {sensitivity: 'base'}) ||
+        compareBooksByAuthorSagaTome(a, b)
+      );
     }
-    return a.auteur.localeCompare(b.auteur, 'fr', {sensitivity: 'base'});
+    return compareBooksByAuthorSagaTome(a, b);
   });
   return sorted;
+}
+
+/**
+ * Multi-level default catalogue sort (non-mutating comparator):
+ * 1. Author (alphabetical, case- & accent-insensitive in French)
+ * 2. Series / Saga (sagas grouped alphabetically; one-shots placed after sagas)
+ * 3. Volume number (ascending numeric: 0, 0.5, 1, 2, ..., 9, 10)
+ * 4. Title (alphabetical tie-breaker)
+ */
+export function compareBooksByAuthorSagaTome(a: Livre, b: Livre): number {
+  const authorA = formatPublicAuthor(a.auteur || '');
+  const authorB = formatPublicAuthor(b.auteur || '');
+  const authorCmp = authorA.localeCompare(authorB, 'fr', {sensitivity: 'base'});
+  if (authorCmp !== 0) return authorCmp;
+
+  const serieA = getBookExplicitSerie(a) ?? '';
+  const serieB = getBookExplicitSerie(b) ?? '';
+  const hasSerieA = serieA.length > 0;
+  const hasSerieB = serieB.length > 0;
+
+  if (hasSerieA !== hasSerieB) {
+    return hasSerieA ? -1 : 1;
+  }
+
+  if (hasSerieA && hasSerieB) {
+    const serieCmp = serieA.localeCompare(serieB, 'fr', {sensitivity: 'base'});
+    if (serieCmp !== 0) return serieCmp;
+
+    const tomeA = getBookTomeNumber(a);
+    const tomeB = getBookTomeNumber(b);
+    const numA =
+      tomeA !== undefined && Number.isFinite(Number(tomeA))
+        ? Number(tomeA)
+        : Number.POSITIVE_INFINITY;
+    const numB =
+      tomeB !== undefined && Number.isFinite(Number(tomeB))
+        ? Number(tomeB)
+        : Number.POSITIVE_INFINITY;
+    if (numA !== numB) return numA - numB;
+  }
+
+  return (a.titre || '').localeCompare(b.titre || '', 'fr', {sensitivity: 'base'});
 }
 
 /**

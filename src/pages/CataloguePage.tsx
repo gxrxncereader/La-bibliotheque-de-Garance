@@ -697,10 +697,10 @@ export function CataloguePage() {
                 }
                 className="h-12 w-full border border-[#C8A252]/50 bg-[#09101D]/90 px-3.5 font-serif text-sm text-[#F8F5EE] focus:border-[#DFC07A] focus:outline-none cursor-pointer"
               >
+                <option value="auteur">Auteur, Saga &amp; Tome (par défaut)</option>
                 <option value="recent">Ajouts les plus récents</option>
                 <option value="ancien">Ajouts les plus anciens</option>
                 <option value="titre">Titre (A à Z)</option>
-                <option value="auteur">Auteur (A à Z)</option>
               </select>
             </div>
 

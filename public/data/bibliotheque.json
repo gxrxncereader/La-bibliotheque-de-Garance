@@ -6003,7 +6003,8 @@
         "serie": "Univers Divines Rivalités",
         "tome": "Préquel (One-shot)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Sang, Meurtre, Massacres, Deuil familial, Mort d'enfant / Mort-né (évocations), Abus physique, Torture, Automutilation rituelle (sang), Abandon, Contenu sexuel modéré"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -6045,7 +6046,8 @@
         "serie": "Ce Cœur empoisonné",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Deuil parental (sur la page), Mort, Violence physique, Meurtre, Tentative de meurtre, Sang, Blessures, Harcèlement / Traque (stalking), Empoisonnement, Automutilation"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -6086,7 +6088,8 @@
         "serie": "Ce Cœur empoisonné",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Deuil parental, Mort, Violence physique, Combats à l'arme blanche, Enlèvement, Meurtre, Sang / Gore, Vomissements"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -6126,7 +6129,8 @@
         "serie": "Roman indépendant",
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence domestique (physique, émotionnelle et financière), Maltraitance infantile, Misogynie, Homophobie / Lesbophobie, Oppression patriarcale, Violence physique, Exécution publique, Mariage forcé, Harcèlement sexuel, Agression sexuelle (évocations), Mort animale, Suicide (implicite), Sang / Gore, Deuil"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -6168,7 +6172,8 @@
         "serie": "Emily Wilde",
         "tome": "Tome 1 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Meurtre, Sang, Blessures, Auto-amputation d'un doigt, Décapitation, Vomissements, Mort en couches (évocations), Deuil fraternel (évocations), Enlèvement, Cruauté animale (évocations)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -6209,7 +6214,8 @@
         "serie": "Emily Wilde",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Blessures physiques, Amputation d'un doigt, Meurtre, Tentative de meurtre, Empoisonnement, Deuil fraternel (évocations), Blessure animale (chien), Mort d'un cheval"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -6253,7 +6259,8 @@
         "serie": "Celui qui devait mourir",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Mort, Prémonitions de mort, Deuil parental, Violence surnaturelle, Cadavres, Anxiété, Dépression, Homophobie, Traumatisme familial"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -6297,7 +6304,8 @@
         "serie": "Celui qui devait mourir",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -6338,7 +6346,8 @@
         "serie": "All of Us Villains",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtre, Deuil, Abus parental (émotionnel et physique), Traumatisme générationnel, Suicide (évocations), Consommation d'alcool, Amputation / Mutilation, Brûlures / Feu, Vomissements / Émétophobie, Sacrifice humain (allusions)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -6380,7 +6389,8 @@
         "serie": "All of Us Villains",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtre, Deuil, Abus parental (émotionnel et physique), Torture, Suicide (évocations), Paranoïa, Détresse psychologique, Consommation d'alcool"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -6420,7 +6430,8 @@
         "serie": "L'Empire des femmes",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -6459,7 +6470,8 @@
         "serie": "L'Empire des femmes",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -6503,7 +6515,8 @@
         "serie": "Atalante",
         "tome": "Tome 1 (Série)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -6544,7 +6557,8 @@
         "serie": "Persona",
         "tome": "Tome 1 (Série)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -6585,7 +6599,8 @@
         "serie": "Persona",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -6624,7 +6639,8 @@
         "serie": "Grace and Fury",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Misogynie, Sexisme, Oppression patriarcale, Violence physique, Sang / Gore, Tentative de viol et agression sexuelle (implicites), Abus physique et émotionnel, Gaslighting, Cruauté animale (évocations), Meurtre, Exécution, Aiguilles"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -6662,7 +6678,8 @@
         "serie": "Grace and Fury",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Guerre, Morts majeures, Meurtre, Exécutions, Misogynie, Oppression, Torture, Deuil, Traumatisme psychologique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -6702,7 +6719,8 @@
         "serie": "La Vengeance des étoiles",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Servitude / Travail forcé d'enfants, Maltraitance infantile, Violence, Sang / Gore, Meurtre, Cadavres, Mutilation oculaire, Aiguilles, Addiction aux jeux d'argent, Alcoolisme, Agression sexuelle (sur la page), Abus verbal, Droguage sans consentement, Maladie / Épidémie, Famine, Vomissements, Classisme, Mariage forcé, Suicide (évocations), Cannibalisme (évocations)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -6741,7 +6759,8 @@
         "serie": "La Vengeance des étoiles",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -6781,7 +6800,8 @@
       "infosComplementaires": {
         "tome": "One-shot / Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -6820,7 +6840,8 @@
       "infosComplementaires": {
         "tome": "One-shot / Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -6862,7 +6883,8 @@
         "serie": "L'Empire des Cinq Clans",
         "tome": "Tome 1 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -6903,7 +6925,8 @@
         "serie": "L'Empire des Cinq Clans",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -6943,7 +6966,8 @@
         "serie": "L'Empire des Cinq Clans",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -6983,7 +7007,8 @@
         "serie": "Havenfall",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Meurtre, Tentative de meurtre, Cadavre, Deuil fraternel, Condamnation à mort (parent), Violence armée (arme à feu), Sang / Gore, Enlèvement, Maltraitance infantile (évocations), Noyade"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7023,7 +7048,8 @@
         "serie": "Havenfall",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7063,7 +7089,8 @@
         "serie": "Chasseurs d'éclairs",
         "tome": "Tome 1 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -7102,7 +7129,8 @@
         "serie": "Chasseurs d'éclairs",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -7141,7 +7169,8 @@
         "serie": "Chasseurs d'éclairs",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -7176,7 +7205,8 @@
       "infosComplementaires": {
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -7213,7 +7243,8 @@
         "serie": "Chroniques de Silverthrown",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Torture"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -7259,7 +7290,8 @@
         "serie": "Chroniques de l'Argo",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang, Contenu sexuel"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -7304,7 +7336,8 @@
         "serie": "Heir",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtre, Mort d'enfant, Guerre, Violence et abus familial (physique et émotionnel), Colonisation, Génocide, Classisme, Pauvreté, Deuil, Traumatisme"
       },
       "serie": "Heir",
       "tome": 1,
@@ -7346,7 +7379,8 @@
       "infosComplementaires": {
         "tome": "One-shot / Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -7386,7 +7420,8 @@
         "serie": "Les Sombres Marées",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Mort, Noyade, Deuil, Anxiété, Crises de panique, Dépression, Automutilation / Saignée, Marquage corporel, Body horror, Consommation d'alcool, Abus de substances (magiques), Asile / Emprisonnement, Cauchemars, Classisme"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7427,7 +7462,8 @@
         "serie": "Les Sombres Marées",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence à l'arme blanche, Décapitation, Sang, Blessures, Body horror, Nécromancie, Enterré vivant, Étranglement / Suffocation, Noyade, Poignardage, Explosions, Possession démoniaque, Maltraitance infantile (évocations), Consommation d'alcool, Grossesse (mention)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7468,7 +7504,8 @@
         "serie": "Les Monstres de papier",
         "tome": "Tome 1 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7509,7 +7546,8 @@
         "serie": "Les Monstres de papier",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7550,7 +7588,8 @@
         "serie": "Les Monstres de papier",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7593,7 +7632,8 @@
       "infosComplementaires": {
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Disparition et enlèvement d'enfants, Mort d'enfant (évocations), Séquestration / Captivité, Deuil, Traumatisme / TSPT, Culpabilité du survivant, Crises de panique, Anxiété, Violence physique, Sang, Accident de voiture, Deuil parental, Abus d'alcool"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7635,7 +7675,8 @@
       "infosComplementaires": {
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Mort d'un enfant / Infanticide, Deuil, Violence, Meurtre, Harcèlement sexuel, Tentative d'agression sexuelle, Prostitution, Cruauté animale, Pensées suicidaires, Suicide (hors champ), Bandage des pieds, Mariage forcé, Séquestration, Incendie / Mort par le feu, Misogynie"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7677,7 +7718,8 @@
         "serie": "L'Oiseau qui boit des larmes",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Meurtre, Body horror, Torture, Mutilation / Démembrement, Cannibalisme, Violences liées à la grossesse / l'accouchement, Racisme / Xénophobie, Colonisation, Agression sexuelle (évocations)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7718,7 +7760,8 @@
         "serie": "L'Oiseau qui boit des larmes",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Meurtre, Assassinats, Body horror, Mutilation, Mort, Deuil, Détresse psychologique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7758,7 +7801,8 @@
         "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "serie": "The Luminaries"
+        "serie": "The Luminaries",
+        "avertissements": "Violence, Blessures, Harcèlement / Ostracisation, Crises d'angoisse / Panique, Traumatisme / TSPT, Deuil familial, Consommation d'alcool et de drogue (évocations), Conflits familiaux"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7804,7 +7848,8 @@
         "serie": "Délicieusement Sombre",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Contenu sexuel explicite (BDSM / dominance), Violence graphique, Sang / Gore, Meurtre, Enlèvement, Captivité / Séquestration, Abus émotionnel et physique, Harcèlement, Torture, Châtiments corporels, Deuil familial, Maladie, Pensées suicidaires, Oppression systémique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7849,7 +7894,8 @@
         "serie": "Délicieusement Sombre",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Contenu sexuel explicite (BDSM / dominance), Violence graphique, Guerre, Sang / Gore, Meurtre, Captivité, Abus émotionnel et physique, Torture, Coercition, Deuil familial, Pensées suicidaires"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7894,7 +7940,8 @@
         "tome": "Tome 2",
         "langue": "Français",
         "publicCible": "Adulte",
-        "serie": "La Couronne maudite"
+        "serie": "La Couronne maudite",
+        "avertissements": "Violence conjugale et domestique (sur la page), Abus sexuel, Abus sexuel sur mineur / Inceste (passé), Traumatisme / TSPT, Anxiété, Dépression, Violence, Sang / Gore, Body horror, Profanation de cadavre, Mort, Meurtre, Consommation de drogue et d'alcool, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7935,7 +7982,8 @@
         "serie": "Les Dieux et les Monstres",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Abus émotionnel et physique, Manipulation psychologique, Relations toxiques, Coercition / Servitude, Torture, Captivité / Emprisonnement, Deuil, Dépression, Traumatisme / TSPT, Crises de panique, Pensées suicidaires, Troubles alimentaires (évocations), Slut-shaming, Feu / Brûlures, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -7979,7 +8027,8 @@
         "serie": "Les Secrets du givre et de la neige",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Enlèvement, Abus et agression physique, Torture (évocations), Agression sexuelle (évocations), Meurtre, Violence, Guerre, Discrimination / Classisme, Automutilation (évocations)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -8025,7 +8074,8 @@
         "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Adulte",
-        "serie": "Les Pillards des marées"
+        "serie": "Les Pillards des marées",
+        "avertissements": "Violence physique, Harcèlement, Cruauté"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,

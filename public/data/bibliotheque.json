@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "misAJourLe": "2026-12-18",
+  "misAJourLe": "2026-12-16",
   "taxonomie": {
     "genres": [
       "High Fantasy",
@@ -1644,7 +1644,8 @@
         "serie": "La Cité aux Épines",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Deuil, Agression physique, Harcèlement, Tentative d'agression sexuelle, Enlèvement, Enfermement, Anxiété, Contenu sexuel explicite"
       },
       "serie": "La Cité aux Épines",
       "tome": 1,
@@ -1687,7 +1688,8 @@
         "serie": "La Cité aux Épines",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Deuil, Enlèvement, Enfermement, Incendie, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -1727,7 +1729,8 @@
         "serie": "La Cité aux Épines",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -1771,7 +1774,8 @@
         "serie": "Les Chroniques d'Avalon",
         "tome": "Tome 1 (Série)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -1812,7 +1816,8 @@
         "serie": "La Couronne d'éclats",
         "tome": "Tome 1 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Torture, Exécution, Deuil, Trahison familiale"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -1854,7 +1859,8 @@
         "serie": "La Couronne d'éclats",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Torture, Guerre, Deuil"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -1893,7 +1899,8 @@
         "serie": "La Couronne d'éclats",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Torture, Guerre, Deuil"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -1938,7 +1945,8 @@
         "serie": "Reine de l'ombre",
         "tome": "1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Enlèvement, Captivité, Esclavage, Violence, Sang"
       },
       "serie": "Reine de l'ombre",
       "tome": 1,
@@ -1952,7 +1960,7 @@
       "id": "cour-d-avarice-et-d-or",
       "titre": "Cour d'avarice et d'or",
       "auteur": "Eliza Raine",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71o8hjz066L._SL1360_.jpg",
+      "couverture": "https://cdn.shopify.com/s/files/1/0086/0681/0159/files/9791038167612_3D_44b9707b-63bb-47b2-af12-278ea8d81880.jpg?v=1776429493",
       "resume": "À la Cour des Ombres, survivre est un art, mais aimer est un jeu encore plus dangereux. Alors que les menaces se multiplient autour de Reyna et du mystérieux prince des ombres qui l'a kidnappée — entre monstres morts-vivants, reine folle, malédictions magiques et secrets ancestraux —, tout semble ligué pour abréger leurs jours. Contrainte de collaborer avec celui qu'elle prenait pour un monstre, Reyna découvre un souverain bien différent des rumeurs, et comprend bientôt qu'elle n'est pas la seule à dissimuler sa véritable identité.",
       "editeur": "Éditions Bookmark",
       "dateAjout": "2026-12-03",
@@ -1982,17 +1990,18 @@
       "spicy": 2,
       "infosComplementaires": {
         "serie": "Reine de l'ombre",
-        "tome": "Tome 2",
+        "tome": "2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Captivité, Violence"
       },
-      "serie": "Reine de l'ombre",
-      "tome": 2,
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne"
+      "motifReliure": "couronne",
+      "serie": "Reine de l'ombre",
+      "tome": 2
     },
     {
       "id": "servante-de-terre",
@@ -2031,7 +2040,8 @@
         "serie": "Les Royaumes des Faes",
         "tome": "Tome 1 (Série en cours)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Torture, Automutilation, Deuil, Mort d'un parent, Harcèlement sexuel, Agression sexuelle (mentionnée), Contenu sexuel explicite, Langage vulgaire"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -2077,7 +2087,8 @@
         "serie": "Glimmer Falls",
         "tome": "Tome 1 (Série)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Abus émotionnel, Abus verbal, Relations familiales toxiques, Infidélité (mentionnée), Mort animale (hors animal de compagnie), Contenu sexuel explicite, Langage vulgaire"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -2118,7 +2129,8 @@
         "serie": "Les Chroniques de la Guérison",
         "tome": "Tome 1 (Série)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -2158,7 +2170,8 @@
         "serie": "Roman indépendant",
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -2199,7 +2212,8 @@
         "serie": "Les Cendres de la colère",
         "tome": "Tome 1 (Série)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Violence psychologique, Violence sexuelle, Esclavage, Maltraitance d'enfants, Captivité"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -2241,7 +2255,8 @@
         "serie": "Échos de sang",
         "tome": "Tome 1 (Série)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence physique, Violence psychologique, Maltraitance parentale, Abus émotionnel, Emprise, Sang, Traumatisme"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -2284,7 +2299,8 @@
         "serie": "Romance surnaturelle",
         "tome": "Tome 1 (Série)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -2326,7 +2342,8 @@
         "serie": "Of Monsters and Kings",
         "tome": "Tome 1 (Série)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -2368,7 +2385,8 @@
         "serie": "Le Retour de Sahin",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "serie": "Le Retour de Sahin",
       "tome": 1,
@@ -2412,7 +2430,8 @@
         "tome": "Tome 2",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "notePersonnelle": "Vous allez chialer et vous allez adorer détester l’autrice. Ce tome 2 est un roman exceptionnel qui restera gravé dans ma mémoire… pour le meilleur ou pour le pire."
+        "notePersonnelle": "Vous allez chialer et vous allez adorer détester l’autrice. Ce tome 2 est un roman exceptionnel qui restera gravé dans ma mémoire… pour le meilleur ou pour le pire.",
+        "avertissements": ""
       },
       "serie": "Le Retour de Sahin",
       "tome": 2,
@@ -2455,7 +2474,8 @@
         "serie": "Un héritage",
         "tome": "Tome 1 (Duologie)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -2495,7 +2515,8 @@
         "serie": "Un héritage",
         "tome": "Tome 2 (Duologie)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -2537,7 +2558,8 @@
         "serie": "Shadow Reaper",
         "tome": "Tome 1 (Série)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Sang, Meurtre, Tentative de meurtre, Mort d'un parent, Mort d'enfant, Maladie, Enlèvement, Enfermement, Maltraitance infantile, Torture, Abandon"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -2581,7 +2603,8 @@
         "serie": "Immortal Dark",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Deuil, Mort des parents (mentionnée), Maltraitance parentale, Négligence, Harcèlement, Enlèvement, Pensées suicidaires, Langage vulgaire"
       },
       "serie": "Immortal Dark",
       "tome": 1,
@@ -2623,7 +2646,8 @@
         "serie": "Roman indépendant",
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -2663,7 +2687,8 @@
         "serie": "Roman indépendant",
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence physique, Violence psychologique, Violences conjugales, Violences sexuelles et sexistes, Viol (non graphique), Féminicide, Guerre, Massacres, Colonialisme, Racisme, Emprise, Violences médicales, Mort en couche, Avortement, Sang"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -2705,7 +2730,8 @@
       "infosComplementaires": {
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Mariage forcé, Dettes de jeu, Coercition, Disparition parentale, Deuil"
       },
       "univers": "Six Couronnes écarlates",
       "coupDeCoeur": false,
@@ -2751,7 +2777,8 @@
         "serie": "Six Couronnes écarlates",
         "tome": "Prélude",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Maltraitance parentale, Négligence, Harcèlement, Défiguration, Automutilation, Meurtre, Violence, Mise en danger d'enfant"
       },
       "serie": "Six Couronnes écarlates",
       "tome": 0.5,
@@ -2796,7 +2823,8 @@
         "serie": "Six Couronnes écarlates",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Automutilation, Sang / Gore, Horreur corporelle, Deuil, Mort d'un parent, Meurtre, Enlèvement, Incendie, Mort animale"
       },
       "serie": "Six Couronnes écarlates",
       "tome": 1,
@@ -2843,7 +2871,8 @@
         "serie": "Six Couronnes écarlates",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Sang / Gore, Horreur corporelle, Deuil, Meurtre, Enlèvement"
       },
       "serie": "Six Couronnes écarlates",
       "tome": 2,
@@ -2885,7 +2914,8 @@
         "serie": "Fallen City",
         "tome": "Tome 1 (Série)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Guerre, Violence, Exécution, Deuil, Suicide d'un parent (mentionné), Oppression"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -2924,7 +2954,8 @@
         "serie": "Fable",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Abandon parental, Deuil, Mort d'un parent, Noyade, Meurtre, Violence physique, Armes à feu, Consommation d'alcool, Vomissements"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -2965,7 +2996,8 @@
         "serie": "Secrets of the Nile",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Meurtre, Deuil, Mort des parents, Armes à feu, Enlèvement, Sang, Consommation d'alcool, Alcoolisme (mentionné), Colonialisme, Racisme, Sexisme, Langage vulgaire"
       },
       "serie": "Secrets of the Nile",
       "tome": 1,
@@ -3010,7 +3042,8 @@
         "serie": "Roman indépendant",
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Harcèlement scolaire, Violence physique, Discriminations de classe, Patriarcat, Impérialisme"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -3048,7 +3081,8 @@
         "serie": "Roman indépendant",
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Mariage forcé, Emprise familiale, Enfermement, Violences patriarcales, Contrôle du corps, Manipulation psychologique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -3090,7 +3124,8 @@
         "serie": "Cette lumière maudite",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Guerre, Violence physique, Sang, Tentative de meurtre, Agression physique, Pensées suicidaires (évoquées), Stress post-traumatique (PTSD), Capacitisme intériorisé, Deuil, Mort accidentelle d'enfant (mentionnée)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3131,7 +3166,8 @@
         "serie": "Contes de fées modernes",
         "tome": "Tome 1 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Sang / Gore, Automutilation rituelle, Meurtre, Enlèvement, Négligence parentale, Abus émotionnel, Manipulation, Coercition, Harcèlement"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3172,7 +3208,8 @@
         "serie": "Contes de fées modernes",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Addiction / Drogue, Fugue, Négligence parentale, Violence, Sang / Gore, Meurtre, Abus émotionnel, Coercition"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3214,7 +3251,8 @@
         "serie": "Contes de fées modernes",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Enlèvement, Torture psychologique, Abus émotionnel, Coercition"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3253,7 +3291,8 @@
         "serie": "Roman indépendant",
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence graphique, Sang / Gore, Massacres, Meurtre, Décapitation, Horreur corporelle, Captivité, Relations toxiques, Langage vulgaire"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3297,7 +3336,8 @@
         "serie": "L'Héritier trahi",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Meurtre, Guerre, Captivité, Emprisonnement, Coercition psychologique, Servitude forcée, Maltraitance passée, Abandon parental"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3339,7 +3379,8 @@
         "serie": "L'Héritier trahi",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Maltraitance infantile, Négligence parentale, Torture psychologique, Violence, Sang / Gore, Enlèvement, Captivité, Suicide (mentionné), Drogue non consentie, Mort en couche (mentionnée)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3382,7 +3423,8 @@
         "serie": "Univers Domelfe",
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Sang, Meurtre, Enlèvement, Manipulation, Cruauté"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3419,7 +3461,8 @@
         "serie": "Le Livre de la Nuit",
         "tome": "Tome 1 (Duologie)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtre, Horreur corporelle, Automutilation, Alcoolisme, Drogue / Overdose (mentionnée), Négligence infantile, Relations familiales toxiques, Dépression, Deuil, Anxiété, Harcèlement, Enlèvement"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3456,7 +3499,8 @@
         "serie": "Le Livre de la Nuit",
         "tome": "Tome 2 (Duologie)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Torture, Meurtre, Guerre, Manipulation psychologique (gaslighting), Alcool, Drogue, Traumatisme, Abus (mentionné), Violences sexuelles (mentionnées), Deuil"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3499,13 +3543,55 @@
         "serie": "Le Chant de la sirène",
         "tome": "Tome 1 (Duologie)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Sang, Meurtre, Guerre, Discrimination, Oppression systémique, Deuil, Mort d'un parent, Pauvreté / Famine, Consommation d'alcool, Vomissements"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
       "exemple": false,
       "motifReliure": "couronne"
+    },
+    {
+      "id": "bitten",
+      "titre": "Bitten",
+      "auteur": "Kelley Armstrong",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/13/34/eb/1334eba9-6b6e-9c1b-0bcc-0ab4fd843dcb/9780748108596.jpg/600x900bb.jpg",
+      "resume": "Elena Michaels est la seule femme loup-garou connue au monde, un secret qu'elle s'efforce de fuir en menant une vie ordinaire de journaliste à Toronto. Mais lorsque des loups renégats commettent une série de meurtres près du domaine ancestral de Stonehaven, le chef de sa meute la rappelle pour traquer les coupables. Revenir sur ses terres signifie affronter un danger mortel, mais aussi Clay, l'homme fascinant et imprévisible qui l'a mordue et qu'elle n'a jamais réussi à oublier.",
+      "editeur": "Rageot",
+      "dateAjout": "2026-10-27",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte",
+        "Magie"
+      ],
+      "tropes": [
+        "Second Chance",
+        "Forced Proximity",
+        "Morally Grey",
+        "Found Family",
+        "Small Town"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Métamorphes"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Les Femmes de l'Autremonde",
+        "tome": "Tome 1 (Série terminée)",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Agression physique, Abus / Traumatisme passé, Intimidation, Dynamiques patriarcales oppressives, Contenu sexuel explicite"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
     },
     {
       "id": "la-petite-boutique-de-sortileges",
@@ -3543,7 +3629,8 @@
         "serie": "Roman indépendant",
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Incendie, Révolution / Violence politique (hors-champ), Deuil, Mort des parents (mentionnée), Meurtre (mentionné), Abus verbal passé (mentionné), Homophobie passée (mentionnée)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3587,7 +3674,8 @@
         "serie": "L'Oiseau dans la bibliothèque",
         "tome": "Tome 1 (Série)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Abus émotionnel, Abus physique, Relation abusive passée, Violence, Sang, Meurtre, Armes à feu, Torture, Enlèvement, Drogue non consentie, Agression sexuelle, Harcèlement sexuel, Travail du sexe (mentionné)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3629,7 +3717,8 @@
         "serie": "The Evermore Trilogy",
         "tome": "Tome 1 (Trilogie en cours)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Contenu sexuel explicite, Agression sexuelle, Abus sexuel, Trafic d'êtres humains, Esclavage, Captivité, Stérilisation forcée, Interruption forcée de grossesse, Abus physique, Abus verbal, Harcèlement, Guerre, Deuil"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3672,7 +3761,8 @@
         "serie": "Trilogie sumérienne",
         "tome": "Tome 1 (Trilogie)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violences sexuelles, Viol, Mariage arrangé abusif, Contenu sexuel explicite, Violence, Guerre, Captivité, Deuil"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3856,7 +3946,7 @@
       "id": "un-pacte-avec-le-roi-elfe",
       "titre": "Un pacte avec le roi elfe",
       "auteur": "Elise Kova",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/816qeYxHJJL._SL1500_.jpg",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5b/7f/a3/5b7fa3b6-be1e-2880-ad12-7f8d5975871b/9782362316470-001-x.jpeg/600x900bb.jpg",
       "resume": "Depuis trois mille ans, un pacte ancien oblige le village de Capton à offrir une jeune femme pour devenir la reine humaine des elfes de Midscape. Herboriste dévouée, Luella pensait échapper à ce destin, jusqu'à ce que le roi Eldas vienne la réclamer en personne et l'emporte dans un royaume splendide mais mourant. Face à un souverain aussi froid que mystérieux, Luella découvre que la survie de deux mondes dépend de sa magie et d'une alliance qui éveille peu à peu leur cœur.",
       "editeur": "Big Bang",
       "dateAjout": "2026-10-18",
@@ -3864,6 +3954,7 @@
       "tags": [
         "High Fantasy",
         "Medieval Fantasy",
+        "Adulte",
         "Elfes",
         "Magie"
       ],
@@ -3891,7 +3982,7 @@
         "serie": "Mariée aux Fae",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Adulte"
       },
       "serie": "Mariée aux Fae",
       "tome": 1,
@@ -3905,13 +3996,14 @@
       "id": "une-danse-avec-le-prince-fae",
       "titre": "Une danse avec le prince faé",
       "auteur": "Elise Kova",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81oZmvxOrbL._SL1500_.jpg",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/33/96/1b/33961bbd-99ef-eee8-0100-00cdc2026138/9782362314285-001-x.jpeg/600x900bb.jpg",
       "resume": "Traitée comme une servante par sa belle-mère depuis la mort de son père, Katria rêve de liberté jusqu'au jour où elle est vendue en mariage à Lord Fen, un prince faé entouré de rumeurs inquiétantes. Conduite dans un château enchanté de l'autre côté du Voile, elle découvre qu'un mystère pèse sur son époux et qu'elle devra survivre aux épreuves nocturnes d'un bal faé pour réclamer son propre destin. Cette réécriture sombre et féerique de Cendrillon mêle magie, intrigues et romance envoûtante.",
       "editeur": "Milady",
       "dateAjout": "2026-10-17",
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
+        "Adulte",
         "Faës",
         "Contes"
       ],
@@ -3934,7 +4026,7 @@
         "serie": "Mariée aux Fae",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Adulte"
       },
       "serie": "Mariée aux Fae",
       "tome": 2,
@@ -12050,7 +12142,7 @@
       "id": "gilded",
       "titre": "Gilded",
       "auteur": "Marissa Meyer",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71AX+ygBe8L._SL1500_.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9782378762711-475x500-1.jpg",
       "resume": "Marquée dès avant sa naissance par le dieu des histoires et des mensonges, Serilda, jeune fille de meunier aux yeux marqués de roues dorées, possède un don irrésistible pour inventer des récits fantastiques qui lui valent la méfiance de son village. Un soir de pleine lune, l'un de ses mensonges attire l'attention du cruel Roi des Aulnes, seigneur de la Chasse sauvage, qui la croit capable de filer la paille en or. Enfermée au château d'Adalheid et menacée de mort si elle échoue avant l'aube, Serilda invoque par désespoir Gild, un mystérieux garçon fantôme lié au château, qui accepte de l'aider en échange d'un prix. Au fil des nuits maudites, tandis qu'un lien profond se tisse entre eux, la jeune fille perce les sombres secrets du château et la véritable malice du roi.",
       "editeur": "De Saxus",
       "dateAjout": "2026-12-11",
@@ -12079,12 +12171,10 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Gilded",
-        "tome": "Tome 1",
+        "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
-      "serie": "Gilded",
-      "tome": 1,
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
@@ -12095,7 +12185,7 @@
       "id": "cursed",
       "titre": "Cursed",
       "auteur": "Marissa Meyer",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71mTzbEASYL._SL1500_.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9782378763503-475x500-1.jpg",
       "resume": "Prisonnière au cœur du château hanté d'Adalheid en tant que reine malgré elle du Roi des Aulnes, Serilda doit redoubler de ruse pour survivre et protéger les enfants enlevés à son village. Aux côtés de Gild, dont l'esprit reste enchaîné aux murs de la forteresse, elle s'efforce de lever le voile sur le passé humain oublié du jeune homme et sur les malédictions qui les emprisonnent. Mais le sinistre souverain prépare son ultime forfait : capturer les dieux lors de la Lune sans fin afin d'abattre le voile séparant le monde des mortels de celui des ténèbres. Serilda et Gild engagent alors une course contre la montre désespérée pour déjouer ses plans et sauver leur avenir.",
       "editeur": "De Saxus",
       "dateAjout": "2026-12-11",
@@ -12125,12 +12215,10 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Gilded",
-        "tome": "Tome 2",
+        "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
         "publicCible": "Young Adult"
       },
-      "serie": "Gilded",
-      "tome": 2,
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
@@ -13696,7 +13784,7 @@
       "id": "le-fracas-des-envolees-tome-1-le-brise-tempete",
       "titre": "Le Fracas des Envolées, tome 1 : Le Brise-Tempête",
       "auteur": "Nell Pfeiffer",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/8102lnfovlL._SL1500_.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9782383495536-475x500-1.jpg",
       "resume": "Dans un monde où deux continents se font face de part et d'autre de l'Aquilon, une tempête titanesque qu'aucun vaisseau n'a jamais traversée, Mia Aérondel a grandi dans l'ombre d'un drame familial. Résolue à laver l'honneur des siens, à sauver sa cousine et à percer le secret de la mort de ses parents, elle s'infiltre clandestinement à bord du Galéone, un somptueux dirigeable équipé d'une mystérieuse arme baptisée le Brise-Tempête. Entre salons fastueux et entrailles secrètes du navire, la jeune fille doit déjouer les complots et affronter la redoutable sorcière Skylar Volbrume ainsi que son énigmatique apprenti Hevell. Au cœur de cette traversée périlleuse, Mia devra choisir entre la vengeance et la liberté avant que l'Aquilon n'emporte tout.",
       "editeur": "Gulf Stream",
       "dateAjout": "2026-12-11",
@@ -13726,8 +13814,6 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
-      "serie": "Le Fracas des Envolées",
-      "tome": 1,
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
       "selection": false,
@@ -15809,7 +15895,7 @@
       "id": "mauvais-augure-tome-1",
       "titre": "Mauvais augure, tome 1 : Le Prix de la haine",
       "auteur": "Liz E. Myers",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/818Jiht0u9L._SL1500_.jpg",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/26/c8/4b/26c84b5f-0eb1-2be3-c155-f126ca21e882/9782385161354-001-x.jpeg/600x900bb.jpg",
       "resume": "En Occitanie au XVIe siècle, sur les rives du Tarn, la jeune Azalaïs grandit éprise de liberté et de savoir auprès de sa grand-mère, jusqu’au jour où une accusation de sorcellerie déchaîne contre les siens une vague de haine impitoyable. Contrainte de fuir pour survivre, elle croise à Tolosa la route de Kan, un voleur charismatique qui l’introduit dans les rouages de la pègre. Tandis qu’elle apprend à se forger une nouvelle existence tout en cachant ses pouvoirs, Azalaïs découvre que des secrets bien plus sombres menacent son équilibre fragile.",
       "editeur": "Korrigan",
       "dateAjout": "2026-12-11",
@@ -15840,8 +15926,6 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
-      "serie": "Mauvais augure",
-      "tome": 1,
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
       "selection": false,
@@ -16260,7 +16344,7 @@
       "id": "les-fables-de-la-fileuse-tome-1",
       "titre": "Les Fables de la Fileuse, tome 1 : La Maison du Fléau",
       "auteur": "Maxym M. Martineau",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81DmwNCE5HL._SL1500_.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9782385161644-475x500-1.jpg",
       "resume": "Dotée du pouvoir rare de guérir instantanément les blessures au prix d’un fragment de sa propre vie, Edira Brillwyn dissimule ses dons depuis toujours. Lorsque son frère contracte le Fléau, une maladie incurable qu’elle ne peut soigner seule, elle se résout à conclure un pacte avec les redoutables Immortels Fernglove : leur chef Orin accepte de ralentir le mal en échange de son installation dans leur manoir isolé. Entre le taciturne Orin et le séduisant Rorik, Edira découvre peu à peu que les sombres secrets enfouis derrière les murs des Fernglove pourraient s’avérer plus mortels encore que la maladie qui menace les siens.",
       "editeur": "Korrigan",
       "dateAjout": "2026-12-11",
@@ -16292,8 +16376,6 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
-      "serie": "Les Fables de la Fileuse",
-      "tome": 1,
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
@@ -18160,7 +18242,7 @@
       "id": "les-sorts-de-la-vie-et-de-la-mort-tome-1-modern-divination",
       "titre": "Les Sorts de la vie et de la mort, tome 1 : Modern Divination",
       "auteur": "Isabel Agajanian",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81O3YMyYzXL._SL1500_.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9782385161293-475x500-1.jpg",
       "resume": "À vingt-trois ans, la sorcière verte Aurelia Schwartz maintient un équilibre rigoureux entre ses brillantes études à Cambridge et sa pratique occulte secrète en s’imposant des règles strictes pour ne jamais se trahir. Tout bascule lorsque sa magie commence mystérieusement à décliner et qu’une vague de meurtres frappe la communauté sorcière, dépouillant les victimes de leurs pouvoirs. Témoin d’un crime lors d’un dîner mondain, Aurelia n’a d’autre choix que de s’allier à son arrogant rival académique, le sorcier Theodore Ingram, et de briser tous ses principes pour survivre.",
       "editeur": "Korrigan",
       "dateAjout": "2026-12-11",
@@ -18191,8 +18273,6 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
-      "serie": "Les Sorts de la vie et de la mort",
-      "tome": 1,
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
@@ -21144,7 +21224,7 @@
       "id": "les-loups-du-millenaire-tome-1",
       "titre": "Les Loups du Millénaire, tome 1",
       "auteur": "Sapir A. Englard",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81A1e28-ZIL._SL1500_.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9782755663372-475x500-1.jpg",
       "resume": "À dix-neuf ans, Sienna vit au sein de la meute de loups-garous de la côte Est, marquée par un passé douloureux qui l’empêche de faire confiance aux hommes. À l’approche de la Frénésie, période rituelle annuelle où chaque loup choisit son partenaire pour la vie, elle est bien décidée à se préserver et à garder ses distances. Mais sa rencontre magnétique avec Aiden, le charismatique Alpha dont l’autorité est contestée au sein de la meute, fait voler toutes ses résolutions en éclats.",
       "editeur": "Hugo Roman",
       "dateAjout": "2026-12-11",
@@ -21172,8 +21252,6 @@
         "langue": "Français",
         "publicCible": "Adulte"
       },
-      "serie": "Les Loups du Millénaire",
-      "tome": 1,
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
@@ -22589,7 +22667,7 @@
       "id": "capture-par-le-roi-des-fees",
       "titre": "Capturé par le roi des fées",
       "auteur": "Dana Blue",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81GcSYSfrEL._SL1500_.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9791038138018-475x500-1.jpg",
       "resume": "Venu garder la maison de campagne de ses grands-parents, Ilyes enfreint par mégarde la mise en garde de sa grand-mère en franchissant un cercle de champignons et bascule dans le Sidh, le périlleux royaume des fées. Capturé par le redoutable et envoûtant souverain ailé Auban, il est accusé d’avoir dérobé une relique vitale alors que la guerre menace d’éclater. Ilyes doit tout faire pour prouver son innocence tout en résistant à l’attirance troublante qu’exerce sur lui son geôlier.",
       "editeur": "Éditions Bookmark",
       "dateAjout": "2026-12-11",
@@ -24329,7 +24407,7 @@
       "id": "la-prophetie-de-lambre-tome-1-le-dernier-phenix",
       "titre": "La Prophétie de l'ambre, tome 1 : Le Dernier Phénix",
       "auteur": "Carina Rozenfeld",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/815JyGb+BcL._SL1500_.jpg",
+      "couverture": "https://products-images.di-static.com/image/book/9782383494881-475x500-1.jpg",
       "resume": "Dans l’Empire d’Iyastraïa, chacun reçoit dès la naissance un sceau magique qui trace sa destinée, tandis que les souverains de la lignée du Phénix se transmettent savoir et tourments de génération en génération. Unique rescapée des sœurs du Secret Fécond, massacrées sur ordre de l’empereur, Ashaïa ne vit plus que pour sa vengeance, qu’elle reporte sur l’héritier Zaa’hir lorsque le souverain s’éteint. Mais le jeune prince, qui n’a jamais voulu régner, entend à travers le sceau impérial les voix de ses ancêtres lui annoncer une funeste prophétie : il serait le dernier Phénix.",
       "editeur": "Gulf Stream",
       "dateAjout": "2026-12-11",
@@ -24356,8 +24434,6 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
-      "serie": "La Prophétie de l'ambre",
-      "tome": 1,
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
       "selection": false,
@@ -24555,13 +24631,13 @@
         "publicCible": "Adulte",
         "serie": "The Dragon Spirit"
       },
-      "serie": "The Dragon Spirit",
-      "tome": 1,
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon"
+      "motifReliure": "dragon",
+      "serie": "The Dragon Spirit",
+      "tome": 1
     },
     {
       "id": "quand-tonne-le-dragon",
@@ -24600,13 +24676,13 @@
         "publicCible": "Adulte",
         "serie": "The Dragon Spirit"
       },
-      "serie": "The Dragon Spirit",
-      "tome": 2,
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "dragon"
+      "motifReliure": "dragon",
+      "serie": "The Dragon Spirit",
+      "tome": 2
     },
     {
       "id": "anji-tueuse-de-roi",
@@ -29316,7 +29392,7 @@
       "id": "the-curse-of-saints-tome-1-the-curse-of-saints",
       "titre": "The Curse of Saints, tome 1 : The Curse of Saints",
       "auteur": "Kate Dramis",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71dcHtf7onL._SL1051_.jpg",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/4f/73/5f/4f735f9b-1173-45d6-dd1f-f4bc70f2c7a1/9782080426956.jpg/600x900bb.jpg",
       "resume": "En tant qu’espionne émérite et troisième commandant de la reine, Aya a voué sa vie au royaume, utilisant les capacités que les dieux lui ont données pour le protéger des dangers qui menacent. Son serment garantit qu’elle défendra toujours ceux aux côtés desquels elle se bat, y compris Will, son rival et Exécuteur de la souveraine. Forcés de travailler ensemble, Aya et Will s’évertuent à maintenir une trêve difficile pour accomplir leur devoir. Mais lorsque Aya libère un pouvoir que leur monde n’a pas connu depuis des siècles, ils vont devoir faire front pour découvrir qui… ou ce qu’elle est vraiment.",
       "editeur": "Calix",
       "dateAjout": "2026-12-13",
@@ -29344,11 +29420,11 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
         "serie": "The Curse of Saints",
         "tome": "Tome 1",
-        "anneeParution": "2024",
-        "langue": "Français",
-        "publicCible": "Adulte"
+        "anneeParution": "2024"
       },
       "serie": "The Curse of Saints",
       "tome": 1,
@@ -29362,7 +29438,7 @@
       "id": "the-curse-of-saints-tome-2-the-curse-of-sins",
       "titre": "The Curse of Saints, tome 2 : The Curse of Sins",
       "auteur": "Kate Dramis",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/7111gng7XDL._SL1051_.jpg",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/89/80/44/89804451-9916-a04a-02c1-83622bb7ef91/9782080427007.jpg/600x900bb.jpg",
       "resume": "Will l’avait qualifiée de dangereuse. Et il avait raison. C’est une espionne, une guerrière, une arme. Aya est enfin rentrée chez elle, mais elle n’est plus celle qui a quitté Tala il y a quelques mois. Le royaume a changé, lui aussi. Sauront-ils empêcher la guerre qui menace ? Surtout, Aya saura-t-elle discerner le vrai danger, plus proche qu’elle ne l’imagine ?",
       "editeur": "Calix",
       "dateAjout": "2026-12-13",
@@ -29388,11 +29464,11 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
         "serie": "The Curse of Saints",
         "tome": "Tome 2",
-        "anneeParution": "2024",
-        "langue": "Français",
-        "publicCible": "Adulte"
+        "anneeParution": "2024"
       },
       "serie": "The Curse of Saints",
       "tome": 2,
@@ -30374,6 +30450,51 @@
       },
       "serie": "Faebound",
       "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-princes-des-peches-tome-3-le-trone-des-cauchemars",
+      "titre": "Les Princes des péchés, tome 3 : Le Trône des cauchemars",
+      "auteur": "Kerri Maniscalco",
+      "couverture": "",
+      "resume": "",
+      "editeur": "De Saxus",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Regency",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Les Princes des péchés",
+        "tome": "Tome 3",
+        "anneeParution": "2027"
+      },
+      "serie": "Les Princes des péchés",
+      "tome": 3,
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
@@ -32801,6 +32922,50 @@
       },
       "serie": "Les Terres faes",
       "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "les-terres-faes-tome-2-les-chaines-du-pouvoir",
+      "titre": "Les Terres faes, tome 2 : Les Chaînes du pouvoir",
+      "auteur": "Lisette Marshall",
+      "couverture": "",
+      "resume": "",
+      "editeur": "Éditions Bookmark",
+      "dateAjout": "2026-12-13",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Found Family",
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Grumpy / Sunshine"
+      ],
+      "ambiances": [
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "Les Terres faes",
+        "tome": "Tome 2",
+        "anneeParution": "2027"
+      },
+      "serie": "Les Terres faes",
+      "tome": 2,
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
@@ -35544,7 +35709,7 @@
       "id": "la-couronne-d-aubepine-tome-1-la-couronne-d-aubepine",
       "titre": "La Couronne d’aubépine, tome 1 : La Couronne d’aubépine",
       "auteur": "Cléo Blackwood",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71XMo+77dyL._SL1500_.jpg",
+      "couverture": "https://servimg.eyrolles.com/static/media/0616/9782385160616_internet_h1400.jpg",
       "resume": "Héritière de la Cour de la Lune, Théa est promise à une sombre destinée. Une vision prédit sa mort et le massacre de son peuple par son ennemi, Arkham, l'héritier de la Cour du Soleil. Pour tenter de conjurer cette prophétie, la princesse n'a d'autre choix que de s'engager dans l'armée adverse en se travestissant en homme. L'objectif ? Influencer le futur en toute discrétion. Le risque ? Attirer l'attention du prince, tomber entre ses griffes et entraîner son royaume dans sa chute. De son côté, Arkham lutte pour sa survie : s'il ne succède pas à son père, il sera assassiné. Or, un fae touché par la magie démoniaque ne peut prétendre au trône. Malgré les complots et les épreuves, il ne recule devant rien pour que son secret ne s'ébruite pas. Quitte à s'entourer d'un nouveau garde du corps, aussi talentueux que mystérieux. Mais à qui va réellement sa loyauté ?",
       "editeur": "Korrigan",
       "dateAjout": "2026-12-14",
@@ -35571,14 +35736,57 @@
       ],
       "spicy": 2,
       "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
         "serie": "La Couronne d’aubépine",
         "tome": "Tome 1",
-        "anneeParution": "2024",
-        "langue": "Français",
-        "publicCible": "Adulte"
+        "anneeParution": "2024"
       },
       "serie": "La Couronne d’aubépine",
       "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-couronne-d-aubepine-tome-2-la-couronne-d-aubepine-t2",
+      "titre": "La Couronne d’aubépine, tome 2 : La Couronne d’aubépine T2",
+      "auteur": "Cléo Blackwood",
+      "couverture": "",
+      "resume": "",
+      "editeur": "Korrigan",
+      "dateAjout": "2026-12-14",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Démons & Anges"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "serie": "La Couronne d’aubépine",
+        "tome": "Tome 2"
+      },
+      "serie": "La Couronne d’aubépine",
+      "tome": 2,
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
       "selection": false,
@@ -40332,7 +40540,7 @@
       "id": "gods-of-men-tome-1-gods-of-men",
       "titre": "Gods of Men, tome 1 : Gods of Men",
       "auteur": "Barbara Kloss",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/810rB13I4CL._SL1500_.jpg",
+      "couverture": "https://img.livraddict.com/covers/712/712566/couv60607286.png",
       "resume": "Quand la musique devient magie.\n\nLa magie est interdite dans les Cinq Provinces, et ceux qui en sont doués depuis la naissance sont pourchassés et tués. Sable ignore que sa musique renferme un pouvoir, jusqu’au jour où, à peine âgée de neuf ans, elle arrête par accident le cœur de sa petite sœur avec sa flûte, la tuant sur le coup. Atterrée par ce qu’elle a fait et craignant pour sa propre vie, elle s’enfuit loin de la juridiction provinciale, pour atterrir dans les Landes Sauvages, terre d’exilés et de brigands. Là, Sable se terre, sous le poids de la culpabilité, et survit en tant que guérisseuse. Jusqu’à ce que, dix ans plus tard, quelqu’un – ou quelque chose – la retrouve… et la traque sans merci.",
       "editeur": "Rivka",
       "dateAjout": "2026-12-14",
@@ -40357,7 +40565,7 @@
       "spicy": 1,
       "infosComplementaires": {
         "serie": "Gods of Men",
-        "tome": "Tome 1",
+        "tome": "1",
         "anneeParution": "2020",
         "langue": "Français",
         "publicCible": "Adulte",
@@ -40375,7 +40583,7 @@
       "id": "gods-of-men-tome-2-gods-of-men-livre-ii",
       "titre": "Gods of Men, tome 2 : Gods of Men Livre II",
       "auteur": "Barbara Kloss",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91Sq0BsyXHS._SL1500_.jpg",
+      "couverture": "https://img.livraddict.com/covers/713/713376/couv64498802.png",
       "resume": "La guerre ne fait que commencer dans le temple du désert…\n\nSable a été démasquée : elle est en réalité Imari, la fille illégitime du zar d’Istraa, et une Liagée, née avec le pouvoir interdit du Shah. Après dix ans passés à se cacher dans le froid glacial des Landes Sauvages, elle rentre enfin chez elle.\n\nPleine d’espoir, elle compte bien venir en aide aux ouvriers sol veloriens asservis depuis plus de cent ans. Mais un mystérieux chef liagé sévit dans l’ombre d’Istraa, attaquant villages et temples, incendiant et écrasant tout sur son passage, et Imari n’a d’autre choix que d’apprendre à maîtriser son pouvoir si elle veut éviter la destruction de son peuple.",
       "editeur": "Rivka",
       "dateAjout": "2026-12-14",
@@ -40400,7 +40608,7 @@
       "spicy": 1,
       "infosComplementaires": {
         "serie": "Gods of Men",
-        "tome": "Tome 2",
+        "tome": "2",
         "anneeParution": "2021",
         "langue": "Français",
         "publicCible": "Adulte",
@@ -40418,7 +40626,7 @@
       "id": "gods-of-men-tome-3-gods-of-men-3",
       "titre": "Gods of Men, tome 3 : Gods of Men 3",
       "auteur": "Barbara Kloss",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91GSLMw5PLL._SL1500_.jpg",
+      "couverture": "https://img.livraddict.com/covers/712/712592/couv53307189.png",
       "resume": "Lesté du pouvoir incommensurable du Grand Imposteur, Azir Mubarék est désormais plus puissant que jamais. Alors que Trier est détruite, il se prépare à mettre à genoux le reste des Cinq Provinces, comme il a déjà tenté de le faire plus de cent ans auparavant.\n\nPour le vaincre, Imari et Jeric doivent rejoindre Corinthe au plus vite et lever une armée. Mais Jeric a laissé son pays il y a déjà plus de deux mois, et il craint que son trône n’ait été usurpé en son absence. Sans compter qu’Imari, dont le talla s’est malencontreusement brisé, doit trouver un autre moyen de canaliser son pouvoir si elle veut espérer jouer son rôle dans la bataille qui menace de tout engloutir.\n\nImari et Jeric parviendront-ils à arrêter le mal une bonne fois pour toute et restaurer la paix entre Sol Velor et les Cinq Provinces ?",
       "editeur": "Rivka",
       "dateAjout": "2026-12-14",
@@ -40443,7 +40651,7 @@
       "spicy": 1,
       "infosComplementaires": {
         "serie": "Gods of Men",
-        "tome": "Tome 3",
+        "tome": "3",
         "anneeParution": "2022",
         "langue": "Français",
         "publicCible": "Adulte",
@@ -45928,7 +46136,7 @@
       "id": "heartless-hunter-tome-1",
       "titre": "Heartless Hunter, tome 1 : Heartless Hunter",
       "auteur": "Kristen Ciccarelli",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81xnRrIp+ML._SL1500_.jpg",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a2/5b/4a/a25b4a41-43be-eef1-d147-aab2a9bbfa29/9782266336017.jpg/600x600bb.jpg",
       "resume": "La magie est tombée, venez assistez à l'avènement de la Nouvelle République...\n\nLa révolution touche à sa fin, les Sœurs Reines sont tombées, et la caste des sorcières avec elles. Celles qui dominaient le pays sont désormais traquées et exécutées, leur magie faiblit de jour en jour.\nDescendante d'une lignée de sorcières, Rune est parvenue à conserver son statut au sein de la haute société, mais n'en oublie pas ses origines pour autant. La nuit, elle devient le Crimson Moth et, avec l'aide de ses amis Verity et Alexander, sauve les sorcières des terribles Gardes de sang qui ont juré leur mort. Lorsqu'un sauvetage tourne mal, Rune détourne les soupçons en se rapprochant de Gideon Sharpe, le plus redoutable chasseur de sorcières du royaume, espérant lui soutirer des informations par la même occasion.\nGideon, lui, a en horreur la superficialité et la décadence que Rune représente. Mais quand il apprend que le Crimson Moth a utilisé les navires marchands de cette dernière pour exfiltrer des sorcières hors de la République, il décide de faire la cour à la jeune femme pour en savoir plus.\nLes vrais ennuis commencent quand un amour véritable naît de ce jeu du chat et de la souris, et que chacun découvre que l'autre est bien différent de ce qu'ils imaginaient...",
       "editeur": "Pocket Jeunesse",
       "dateAjout": "2026-12-14",
@@ -45951,7 +46159,7 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Heartless Hunter",
-        "tome": "Tome 1",
+        "tome": "1",
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Young Adult",
@@ -51183,6 +51391,50 @@
       "motifReliure": "fleur"
     },
     {
+      "id": "la-malediction-du-tigre-tome-1",
+      "titre": "La Malédiction du tigre, tome 1",
+      "auteur": "Colleen Houck",
+      "couverture": "https://products-images.di-static.com/image/colleen-houck-la-malediction-du-tigre/9782266232210-475x500-1.jpg",
+      "resume": "Kelsey a trouvé un boulot d’été pas comme les autres. Dans un cirque, elle doit soigner un extraordinaire tigre blanc, puis le ramener en Inde où il sera remis en liberté.\n\nMais une fois au cœur de la jungle, l'animal se métamorphose. Sous les traits du tigre se cache Ren, le prince aîné du royaume indien de Mujulâïn. Victime d’une malédiction vieille de trois cents ans, le beau jeune homme ne peut reprendre sa forme humaine que quelques minutes par jour.\n\nKelsey est la seule à pouvoir lever le sortilège et ses sentiments pour Ren ne vont pas lui faciliter la tâche...",
+      "editeur": "Pocket Jeunesse",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "Low Fantasy",
+      "tags": [
+        "Romantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
+        "Asie du Sud"
+      ],
+      "creatures": [
+        "Métamorphes",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "La Malédiction du tigre",
+        "tome": "1",
+        "anneeParution": "2014",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "isbn": "9782266232210"
+      },
+      "serie": "La Malédiction du tigre",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
       "id": "captive-tome-1-les-nuits-de-sheherazade",
       "titre": "Captive, tome 1 : Les nuits de Shéhérazade",
       "auteur": "Renée Ahdieh",
@@ -51231,7 +51483,7 @@
       "id": "le-clan-des-otori-tome-1-le-silence-du-rossignol",
       "titre": "Le Clan des Otori, tome 1 : Le Silence du Rossignol",
       "auteur": "Lian Hearn",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/816qlIpRW3L._SL1500_.jpg",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/21/09/75/21097512-0dc9-bcce-204f-8278f4b708ea/9782072472466.jpg/600x900bb.jpg",
       "resume": "Au XIVe siècle, dans un Japon médiéval mythique, le jeune Takeo grandit au sein d'une communauté paisible qui condamne la violence. Mais celle-ci est massacrée par les hommes d'Iida, chef du clan des Tohan. Takeo, sauvé par sire Shigeru, du Clan des Otori, se trouve plongé au cœur de luttes sanglantes entre les seigneurs de la guerre.\n\nIl doit suivre son destin. Mais qui est-il ?",
       "editeur": "Gallimard Jeunesse",
       "dateAjout": "2026-12-15",
@@ -51254,7 +51506,7 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Le Clan des Otori",
-        "tome": "Tome 1",
+        "tome": "1",
         "anneeParution": "2002",
         "langue": "Français",
         "publicCible": "Young Adult",
@@ -52957,7 +53209,7 @@
       "id": "le-choeur-des-dragons-tome-2-le-nom-de-toutes-choses",
       "titre": "Le Chœur des dragons, tome 2 : Le Nom de toutes choses",
       "auteur": "Jenn Lyons",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81tVvfGmlmL._SL1500_.jpg",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/15/4d/ba/154dba1c-e597-c6fc-603a-5150abae8259/9791028121747-001-x.jpeg/600x900bb.jpg",
       "resume": "Kihrin D'Mon est recherché dans tout l'Empire.\n\nDepuis qu'il a détruit la Pierre des Entraves et ouvert la porte aux démons, Kihrin est sur la brèche. Il croise alors le chemin de Janel Theranon, une mystérieuse Jorate qui affirme le connaître.\n\nS'il choisit de la suivre, il devra affronter toutes sortes de dangers : une rébellion secrète, un dragon capable de dévaster une cité en une nuit... et l'ennemi mortel de Kihrin, le magicien Relos Var. Car celui-ci possède l'un des artefacts les plus puissants du monde : la Pierre Angulaire qu'on appelle le Nom de Toutes Choses. Si Janel dit vrai, rien ni personne n'empêchera Relos Var de mettre la main sur ce qu'il recherche.\n\nEt ce qu'il recherche... est Kihrin D'Mon.",
       "editeur": "Bragelonne",
       "dateAjout": "2026-12-15",
@@ -52984,7 +53236,7 @@
       "spicy": 1,
       "infosComplementaires": {
         "serie": "Le Chœur des dragons",
-        "tome": "Tome 2",
+        "tome": "2",
         "anneeParution": "2021",
         "langue": "Français",
         "publicCible": "Adulte",
@@ -53002,7 +53254,7 @@
       "id": "le-choeur-des-dragons-tome-3-la-memoire-des-ames",
       "titre": "Le Chœur des dragons, tome 3 : La Mémoire des âmes",
       "auteur": "Jenn Lyons",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91L3hg34U-L._SL1500_.jpg",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/a4/de/ef/a4deefa1-28fe-ea67-f5c8-182eb54729c8/9791028112066-001-x.jpeg/600x900bb.jpg",
       "resume": "Tant qu'il sera en vie... le danger ne cessera de croître.\n\nLes desseins du magicien Relos Var révélés, les démons libérés saccagent l'Empire. Les prophéties semblent sur le point de se réaliser ; et avec elles, la fin du monde.\n\nS'il veut accorder un sursis à l'humanité, Kihrin doit convaincre le souverain des vané manols de procéder à un rituel qui privera son peuple de son immortalité. Mais certains vané sont prêts à tout pour l'éviter... et même à assassiner les messagers. Plus grave encore : les liens unissant Kihrin au roi des démons semblent se renforcer de jour en jour...\n\nKihrin peut-il encore sauver le monde, ou doit-il se résigner à devenir son plus redoutable ennemi ?",
       "editeur": "Bragelonne",
       "dateAjout": "2026-12-15",
@@ -53029,7 +53281,7 @@
       "spicy": 1,
       "infosComplementaires": {
         "serie": "Le Chœur des dragons",
-        "tome": "Tome 3",
+        "tome": "3",
         "anneeParution": "2021",
         "langue": "Français",
         "publicCible": "Adulte",
@@ -53047,7 +53299,7 @@
       "id": "le-choeur-des-dragons-tome-4-la-maison-de-toujours",
       "titre": "Le Chœur des dragons, tome 4 : La Maison de Toujours",
       "auteur": "Jenn Lyons",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91kPJqsyMoL._SL1500_.jpg",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/4d/5f/e7/4d5fe76a-7fee-922b-0086-23ea11d96866/9791028119102-001-x.jpeg/600x900bb.jpg",
       "resume": "Et si vous étiez emprisonné pour l'éternité ?\n\nLe Rituel de Nuit a enfin abouti... et tout a changé.\n\nLes Huit Immortels se sont révélés incapables d'arrêter les ennemis de Kihrin, qui continuent à tout mettre en œuvre pour libérer le Roi des Démons. Kihrin croit savoir comment déjouer leurs plans, mais s'il est prêt à tout sacrifier pour l'emporter, ses alliés ne peuvent en dire autant...\n\nLe dilemme est inextricable. Peuvent-ils sauver le monde sans abandonner Kihrin ? Ou deviendra-t-il inéluctablement l'horreur qu'ils ont juré d'anéantir ?",
       "editeur": "Bragelonne",
       "dateAjout": "2026-12-15",
@@ -53074,7 +53326,7 @@
       "spicy": 1,
       "infosComplementaires": {
         "serie": "Le Chœur des dragons",
-        "tome": "Tome 4",
+        "tome": "4",
         "anneeParution": "2022",
         "langue": "Français",
         "publicCible": "Adulte",
@@ -53408,6 +53660,43 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "epee"
+    },
+    {
+      "id": "cartomanciens",
+      "titre": "Cartomanciens",
+      "auteur": "Pierre Grimbert",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/06/38/5a/06385ab3-af90-66d8-d53b-9cefe1a6aaa4/0004365497.jpg/600x900bb.jpg",
+      "resume": "Après l'attaque d'un léviathan, Wardën et quelques rescapés échouent sur Syrial, le mythique Continent sans retour. Enchaînés, blessés, perdus dans une nature hostile peuplée de créatures mortelles, ils n'ont qu'un objectif : survivre assez longtemps pour trouver une issue.\n\nMais Syrial n'est pas seulement un enfer sauvage. C'est aussi la terre des Syrianiens, un peuple mystérieux maîtrisant une magie oubliée depuis des millénaires : la cartomancie. Lorsque Wardën croise la route de Tarasnee, une jeune cartomancienne en quête d'une créature légendaire, deux cultures que tout oppose entrent en collision.\n\nSur ce continent convoité par les factions d'Olydri, chaque secret a un prix. Entre survie, trahisons et ambitions, Wardën devra choisir.",
+      "editeur": "Olydri",
+      "dateAjout": "2026-12-15",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Monstres",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "univers": "Olydri",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
     },
     {
       "id": "hierarchie-tome-1-the-will-of-the-many",
@@ -54787,7 +55076,7 @@
       "id": "thousand-autumns-tome-1",
       "titre": "Thousand Autumns, tome 1",
       "auteur": "Meng Xi Shi",
-      "couverture": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/e4/71/40/21000676/1507-1/tsp20261016232855/Thousand-Autumns-T1.jpg",
+      "couverture": "https://servimg.eyrolles.com/static/media/0521/9782494300521_internet_h1400.jpg",
       "resume": "Yan Wushi, chef de la secte démoniaque Huanyue, est un maître cultivateur, un stratège de génie et un cynique invétéré. À ses yeux, le cœur des hommes est gouverné par la cruauté et l'égoïsme. Quiconque prétend le contraire n'est qu'un menteur ou un insensé. Quant à Shen Qiao, l'humble chef de la secte taoïste du Mont Xuandu, généreux et bienveillant, il incarne tout ce que Yan Wushi méprise chez les idéalistes.\n\nLorsque Shen Qiao subit une défaite écrasante lors d'un duel et est laissé pour mort, Yan Wushi le découvre par hasard et échafaude un plan : il va prendre cet homme sous son aile pour lui révéler la noirceur du cœur humain. Il testera les limites de sa foi et cherchera à l'attirer sur la voie de la cultivation démoniaque. Après tout, il est facile de rester vertueux depuis le sommet d'une montagne touchant le Ciel. Mais mille automnes passés à fouler une terre souillée de sang suffisent à briser n'importe quel homme.",
       "editeur": "Komogi",
       "dateAjout": "2026-12-15",
@@ -54812,7 +55101,7 @@
       "spicy": 1,
       "infosComplementaires": {
         "serie": "Thousand Autumns",
-        "tome": "Tome 1",
+        "tome": "1",
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte",
@@ -57324,6 +57613,7 @@
         "publicCible": "Young Adult",
         "isbn": "9782385620066"
       },
+      "serie": "",
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
@@ -57551,8 +57841,8 @@
       "id": "la-sirene-kiera-cass",
       "titre": "La Sirène",
       "auteur": "Kiera Cass",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71-pTXQs6cL._SL1274_.jpg",
-      "resume": "Une fille au lourd secret.\nLe garçon de ses rêves.\nUn océan les sépare.\nKahlen est une Sirène, vouée à servir son maître l'Océan en poussant les humains à la noyade. Son arme ? Une voix fatale pour qui a le malheur de l'entendre... et qui l'oblige à se faire passer pour muette lorsqu'elle séjourne sur la terre ferme.\nAkinli, lui, est un séduisant jeune homme, qui incarne tout ce dont Kahlen a toujours rêvé.\nAlors que leur amour naissant leur fait courir un grave danger, Kahlen est-elle prête à tout risquer pour Akinli ?",
+      "couverture": "https://images.epagine.fr/160/9782221192160_1_75.jpg",
+      "resume": "",
       "editeur": "Robert Laffont (Collection R)",
       "dateAjout": "2026-12-16",
       "genrePrincipal": "Low Fantasy",
@@ -57572,11 +57862,13 @@
       ],
       "spicy": 0,
       "infosComplementaires": {
+        "serie": "",
         "anneeParution": "2016",
         "langue": "Français",
         "publicCible": "Young Adult",
         "isbn": "9782221192160"
       },
+      "serie": "",
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
@@ -57614,6 +57906,7 @@
         "publicCible": "Young Adult",
         "isbn": "9782017334804"
       },
+      "serie": "",
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
@@ -57968,8 +58261,8 @@
       "id": "chimere-de-braises-et-de-reves-tome-3-chimere-de-cendre-et-de-desir",
       "titre": "Chimère de braises et de rêves, tome 3 : Chimère de cendre et de désir",
       "auteur": "Ninon Iris H.",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/912+6Lt4ArL._SL1500_.jpg",
-      "resume": "Ils ne forment qu’un désormais.\nEt elle les protégera à tout prix.\n\nLa vengeance est un lointain souvenir quand les émotions libérées de Rey demandent à être ressenties. Mais elle n’est plus seule. Avant eux, se retrouver face à deux guerres imminentes aurait signé sa fin, aujourd’hui, elle doit être assez forte pour se battre à leur côté.\nAlors que le passé ressurgit et les confronte à d’anciens traumatismes, Rey, Kato, Callan, Rune et Gidéon devront faire preuve d’une vigilance extrême. Car à Newgard, les ennemis changent rapidement de visage.\nDans un monde qui veut les arracher à elle, Reyne désire que garder ses hommes le plus près possible. Se séparer n’est pas une option.\nMais peuvent-ils survivre ensemble à ce qui les attend ?\n\nLa trilogie qui se terminera dans les cendres.",
+      "couverture": "",
+      "resume": "",
       "editeur": "Auto-édition",
       "dateAjout": "2026-12-16",
       "genrePrincipal": "Romantasy",
@@ -57993,7 +58286,7 @@
       "spicy": 3,
       "infosComplementaires": {
         "serie": "Chimère de braises et de rêves",
-        "tome": "Tome 3",
+        "tome": "3",
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
@@ -58035,6 +58328,7 @@
         "langue": "Français",
         "publicCible": "Young Adult"
       },
+      "serie": "",
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
@@ -58529,6 +58823,42 @@
       },
       "serie": "Twin Crowns",
       "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "twin-crowns-tome-4-unbroken-crowns",
+      "titre": "Twin Crowns, tome 4 : Unbroken Crowns",
+      "auteur": "Catherine Doyle et Katherine Webber",
+      "couverture": "",
+      "resume": "",
+      "editeur": "Bayard Jeunesse",
+      "dateAjout": "2026-12-16",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Twin Crowns",
+        "tome": "4",
+        "langue": "Français",
+        "publicCible": "Young Adult"
+      },
+      "serie": "Twin Crowns",
+      "tome": 4,
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
@@ -59604,7 +59934,7 @@
       "id": "le-clan-des-otori-tome-2-les-neiges-de-l-exil",
       "titre": "Le Clan des Otori, tome 2 : Les Neiges de l'exil",
       "auteur": "Lian Hearn",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81cbWjv7RwL._SL1500_.jpg",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/fd/68/ad/fd68aded-6b99-1fc0-58b1-5b49048456cd/9782072472480.jpg/600x900bb.jpg",
       "resume": "Takeo, désormais héritier du puissant Clan des Otori, s'est engagé à rejoindre les rangs criminels de la Tribu, reniant ainsi son éducation pacifique, abandonnant ce qui lui revient de droit, territoire, fortune et pouvoir, renonçant aussi à son amour pour Kaede. Mais la Tribu peut-elle éloigner Takeo de son destin ? Le chemin qu'il choisit le conduira au cœur des montagnes glacées du Pays du Milieu...",
       "editeur": "Gallimard Jeunesse",
       "dateAjout": "2026-12-17",
@@ -59628,7 +59958,7 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Le Clan des Otori",
-        "tome": "Tome 2",
+        "tome": "2",
         "anneeParution": "2003",
         "langue": "Français",
         "publicCible": "Young Adult",
@@ -59646,7 +59976,7 @@
       "id": "le-clan-des-otori-tome-3-la-clarte-de-la-lune",
       "titre": "Le Clan des Otori, tome 3 : La Clarté de la lune",
       "auteur": "Lian Hearn",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71OdJoFWkyL._SL1500_.jpg",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/23/a9/8f/23a98f99-cf3f-b44e-a9d1-0027f42b9860/9782072472503.jpg/600x900bb.jpg",
       "resume": "Tu conquerras la paix en cinq batailles : quatre victoires et une défaite.\n\nTakeo parviendra-t-il à apporter la paix sur les Trois Pays comme l'annonce la prophétie ?\n\nAprès leur union secrète au temple de Terayama, Takeo et Kaede sont plus résolus que jamais à prendre possession de leur héritage et venger sire Shigeru. Tandis que le jeune homme tente de rallier à sa cause le pirate Fumio Terada, Kaede est victime d'un chantage diabolique... Lorsque enfin la lune se lève sur la dernière et terrible bataille, l'issue est plus que jamais incertaine...",
       "editeur": "Gallimard Jeunesse",
       "dateAjout": "2026-12-17",
@@ -59669,7 +59999,7 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Le Clan des Otori",
-        "tome": "Tome 3",
+        "tome": "3",
         "anneeParution": "2004",
         "langue": "Français",
         "publicCible": "Young Adult",
@@ -59687,7 +60017,7 @@
       "id": "le-clan-des-otori-tome-4-le-vol-du-heron",
       "titre": "Le Clan des Otori, tome 4 : Le Vol du héron",
       "auteur": "Lian Hearn",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81Eg-fbUncL._SL1500_.jpg",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/73/3f/89/733f89ee-75a3-de2d-64c4-b80bb92845fc/9782072472527.jpg/600x900bb.jpg",
       "resume": "Seize ans ont passé... Takeo et Kaede font régner sur les Trois Pays la paix et la prospérité. Leur fille aînée, la belle Shigeko, promet d'être une héritière digne d'eux. Mais cette harmonie est en danger. Certains membres de la Tribu n'ont pas renoncé à leur vengeance, des guerriers forts de l'appui de l'empereur convoitent le pouvoir, les étrangers arrivent avec leur religion et leurs armes à feu, et le fils caché de Takeo, que la prophétie désigne comme artisan de sa mort, a grandi. Les ressorts de la tragédie sont en place...",
       "editeur": "Gallimard Jeunesse",
       "dateAjout": "2026-12-17",
@@ -59710,7 +60040,7 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Le Clan des Otori",
-        "tome": "Tome 4",
+        "tome": "4",
         "anneeParution": "2006",
         "langue": "Français",
         "publicCible": "Young Adult",
@@ -59728,7 +60058,7 @@
       "id": "le-clan-des-otori-tome-5-le-fil-du-destin",
       "titre": "Le Clan des Otori, tome 5 : Le Fil du destin",
       "auteur": "Lian Hearn",
-      "couverture": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81mCzVU+BsL._SL1500_.jpg",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/9d/62/8e/9d628e16-e784-8fd7-8964-b0916571f064/9782072409707.jpg/600x900bb.jpg",
       "resume": "Voici l'enfance des Otori. L'histoire commence lorsque le jeune Shigeru s'apprête à devenir l'héritier du clan. Formé à l'art de la guerre et de la dissimulation, le jeune sire doit faire face aux appétits de conquêtes de l'ambitieux Iida, et aux traîtrises de ses propres oncles. À la bataille de Yaegahara, son destin semble scellé : son père meurt et ses oncles prennent le pouvoir. Mais, préparant dans le secret sa revanche, Shigeru attend son heure...",
       "editeur": "Gallimard Jeunesse",
       "dateAjout": "2026-12-17",
@@ -59751,7 +60081,7 @@
       "spicy": 0,
       "infosComplementaires": {
         "serie": "Le Clan des Otori",
-        "tome": "Tome 5",
+        "tome": "5",
         "anneeParution": "2008",
         "langue": "Français",
         "publicCible": "Young Adult",

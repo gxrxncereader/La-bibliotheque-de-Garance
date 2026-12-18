@@ -20844,7 +20844,8 @@
         "serie": "La Cour des corbeaux",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Viol / Agression sexuelle (sur la page), Non-consentement / Consentement douteux, Orgasme forcé, Violence graphique, Meurtre graphique, Torture graphique, Mutilation, Abus physique et psychologique sévère, Enlèvement, Captivité, Mort de personnages majeurs, Mort d’enfant / Fausse couche (évocations), Infertilité, BDSM / Jeu de sang / Jeu de couteau / Jeu de souffle, Voyeurisme, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -20885,7 +20886,8 @@
         "serie": "Les Veilleurs du savoir",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Violence, Blessures, Torture, Passages macabres"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -20923,7 +20925,8 @@
         "serie": "Les Veilleurs du savoir",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Violence, Passages macabres, Souffrance, Sacrifices"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -20965,7 +20968,8 @@
         "serie": "Les Secrets du givre et de la neige",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Enlèvement, Captivité, Abus physique, Étranglement, Harcèlement, Tentative d’agression sexuelle (par un antagoniste), Meurtre, Deuil"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -21006,7 +21010,8 @@
         "serie": "Les Secrets du givre et de la neige",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Mariage forcé / Coercition, Épreuves mortelles, Violence, Guerre, Exécutions / Meurtre (évocations), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -21046,7 +21051,8 @@
         "serie": "Les Secrets du givre et de la neige",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Épreuves dangereuses, Traumatisme passé, Contention physique, Crises de panique / Anxiété, Trahison"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -21085,7 +21091,8 @@
         "serie": "Les Chroniques de Ren",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Enlèvement, Captivité, Esclavage, Violence physique et psychologique, Jeux mortels, Domination, Syndrome de Stockholm"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -21123,7 +21130,8 @@
         "serie": "Les Chroniques de Ren",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Captivité, Esclavage, Violence physique et psychologique, Domination, Luttes de pouvoir, Syndrome de Stockholm"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -21163,7 +21171,8 @@
         "serie": "Les Chroniques de Ren",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence physique et psychologique, Guerre, Esclavage (évocations), Traumatisme passé, Luttes de pouvoir"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -21202,7 +21211,8 @@
         "serie": "Les Couronnes élémentaires",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -21248,7 +21258,8 @@
         "serie": "Dragon Noir",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -21288,7 +21299,8 @@
         "serie": "Dragon Noir",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -21329,7 +21341,8 @@
         "serie": "Dragon Noir",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -21372,7 +21385,8 @@
         "serie": "La Guerre des ombres",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -21413,7 +21427,8 @@
         "serie": "La Guerre des ombres",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -21454,7 +21469,8 @@
         "serie": "La Guerre des ombres",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -21494,7 +21510,8 @@
         "serie": "Le Royaume du Nord",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Agression sexuelle, Violence, Mariage arrangé / Coercition, Manipulations psychologiques, Complots politiques"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -21533,7 +21550,8 @@
         "serie": "Le Royaume du Nord",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -21571,7 +21589,8 @@
         "serie": "Le Royaume du Nord",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Agression sexuelle, Violence, Guerre, Manipulations psychologiques, Trahison"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -21611,7 +21630,8 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "serie": "Le Pavillon des chimères",
-        "tome": "Tome 1"
+        "tome": "Tome 1",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -21649,7 +21669,8 @@
         "serie": "Les Loups du Millénaire",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Contenu sexuel explicite, Consentement douteux / Pulsion biologique incontrôlable, Déséquilibre de pouvoir / Différence d’âge, Domination / Possessivité, Violence de meute, Traumatisme passé"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -21688,7 +21709,8 @@
         "serie": "Les Loups du Millénaire",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -21727,7 +21749,8 @@
         "serie": "Les Loups du Millénaire",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -21767,7 +21790,8 @@
         "serie": "Les Loups du Millénaire",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -21806,7 +21830,8 @@
         "serie": "Les Loups du Millénaire",
         "tome": "Tome 5",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -21845,7 +21870,8 @@
         "serie": "Les Loups du Millénaire",
         "tome": "Tome 6",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -21883,7 +21909,8 @@
         "serie": "Les Loups du Millénaire",
         "tome": "Tome 7",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -21925,7 +21952,8 @@
       "spicy": 3,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Meurtre, Deuil / Mort, Captivité, Consentement douteux, Dynamiques de pouvoir / BDSM léger, Exhibitionnisme, Manipulation émotionnelle, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -21965,7 +21993,8 @@
         "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "serie": "Les Royaumes de Zelmya"
+        "serie": "Les Royaumes de Zelmya",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -22003,7 +22032,8 @@
         "tome": "Tome 2",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "serie": "Les Royaumes de Zelmya"
+        "serie": "Les Royaumes de Zelmya",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -22041,7 +22071,8 @@
         "tome": "Tome 3",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "serie": "Les Royaumes de Zelmya"
+        "serie": "Les Royaumes de Zelmya",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -22083,7 +22114,8 @@
         "serie": "Mariée aux Fae",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Meurtre, Combats, Deuil, Captivité, Préjugés / Discrimination"
       },
       "serie": "Mariée aux Fae",
       "tome": 3,
@@ -22130,7 +22162,8 @@
         "serie": "Mariée aux Fae",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Abus passé / Mariage abusif, Traumatisme, Tentative d’agression sexuelle, Manipulation magique / Coercition, Perte / Altération de mémoire, Violence, Sacrifice"
       },
       "serie": "Mariée aux Fae",
       "tome": 4,
@@ -22174,7 +22207,8 @@
         "serie": "Le Manoir Thorne",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Meurtre (évocations), Mort / Fantômes, Internement psychiatrique (passé), Menace d’exécution"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -22215,7 +22249,8 @@
         "serie": "Le Manoir Thorne",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Séparation d’un parent et d’un nourrisson, Deuil, Meurtre (évocations), Fantômes"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -22256,7 +22291,8 @@
         "serie": "Le Manoir Thorne",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Meurtre, Violence modérée, Contrebande / Danger, Menace d’exécution, Fantômes"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -22296,7 +22332,8 @@
         "serie": "Le Manoir Thorne",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence modérée (brigands), Blessures / Soins médicaux, Fantômes, Contenu sexuel modéré"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -22334,7 +22371,8 @@
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -22377,7 +22415,8 @@
         "serie": "Darkest Drae",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Torture physique et psychologique, Captivité, Violence, Sang / Gore, Coercition / Déséquilibre de pouvoir, Famine / Pauvreté extrême, Maladie, Oppression"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -22418,7 +22457,8 @@
         "serie": "Darkest Drae",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Violence, Meurtre, Coercition / Pacte de sang, Trahison, Deuil, Traumatisme"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -22459,7 +22499,8 @@
         "serie": "Darkest Drae",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Violence, Meurtre, Trahison, Deuil, Oppression, Traumatisme"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -22500,7 +22541,8 @@
         "serie": "Les Enfants de l'Éclipse",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -22540,7 +22582,8 @@
         "serie": "Les Enfants de l'Éclipse",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -22580,7 +22623,8 @@
         "serie": "Les Enfants de l'Éclipse",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -22620,7 +22664,8 @@
         "serie": "Les Enfants de l'Éclipse",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -22662,7 +22707,8 @@
         "serie": "La Confrérie magique",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -22702,7 +22748,8 @@
         "serie": "La Confrérie magique",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -22742,7 +22789,8 @@
         "serie": "La Confrérie magique",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -22783,7 +22831,8 @@
       "spicy": 1,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -22821,7 +22870,8 @@
         "serie": "Edwin Jones",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,

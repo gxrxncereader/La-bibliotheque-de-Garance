@@ -29226,7 +29226,8 @@
         "publicCible": "Young Adult",
         "serie": "Les Voleurs de fumée",
         "tome": "Tome 2",
-        "anneeParution": "2023"
+        "anneeParution": "2023",
+        "avertissements": "Violence, Guerre, Sang / Gore, Mort, Torture, Cruauté, Abus de substances / Addiction, Enlèvement, Captivité, Deuil, Claustrophobie"
       },
       "serie": "Les Voleurs de fumée",
       "tome": 2,
@@ -29267,7 +29268,8 @@
         "publicCible": "Young Adult",
         "serie": "Les Voleurs de fumée",
         "tome": "Tome 3",
-        "anneeParution": "2023"
+        "anneeParution": "2023",
+        "avertissements": "Guerre, Violence, Mort, Enfants soldats / Exploitation de mineurs, Abus de substances / Addiction, Torture, Exécution, Captivité, Deuil, Pensées suicidaires"
       },
       "serie": "Les Voleurs de fumée",
       "tome": 3,
@@ -29310,7 +29312,8 @@
       "infosComplementaires": {
         "anneeParution": "2017",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Tentative de viol (graphique), Relation adulte-mineure / Déséquilibre de pouvoir, Misogynie, Horreur corporelle (body horror), Violence, Guerre, Sang, Brûlures, Mort (dont enfants et proches), Infidélité (évoquée), Alcool"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -29352,7 +29355,8 @@
       "infosComplementaires": {
         "anneeParution": "2020",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Antisémitisme, Violences conjugales / domestiques, Maltraitance infantile physique (graphique), Menaces et évocations d'agression sexuelle / viol, Alcoolisme, Mort (parent, enfant / fratrie), Meurtre, Mort animale, Violence"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -29394,7 +29398,8 @@
         "tome": "Tome 1",
         "anneeParution": "2022",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Racisme, Sang / Gore, Violence, Mort d'un enfant, Mort d'un parent (évoquée), Meurtre, Incendie, Harcèlement"
       },
       "serie": "Scholomance",
       "tome": 1,
@@ -29438,7 +29443,8 @@
         "tome": "Tome 2",
         "anneeParution": "2023",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Mort, Tentative de meurtre, Cadavres, Famine, Déshydratation, Dépression, Strangulation, Mort d'un parent, Deuil"
       },
       "serie": "Scholomance",
       "tome": 2,
@@ -29481,7 +29487,8 @@
         "tome": "Tome 3",
         "anneeParution": "2024",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Horreur corporelle (body horror), Meurtre, Mort (dont meurtres d'enfants évoqués), Deuil, Torture, Maltraitance et négligence infantiles, Enfermement, Classisme, Racisme"
       },
       "serie": "Scholomance",
       "tome": 3,
@@ -29523,7 +29530,8 @@
         "publicCible": "Adulte",
         "serie": "Téméraire",
         "tome": "Intégrale 1",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Guerre, Violence militaire, Armes à feu, Bombardements, Cruauté, blessures et mort animales (dragons), Sang, Meurtre, Mort de compagnons, Suicide (mentionné), Alcool, Tabac, Misogynie d'époque"
       },
       "serie": "Téméraire",
       "tome": 1,
@@ -29563,7 +29571,8 @@
         "publicCible": "Adulte",
         "serie": "Téméraire",
         "tome": "Intégrale 2",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Guerre, Violence militaire, Armes à feu, Bombardements, Maladie, blessures et mort animales (dragons), Esclavage et traite négrière, Colonialisme, Emprisonnement / Colonie pénitentiaire, Sang"
       },
       "serie": "Téméraire",
       "tome": 2,
@@ -29605,7 +29614,8 @@
         "tome": "Tome 3",
         "anneeParution": "2026",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Violence militaire, Armes à feu, Bombardements, Blessures et mort animales (dragons), Mort de compagnons, Deuil, Sang, Naufrage, Alcool, Tabac, Misogynie et préjugés d'époque"
       },
       "serie": "Téméraire",
       "tome": 3,
@@ -29645,7 +29655,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Violence graphique, Guerre, Massacre, Sang / Gore, Violence impliquant des mineurs, Tentative d'agression sexuelle, Mort de personnages majeurs et d'enfants, Deuil, Fausse couche, Torture, Pensées suicidaires, Dépression, Traumatisme"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -29683,7 +29694,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -29724,7 +29736,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Maltraitance et négligence infantiles, Pensées suicidaires (évoquées), Infidélité, Violence"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -29760,7 +29773,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Tentative de viol / Agression sexuelle, Harcèlement sexuel, Violence graphique, Sang / Gore, Meurtre, Abus physique et émotionnel, Pensées suicidaires, Automutilation, Racisme, Oppression systémique, Classisme, Misogynie, Colonialisme, Cruauté et mort animales, Mort / Blessure d'enfant"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -29801,7 +29815,8 @@
         "publicCible": "Adulte",
         "serie": "The Crimson Curtain",
         "tome": "Tome 1",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": ""
       },
       "serie": "The Crimson Curtain",
       "tome": 1,
@@ -29846,7 +29861,8 @@
         "publicCible": "Adulte",
         "serie": "The Half King",
         "tome": "Tome 1",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Violence, Sang / Gore, Blessures, Mort, Deuil, Suicide et automutilation (passé), Empoisonnement, Classisme, Sexisme, Perte d'autonomie, Maladie / Malédiction mortelle, Traumatisme religieux, Alcool et drogues, Incendie, Noyade, Contenu sexuel explicite"
       },
       "serie": "The Half King",
       "tome": 1,
@@ -29892,7 +29908,8 @@
         "tome": "Tome 1",
         "anneeParution": "2024",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Violence, Maltraitance parentale, Relations familiales toxiques, Mort d'un parent, Deuil, Colonisation / Impérialisme, Oppression, Contenu sexuel explicite"
       },
       "serie": "The Hurricane Wars",
       "tome": 1,
@@ -29938,7 +29955,8 @@
         "publicCible": "Adulte",
         "serie": "The Hurricane Wars",
         "tome": "Tome 2",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Guerre, Violence, Maltraitance parentale, Manipulation psychologique, Mort, Deuil, Captivité, Contenu sexuel explicite"
       },
       "serie": "The Hurricane Wars",
       "tome": 2,
@@ -29984,7 +30002,8 @@
         "tome": "Tome 1",
         "anneeParution": "2024",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Blessures, Mort, Anxiété, Manipulation, Abus et violences sexuelles (mentionnés), Esclavage / Exploitation infantile (contexte), Contenu sexuel explicite"
       },
       "serie": "The Curse of Saints",
       "tome": 1,
@@ -30028,7 +30047,8 @@
         "tome": "Tome 2",
         "anneeParution": "2024",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Guerre, Blessures, Détresse psychologique, Manipulation, Contenu sexuel explicite"
       },
       "serie": "The Curse of Saints",
       "tome": 2,
@@ -30071,7 +30091,8 @@
         "publicCible": "Adulte",
         "serie": "The Curse of Saints",
         "tome": "Tome 3",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Violence, Sang / Gore, Guerre, Torture, Captivité, Abus physique et psychologique, Mort, Deuil, Mort d'un enfant (mentionnée), Contenu sexuel explicite"
       },
       "serie": "The Curse of Saints",
       "tome": 3,
@@ -30116,7 +30137,8 @@
         "publicCible": "Adulte",
         "serie": "The Kindred’s Curse",
         "tome": "Tome 1",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "avertissements": "Violence, Guerre, Meurtre, Sang / Gore, Violences domestiques mortelles, Brûlures / Explosions, Mort d'un enfant (tué par un parent), Agression sexuelle et tentative d'agression sexuelle (hors champ / mentionnées), Pensées suicidaires, Deuil, Alcool, Langage vulgaire, Contenu sexuel explicite"
       },
       "serie": "The Kindred’s Curse",
       "tome": 1,
@@ -30161,7 +30183,8 @@
         "publicCible": "Adulte",
         "serie": "The Kindred’s Curse",
         "tome": "Tome 2",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Violence, Sang / Gore léger, Mort, Brutalité policière / des gardes, Mort d'un parent (hors champ), Mort accidentelle d'un enfant (hors champ), Deuil, Dépression, Alcool / Addiction, Racisme et sexisme systémiques, Langage vulgaire, Contenu sexuel explicite (dont knife play)"
       },
       "serie": "The Kindred’s Curse",
       "tome": 2,
@@ -30205,7 +30228,8 @@
         "publicCible": "Adulte",
         "serie": "The Kindred’s Curse",
         "tome": "Tome 3",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Violence, Sang / Gore léger, Guerre civile, Mort, Mort animale (hors champ), Drogues et alcool, Langage vulgaire, Contenu sexuel explicite (dont strangulation légère / breath play)"
       },
       "serie": "The Kindred’s Curse",
       "tome": 3,
@@ -30245,7 +30269,8 @@
         "publicCible": "Adulte",
         "serie": "The Royal Coven",
         "tome": "Tome 1",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Transphobie, Mégenrage / Deadnaming, Outing forcé, Violence, Guerre civile, Sang, Maladie, Mort d'un parent / Deuil, Enlèvement, Captivité, Infidélité, Mort / Blessure animale, Abus émotionnel / domestique, Abus d'alcool"
       },
       "serie": "The Royal Coven",
       "tome": 1,
@@ -30285,7 +30310,8 @@
         "publicCible": "Adulte",
         "serie": "The Royal Coven",
         "tome": "Tome 2",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Violence, Sang / Gore, Guerre civile, Amnésie, Usurpation d’identité, Enlèvement, Emprisonnement / Captivité, Transphobie, Oppression systémique"
       },
       "serie": "The Royal Coven",
       "tome": 2,
@@ -30327,7 +30353,8 @@
         "publicCible": "Adulte",
         "serie": "The Royal Coven",
         "tome": "Tome 3",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Mort, Deuil, Traumatisme, Violence, Guerre, Horreur corporelle (body horror) / Nécromancie, Emprisonnement, Persécution / Préjugés systémiques"
       },
       "serie": "The Royal Coven",
       "tome": 3,
@@ -30374,7 +30401,8 @@
         "tome": "Tome 1",
         "anneeParution": "2024",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Décapitation, Meurtre, Tentative de meurtre, Blessures graves, Torture, Tentative d'agression sexuelle et harcèlement sexuel (passés / mentionnés), Abandon parental, Mort d'un frère (passée), Enlèvement, Captivité"
       },
       "serie": "Assistant to the Villain",
       "tome": 1,
@@ -30421,7 +30449,8 @@
         "publicCible": "Adulte",
         "serie": "Assistant to the Villain",
         "tome": "Tome 2",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Violence, Sang / Gore, Décapitation, Membres tranchés, Vomissements, Meurtre, Tentative de meurtre, Agression physique, Emprisonnement / Captivité, Enlèvement, Maltraitance parentale, Abandon infantile, Cauchemars, Alcool"
       },
       "serie": "Assistant to the Villain",
       "tome": 2,
@@ -30466,7 +30495,8 @@
         "publicCible": "Adulte",
         "serie": "L'Éveil",
         "tome": "Tome 1",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Violence graphique, Guerre, Sang, Meurtre, Mort, Enlèvement, Captivité, Harcèlement sexuel, Agression sexuelle (mentionnée), Anxiété, Harcèlement, Incendie, Sexisme, Contenu sexuel explicite"
       },
       "serie": "L'Éveil",
       "tome": 1,
@@ -30515,7 +30545,8 @@
         "publicCible": "Adulte",
         "serie": "Crescent City",
         "tome": "Tome 1",
-        "anneeParution": "2021"
+        "anneeParution": "2021",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtre brutal, Deuil, Culpabilité du survivant, Dépression sévère, Traumatisme, Cauchemars, Pensées suicidaires, Tentative de suicide (flashback), Abus d'alcool et de drogues, Esclavage, Oppression, Misogynie, Slut-shaming, Enlèvement, Cannibalisme (mentionné), Contenu sexuel explicite"
       },
       "serie": "Crescent City",
       "tome": 1,
@@ -30561,7 +30592,8 @@
         "publicCible": "Adulte",
         "serie": "Crescent City",
         "tome": "Tome 2",
-        "anneeParution": "2022"
+        "anneeParution": "2022",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtre, Torture physique et psychologique, Emprisonnement / Captivité, Dépression, Deuil, Traumatisme, Pensées suicidaires (mentionnées), Esclavage, Oppression systémique, Langage vulgaire, Contenu sexuel explicite"
       },
       "serie": "Crescent City",
       "tome": 2,
@@ -30607,7 +30639,8 @@
         "publicCible": "Adulte",
         "serie": "Crescent City",
         "tome": "Tome 3",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "avertissements": "Torture graphique, Violence, Sang / Gore, Guerre, Meurtre, Aiguilles, Vomissements, Cannibalisme, Menaces de viol et de reproduction forcée, Captivité / Emprisonnement, Automutilation, Sacrifice de soi, Soumission chimique (drogue), Mort d'un proche (évoquée), Contenu sexuel explicite"
       },
       "serie": "Crescent City",
       "tome": 3,
@@ -30653,7 +30686,8 @@
         "publicCible": "Young Adult",
         "serie": "Il était une fois un cœur brisé",
         "tome": "Tome 1",
-        "anneeParution": "2023"
+        "anneeParution": "2023",
+        "avertissements": "Sang, Mort d'un parent (mentionnée), Chantage, Manipulation, Privation forcée de nourriture, Alcool, Attaque animale"
       },
       "serie": "Il était une fois un cœur brisé",
       "tome": 1,
@@ -30699,7 +30733,8 @@
         "publicCible": "Young Adult",
         "serie": "Il était une fois un cœur brisé",
         "tome": "Tome 2",
-        "anneeParution": "2023"
+        "anneeParution": "2023",
+        "avertissements": "Violence, Sang / Gore, Décapitation (mentionnée), Meurtre (armes blanches), Tentative de strangulation, Perte d'autonomie (malédiction), Alcool"
       },
       "serie": "Il était une fois un cœur brisé",
       "tome": 2,
@@ -30745,7 +30780,8 @@
         "publicCible": "Young Adult",
         "serie": "Il était une fois un cœur brisé",
         "tome": "Tome 3",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "avertissements": "Meurtre, Violence (armes blanches), Enlèvement, Amnésie forcée, Torture (mentionnée), Mort animale (renard), Automutilation, Pensées suicidaires, Alcool, Soumission chimique (drogue), Mort d'un parent (évoquée)"
       },
       "serie": "Il était une fois un cœur brisé",
       "tome": 3,
@@ -30787,7 +30823,8 @@
         "publicCible": "Young Adult",
         "serie": "Ces promesses maudites",
         "tome": "Tome 1",
-        "anneeParution": "2023"
+        "anneeParution": "2023",
+        "avertissements": "Violence, Sang, Meurtre (mentionné), Attaque animale, Enlèvement, Chantage, Manipulation, Travail forcé, Mort des parents (passée), Abandon parental, Prostitution forcée (mentionnée), Soumission chimique (drogue), Incendie"
       },
       "serie": "Ces promesses maudites",
       "tome": 1,
@@ -30828,7 +30865,8 @@
         "publicCible": "Young Adult",
         "serie": "Ces promesses maudites",
         "tome": "Tome 2",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "avertissements": "Violence, Guerre, Mort, Meurtre, Deuil, Torture, Emprisonnement / Captivité, Manipulation psychologique / Gaslighting, Fausse couche"
       },
       "serie": "Ces promesses maudites",
       "tome": 2,
@@ -30874,7 +30912,8 @@
         "publicCible": "Adulte",
         "serie": "L'Académie du sang ailé",
         "tome": "Tome 1",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Violence, Sang, Mort, Meurtre, Harcèlement sévère (bully romance), Humiliation, Mariage forcé, Captivité, Relations familiales toxiques, Déséquilibre de pouvoir"
       },
       "serie": "L'Académie du sang ailé",
       "tome": 1,
@@ -30919,7 +30958,8 @@
         "publicCible": "Adulte",
         "serie": "L'Académie du sang ailé",
         "tome": "Tome 2",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Violence graphique, Sang / Gore, Mort, Harcèlement, Abus physique et émotionnel, Captivité / Emprisonnement, Oppression systémique, Cruauté animale (dragons), Langage vulgaire, Contenu sexuel explicite"
       },
       "serie": "L'Académie du sang ailé",
       "tome": 2,
@@ -30962,7 +31002,8 @@
         "publicCible": "Adulte",
         "serie": "Chroniques d'Alaha",
         "tome": "Tome 1",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Violence, Sang / Gore, Guerre, Mort, Meurtre, Enlèvement, Captivité, Oppression politique, Harcèlement, Maltraitance infantile (mentionnée), Alcool / Addiction, Langage vulgaire, Contenu sexuel explicite"
       },
       "serie": "Chroniques d'Alaha",
       "tome": 1,
@@ -31006,7 +31047,8 @@
         "publicCible": "Adulte",
         "serie": "Faebound",
         "tome": "Tome 1",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Violence, Guerre, Sang / Gore, Meurtre, Mort de parents, Torture, Emprisonnement / Captivité, Mort animale graphique, Traite d'êtres humains (mentionnée), Enfants soldats, Esclavage, Maladie"
       },
       "serie": "Faebound",
       "tome": 1,
@@ -31053,7 +31095,8 @@
         "publicCible": "Young Adult",
         "serie": "Les Sables d'Arawiya",
         "tome": "Tome 1",
-        "anneeParution": "2022"
+        "anneeParution": "2022",
+        "avertissements": "Maltraitance infantile émotionnelle et verbale, Négligence, Maltraitance parentale, Violence, Sang / Gore, Cadavres, Meurtre, Tentative de meurtre, Deuil (mort de parents, d'enfants et de proches), Torture, Emprisonnement / Captivité, Enlèvement, Chantage, Guerre, Chasse / Mort animale, Misogynie, Validisme"
       },
       "serie": "Les Sables d'Arawiya",
       "tome": 1,
@@ -31098,7 +31141,8 @@
         "publicCible": "Young Adult",
         "serie": "Les Sables d'Arawiya",
         "tome": "Tome 2",
-        "anneeParution": "2023"
+        "anneeParution": "2023",
+        "avertissements": "Grooming, Agression sexuelle par tromperie, Maltraitance infantile et parentale, Meurtre, Emprisonnement, Contrôle mental, Sang / Gore, Horreur oculaire, Guerre, Guerre chimique, Famine (mentionnée)"
       },
       "serie": "Les Sables d'Arawiya",
       "tome": 2,
@@ -31143,7 +31187,8 @@
         "publicCible": "Young Adult",
         "serie": "Le Chant des sans repos",
         "tome": "Tome 1",
-        "anneeParution": "2021"
+        "anneeParution": "2021",
+        "avertissements": "Anxiété, Crises d'angoisse, Dépersonnalisation / Déréalisation, Hallucinations, Automutilation / Pensées d'automutilation, Violence, Sang, Meurtre, Tentative de meurtre, Vomissements, Maltraitance infantile physique et émotionnelle, Racisme, Deuil (mort de parents et d'une sœur), Sacrifice / Mort animale, Incendie, Enlèvement, Brutalité policière, Colonialisme, Infidélité (mentionnée), Alcool"
       },
       "serie": "Le Chant des sans repos",
       "tome": 1,
@@ -31187,7 +31232,8 @@
         "publicCible": "Young Adult",
         "serie": "Le Chant des sans repos",
         "tome": "Tome 2",
-        "anneeParution": "2022"
+        "anneeParution": "2022",
+        "avertissements": "Abus psychologique, émotionnel et physique, Grooming, Crises d'angoisse, Pensées suicidaires, Violence, Guerre, Deuil, Enlèvement / Captivité"
       },
       "serie": "Le Chant des sans repos",
       "tome": 2,
@@ -31229,7 +31275,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Décapitation / Amputation, Traumatisme médical / Chirurgie, Mort (dont parents et enfants), Deuil, Enlèvement, Enfermement, Menaces d'agression sexuelle, Torture, Gaslighting, Maltraitance infantile (suggérée), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -31274,7 +31321,8 @@
         "publicCible": "Young Adult",
         "serie": "La Malédiction des os d'argent",
         "tome": "Tome 1",
-        "anneeParution": "2023"
+        "anneeParution": "2023",
+        "avertissements": "Violence, Sang / Gore, Abandon parental, Négligence émotionnelle, Maltraitance infantile physique (passée), Mort (dont mort d'un enfant évoquée), Deuil, Blessures graves"
       },
       "serie": "La Malédiction des os d'argent",
       "tome": 1,
@@ -31322,7 +31370,8 @@
         "publicCible": "Young Adult",
         "serie": "La Malédiction des os d'argent",
         "tome": "Tome 2",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Violence, Sang / Gore, Guerre / Destruction, Mort, Deuil, Culpabilité du survivant, Traumatisme psychologique, Manipulation, Abus domestique (mentionné)"
       },
       "serie": "La Malédiction des os d'argent",
       "tome": 2,
@@ -31365,7 +31414,8 @@
         "publicCible": "Adulte",
         "serie": "Le Panthéon du chaos",
         "tome": "Tome 1",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Violence, Sang / Gore, Mort, Deuil, Perte d'un enfant, Accouchement difficile, Agression sexuelle (mentionnée), Coercition par drogue, Suicide (évoqué), Misogynie, Sacrifice humain, Famine, Enfermement forcé"
       },
       "serie": "Le Panthéon du chaos",
       "tome": 1,

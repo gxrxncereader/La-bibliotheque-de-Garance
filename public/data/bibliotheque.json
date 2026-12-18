@@ -24931,7 +24931,8 @@
         "serie": "La Prophétie de l'ambre",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24968,7 +24969,8 @@
         "serie": "La Prophétie de l'ambre",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -25006,7 +25008,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Viol / Abus sexuels, Torture"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -25042,7 +25045,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -25084,7 +25088,8 @@
       "spicy": 1,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Perte d’autonomie / Confinement (pétrification), Abandon d’enfant (évocations), Maladie / Mort (évocations), Famine / Froid extrême (bref)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -25128,7 +25133,8 @@
         "tome": "1",
         "langue": "Français",
         "publicCible": "Adulte",
-        "serie": "The Dragon Spirit"
+        "serie": "The Dragon Spirit",
+        "avertissements": "Maltraitance / Négligence infantile, Violence domestique, Violence / Guerre, Dépendance à l’opium / Toxicomanie, Mariage forcé (menace), Tentative d’agression sexuelle (non graphique), Mort d’enfant, Mort de parents"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -25173,7 +25179,8 @@
         "tome": "2",
         "langue": "Français",
         "publicCible": "Adulte",
-        "serie": "The Dragon Spirit"
+        "serie": "The Dragon Spirit",
+        "avertissements": "Guerre, Violence, Mort de personnages, Tentative d’agression sexuelle, Emprisonnement, Misogynie systémique, Isolement, Traumatisme / Détresse psychologique, Sacrifice de sang (évocations)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -25215,7 +25222,8 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "serie": "Une marée de sang",
-        "tome": "Tome 1"
+        "tome": "Tome 1",
+        "avertissements": "Violence graphique, Sang / Gore, Régicide / Assassinat / Meurtre, Mort, Captivité / Enchaînement forcé, Abus physique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -25254,7 +25262,8 @@
         "serie": "L'Académie de la bienveillance",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Maltraitance infantile / Brutalité institutionnelle, Épreuves mortelles, Meurtre / Mort, Torture, Horreur corporelle / Cadavres, Traumatisme / Stress post-traumatique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -25292,7 +25301,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Maltraitance infantile, Abus émotionnel, Dynamiques familiales toxiques / Secte, Violence, Meurtre, Sang / Gore, Mort d’un parent, Homophobie"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -25330,7 +25340,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -25367,7 +25378,8 @@
         "serie": "La Légende de Firemane",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Massacres / Violence sanglante, Trahison, Meurtre / Purge politique, Mise en danger d’un nourrisson / Tentative de meurtre d’enfant"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -25410,7 +25422,8 @@
         "publicCible": "Adulte",
         "serie": "Finsceal",
         "tome": "Tome 1",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "avertissements": ""
       },
       "serie": "Finsceal",
       "tome": 1,
@@ -25452,7 +25465,8 @@
         "publicCible": "Adulte",
         "serie": "Finsceal",
         "tome": "Tome 2",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": ""
       },
       "serie": "Finsceal",
       "tome": 2,
@@ -25496,7 +25510,8 @@
         "publicCible": "Adulte",
         "serie": "Finsceal",
         "tome": "Tome 3",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": ""
       },
       "serie": "Finsceal",
       "tome": 3,
@@ -25540,7 +25555,8 @@
         "publicCible": "Adulte",
         "serie": "L'Empire des monstres",
         "tome": "Tome 1",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Violences physiques et psychologiques, Trafic / Esclavage sexuel (évocations), Manipulation psychologique, Relations toxiques, Pédophilie (flashbacks / traumatisme passé)"
       },
       "serie": "L'Empire des monstres",
       "tome": 1,
@@ -25583,7 +25599,8 @@
         "publicCible": "Adulte",
         "serie": "L'Empire des monstres",
         "tome": "Tome 2",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Violences physiques et psychologiques, Manipulation psychologique, Relations toxiques, Abus / Traumatisme passé"
       },
       "serie": "L'Empire des monstres",
       "tome": 2,
@@ -25628,7 +25645,8 @@
         "publicCible": "Adulte",
         "serie": "Villains & Virtues",
         "tome": "Tome 1",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Agression sexuelle / Viol (hors champ / évocations et menaces brèves), Violence, Sang / Gore, Cadavres, Enlèvement, Captivité, Violence domestique / Relations abusives (hors champ), Harcèlement, Validisme, Alcool, Classisme / Racisme (dans l’univers), Automutilation (évocations théoriques), Sexisme"
       },
       "serie": "Villains & Virtues",
       "tome": 1,
@@ -25676,7 +25694,8 @@
         "publicCible": "Adulte",
         "serie": "Sisters of Light and Shadow",
         "tome": "Tome 1",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": ""
       },
       "serie": "Sisters of Light and Shadow",
       "tome": 1,
@@ -25716,7 +25735,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Violence physique et émotionnelle, Tournoi mortel, Dynamiques de pouvoir violentes, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -25755,7 +25775,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -25794,7 +25815,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -25832,7 +25854,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -25872,7 +25895,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -25905,7 +25929,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "avertissements": "Séquestration, Violences physiques et verbales, Manipulation, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -25944,7 +25969,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -25983,7 +26009,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -26019,7 +26046,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -26055,7 +26083,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "avertissements": "Langage cru et explicite, Contenu sexuel explicite, Troubles de santé mentale, Deuil, Enlèvement"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -26091,7 +26120,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -26137,7 +26167,8 @@
         "publicCible": "Adulte",
         "serie": "Wilderwood",
         "tome": "Tome 1",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Automutilation (liée à la magie), Sang / Gore, Violence modérée, Négligence et abus émotionnel parental, Abus / Traumatisme religieux, Anxiété, Crises de panique, Hallucinations, Enlèvement, Meurtre, Mort d’un parent"
       },
       "serie": "Wilderwood",
       "tome": 1,
@@ -26184,7 +26215,8 @@
         "publicCible": "Young Adult",
         "serie": "Une braise sous la cendre",
         "tome": "Tome 1",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "avertissements": "Violence graphique, Sang / Gore, Torture, Châtiments corporels, Menaces d’agression sexuelle / Viol, Tentative d’agression sexuelle, Esclavage, Traite humaine, Génocide / Oppression ethnique, Abus physique et émotionnel, Maltraitance infantile, Meurtre, Mort de proches, Deuil"
       },
       "serie": "Une braise sous la cendre",
       "tome": 1,
@@ -26232,7 +26264,8 @@
         "publicCible": "Young Adult",
         "serie": "Une braise sous la cendre",
         "tome": "Tome 2",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Violence graphique, Sang / Gore, Torture, Prison / Captivité, Menaces d’agression sexuelle / Viol, Agression sexuelle (évocations), Esclavage, Oppression ethnique, Abus physique et émotionnel, Meurtre, Mort d’enfant / Mort de proches, Deuil, Traumatisme"
       },
       "serie": "Une braise sous la cendre",
       "tome": 2,
@@ -26279,7 +26312,8 @@
         "publicCible": "Young Adult",
         "serie": "Une braise sous la cendre",
         "tome": "Tome 3",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Guerre, Violence graphique, Sang / Gore, Torture, Menaces d’agression sexuelle, Esclavage, Génocide / Oppression ethnique, Abus physique et émotionnel, Meurtre, Mort d’enfant / Mort de proches, Deuil, Culpabilité / Détresse psychologique"
       },
       "serie": "Une braise sous la cendre",
       "tome": 3,
@@ -26326,7 +26360,8 @@
         "publicCible": "Young Adult",
         "serie": "Une braise sous la cendre",
         "tome": "Tome 4",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Guerre, Violence graphique, Sang / Gore, Torture, Menaces d’agression sexuelle, Esclavage, Génocide / Oppression ethnique, Abus physique et émotionnel, Meurtre, Mort de proches, Deuil, Cauchemars / Tourment psychologique"
       },
       "serie": "Une braise sous la cendre",
       "tome": 4,
@@ -26369,7 +26404,8 @@
         "publicCible": "Young Adult",
         "serie": "Curious Tides",
         "tome": "Tome 3",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Mort, Deuil, Culpabilité du survivant, Violence / Combats, Sang / Saignées (liées à la magie), Anxiété, Dépression, Crises de panique, Horreur corporelle modérée, Noyade, Sacrifices rituels, Torture"
       },
       "serie": "Curious Tides",
       "tome": 3,
@@ -26414,7 +26450,8 @@
         "publicCible": "Young Adult",
         "serie": "Dark Shores",
         "tome": "Tome 1",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Violence, Combats armés, Sang / Gore, Guerre, Meurtre / Exécutions, Cadavres, Captivité / Enlèvement, Esclavage, Chantage / Coercition, Naufrage, Classisme, Colonialisme, Anxiété / Crises de panique"
       },
       "serie": "Dark Shores",
       "tome": 1,
@@ -26459,7 +26496,8 @@
         "publicCible": "Young Adult",
         "serie": "Dark Shores",
         "tome": "Tome 2",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Guerre, Siège militaire, Conscription forcée, Violence, Sang / Gore, Meurtre / Tentative de meurtre, Captivité / Otages, Épidémie / Contagion magique, Blessures graves / Soins médicaux, Abus émotionnel, Classisme, Colonialisme"
       },
       "serie": "Dark Shores",
       "tome": 2,
@@ -26503,7 +26541,8 @@
         "publicCible": "Young Adult",
         "serie": "Dark Shores",
         "tome": "Tome 3",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Guerre, Violence, Sang / Gore, Meurtre, Exécutions, Captivité / Coercition, Épidémie / Contagion magique, Blessures graves / Amputation (évocations), Abus émotionnel, Colonialisme, Contenu sexuel explicite"
       },
       "serie": "Dark Shores",
       "tome": 3,
@@ -26546,7 +26585,8 @@
         "publicCible": "Young Adult",
         "serie": "Dark Shores",
         "tome": "Tome 4",
-        "anneeParution": "2026"
+        "anneeParution": "2026",
+        "avertissements": "Guerre, Violence, Sang / Gore, Meurtre, Cadavres / Démembrement (évocations), Captivité, Épidémie / Contagion magique, Traumatisme physique et émotionnel, Colonialisme, Contenu sexuel explicite"
       },
       "serie": "Dark Shores",
       "tome": 4,
@@ -26590,7 +26630,8 @@
         "publicCible": "Young Adult",
         "serie": "Dark Rise",
         "tome": "Tome 1",
-        "anneeParution": "2022"
+        "anneeParution": "2022",
+        "avertissements": "Violence, Sang, Meurtre, Mort, Deuil, Captivité / Emprisonnement, Coercition, Torture, Manipulation psychologique, Oppression / Classisme, Insultes discriminatoires"
       },
       "serie": "Dark Rise",
       "tome": 1,
@@ -26635,7 +26676,8 @@
         "publicCible": "Young Adult",
         "serie": "Dark Rise",
         "tome": "Tome 2",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "avertissements": "Violence, Sang, Meurtre, Mort, Deuil, Captivité, Coercition, Torture, Manipulation psychologique, Oppression / Classisme"
       },
       "serie": "Dark Rise",
       "tome": 2,
@@ -26681,7 +26723,8 @@
         "publicCible": "Young Adult",
         "serie": "Sorcery of Thorns",
         "tome": "Tome 1",
-        "anneeParution": "2020"
+        "anneeParution": "2020",
+        "avertissements": "Meurtre, Torture, Agression physique, Enlèvement, Explosions, Empoisonnement, Deuil, Mort de proches / parents / amis (évocations), Automutilation (liée à la magie), Validisme, Misogynie, Harcèlement sexuel, Cauchemars, Sang / Gore, Cadavres, Vomissements, Internement psychiatrique forcé / Emprisonnement"
       },
       "serie": "Sorcery of Thorns",
       "tome": 1,
@@ -26725,7 +26768,8 @@
         "publicCible": "Young Adult",
         "serie": "Sorcery of Thorns",
         "tome": "Tome 1.5",
-        "anneeParution": "2023"
+        "anneeParution": "2023",
+        "avertissements": ""
       },
       "serie": "Sorcery of Thorns",
       "tome": 1.5,
@@ -26767,7 +26811,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Young Adult",
-        "anneeParution": "2021"
+        "anneeParution": "2021",
+        "avertissements": "Meurtre, Tentative de meurtre, Violence à l’arme blanche / Coups de couteau, Attaques animales, Blessures, Maladie, Automutilation, Sang, Vomissements, Enlèvement, Perte d’autonomie (évocations), Mort d’un parent"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -26805,7 +26850,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Young Adult",
-        "anneeParution": "2022"
+        "anneeParution": "2022",
+        "avertissements": "Abandon, Maltraitance et négligence infantile (évocations), Anxiété, Crises de panique, Automutilation (liée à la magie), Droguage forcé, Sang, Vomissements, Cicatrices corporelles"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -26845,7 +26891,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Young Adult",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Mort et blessures animales, Chasse graphique, Antisémitisme, Nationalisme, Xénophobie, Intolérance religieuse, Abus émotionnel et négligence parentale, Crises de panique / Stress post-traumatique, Deuil, Mort d’un parent / d’un enfant (évocations), Sang / Gore, Blessures"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -26886,7 +26933,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Young Adult",
-        "anneeParution": "2024"
+        "anneeParution": "2024",
+        "avertissements": "Maladie chronique / Affaiblissement physique, Colonialisme, Oppression systémique, Classisme, Exploitation ouvrière, Guerre (évocations), Épidémie historique (évocations), Deuil, Séparation familiale"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -26927,7 +26975,8 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Young Adult",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Sang / Gore, Meurtre, Torture, Empoisonnement, Soins médicaux / Chirurgie, Maladie chronique, Abus émotionnel et physique, Relations toxiques / Contrôlantes, Enlèvement, Mort d’un parent, Deuil"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -26968,7 +27017,8 @@
         "publicCible": "Young Adult",
         "serie": "A Language of Dragons",
         "tome": "Tome 1",
-        "anneeParution": "2025"
+        "anneeParution": "2025",
+        "avertissements": "Violence armée (armes à feu et couteaux), Combats, Sang, Guerre, Mort, Abus physique / Agression physique, Violence sexuelle implicite / Tentative d’agression sexuelle, Génocide, Classisme sévère / Ségrégation, Spécisme, Sexisme / Misogynie"
       },
       "serie": "A Language of Dragons",
       "tome": 1,

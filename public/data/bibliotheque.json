@@ -22909,7 +22909,8 @@
         "serie": "Edwin Jones",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -22946,7 +22947,8 @@
         "serie": "Edwin Jones",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -22986,7 +22988,8 @@
       "spicy": 1,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -23023,7 +23026,8 @@
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -23062,7 +23066,8 @@
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -23104,7 +23109,8 @@
       "spicy": 1,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -23143,7 +23149,8 @@
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Captivité, Chantage, Déséquilibre de pouvoir / Dynamique ravisseur-captif, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -23181,7 +23188,8 @@
       "spicy": 1,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Folie / Déliquescence mentale, Corruption magique, Cadavres / Mort, Huis clos angoissant / Claustrophobie"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -23221,7 +23229,8 @@
       "spicy": 1,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -23267,7 +23276,8 @@
         "serie": "La Légende de Shen Li",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -23312,7 +23322,8 @@
         "serie": "La Légende de Shen Li",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -23355,7 +23366,8 @@
         "serie": "Le Lys de feu",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -23398,7 +23410,8 @@
         "serie": "Le Lys de feu",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -23440,7 +23453,8 @@
         "serie": "Le Lys de feu",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -23482,7 +23496,8 @@
         "serie": "Le Lys de feu",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Meurtres en série, Violence, Sang / Scènes de crime macabres, Mort / Deuil, Détresse psychologique (visions mortelles), Eugénisme (évocations), Guerre"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -23519,7 +23534,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -23557,7 +23573,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -23593,7 +23610,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -23630,7 +23648,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -23665,7 +23684,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -23705,7 +23725,8 @@
       "spicy": 1,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence modérée, Combats armés, Torture, Possession, Expériences de mort imminente"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -23744,7 +23765,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -23780,7 +23802,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Traumatisme, Anxiété, Crises d’angoisse / Panique, Isolement"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -23819,7 +23842,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -23856,7 +23880,8 @@
         "serie": "La Brume sous les Tours",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -23893,7 +23918,8 @@
         "langue": "Français",
         "publicCible": "Young Adult",
         "serie": "La Brume sous les Tours",
-        "tome": "Tome 2"
+        "tome": "Tome 2",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -23930,7 +23956,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -23970,7 +23997,8 @@
         "serie": "L'Ire de Némésis",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24007,7 +24035,8 @@
         "serie": "Le Serment des Sept Miroirs",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24044,7 +24073,8 @@
         "serie": "Le Serment des Sept Miroirs",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24081,7 +24111,8 @@
         "serie": "Le Serment des Sept Miroirs",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24123,7 +24154,8 @@
         "serie": "Runbørn",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Harcèlement, Discriminations, Deuil, Incendie, Violence / Batailles sanglantes, Trahison"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24165,7 +24197,8 @@
         "serie": "Runbørn",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence / Batailles sanglantes, Guerre de religion, Mises à mort, Deuil, Manipulation, Traumatisme, Cannibalisme, Visions macabres"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24208,7 +24241,8 @@
         "serie": "Runbørn",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence / Batailles sanglantes, Guerre, Cannibalisme, Deuil, Traumatisme, Visions macabres, Perte de repères identitaires"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24248,7 +24282,8 @@
         "serie": "D'écailles et d'obscurité",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24287,7 +24322,8 @@
         "serie": "D'écailles et d'obscurité",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24326,7 +24362,8 @@
         "serie": "D'écailles et d'obscurité",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24366,7 +24403,8 @@
         "serie": "Salicornia",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24406,7 +24444,8 @@
         "serie": "Salicornia",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24447,7 +24486,8 @@
         "serie": "Salicornia",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24490,7 +24530,8 @@
         "serie": "Chroniques des Cinq-Trônes",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24534,7 +24575,8 @@
         "serie": "DEMOS",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24578,7 +24620,8 @@
         "serie": "DEMOS",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24620,7 +24663,8 @@
         "serie": "DEMOS",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24656,7 +24700,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24694,7 +24739,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Esclavage, Menace de prostitution (évocations), Guerre, Violence / Massacres, Racisme, Oppression systémique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24731,7 +24777,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24766,7 +24813,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Enlèvement familial, Survie en milieu hostile, Pression sociale, Questionnements identitaires"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24805,7 +24853,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -24844,7 +24893,8 @@
         "serie": "Serruria",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,

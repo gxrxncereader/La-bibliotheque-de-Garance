@@ -8117,7 +8117,8 @@
         "serie": "Les Célestes d'Arcadia",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Pensées suicidaires, Maltraitance infantile (évocations), Agression sexuelle sur mineur (allusions), Abus psychologique et émotionnel, Traumatisme, Alcoolisme / Consommation d'alcool, Violence, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -8158,7 +8159,8 @@
         "serie": "Alliances éternelles",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -8203,7 +8205,8 @@
         "serie": "Les Héritiers",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -8248,7 +8251,8 @@
         "serie": "Les Héritiers",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -8290,7 +8294,8 @@
         "serie": "Les Guides de Miss Percy",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "serie": "Les Guides de Miss Percy",
       "tome": 1,
@@ -8333,7 +8338,8 @@
         "serie": "Les Guides de Miss Percy",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -8373,7 +8379,8 @@
         "serie": "Les Guides de Miss Percy",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -8413,7 +8420,8 @@
         "serie": "Les Étoiles et les Ombres",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Contenu sexuel explicite, Violence, Sang / Gore, Relations toxiques / abusives, Mort, Langage cru"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -8456,7 +8464,8 @@
         "serie": "La Ballade de Hart et Mercy",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Deuil d'un conjoint, Tentatives d'assassinat, Contenu sexuel explicite, Langage cru"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -8500,7 +8509,8 @@
         "serie": "La Ballade de Hart et Mercy",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Mort, Deuil, Cadavres, Deuil parental (évocations, cancer), Deuil d'un grand-parent (AVC), Violence, Blessures par arme à feu, Sang / Gore (léger), Abandon parental (évocations), Vomissements, Mort animale (chien, évocations), Contenu sexuel explicite"
       },
       "serie": "La Ballade de Hart et Mercy",
       "tome": 1,
@@ -8546,7 +8556,8 @@
         "tome": "Tome 1",
         "langue": "Français",
         "publicCible": "Adulte",
-        "serie": "Fae de sel et de sang"
+        "serie": "Fae de sel et de sang",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -8589,7 +8600,8 @@
         "tome": "Tome 2",
         "langue": "Français",
         "publicCible": "Adulte",
-        "serie": "Fae de sel et de sang"
+        "serie": "Fae de sel et de sang",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -8628,7 +8640,8 @@
         "serie": "Les Sources de pouvoir",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -8668,7 +8681,8 @@
         "serie": "Les Sources de pouvoir",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -8708,7 +8722,8 @@
         "serie": "Plumes de Chaos",
         "tome": "Tome 1 (Duologie)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -8749,7 +8764,8 @@
         "serie": "Plumes de Chaos",
         "tome": "Tome 2 (Duologie)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -8791,7 +8807,8 @@
         "serie": "Le Roi des Flammes",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Combats, Assassinats politiques, Feu / Bûchers, Persécution, Contenu sexuel explicite (Omegaverse)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -8829,7 +8846,8 @@
         "serie": "Le Roi des Flammes",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Tentatives d'assassinat, Violence, Contenu sexuel explicite (Omegaverse)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -8871,7 +8889,8 @@
         "serie": "Gilded City",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Combats, Mort, Blessures, Deuil, Malédiction douloureuse, Détresse psychologique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -8912,7 +8931,8 @@
         "serie": "Gilded City",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Sang, Mort, Blessures, Contrôle mental, Coercition, Manipulation psychologique, Cauchemars, Dépression, Captivité, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -8953,7 +8973,8 @@
         "serie": "Kings of Avalier",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Mort en couches (évocations), Mort-nés (évocations), Violence, Guerre, Deuil d'un conjoint, Slut-shaming, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -8995,7 +9016,8 @@
         "serie": "Kings of Avalier",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Esclavage / Servitude pour dettes, Déséquilibre de pouvoir, Violence, Guerre, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -9035,7 +9057,8 @@
         "serie": "Kings of Avalier",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Mariage arrangé / forcé, Abus émotionnel, Manipulation, Violence, Guerre, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -9077,7 +9100,8 @@
         "serie": "Kings of Avalier",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Épreuves mortelles, Famine / Privation de nourriture, Contrôle mental, Coercition, Captivité, Violence, Harcèlement (passé), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -9115,7 +9139,8 @@
       "infosComplementaires": {
         "tome": "One-shot / Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Meurtre parental (passé), Guerre, Deuil, Traumatisme psychologique, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -9156,7 +9181,8 @@
         "serie": "The Last Gods",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -9200,7 +9226,8 @@
         "serie": "Witch and God",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -9242,7 +9269,8 @@
       "infosComplementaires": {
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -9331,7 +9359,8 @@
         "serie": "The Wolves of Ruin",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Torture, Violence domestique, Anxiété, Dépression, Psychose, Traumatisme, Déclin cognitif / Démence (membre de la famille), Deuil parental, Automutilation, Blessure / Mort animale, Contenu sexuel explicite (consentement douteux / dub-con)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -9372,7 +9401,8 @@
         "serie": "The Wolves of Ruin",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Meurtre, Maltraitance infantile, Abus physique, Manipulation psychologique, Torture, Traumatisme, Automutilation, Violence et agression sexuelle, Consommation de substances, Discrimination, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -9413,7 +9443,8 @@
         "serie": "Le Pont des tempêtes",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Maltraitance infantile, Abus émotionnel et physique, Automutilation, Violence graphique, Guerre, Sang / Gore, Meurtre, Torture, Captivité, Empoisonnement / Droguage sans consentement, Consommation d'alcool, Mort animale, Deuil parental, Contenu sexuel explicite"
       },
       "serie": "Le Pont des tempêtes",
       "tome": 1,
@@ -9453,7 +9484,8 @@
         "serie": "Le Pont des tempêtes",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Massacres, Captivité / Emprisonnement, Torture, Traumatisme émotionnel, Contenu sexuel explicite"
       },
       "serie": "Le Pont des tempêtes",
       "tome": 2,
@@ -9495,7 +9527,8 @@
         "serie": "Le Pont des tempêtes",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Meurtre, Exécutions, Deuil familial, Captivité / Emprisonnement, Contenu sexuel explicite"
       },
       "serie": "Le Pont des tempêtes",
       "tome": 3,
@@ -9534,7 +9567,8 @@
         "serie": "Le Pont des tempêtes",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Emprisonnement, Torture, Cannibalisme (hors personnages principaux), Morts massives, Contenu sexuel explicite"
       },
       "serie": "Le Pont des tempêtes",
       "tome": 4,
@@ -9576,7 +9610,8 @@
         "serie": "Le Pont des tempêtes",
         "tome": "Tome 5",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Empoisonnement, Torture physique et psychologique, Harcèlement, Deuil, Traumatisme / TSPT, Culpabilité du survivant, Contenu sexuel explicite"
       },
       "serie": "Le Pont des tempêtes",
       "tome": 5,
@@ -9618,7 +9653,8 @@
         "serie": "Le Pont des tempêtes",
         "tome": "Tome 6",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Deuil parental, Deuil, Meurtre, Accident maritime, Quasi-noyade, Catastrophes naturelles, Blessure / Maladie animale, Droguage, Empoisonnement, Maladie, Vomissements, Pensées intrusives, Anxiété, Rejet familial, Persécution religieuse, Abandon, Harcèlement sexuel, Contenu sexuel explicite"
       },
       "serie": "Le Pont des tempêtes",
       "tome": 6,
@@ -9663,7 +9699,8 @@
         "serie": "La Saga des Sans-Destin",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Meurtre, Mariage forcé et abusif, Relations toxiques, Manipulation, Deuil parental, Pensées suicidaires, Deuil, Anxiété, Torture, Consommation d'alcool, Contenu sexuel explicite"
       },
       "serie": "La Saga des Sans-Destin",
       "tome": 1,
@@ -9707,7 +9744,8 @@
         "serie": "La Saga des Sans-Destin",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Explosions, Cadavres, Attaques et mort animales, Mariage arrangé / forcé, Captivité / Séquestration, Chantage, Enlèvement, Abus émotionnel, Harcèlement, Classisme, Anxiété, Crises de panique, Deuil parental, Dysphorie, Vomissements, Consommation d'alcool, Accidents maritimes, Contenu sexuel explicite"
       },
       "serie": "La Saga des Sans-Destin",
       "tome": 2,
@@ -9754,7 +9792,8 @@
         "serie": "Un palais d'épines et de roses",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtre, Mort animale, Captivité, Torture physique et psychologique, Agression sexuelle et coercition (évocations / menaces), Harcèlement sexuel, Famine, Pauvreté, Deuil, Contenu sexuel explicite"
       },
       "serie": "Un palais d'épines et de roses",
       "tome": 1,
@@ -9799,7 +9838,8 @@
         "serie": "Un palais d'épines et de roses",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Traumatisme / TSPT, Cauchemars, Crises de panique, Anxiété sévère, Dépression, Pensées suicidaires, Abus émotionnel et domestique, Gaslighting, Violence graphique, Guerre, Meurtre, Agression sexuelle (passé / évocations), Coercition, Maltraitance et négligence infantile (évocations), Contenu sexuel explicite"
       },
       "serie": "Un palais d'épines et de roses",
       "tome": 2,
@@ -9843,7 +9883,8 @@
         "serie": "Un palais d'épines et de roses",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Décapitations, Morts massives, Traumatisme / TSPT, Crises de panique, Dépression, Deuil, Abus émotionnel (conséquences), Manipulation psychologique, Prise d'otages, Contenu sexuel explicite"
       },
       "serie": "Un palais d'épines et de roses",
       "tome": 3,
@@ -9886,7 +9927,8 @@
         "serie": "Un palais d'épines et de roses",
         "tome": "Tome 3.5",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Traumatisme / TSPT, Deuil, Dépression, Abus d'alcool, Guerre et violence (évocations / flashbacks), Contenu sexuel explicite"
       },
       "serie": "Un palais d'épines et de roses",
       "tome": 3.5,
@@ -9931,7 +9973,8 @@
         "serie": "Un palais d'épines et de roses",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Dépression sévère, Haine de soi, Comportements autodestructeurs / Pensées suicidaires, Alcoolisme, Traumatisme / TSPT, Flashbacks, Crises de panique, Agression sexuelle / Viol (passé / hors champ), Violence graphique, Sang / Gore, Deuil parental, Grossesse à risque et complications d'accouchement, Contenu sexuel explicite"
       },
       "serie": "Un palais d'épines et de roses",
       "tome": 4,
@@ -9973,7 +10016,8 @@
         "serie": "Un palais d'épines et de roses",
         "tome": "Tome 5",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Maltraitance infantile (évocations), Violence graphique, Guerre, Torture, Accouchement traumatique, Post-partum, Quasi-noyade, Deuil, Hallucinations de proches décédés (dont nourrissons), Traumatisme / TSPT, Infidélité / Trahison"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -10017,7 +10061,8 @@
         "serie": "Le Sang et la Cendre",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Cadavres, Décapitations, Abus physique, psychologique et émotionnel, Gaslighting, Maltraitance et négligence infantile, Agression sexuelle (sur la page), Meurtre, Torture, Flagellation, Enlèvement, Emprisonnement, Esclavage, Deuil parental, Mort d'enfant (évocations), Suicide (évocations), Automutilation, Dépression, Consommation d'alcool et de drogue, Contenu sexuel explicite"
       },
       "serie": "Le Sang et la Cendre",
       "tome": 1,
@@ -10063,7 +10108,8 @@
         "serie": "Le Sang et la Cendre",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Décapitations, Marquage au fer (évocations), Cannibalisme, Meurtre, Tentative de meurtre, Enlèvement, Torture, Captivité, Consentement douteux / Déséquilibre de pouvoir, Suicide (évocations), Traumatisme, Manipulation, Consommation d'alcool, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -10106,7 +10152,8 @@
         "serie": "Le Sang et la Cendre",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Décapitations, Torture, Enlèvement, Captivité, Empoisonnement, Meurtre, Tentative de meurtre, Deuil parental et fraternel, Mort d'enfant (évocations), Automutilation, Maladie terminale (hors champ), Consommation d'alcool, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -10149,7 +10196,8 @@
         "serie": "Le Sang et la Cendre",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Décapitations, Torture, Captivité / Prise d'otages, Abus maternel narcissique, Mort d'enfant / Violence envers des enfants, Amputation / Mutilation, Serpents, Consommation d'alcool, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -10191,7 +10239,8 @@
         "serie": "Le Sang et la Cendre",
         "tome": "Tome 5",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Torture (flashbacks / souvenirs), Abus physique (passé), Captivité / Emprisonnement (passé), Agression sexuelle (évocations / passé), Violence, Sang, Deuil, Détresse émotionnelle (coma / stase), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,

@@ -16592,7 +16592,8 @@
         "serie": "Les Reines infâmes",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Enlèvement, Captivité, Guerre, Violence, Épreuves dangereuses, Exécution parentale (passé), Négligence parentale (passé), Cruauté / Mort animale (évocations), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16631,7 +16632,8 @@
         "serie": "Le Temps de l'acier",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Cancer, Maladie terminale, Traitements médicaux lourds, Violence graphique, Sang / Gore, Torture, Flagellation, Exécutions, Meurtre, Mort d'enfant (évocations), Deuil, Sexisme, Misogynie, Abandon parental"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16673,7 +16675,8 @@
         "serie": "Les Fables de la Fileuse",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Épidémie / Maladie mortelle, Violence, Armes blanches, Sang / Gore, Torture (chocs électriques), Abus physique, Marquage au fer, Captivité, Enlèvement, Droguage, Manipulation / Contrôle mental, Classisme, Cauchemars, Traumatisme, Harcèlement infantile (évocations)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16714,7 +16717,8 @@
         "serie": "Le Trône ardent",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Meurtre, Sang / Gore, Torture, Génocide, Colonisation, Maltraitance infantile, Deuil parental, Traumatisme, Empoisonnement, Manipulation politique, Agression sexuelle (évocations)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16755,7 +16759,8 @@
         "serie": "Le Trône ardent",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Violence, Meurtre, Exécutions, Deuil, Traumatisme, Abus parental / familial, Détresse psychologique, Danger mortel"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16794,7 +16799,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Menaces d'abus physique / violence parentale, Violence à l'arme blanche, Noyade, Servitude forcée, Captivité, Mort"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16833,7 +16839,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Deuil parental (père), Mort, Sang, Disparitions d'élèves, Danger surnaturel"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16876,7 +16883,8 @@
         "serie": "La Faiseuse de rois",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Sang, Meurtre, Tentative de meurtre, Maltraitance infantile et négligence parentale (évocations), Enlèvement, Captivité, Torture (évocations), Cauchemars, Traumatisme, Cruauté animale (évocation), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16919,7 +16927,8 @@
         "serie": "La Faiseuse de rois",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Sang, Meurtre, Torture (évocations), Abus familial (évocations), Traumatisme, Cauchemars, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16961,7 +16970,8 @@
         "serie": "La Faiseuse de rois",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Sang, Meurtre, Mort, Torture (évocations), Deuil, Traumatisme, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17002,7 +17012,8 @@
         "serie": "La Faiseuse de rois",
         "tome": "Tome 3.5",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17045,7 +17056,8 @@
         "serie": "La Faiseuse de rois",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Sang, Meurtre, Mort, Traumatisme, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17089,7 +17101,8 @@
         "serie": "La Faiseuse de rois",
         "tome": "Tome 5",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Sang, Meurtre, Mort, Traumatisme, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17132,7 +17145,8 @@
         "serie": "Witch Walker",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang, Combats, Coups de couteau, Mort, Deuil parental et familial, Immolation / Incendie, Traumatisme lié au feu, Enlèvement, Langage cru, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17173,7 +17187,8 @@
         "serie": "Witch Walker",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Décapitation, Coups de couteau, Torture, Immolation / Incendie, Deuil, Culpabilité, Cauchemars, Pensées suicidaires (allusions), Langage cru, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17216,7 +17231,8 @@
         "serie": "Witch Walker",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Coups de couteau, Meurtre (hors champ), Jeu de sang / Morsures, Deuil, Culpabilité, Troubles alimentaires, Langage cru, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17258,7 +17274,8 @@
         "serie": "Godstone",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Tentatives d'assassinat, Explosions, Blessures, Ex-partenaire possessif, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17298,7 +17315,8 @@
         "serie": "Godstone",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Tentatives d'assassinat, Blessures, Complots politiques, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17338,7 +17356,8 @@
         "serie": "Godstone",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Blessures, Danger mortel, Complots politiques, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17382,7 +17401,8 @@
         "serie": "Les Amants maudits",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Combats, Épreuves mortelles, Sang, Discrimination systémique, Esclavage, Maltraitance infantile (passé), Deuil, Abandon parental, Manipulation"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17425,7 +17445,8 @@
         "serie": "Les Amants maudits",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Combats, Sang, Enlèvement, Captivité, Esclavage, Terrorisme, Discrimination systémique, Deuil, Traumatisme"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17469,7 +17490,8 @@
         "serie": "Les Amants maudits",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Sang, Enlèvement, Captivité, Terrorisme, Oppression politique, Manipulation psychologique, Deuil"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17513,7 +17535,8 @@
         "serie": "Les Amants maudits",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Sang, Captivité, Terrorisme, Oppression systémique, Deuil, Traumatisme"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17557,7 +17580,8 @@
         "serie": "Les Amants maudits",
         "tome": "Tome 5",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Sang, Terrorisme, Disparitions, Oppression systémique, Captivité, Deuil, Traumatisme"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17598,7 +17622,8 @@
         "serie": "Héritiers du solstice",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -17639,7 +17664,8 @@
         "serie": "Héritiers du solstice",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -17678,7 +17704,8 @@
         "serie": "Accords corrompus",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Abus familial et émotionnel, Isolement forcé, Contrôle parental, Violence, Combats, Langage cru"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17716,7 +17743,8 @@
         "serie": "Accords corrompus",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Combats, Sang, Traumatisme, Langage cru"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17753,7 +17781,8 @@
         "serie": "Accords corrompus",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Combats, Sang, Blessures, Langage cru, Contenu sexuel (modéré)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17789,7 +17818,8 @@
         "serie": "Accords corrompus",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Combats, Sang, Blessures, Langage cru, Contenu sexuel (modéré)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17833,7 +17863,8 @@
         "serie": "Broken Bloodlines",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtre, Harcèlement / Intimidation, Abus passé (évocations), Consentement douteux / Non-consentement, Jeu de sang, Jeu de couteau, Pensées suicidaires (hors champ), Génocide (évocations), Mort animale (évocation), Fausse couche / Accouchement traumatique, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17875,7 +17906,8 @@
         "serie": "Broken Bloodlines",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtre, Harcèlement, Consentement douteux / Non-consentement, Jeu de sang, Jeu de couteau, Deuil, Traumatisme, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17917,7 +17949,8 @@
         "serie": "Broken Bloodlines",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Guerre, Meurtre, Jeu de sang, Deuil, Traumatisme, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17957,7 +17990,8 @@
         "serie": "Les Liens du destin",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Harcèlement / Intimidation sévère, Abus émotionnel, Coercition, Captivité, Violence physique, Torture (évocations), Agression sexuelle (menaces / évocations), Consentement douteux, Pensées suicidaires, Automutilation (pensées), Traumatisme / TSPT, Deuil parental, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -17997,7 +18031,8 @@
         "serie": "Les Liens du destin",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Harcèlement, Abus émotionnel, Enlèvement, Captivité, Violence graphique, Torture, Agression sexuelle (évocations / menaces), Consentement douteux, Pensées suicidaires, Traumatisme / TSPT, Mort, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -18038,7 +18073,8 @@
         "serie": "Les Liens du destin",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Enlèvement, Captivité, Torture, Meurtre, Deuil, Traumatisme / TSPT, Pensées suicidaires, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -18080,7 +18116,8 @@
         "serie": "Les Liens du destin",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Enlèvement, Captivité, Torture, Meurtre, Trahison, Traumatisme / TSPT, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -18123,7 +18160,8 @@
         "serie": "Les Liens du destin",
         "tome": "Tome 5",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Torture, Captivité, Meurtre, Deuil, Traumatisme / TSPT, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -18165,7 +18203,8 @@
         "serie": "Les Liens du destin",
         "tome": "Tome 6",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Torture, Meurtre, Deuil, Traumatisme / TSPT, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -18205,7 +18244,8 @@
         "serie": "Moon and Shadows",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang, Meurtre, Exécution, Deuil familial, Abus émotionnel, Gaslighting, Manipulation psychologique, Enlèvement, Captivité, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -18244,7 +18284,8 @@
         "serie": "Moon and Shadows",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Meurtre, Abus émotionnel, Manipulation psychologique, Captivité, Trahison, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -18288,7 +18329,8 @@
         "serie": "Moon and Shadows",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Meurtre, Menaces d'exécution, Captivité, Manipulation psychologique, Deuil, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -18327,7 +18369,8 @@
         "serie": "Fallen Crows",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -18365,7 +18408,8 @@
         "serie": "Fallen Crows",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -18410,7 +18454,8 @@
         "serie": "Les Contes cruels",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Enlèvement d'adulte, Dépendance / Addiction (drogues magiques, hors champ), Maladie d'Alzheimer, Consommation d'alcool, Deuil d'un proche (passé), Langage cru, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -18450,7 +18495,8 @@
         "serie": "Le Tisseur du roi",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -18487,7 +18533,8 @@
         "serie": "Le Tisseur du roi",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -18529,7 +18576,8 @@
         "serie": "Le Chemin des cieux",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Enlèvement, Captivité, Violence, Oppression / Régime tyrannique, Menace d'exécution, Épidémie / Maladie, Contenu sexuel (modéré)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -18570,7 +18618,8 @@
         "serie": "Les Sorts de la vie et de la mort",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Meurtre, Violence, Automutilation, Suicide (évocations), Body horror, Mort animale, Abandon"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -18616,7 +18665,8 @@
         "serie": "Confidences de créatures mal lunées",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,

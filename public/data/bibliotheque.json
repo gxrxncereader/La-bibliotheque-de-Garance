@@ -14458,7 +14458,8 @@
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Violence, Massacres, Captivité / Otage politique, Manipulation psychologique et politique, Deuil, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -14501,7 +14502,8 @@
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -14543,7 +14545,8 @@
         "serie": "Les Couronnes de Nyaxia",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Épreuves mortelles, Meurtre, Cadavres, Vampirisme, Guerre, Agression sexuelle / Viol (évocations / flashbacks), Abus physique et émotionnel, Automutilation (évocations), Deuil, Mort d'enfant (évocations), Cruauté / Chasse animale, Incendie, Explosions, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -14586,7 +14589,8 @@
         "serie": "Les Couronnes de Nyaxia",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Meurtre, Exécutions, Deuil familial, Captivité / Emprisonnement, Esclavage, Violence envers des enfants (évocations), Viol / Agression sexuelle (évocations), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -14630,7 +14634,8 @@
         "serie": "Les Couronnes de Nyaxia",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Vampirisme, Meurtre, Deuil, Maltraitance infantile / Grooming (évocations), Relations familiales toxiques, Intolérance / Préjugés, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -14673,7 +14678,8 @@
         "serie": "Les Couronnes de Nyaxia",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Blessures, Torture, Abus physique et émotionnel, Gaslighting, Manipulation, Maltraitance parentale (évocations), Deuil parental, Mort animale, Feu / Brûlures, Classisme, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -14716,7 +14722,8 @@
         "serie": "L'Alchimiste écarlate",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence graphique, Sang / Gore, Body horror, Nécromancie / Cadavres, Mort et violence envers des enfants, Mort animale, Deuil parental et familial, Classisme, Racisme, Sexisme, Humiliation publique / Déshabillage forcé"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -14757,7 +14764,8 @@
         "serie": "L'Alchimiste écarlate",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence graphique, Sang / Gore, Body horror, Expérimentation médicale / alchimique, Torture, Meurtre, Attaques de créatures, Deuil, Anxiété, Dépression"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -14796,7 +14804,8 @@
         "serie": "Peau d'âme",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violences physiques et psychologiques, Inceste / Tentative d'union incestueuse (emprise paternelle), Meurtre, Violence sanglante / Gore, Mort animale, Deuil maternel, Santé mentale, Oppression patriarcale, Misogynie"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -14835,7 +14844,8 @@
         "serie": "Peau d'âme",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violences physiques et psychologiques, Meurtre, Violence sanglante / Gore, Emprise / Traumatisme lié à l'inceste (évocations), Deuil, Santé mentale, Oppression patriarcale, Misogynie"
       },
       "serie": "Peau d'âme",
       "tome": 2,
@@ -14881,7 +14891,8 @@
         "serie": "Le Royaume d'Eauroche",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Abus et traumatisme religieux (physique et psychologique), Violence, Sang, Body horror, Deuil / Disparition de proches, Noyade, Vomissements, Contenu sexuel (modéré)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -14917,7 +14928,8 @@
       "spicy": 1,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Antisémitisme, Persécution religieuse (Inquisition), Torture (dont simulation de noyade), Exécutions publiques (bûcher, pendaison), Meurtre, Sang / Gore, Body horror, Vomissements, Servitude forcée, Sexisme, Harcèlement et menaces d'agression sexuelle, Cruauté / Mort animale, Emprisonnement, Feu, Consommation d'alcool, Infertilité (évocations)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -14958,7 +14970,8 @@
         "serie": "The Last Binding",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Torture magique graphique, Meurtre, Violence physique, Sang / Effusion de sang (automutilation magique), Abus émotionnel, Négligence infantile (évocations), Droguage forcé / Coercition, Homophobie, Sexisme historique, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -14999,7 +15012,8 @@
         "serie": "The Last Binding",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Meurtre, Cadavre, Menaces mortelles, Violence, Pression familiale et sociale, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15041,7 +15055,8 @@
         "serie": "Le Royaume des damnés",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Meurtre brutal (sœur jumelle), Cadavres profanés, Sang / Gore, Body horror, Deuil, Violence, Menaces de torture, Automutilation rituelle (magie de sang), Harcèlement / Traque (stalking), Servitude / Esclavage"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15085,7 +15100,8 @@
         "serie": "Le Royaume des damnés",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Torture, Contrôle mental / Consentement douteux, Droguage / Potions, Consommation d'alcool, Misogynie, Harcèlement sexuel, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15126,7 +15142,8 @@
         "serie": "Le Royaume des damnés",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Enlèvement, Captivité / Enchaînement, Abus émotionnel et psychologique, Gaslighting, Maltraitance infantile (évocations), Deuil, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15165,7 +15182,8 @@
         "serie": "Défier la nuit",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Épidémie / Maladie mortelle, Violence, Sang, Cadavres, Meurtre, Exécutions (pendaisons), Assassinats, Torture, Captivité, Enlèvement, Deuil parental, Émeutes, Pauvreté / Lutte des classes"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15202,7 +15220,8 @@
         "serie": "Défier la nuit",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Épidémie / Maladie mortelle, Violence, Combats, Sang, Meurtre, Captivité / Piraterie, Enlèvement, Torture, Deuil, Trahison politique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15237,7 +15256,8 @@
         "serie": "Défier la nuit",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Épidémie / Maladie mortelle, Guerre, Violence, Sang, Meurtre, Exécutions, Torture, Captivité / Emprisonnement, Deuil, Détresse psychologique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15279,7 +15299,8 @@
         "serie": "La Malédiction d'Emberfall",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence graphique, Sang, Cadavres, Amputation (évocations), Menaces de viol / d'agression sexuelle, Validisme, Sexisme, Pensées suicidaires / Tentative de suicide (évocations), Cauchemars, Traumatisme, Deuil maternel (cancer), Abandon parental, Enlèvement, Captivité"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15318,7 +15339,8 @@
         "serie": "La Malédiction d'Emberfall",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence graphique, Guerre, Torture physique, Esclavage sexuel sur mineurs (implicite), Servitude, Validisme, Sexisme, Mariage arrangé / Coercition, Manipulation émotionnelle, Consommation d'alcool"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15356,7 +15378,8 @@
         "serie": "La Malédiction d'Emberfall",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Guerre, Violence graphique, Sang / Gore, Meurtre, Torture physique et magique, Deuil parental, Cancer (évocations), Blessure / Mort animale, Abus / Comportement contrôlant, Infidélité (évocations)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15393,7 +15416,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -15431,7 +15455,8 @@
         "serie": "The Divine Traitors",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Guerre, Violence, Sang, Cadavres, Passage à tabac, Traumatisme / TSPT (cauchemars, flashbacks, dissociation, anxiété), Comportements autodestructeurs, Colonialisme, Racisme, Deuil parental, Perte d'autonomie corporelle et mentale"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15476,7 +15501,8 @@
         "serie": "Les Légendes de Thezmarr",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Combats, Bizutage / Blessures d'entraînement, Mort, Menaces de violence sexuelle, Abus domestique (évocations), Deuil, Traumatisme / TSPT, Langage cru, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15519,7 +15545,8 @@
         "serie": "Les Légendes de Thezmarr",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Mort, Deuil, Traumatisme / TSPT, Menaces de violence sexuelle, Trahison, Langage cru, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15560,7 +15587,8 @@
         "serie": "Les Légendes de Thezmarr",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Torture, Captivité, Mort, Deuil, Traumatisme / TSPT, Langage cru, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15601,7 +15629,8 @@
         "serie": "Les Légendes de Thezmarr",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Torture physique et psychologique, Captivité / Emprisonnement, Mort, Deuil, Traumatisme / TSPT, Langage cru, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15645,7 +15674,8 @@
         "serie": "Le Royaume des mensonges",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Combats à l'arme blanche, Sang, Tentative de meurtre, Exécutions publiques (bûcher), Persécution magique, Abus passé, Enlèvement, Coercition / Chantage, Deuil familial, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15688,7 +15718,8 @@
         "serie": "Le Royaume des mensonges",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Exécutions, Persécution, Manipulation politique, Coercition, Traumatisme, Deuil, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15731,7 +15762,8 @@
         "serie": "Le Royaume des mensonges",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Torture intense, Captivité / Emprisonnement, Mort, Deuil, Persécution, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15777,7 +15809,8 @@
         "serie": "Le Royaume éternel",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Mutilation, Meurtre, Enlèvement, Captivité, Abus physique et émotionnel, Harcèlement, Tentative d'agression sexuelle / Menaces envers les femmes, Traumatisme / TSPT, Anxiété, Deuil familial, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15822,7 +15855,8 @@
         "serie": "Le Royaume éternel",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Meurtre, Captivité, Abus physique et émotionnel, Traumatisme / TSPT, Anxiété, Feu, Deuil, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15869,7 +15903,8 @@
         "serie": "Le Royaume éternel",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Meurtre, Enlèvement, Captivité, Coercition, Abus émotionnel, Traumatisme / TSPT, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15916,7 +15951,8 @@
         "serie": "La Guerre des royaumes",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Meurtre, Deuil familial (massacre), Tentative d'agression sexuelle (évocations), Captivité, Torture (modérée), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -15960,7 +15996,8 @@
         "serie": "La Guerre des royaumes",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Meurtre, Captivité, Torture (modérée), Deuil, Trahison, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16004,7 +16041,8 @@
         "serie": "La Guerre des royaumes",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Meurtre, Captivité, Torture (modérée), Deuil, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16047,7 +16085,8 @@
         "serie": "La Couronne du dragon",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Meurtre, Épreuves mortelles, Enlèvement, Captivité, Abus physique et émotionnel (évocations / flashbacks), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16090,7 +16129,8 @@
         "serie": "La Couronne du dragon",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Tentative d'agression sexuelle, Violence, Captivité, Abus physique et émotionnel (évocations), Danger mortel, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16132,7 +16172,8 @@
         "serie": "La Couronne du dragon",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Danger mortel, Captivité, Abus émotionnel (évocations), Sacrifice, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16173,7 +16214,8 @@
         "serie": "Mauvais augure",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -16212,7 +16254,8 @@
         "serie": "Mauvais augure",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -16254,7 +16297,8 @@
         "serie": "Shadow Fae",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Combats, Épreuves mortelles, Sang, Esclavage / Gladiateurs, Enlèvement, Prise d'otage, Torture, Coercition, Harcèlement, Abandon"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16295,7 +16339,8 @@
         "serie": "Shadow Fae",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Combats, Sang, Meurtre, Captivité, Coercition, Pauvreté / Survie, Abandon"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16335,7 +16380,8 @@
         "serie": "Shadow Fae",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Combats, Sang, Assassinats, Mort, Deuil, Captivité, Coercition"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16377,7 +16423,8 @@
         "serie": "Shadow Fae",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Combats, Sang, Épidémie, Mort, Deuil, Persécution, Captivité"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16419,7 +16466,8 @@
         "serie": "Frost & Nectar",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Hypothermie / Danger mortel, Menaces d'exécution, Infidélité, Manipulation émotionnelle, Détresse psychologique, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16459,7 +16507,8 @@
         "serie": "Frost & Nectar",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Menaces d'exécution, Contrôle / Malédiction, Trahison, Détresse psychologique, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -16501,7 +16550,8 @@
         "serie": "Les Reines infâmes",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Abus physique et émotionnel (passé), Maltraitance infantile et meurtre (évocations), Traumatisme / TSPT, Empoisonnement, Tuteur contrôlant, Mort par maladie (passé)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,

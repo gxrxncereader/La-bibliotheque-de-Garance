@@ -18707,7 +18707,8 @@
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence physique, Mutilation / Amputation, Meurtre, Cruauté et maltraitance familiale / infantile, Manipulation, Relations toxiques, Deuil, Isolement"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -18750,7 +18751,8 @@
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violences physiques et psychologiques, Manipulation, Abus psychologique, Expérimentations cruelles, Esclavage, Oppression systémique, Guerre"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -18793,7 +18795,8 @@
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence psychologique, Ambiance oppressante, Dynamiques de domination, Relations toxiques"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -18833,7 +18836,8 @@
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Combats de gladiateurs, Sang / Gore, Démembrement, Torture / Flagellation, Brûlures, Noyade, Empoisonnement, Droguage, Mort (proches, animaux, créatures), Maladie grave, Servitude, Classisme, Xénophobie, Deuil, Manipulation, Langage cru, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -18870,7 +18874,8 @@
       "spicy": 1,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Drogue, Troubles du comportement alimentaire (TCA), Relations familiales difficiles"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -18916,7 +18921,8 @@
         "serie": "Le Grand Maître de la Cultivation Démoniaque",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Harcèlement, Abus familial et ostracisme, Cadavres / Morts-vivants, Body horror (léger), Châtiments corporels, Violence, Consommation d'alcool"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -18962,7 +18968,8 @@
         "serie": "Le Grand Maître de la Cultivation Démoniaque",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Mutilation / Démembrement de cadavres, Profanation de tombes, Attaques de goules, Tension psychologique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19008,7 +19015,8 @@
         "serie": "Le Grand Maître de la Cultivation Démoniaque",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Massacres, Extermination / Génocide de clans, Violence graphique, Sang / Gore, Torture physique et psychologique, Abus, Déplacement forcé, Éléments non consentis (baiser forcé), Deuil, Traumatisme"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19054,7 +19062,8 @@
         "serie": "Le Grand Maître de la Cultivation Démoniaque",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Suicide graphique, Pensées suicidaires, Automutilation, Meurtres de masse, Violence graphique, Sang / Gore, Mise en danger d'enfant, Deuil, Culpabilité du survivant"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19099,7 +19108,8 @@
         "serie": "Le Grand Maître de la Cultivation Démoniaque",
         "tome": "Tome 5",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Prise d'otage, Sang, Blessures graves, Détresse psychologique / Panique, Traumatisme, Contenu sexuel explicite (dont jeux de consentement)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19145,7 +19155,8 @@
         "serie": "La Bénédiction des Cieux",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Body horror (léger), Cadavres / Momies, Guerre historique (évocations), Mort par déshydratation (évocations)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19191,7 +19202,8 @@
         "serie": "La Bénédiction des Cieux",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Torture (modérée), Body horror / Pétrification, Manipulation magique, Jeux d'argent"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19237,7 +19249,8 @@
         "serie": "La Bénédiction des Cieux",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Abus émotionnel, Manipulation, Épidémie / Peste, Humiliation publique, Lapidation, Cruauté sociale, Pauvreté"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19283,7 +19296,8 @@
         "serie": "La Bénédiction des Cieux",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence extrême, Guerre, Massacres, Génocide, Suicide, Tentative de suicide, Automutilation sévère, Épidémie / Peste, Famine, Cannibalisme, Sacrifices humains, Traumatisme psychologique sévère, Désespoir"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19329,7 +19343,8 @@
         "serie": "La Bénédiction des Cieux",
         "tome": "Tome 5",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Guerre magique, Violence graphique, Blessures graves, Destructions, Manipulation psychologique, Coercition, Harcèlement / Obsession d'un antagoniste"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19371,7 +19386,8 @@
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -19412,7 +19428,8 @@
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -19452,7 +19469,8 @@
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -19491,7 +19509,8 @@
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -19533,7 +19552,8 @@
         "serie": "The Infernal War Saga",
         "tome": "Tome 1 - Partie 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Attentat / Massacre familial, Épidémie / Morts-vivants, Crémation de cadavres, Complots d'assassinat, Servitude pour dettes, Captivité, Deuil, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19575,7 +19595,8 @@
         "serie": "The Infernal War Saga",
         "tome": "Tome 1 - Partie 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Épidémie / Morts-vivants, Assassinats, Trahison politique, Captivité, Coercition, Deuil, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19616,7 +19637,8 @@
         "serie": "The Infernal War Saga",
         "tome": "Tome 2 - Partie 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Épidémie / Morts-vivants, Tentatives d'assassinat, Coup d'État, Captivité / Emprisonnement, Traumatisme, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19657,7 +19679,8 @@
         "serie": "The Infernal War Saga",
         "tome": "Tome 2 - Partie 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Épidémie / Morts-vivants, Menaces d'exécution, Trahison, Deuil, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19701,7 +19724,8 @@
         "serie": "The Infernal War Saga",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19743,7 +19767,8 @@
         "serie": "Les Dominions",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Mort, Enlèvement, Captivité, Pauvreté, Lutte des classes, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19782,7 +19807,8 @@
         "serie": "Les Dominions",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Guerre, Mort, Maladie / Souffrance physique liée à la magie, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19821,7 +19847,8 @@
         "serie": "Les Dominions",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Guerre, Meurtre, Deuil, Maladie, Souffrance physique, Amnésie, Manipulation psychologique, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19859,7 +19886,8 @@
         "serie": "La Fille du roi pirate",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence graphique, Combats à l'épée, Meurtre, Torture, Menaces d'agression sexuelle, Harcèlement sexuel, Captivité / Emprisonnement, Maltraitance infantile (évocations), Sexisme, Consommation d'alcool / Alcoolisme, Noyade (évocations)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19898,7 +19926,8 @@
         "serie": "La Fille du roi pirate",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence graphique, Sang / Gore, Coups de couteau, Meurtre, Noyade, Menaces d'agression sexuelle, Captivité / Emprisonnement, Coercition, Maltraitance infantile (évocations), Consommation d'alcool"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19936,7 +19965,8 @@
         "serie": "La Forge des secrets",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Anxiété sociale sévère, Crises de panique, Isolement, Violence, Combats à l'épée, Menace d'esclavage, Traque / Coercition"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -19972,7 +20002,8 @@
         "serie": "La Forge des secrets",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Anxiété sociale, Crises d'angoisse, Violence, Guerre, Blessures graves, Abus physique et émotionnel, Esclavage, Enlèvement, Cruauté / Mort animale"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -20009,7 +20040,8 @@
       "spicy": 2,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -20050,7 +20082,8 @@
         "serie": "Le Chant de la tempête",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -20090,7 +20123,8 @@
         "serie": "Le Chant de la tempête",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -20132,7 +20166,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Meurtre, Blessures, Maltraitance infantile, Classisme sévère, Enfermement / Isolement forcé, Coercition, Deuil parental, Cruauté et mort animales"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -20176,7 +20211,8 @@
         "serie": "Le Royaume céleste",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Combats, Sang / Gore, Tentative d'agression sexuelle (brève), Harcèlement sexuel, Harcèlement, Enlèvement, Emprisonnement, Torture (évocations), Incendie, Deuil parental, Séparation familiale, Manipulation mentale non consentie, Consommation d'alcool"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -20218,7 +20254,8 @@
         "serie": "Le Royaume céleste",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Sang, Blessures, Emprisonnement / Captivité, Deuil parental, Trahison, Consommation d'alcool"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -20257,7 +20294,8 @@
       "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Combats de gladiateurs, Blessures, Deuil familial (perte du frère), Oppression patriarcale, Complots politiques"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -20296,7 +20334,8 @@
         "serie": "The Killing Rules",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtre, Armes blanches et armes à feu, Deuil parental, Harcèlement sexuel, Harcèlement, Traque (stalking), Enlèvement, Enfermement, Maltraitance animale (évocation), Maltraitance infantile / Trafic humain / Torture / Grooming (évocations), Langage cru"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -20341,7 +20380,8 @@
         "serie": "The House of Shadows",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -20382,7 +20422,8 @@
         "serie": "The House of Shadows",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -20423,7 +20464,8 @@
         "serie": "Les Garçons perdus",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Prostitution / Travail sexuel, Violence physique et psychologique, Sévices, Drogue, Chantage, Manipulation, Dynamiques de pouvoir oppressantes, Rejet familial, Misère, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -20463,7 +20505,8 @@
         "serie": "Les Garçons perdus",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence physique et psychologique, Sévices, Drogue, Manipulation, Chantage, Dynamiques de pouvoir oppressantes, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -20503,7 +20546,8 @@
         "serie": "Le Royaume des Faés",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -20545,7 +20589,8 @@
         "serie": "Le Royaume des Faés",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Enlèvement, Captivité, Violence, Sang, Guerre, Harcèlement, Sexisme, Misogynie, Abus émotionnel, Deuil familial (évocations), Crises de panique, Anxiété, Consommation d'alcool"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -20584,7 +20629,8 @@
         "serie": "Fire & Frost",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Meurtre, Deuil maternel, Génocide / Persécution systémique, Emprisonnement, Captivité, Combats de gladiateurs forcés, Violence, Sang, Blessures"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -20622,7 +20668,8 @@
         "serie": "Fire & Frost",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Guerre, Épreuves dangereuses, Attaques de monstre parasite, Danger mortel"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -20666,7 +20713,8 @@
         "serie": "Savage Lands",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Torture physique, Emprisonnement brutal / Captivité, Famine / Privation de nourriture et d'eau, Épreuves mortelles, Exécutions, Meurtre, Oppression institutionnelle, Cruauté psychologique, Trahison"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -20709,7 +20757,8 @@
         "serie": "Savage Lands",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Torture, Captivité, Famine, Meurtre, Oppression, Cruauté psychologique, Trahison"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -20752,7 +20801,8 @@
         "serie": "La Cour des corbeaux",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Viol / Agression sexuelle (sur la page), Non-consentement / Consentement douteux, Violence graphique, Sang / Gore, Meurtre, Torture, Mutilation, Guerre, Enlèvement, Captivité sévère, Abus sexuel sur mineur (évocations), Inceste (évocations), Mort d'enfant / Fausse couche (évocations), Infertilité, Cannibalisme (évocations), Suicide graphique (évocations), BDSM / Jeu de sang / Jeu de couteau / Jeu de souffle, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,

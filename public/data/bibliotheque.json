@@ -10286,7 +10286,8 @@
         "serie": "La Chair et le Feu",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtre, Décapitation, Amputation, Cadavres, Torture, Flagellation, Maltraitance infantile, Abus physique et émotionnel, Privation de nourriture, Prostitution forcée (évocations), Harcèlement sexuel, Anxiété, Crises de panique, Dépression, Automutilation, Suicide / Pensées suicidaires (évocations), Deuil parental, Serpents, Consommation d'alcool, Contenu sexuel explicite"
       },
       "serie": "La Chair et le Feu",
       "tome": 1,
@@ -10330,7 +10331,8 @@
         "serie": "La Chair et le Feu",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtre, Torture, Enlèvement, Abus physique et émotionnel, Harcèlement, Agression sexuelle, Harcèlement sexuel, Mort d'enfant, Cruauté / Mort animale, Anxiété sévère, Dépression, Traumatisme / TSPT, Suicide (évocations), Contenu sexuel explicite"
       },
       "serie": "La Chair et le Feu",
       "tome": 2,
@@ -10374,7 +10376,8 @@
         "serie": "La Chair et le Feu",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Meurtre, Torture, Enlèvement, Captivité / Emprisonnement, Abus physique, Agression sexuelle, Anxiété sévère, Crises de panique, Traumatisme, Deuil, Contenu sexuel explicite"
       },
       "serie": "La Chair et le Feu",
       "tome": 3,
@@ -10419,7 +10422,8 @@
         "serie": "La Chair et le Feu",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Guerre, Abus physique, psychologique et systémique, Agression sexuelle / Traumatisme sexuel (évocations), Anxiété sévère, Crises de panique, Suicide (évocations), Contenu sexuel explicite"
       },
       "serie": "La Chair et le Feu",
       "tome": 4,
@@ -10460,7 +10464,8 @@
         "serie": "Powerless",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Combats à l'arme blanche, Épreuves mortelles, Meurtre, Exécutions, Assassinats, Torture, Sang, Blessures, Deuil parental et familial, Anxiété, Crises de panique, Suicide / Pensées suicidaires (évocations), Classisme, Discrimination et persécution systémiques"
       },
       "serie": "Powerless",
       "tome": 1,
@@ -10501,7 +10506,8 @@
         "serie": "Powerless",
         "tome": "Tome 2 (Trilogie)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Combats, Sang, Blessures, Torture, Meurtre, Deuil, Anxiété, Crises de panique, Pensées suicidaires (évocations), Détresse psychologique, Relations abusives / toxiques, Oppression politique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -10538,7 +10544,8 @@
         "serie": "Powerless",
         "tome": "Tome 3 (Trilogie)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Guerre, Meurtre, Exécutions, Torture, Sang, Deuil, Abus émotionnel et psychologique, Détresse psychologique, Crises de panique, Pensées suicidaires (évocations), Oppression politique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -10578,7 +10585,8 @@
         "serie": "Lettres d'enchantement",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Guerre, Bombardements, Gaz toxique, Violence, Agression physique, Mort, Deuil, Mort d'enfant (évocations), Disparition d'un proche, Alcoolisme parental, Crises de panique, Traumatisme / TSPT, Contenu sexuel (modéré)"
       },
       "serie": "Lettres d'enchantement",
       "tome": 1,
@@ -10618,7 +10626,8 @@
         "serie": "Lettres d'enchantement",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Guerre, Destruction de villes, Violence, Blessures, Mort, Deuil, Amnésie / Perte de mémoire, Manipulation psychologique, Propagande, Anxiété, Traumatisme"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -10662,7 +10671,8 @@
         "serie": "The Shepherd King",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Body horror, Maladie / Infection magique, Possession / Perte d'autonomie mentale, Pensées intrusives, Crises de panique, Automutilation (magie de sang), Abandon et négligence parentale, Maltraitance infantile (évocations), Deuil parental, Mariage forcé, Oppression, Consommation d'alcool, Contenu sexuel (léger)"
       },
       "serie": "The Shepherd King",
       "tome": 1,
@@ -10708,7 +10718,8 @@
         "serie": "The Shepherd King",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Body horror, Maladie / Épidémie magique, Possession / Perte de contrôle, Détresse psychologique, Deuil, Deuil parental, Maltraitance infantile (évocations), Consommation d'alcool, Contenu sexuel (léger)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -10749,7 +10760,8 @@
         "serie": "Prince Captif",
         "tome": "Tome 1 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Esclavage, Esclavage sexuel, Violence sexuelle / Viol et tentative de viol, Coercition sexuelle, Consentement douteux, Abus sexuel sur mineur / Grooming (évocations), Violence graphique, Flagellation / Coups, Torture, Humiliation, Droguage / Empoisonnement, Classisme, Xénophobie, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -10790,7 +10802,8 @@
         "serie": "Prince Captif",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Tentatives d'assassinat, Torture, Esclavage, Abus sexuel sur mineur / Grooming (évocations), Traumatisme, Manipulation psychologique, Empoisonnement / Droguage, Xénophobie, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -10828,7 +10841,8 @@
         "serie": "Prince Captif",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Mort, Torture, Captivité, Abus sexuel sur mineur / Grooming (évocations), Traumatisme, Esclavage (évocations), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -10863,7 +10877,8 @@
         "serie": "Prince Captif",
         "tome": "Tome 3.5 (Recueil de nouvelles)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Traumatisme passé (évocations), Deuil, Manipulation politique, Déséquilibre de pouvoir, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -10901,7 +10916,8 @@
         "serie": "The Prison Healer",
         "tome": "Tome 1 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Coups, Torture, Flagellation, Épreuves mortelles, Épidémie / Maladie terminale, Emprisonnement / Captivité, Mort, Deuil parental, Agression sexuelle (évocations), Traumatisme médical, Vomissements, Dépendance aux drogues, Automutilation et pensées suicidaires (évocations), Traumatisme / TSPT"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -10941,7 +10957,8 @@
         "serie": "The Prison Healer",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Blessures graves, Abus physique et émotionnel, Manipulation politique et émotionnelle, Dépendance aux drogues et sevrage, Traumatisme / TSPT, Flashbacks, Crises de panique, Captivité, Mort"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -10980,7 +10997,8 @@
         "serie": "The Prison Healer",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Guerre, Meurtre, Deuil, Culpabilité du survivant, Isolement / Détresse psychologique, Dépression, Enlèvement, Captivité, Dépendance aux drogues"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11021,7 +11039,8 @@
         "serie": "Serpent & Dove",
         "tome": "Tome 1 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence graphique, Exécutions publiques / Bûchers, Immolation, Meurtre, Tentative de meurtre, Mort d'enfant (évocations), Torture, Expérimentation médicale, Tentative de viol / Menace d'agression sexuelle, Mariage forcé, Droguage sans consentement, Misogynie, Violence domestique, Persécution religieuse, Suicide (évocations), Automutilation, Abandon d'enfant, Deuil, Enlèvement, Sacrifice / Mort animal"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11061,7 +11080,8 @@
         "serie": "Serpent & Dove",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Deuil, Mort d'enfants et de proches, Violence graphique, Sang / Gore, Magie de sang, Body horror, Attaques animales, Torture, Enlèvement, Captivité, Droguage sans consentement, Manipulation psychologique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11103,7 +11123,8 @@
         "serie": "Serpent & Dove",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence graphique, Guerre, Sang, Mort, Possession / Perte d'identité, Lavage de cerveau, Amnésie, Traumatisme, Deuil, Menace d'exécution, Feu / Immolation"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11147,7 +11168,8 @@
         "serie": "Le Voile écarlate",
         "tome": "Tome 1 (Duologie)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Sang / Gore, Cadavres, Vampirisme, Meurtres rituels, Violence graphique, Mutilation corporelle, Deuil, Traumatisme / TSPT, Cauchemars, Manipulation psychologique, Gaslighting, Enlèvement, Captivité, Misogynie / Sexisme, Harcèlement"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11189,7 +11211,8 @@
         "serie": "Le Voile écarlate",
         "tome": "Tome 2 (Duologie)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Sang / Gore, Vampirisme, Body horror, Décapitation, Cadavres / Nécromancie, Violence à l'arme blanche, Guerre, Torture, Mort, Deuil, Séquestration, Consommation d'alcool, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11232,7 +11255,8 @@
         "serie": "Le Royaume des Corbeaux",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang, Blessures, Captivité / Emprisonnement, Enlèvement, Manipulation émotionnelle, Relations familiales toxiques, Deuil, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11273,7 +11297,8 @@
         "serie": "Le Royaume des Corbeaux",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Sang, Blessures, Captivité, Enlèvement, Trahison, Manipulation émotionnelle, Deuil, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11313,7 +11338,8 @@
         "serie": "Le Royaume des Corbeaux",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Sang, Blessures, Mort, Deuil, Captivité, Manipulation émotionnelle, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11355,7 +11381,8 @@
         "serie": "Le Royaume des Corbeaux",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang, Amnésie, Captivité, Transformation corporelle, Manipulation, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11398,7 +11425,8 @@
         "serie": "La Saga d'Auren",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Abus psychologique et émotionnel, Gaslighting, Grooming, Emprise / Syndrome de Stockholm, Captivité / Séquestration, Trafic humain, Violence sexuelle / Viol et tentative de viol, Agression sexuelle, Contenu sexuel non consenti, Violence graphique, Sang, Meurtre, Torture, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11443,7 +11471,8 @@
         "serie": "La Saga d'Auren",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Enlèvement, Captivité, Violence graphique, Sang, Meurtre, Torture, Mutilation, Abus psychologique et émotionnel, Gaslighting, Traumatisme, Agression sexuelle (évocations), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11487,7 +11516,8 @@
         "serie": "La Saga d'Auren",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Abus psychologique et émotionnel, Gaslighting, Emprise / Syndrome de Stockholm, Séquestration, Droguage sans consentement, Détresse psychologique sévère, Violence graphique, Sang, Meurtre, Torture, Mutilation, Guerre, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11529,7 +11559,8 @@
         "serie": "La Saga d'Auren",
         "tome": "Tome 4",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Meurtre, Torture, Captivité / Séquestration, Trafic humain, Abus psychologique et émotionnel, Traumatisme, Agression sexuelle (évocations), Consommation d'alcool et de drogues, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11571,7 +11602,8 @@
         "serie": "La Saga d'Auren",
         "tome": "Tome 5",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Meurtre, Torture, Body horror / Mutilation, Captivité, Abus psychologique et émotionnel, Traumatisme, Deuil, Anxiété, Dépression, Agression sexuelle (évocations), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11614,7 +11646,8 @@
         "serie": "La Saga d'Auren",
         "tome": "Tome 6 (Final)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang, Meurtre, Esclavage, Abus physique et émotionnel, Traumatisme, Mort, Deuil, Suicide / Pensées suicidaires (évocations), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11657,7 +11690,8 @@
         "serie": "The Empyrean",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Guerre, Épreuves mortelles, Meurtre, Mort, Deuil parental, Maladie chronique / Handicap, Validisme, Harcèlement, Blessure / Mort animale (dragons), Empoisonnement, Consommation d'alcool, Contenu sexuel explicite"
       },
       "serie": "The Empyrean",
       "tome": 1,
@@ -11700,7 +11734,8 @@
         "serie": "The Empyrean",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Guerre, Torture, Meurtre, Blessures graves, Deuil, Maladie chronique / Handicap, Traumatisme / TSPT, Anxiété, Crises de panique, Suicide / Pensées suicidaires (évocations), Empoisonnement, Blessure / Mort animale (dragons), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11740,7 +11775,8 @@
         "serie": "The Empyrean",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Guerre, Combat, Torture, Mort, Deuil, Maladie chronique / Handicap, Détérioration physique / Corruption, Traumatisme, Blessure / Mort animale (dragons), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11782,7 +11818,8 @@
         "serie": "Hadès et Perséphone",
         "tome": "Tome 1 (A Touch of Darkness)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Agression sexuelle (baiser / attouchement non consenti), Consentement douteux, Déséquilibre de pouvoir, Dépendance / Addiction (évocations), Infidélité (évocations), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11823,7 +11860,8 @@
         "serie": "Hadès et Perséphone",
         "tome": "Tome 2 (A Touch of Ruin)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence sexuelle, Violence, Mort, Deuil, Suicide (évocations), Déséquilibre de pouvoir, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11865,7 +11903,8 @@
         "serie": "Hadès et Perséphone",
         "tome": "Tome 3 (A Touch of Malice)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence sexuelle, Violence, Guerre, Mort, Suicide (évocations), Manipulation, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11907,7 +11946,8 @@
         "serie": "Hadès et Perséphone",
         "tome": "Tome 4 (A Touch of Chaos)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Torture, Captivité, Agression sexuelle, Consentement douteux, Suicide (évocations), Mort, Deuil, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11951,7 +11991,8 @@
         "serie": "Adrian x Isolde",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Meurtre, Décapitation, Exécutions (pendaison, bûcher), Deuil parental, Abus physique, Harcèlement sexuel, Misogynie, Coercition, Empoisonnement, Captivité / Emprisonnement, Suicide / Pensées suicidaires (évocations), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -11990,7 +12031,8 @@
         "serie": "Les Loups dorés",
         "tome": "Tome 1 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Maltraitance infantile (évocations), Abandon parental, Suicide (évocations), Deuil parental (incendie), Mortinaissance (évocations), Violence, Sang, Blessures, Meurtre, Tentative de meurtre, Explosions, Empoisonnement, Enlèvement, Prise d'otage, Chantage, Colonialisme, Esclavage (évocations), Crises de panique, Consommation d'alcool, Vomissements, Mort animale (évocations)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -12030,7 +12072,8 @@
         "serie": "Les Loups dorés",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Validisme, Classisme, Misogynie, Racisme, Antisémitisme, Colonialisme (évocations), Tentative de viol par coercition, Maltraitance infantile (évocations), Torture psychologique, Automutilation (magie), Suicide (évocations), Deuil, Traumatisme, Meurtre, Empoisonnement, Mortinaissance / Infertilité (évocations), Menace d'enterrement vivant, Explosions, Sang, Consommation d'alcool"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -12068,7 +12111,8 @@
         "serie": "Les Loups dorés",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Validisme, Racisme, Antisémitisme (évocations), Colonialisme (évocations), Maladie terminale, Deuil, Meurtre, Sang, Explosions, Vomissements, Sacrifice animal (évocations), Trahison, Détresse psychologique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -12112,7 +12156,8 @@
         "serie": "La Trilogie de Daevabad",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Combats à l'arme blanche, Sang, Meurtre, Tentative de meurtre, Cadavres, Torture, Esclavage, Trafic humain, Génocide (évocations), Racisme / Discrimination systémique, Classisme, Enlèvement, Emprisonnement, Possession / Perte d'autonomie, Agression sexuelle (évocations), Feu, Noyade, Vomissements, Consommation d'alcool et de drogues"
       },
       "serie": "La Trilogie de Daevabad",
       "tome": 1,
@@ -12158,7 +12203,8 @@
         "serie": "La Trilogie de Daevabad",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Sang, Meurtre, Cadavres, Torture, Esclavage, Trafic humain, Génocide (évocations), Racisme / Discrimination systémique, Classisme, Mariage forcé, Emprisonnement, Agression sexuelle (évocations), Deuil, Traumatisme, Feu, Consommation d'alcool"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -12202,7 +12248,8 @@
         "serie": "La Trilogie de Daevabad",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Siège, Sang, Meurtre, Torture, Cadavres, Esclavage, Génocide (évocations), Racisme / Discrimination systémique, Classisme, Captivité, Possession / Perte d'autonomie, Deuil, Traumatisme, Feu, Noyade"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -12242,7 +12289,8 @@
         "serie": "Le Palais des Automae",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Guerre, Violence d'État, Oppression, Esclavage / Servitude humaine, Deuil familial (meurtre hors champ), Mort, Pendaisons, Torture, Meurtre, Violence physique, Effusion de sang rituelle (évocation d'automutilation)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -12279,7 +12327,8 @@
         "serie": "Le Palais des Automae",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Guerre, Oppression, Esclavage, Violence graphique, Sang / Gore, Mort, Torture, Captivité, Body horror, Traumatisme médical, Sédation forcée, Consommation et dépendance aux drogues, Crises de panique, Traumatisme / TSPT"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -12322,7 +12371,8 @@
         "serie": "Gilded",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Tentative d'avortement non consenti, Meurtre, Violence, Sang, Cadavres, Body horror (léger), Enlèvement et disparition d'enfants (évocations), Disparition / Deuil parental (évocations), Deuil d'un proche (évocations), Cruauté / Blessure animale, Consommation d'alcool, Vomissements"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,

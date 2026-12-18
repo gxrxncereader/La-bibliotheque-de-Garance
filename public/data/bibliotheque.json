@@ -42413,7 +42413,8 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017208105"
+        "isbn": "9782017208105",
+        "avertissements": ""
       },
       "serie": "Zel",
       "tome": 2,
@@ -42456,7 +42457,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017269632"
+        "isbn": "9782017269632",
+        "avertissements": ""
       },
       "serie": "Fire & Desire",
       "tome": 1,
@@ -42503,7 +42505,8 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017330264"
+        "isbn": "9782017330264",
+        "avertissements": ""
       },
       "serie": "Gilded City",
       "tome": 1,
@@ -42545,7 +42548,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017207924"
+        "isbn": "9782017207924",
+        "avertissements": ""
       },
       "serie": "Vampire Hunter Society",
       "tome": 1,
@@ -42587,7 +42591,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017207931"
+        "isbn": "9782017207931",
+        "avertissements": ""
       },
       "serie": "Vampire Hunter Society",
       "tome": 2,
@@ -42627,7 +42632,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017207948"
+        "isbn": "9782017207948",
+        "avertissements": ""
       },
       "serie": "Vampire Hunter Society",
       "tome": 3,
@@ -42668,7 +42674,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017207955"
+        "isbn": "9782017207955",
+        "avertissements": ""
       },
       "serie": "Mallory Williams",
       "tome": 1,
@@ -42712,7 +42719,8 @@
         "anneeParution": "2022",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017218944"
+        "isbn": "9782017218944",
+        "avertissements": ""
       },
       "serie": "Liés",
       "tome": 2,
@@ -42755,7 +42763,8 @@
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017349587"
+        "isbn": "9782017349587",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -42795,7 +42804,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017208051"
+        "isbn": "9782017208051",
+        "avertissements": ""
       },
       "serie": "Ténèbres et Nuages",
       "tome": 1,
@@ -42839,7 +42849,8 @@
         "tome": "1",
         "anneeParution": "2024",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "serie": "Les Maudits de Faerywood",
       "tome": 1,
@@ -42883,7 +42894,8 @@
         "tome": "2",
         "anneeParution": "2024",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "serie": "Les Maudits de Faerywood",
       "tome": 2,
@@ -42922,7 +42934,8 @@
         "tome": "1",
         "anneeParution": "2024",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "serie": "Vaisseau d'Arcane",
       "tome": 1,
@@ -42967,7 +42980,8 @@
         "anneeParution": "2013",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782075062824"
+        "isbn": "9782075062824",
+        "avertissements": "Abus émotionnel, Maltraitance, Violence physique (coups), Mariage arrangé / contraint, Insultes sexistes, Alcool, Tabac forcé"
       },
       "serie": "La Passe-miroir",
       "tome": 1,
@@ -43010,7 +43024,8 @@
         "anneeParution": "2015",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782075081757"
+        "isbn": "9782075081757",
+        "avertissements": "Maltraitance animale (implicite), Maltraitance infantile, Violence par armes à feu, Violence physique"
       },
       "serie": "La Passe-miroir",
       "tome": 2,
@@ -43052,7 +43067,8 @@
         "anneeParution": "2017",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782075120968"
+        "isbn": "9782075120968",
+        "avertissements": ""
       },
       "serie": "La Passe-miroir",
       "tome": 3,
@@ -43094,7 +43110,8 @@
         "anneeParution": "2019",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782075160957"
+        "isbn": "9782075160957",
+        "avertissements": ""
       },
       "serie": "La Passe-miroir",
       "tome": 4,
@@ -43132,7 +43149,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782207170007"
+        "isbn": "9782207170007",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -43176,7 +43194,8 @@
         "anneeParution": "2019",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782207143964"
+        "isbn": "9782207143964",
+        "avertissements": "Horreur corporelle, Mariage d'enfant, Mort en couches / pendant la grossesse, Agression sexuelle"
       },
       "serie": "L'Ours et le Rossignol",
       "tome": 1,
@@ -43223,7 +43242,8 @@
         "anneeParution": "2020",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782207144015"
+        "isbn": "9782207144015",
+        "avertissements": "Accouchement, Violence physique, Viol (évoqué), Agression sexuelle"
       },
       "serie": "L'Ours et le Rossignol",
       "tome": 2,
@@ -43271,7 +43291,8 @@
         "anneeParution": "2020",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782207144060"
+        "isbn": "9782207144060",
+        "avertissements": "Violence, Guerre, Sang / Gore, Décapitation, Torture, Agression, Meurtre, Tentative de meurtre, Mort, Mort infantile, Ossements, Maltraitance animale, Mort animale, Famine, Suicide, Anxiété, Vomissements (émétophobie), Misogynie / Sexisme"
       },
       "serie": "L'Ours et le Rossignol",
       "tome": 3,
@@ -43315,7 +43336,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782203294011"
+        "isbn": "9782203294011",
+        "avertissements": ""
       },
       "serie": "Halfling",
       "tome": 1,
@@ -43359,7 +43381,8 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782203307797"
+        "isbn": "9782203307797",
+        "avertissements": ""
       },
       "serie": "Halfling",
       "tome": 2,
@@ -43402,7 +43425,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782203288713"
+        "isbn": "9782203288713",
+        "avertissements": "Violence, Sang / Gore, Exécutions par arme à feu, Noyade, Incendie / Brûlures, Explosions, Empoisonnement de masse, Coups et blessures, Cadavres, Sacrifice de sang (automutilation), Sacrifice humain / Auto-sacrifice (évoquant le suicide), Guerre, Alcool"
       },
       "serie": "L'Archipel des Dieux",
       "tome": 1,
@@ -43443,7 +43467,8 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782203298620"
+        "isbn": "9782203298620",
+        "avertissements": "Mort de proches (maladie et magie), Deuil (mort d'un parent), Violence magique, Immolation / Feu, Guerre, Coercition"
       },
       "serie": "L'Archipel des Dieux",
       "tome": 2,
@@ -43484,7 +43509,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782203283749"
+        "isbn": "9782203283749",
+        "avertissements": "Empoisonnement, Drogues administrées à l'insu des victimes, Violence, Armes blanches, Explosion / Sang et membres démembrés, Enlèvement, Deuil, Exécution passée (guillotine, évoquée), Agressions sexuelles passées (évoquées), Prostitution / Maisons closes (évoquées), Alcool"
       },
       "serie": "Souveraines",
       "tome": 2,
@@ -43523,7 +43549,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782203294738"
+        "isbn": "9782203294738",
+        "avertissements": ""
       },
       "serie": "Souveraines",
       "tome": 3,
@@ -43566,7 +43593,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782203283787"
+        "isbn": "9782203283787",
+        "avertissements": ""
       },
       "serie": "Haxahaven",
       "tome": 2,
@@ -43607,7 +43635,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782203286788"
+        "isbn": "9782203286788",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -43647,7 +43676,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782203283381"
+        "isbn": "9782203283381",
+        "avertissements": "Père abusif, Alcoolisme, Vomissements (émétophobie), Dépression, Sexisme, Pensées suicidaires"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -43689,7 +43719,8 @@
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782203311657"
+        "isbn": "9782203311657",
+        "avertissements": ""
       },
       "serie": "Le Sans-Sommeil",
       "tome": 1,
@@ -43730,7 +43761,8 @@
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782203311497"
+        "isbn": "9782203311497",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -43769,7 +43801,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017208068"
+        "isbn": "9782017208068",
+        "avertissements": ""
       },
       "serie": "Ténèbres et Nuages",
       "tome": 2,
@@ -43815,7 +43848,8 @@
         "anneeParution": "2022",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017158868"
+        "isbn": "9782017158868",
+        "avertissements": ""
       },
       "serie": "The Marvelous",
       "tome": 1,
@@ -43858,7 +43892,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017207771"
+        "isbn": "9782017207771",
+        "avertissements": ""
       },
       "serie": "The Marvelous",
       "tome": 2,
@@ -43900,7 +43935,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017207788"
+        "isbn": "9782017207788",
+        "avertissements": ""
       },
       "serie": "The Marvelous",
       "tome": 3,
@@ -43944,7 +43980,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017207795"
+        "isbn": "9782017207795",
+        "avertissements": ""
       },
       "serie": "The Marvelous",
       "tome": 4,
@@ -43985,7 +44022,8 @@
         "anneeParution": "2022",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017158752"
+        "isbn": "9782017158752",
+        "avertissements": ""
       },
       "serie": "Entre tes griffes",
       "tome": 1,
@@ -44027,7 +44065,8 @@
         "anneeParution": "2022",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017158820"
+        "isbn": "9782017158820",
+        "avertissements": ""
       },
       "serie": "Entre tes griffes",
       "tome": 2,
@@ -44069,7 +44108,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017158837"
+        "isbn": "9782017158837",
+        "avertissements": ""
       },
       "serie": "Entre tes griffes",
       "tome": 3,
@@ -44110,7 +44150,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017269748"
+        "isbn": "9782017269748",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -44154,7 +44195,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017207979"
+        "isbn": "9782017207979",
+        "avertissements": ""
       },
       "serie": "New Fairy Tale",
       "tome": 1,
@@ -44197,7 +44239,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017208044"
+        "isbn": "9782017208044",
+        "avertissements": ""
       },
       "serie": "New Fairy Tale",
       "tome": 2,
@@ -44242,7 +44285,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017208082"
+        "isbn": "9782017208082",
+        "avertissements": ""
       },
       "serie": "New Fairy Tale",
       "tome": 3,
@@ -44283,7 +44327,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017208006"
+        "isbn": "9782017208006",
+        "avertissements": ""
       },
       "serie": "Mallory Williams",
       "tome": 2,
@@ -44326,7 +44371,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017208136"
+        "isbn": "9782017208136",
+        "avertissements": ""
       },
       "serie": "Mallory Williams",
       "tome": 3,
@@ -44369,7 +44415,8 @@
         "anneeParution": "2022",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017207870"
+        "isbn": "9782017207870",
+        "avertissements": "Violence, Sang / Gore, Mort d'un parent par suicide (avant le début de l'histoire)"
       },
       "serie": "Les Cinq Meutes",
       "tome": 1,
@@ -44412,7 +44459,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017207887"
+        "isbn": "9782017207887",
+        "avertissements": "Violence, Sang / Gore, Mort d'un parent (avant le début de l'histoire), Grossesse, Harcèlement (par des personnages secondaires)"
       },
       "serie": "Les Cinq Meutes",
       "tome": 2,
@@ -44454,7 +44502,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017219194"
+        "isbn": "9782017219194",
+        "avertissements": "Violence, Sang / Gore, Mort d'un parent (avant le début de l'histoire)"
       },
       "serie": "Les Cinq Meutes",
       "tome": 3,
@@ -44496,7 +44545,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782017269533"
+        "isbn": "9782017269533",
+        "avertissements": "Violence, Sang / Gore, Grossophobie / Humiliation liée au poids, Grossesse et accouchement (épilogue)"
       },
       "serie": "Les Cinq Meutes",
       "tome": 4,

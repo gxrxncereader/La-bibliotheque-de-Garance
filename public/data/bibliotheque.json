@@ -3806,7 +3806,8 @@
         "serie": "Les Ombres de la Cour de Tenebris",
         "tome": "Roman compagnon (Série)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Mort, Violence, Sang, Meurtre, Traumatisme médical, Maladie chronique, Validisme, Enlèvement, Mariage forcé, Coercition, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3849,7 +3850,8 @@
         "serie": "Les Ombres de la Cour de Tenebris",
         "tome": "Tome 1 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Meurtre, Sang, Menace d'agression sexuelle, Abus familial, Maltraitance infantile (évocations), Abus émotionnel, Torture, Guerre, Misogynie, Grossophobie, Alcoolisme, Deuil, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3892,7 +3894,8 @@
         "serie": "Les Ombres de la Cour de Tenebris",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Meurtre, Sang, Menace d'agression sexuelle, Abus familial, Maltraitance infantile (évocations), Abus émotionnel, Torture, Guerre, Misogynie, Grossophobie, Alcoolisme, Deuil, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3934,7 +3937,8 @@
         "serie": "Arcana Academy",
         "tome": "Tome 1 (Série en cours)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang, Meurtre, Deuil familial, Captivité, Emprisonnement, Fiançailles forcées, Coercition, Manipulation émotionnelle, Torture (hors champ), Oppression systémique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -3982,7 +3986,8 @@
         "serie": "Mariée aux Fae",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Négligence infantile (évocations), Consommation de drogue et dépendance, Consommation d'alcool, Maladie chronique, Épidémie, Mariage arrangé / forcé, Meurtre, Tentative de meurtre"
       },
       "serie": "Mariée aux Fae",
       "tome": 1,
@@ -4026,7 +4031,8 @@
         "serie": "Mariée aux Fae",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Abus émotionnel, Abus physique familial, Manipulation psychologique, Gaslighting, Violence, Enlèvement, Sang, Traumatisme, Mariage arrangé / forcé"
       },
       "serie": "Mariée aux Fae",
       "tome": 2,
@@ -4070,7 +4076,8 @@
         "serie": "Les Arcanes du Tarot",
         "tome": "Tome 1 (Série en cours)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Agression sexuelle / Viol (passé, flashbacks), Torture, Violence graphique, Meurtre, Massacre, Traumatisme / TSPT, Culpabilité du survivant, Enlèvement, Deuil familial, Dépendance / Substances"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4112,7 +4119,8 @@
         "serie": "Les Arcanes du Tarot",
         "tome": "Tome 2 (Série en cours)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Agression sexuelle (évocations / flashbacks), Meurtre, Torture, Amputation, Body horror, Validisme, Enlèvement, Contrôle mental / Coercition magique, Consommation de drogue, Cannibalisme (évocations)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4153,7 +4161,8 @@
         "serie": "Les Arcanes du Tarot",
         "tome": "Tome 3 (Série en cours)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Agression sexuelle / Viol (évocations / flashbacks), Torture, Violence graphique, Traumatisme / TSPT, Consommation et abus de substances, Captivité, Deuil"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4189,7 +4198,8 @@
         "serie": "Roman indépendant",
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -4231,7 +4241,8 @@
         "serie": "Chronique du Tueur de Roi",
         "tome": "Roman compagnon (One-shot)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Automutilation (magie de sang), Maltraitance infantile (hors champ), Violence domestique (hors champ), Alcoolisme (évocations), Manipulation psychologique, Violence"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4272,7 +4283,8 @@
         "serie": "L'Âge de la Fureur",
         "tome": "Tome 1 (Trilogie en cours)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtre, Massacres, Guerre, Esclavage / Servitude, Captivité"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4313,7 +4325,8 @@
         "serie": "Le Cycle du Crépuscule",
         "tome": "Tome 1 (Trilogie)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Deuil familial, Enlèvement, Harcèlement, Automutilation, Empoisonnement / Droguage, Homophobie, Préjugés"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4358,7 +4371,8 @@
         "serie": "La Cour de Nightshade",
         "tome": "Tome 1 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Mort d'un enfant (hors champ), Abus parental (émotionnel et physique), Négligence infantile, Maladie terminale (évocations), Abus religieux, Mort animale, Vomissements / Émétophobie, Contenu sexuel"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4403,7 +4417,8 @@
         "serie": "La Cour de Nightshade",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Abus parental (émotionnel et physique), Violence conjugale (émotionnelle, physique et sexuelle), Abus religieux, Consommation d'alcool et de tabac, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4448,7 +4463,8 @@
         "serie": "La Cour de Nightshade",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Mort d'un enfant (conséquences), Abus parental (émotionnel et physique), Abus religieux, Mort animale, Vomissements / Émétophobie, Maladie terminale (évocations), Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4494,7 +4510,8 @@
         "serie": "Wilderwood",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Mutilation corporelle, Abus parental (émotionnel et physique), Négligence infantile, Abus et traumatisme religieux, Insectes géants, Contenu sexuel modéré"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4536,7 +4553,8 @@
         "serie": "The Last Binding",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang, Meurtre, Sacrifices rituels, Torture, Coercition sexuelle, Manipulation, Pensées suicidaires, Traumatisme familial, Deuil, Body horror, Vomissements, Classisme, Misogynie, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4581,7 +4599,8 @@
         "serie": "Les Héritiers d'Ungardia",
         "tome": "Tome 1 (Saga en 6 tomes)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang, Torture, Captivité / Emprisonnement, Enlèvement, Coercition, Deuil, Meurtre, Poison"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4625,7 +4644,8 @@
         "serie": "Les Héritiers d'Ungardia",
         "tome": "Tome 2 (Saga en 6 tomes)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang, Torture, Captivité / Emprisonnement, Enlèvement, Coercition, Deuil, Meurtre, Poison"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4668,7 +4688,8 @@
         "serie": "Les Héritiers d'Ungardia",
         "tome": "Tome 3 (Saga en 6 tomes)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang, Torture, Captivité / Emprisonnement, Enlèvement, Coercition, Manipulation psychologique, Deuil, Traumatisme"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4712,7 +4733,8 @@
         "serie": "Les Héritiers d'Ungardia",
         "tome": "Tome 4 (Saga en 6 tomes)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Torture, Emprisonnement, Deuil, Traumatisme / TSPT, Crises d'angoisse, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4756,7 +4778,8 @@
         "serie": "Les Héritiers d'Ungardia",
         "tome": "Tome 5 (Saga en 6 tomes)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Torture, Emprisonnement, Deuil, Traumatisme / TSPT, Dépression, Pensées suicidaires, Crises d'angoisse, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4801,7 +4824,8 @@
         "serie": "Les Héritiers d'Ungardia",
         "tome": "Tome 6 (Saga terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Torture, Captivité, Enlèvement, Deuil, Mort"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4845,7 +4869,8 @@
         "serie": "L'Ultime Brasier",
         "tome": "Tome 1 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtre, Exécutions, Esclavage, Oppression systémique, Classisme, Torture, Mutilation corporelle, Maltraitance infantile, Abus émotionnel, Dépendance / Drogue, Consommation d'alcool, Deuil, Traumatisme"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4888,7 +4913,8 @@
         "serie": "L'Ultime Brasier",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Meurtre, Torture, Mutilation corporelle, Automutilation, Pensées suicidaires, Dépendance / Drogue et sevrage, Dépression, Anxiété, Esclavage, Oppression systémique, Maltraitance infantile, Violence conjugale, Enlèvement, Empoisonnement, Fausse couche, Mort en couches (évocations), Deuil"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4932,7 +4958,8 @@
         "serie": "L'Ultime Brasier",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Sang / Gore, Body horror / Mutilation, Génocide, Secte, Oppression systémique, Esclavage, Maltraitance infantile, Enlèvement, Empoisonnement, Dépendance / Drogue et sevrage, Grossophobie"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -4969,7 +4996,8 @@
         "serie": "Les Oiselles de Nuit",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Misogynie, Oppression systémique, Extrémisme et persécution religieuse, Violence, Meurtre, Mort, Torture (évocations), Mariage arrangé / forcé, Coercition"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5008,7 +5036,8 @@
         "serie": "Les Oiselles de Nuit",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": ""
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5051,7 +5080,8 @@
         "serie": "Les Sept Saints sans visage",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtres rituels, Cadavres, Décapitation, Empoisonnement, Guerre, Traumatisme / TSPT, Deuil familial, Dissociation, Pensées suicidaires, Paranoïa, Torture, Abus physique, Aiguilles, Alcoolisme, Oppression religieuse, Classisme"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5094,7 +5124,8 @@
         "serie": "Les Sept Saints sans visage",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence graphique, Sang / Gore, Fusillade, Empoisonnement, Décapitation, Body horror, Guerre, Détresse psychologique, Pensées intrusives, Deuil, Emprisonnement, Oppression"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5140,7 +5171,8 @@
         "serie": "Un passé englouti",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Agression sexuelle (évocations / souvenirs), Harcèlement sexuel, Comportement prédateur, Misogynie, Sexisme, Blâme de la victime, Traumatisme / TSPT, Anxiété, Crises de panique, Dépression, Hallucinations, Noyade / Tentative de noyade, Sang, Torture (évocations), Maltraitance et négligence infantile, Abus émotionnel parental, Deuil parental, Alcoolisme, Mort animale (évocations), Xénophobie"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5184,7 +5216,8 @@
         "serie": "Un passé englouti",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Dépression sévère, Tentative de suicide, Pensées suicidaires, Agression sexuelle, Harcèlement sexuel, Maltraitance infantile (évocations), Inceste père-fille (évocations), Blâme de la victime, Toxicomanie, Tentative d'overdose, Alcoolisme, Violence physique, Xénophobie, Oppression systémique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5225,7 +5258,8 @@
         "serie": "De thé et de sang",
         "tome": "Tome 1 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Sang / Vampirisme, Meurtre, Deuil familial, Colonisation / Impérialisme, Oppression systémique, Racisme, Enlèvement, Trafic humain, Incendie criminel, Empoisonnement / Droguage"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5266,7 +5300,8 @@
         "serie": "De thé et de sang",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Meurtre, Sang / Gore, Vampirisme, Mort, Deuil, Colonisation / Impérialisme, Oppression systémique, Incendie criminel"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5306,7 +5341,8 @@
         "serie": "Les Chroniques de Castellane",
         "tome": "Tome 1 (Série en cours)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang, Meurtre, Massacres, Prostitution / Maisons closes, Maladie, Contenu médical, Consommation de drogue et d'alcool, Classisme, Oppression et ségrégation"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5346,7 +5382,8 @@
         "serie": "Les Chroniques de Castellane",
         "tome": "Tome 2 (Série en cours)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang, Meurtre, Massacres, Cruauté et mort animale, Violence sexuelle (évocations), Harcèlement, Relations toxiques, Maladie grave, Déclin cognitif, Blessures par le feu, Classisme, Manipulation psychologique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5388,7 +5425,8 @@
         "serie": "Les Dieux déchus",
         "tome": "Tome 1 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Guerre, Torture, Incendie criminel, Brûlures, Amputation, Douleur chronique, Body horror (léger), Mort animale, Deuil familial, Persécution religieuse, Troubles alimentaires (évocations)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5429,7 +5467,8 @@
         "serie": "Les Dieux déchus",
         "tome": "Tome 2 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Meurtre, Mort, Mort d'enfant (évocations), Deuil, Incendie criminel, Brûlures, Body horror (léger), Torture / Mutilation (évocations), Xénophobie, Validisme, Coercition, Violences policières, Émeutes, Captivité"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5470,7 +5509,8 @@
         "serie": "Les Dieux déchus",
         "tome": "Tome 3 (Trilogie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Guerre, Morts majeures, Deuil, Traumatisme, Mort animale, Fanatisme religieux, Manipulation psychologique"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5515,7 +5555,8 @@
         "serie": "Ce royaume tissé",
         "tome": "Tome 1 (Série en cours)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Tentative de suicide, Automutilation, Violence, Tentatives d'assassinat, Sang, Brûlures / Cicatrices, Deuil familial, Abus physique, Servitude, Racisme / Xénophobie"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5561,7 +5602,8 @@
         "serie": "Ce royaume tissé",
         "tome": "Tome 2 (Série en cours)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Combats, Sang, Blessures graves, Mort, Captivité / Enlèvement, Torture, Pensées suicidaires (évocations), Deuil familial, Contact physique non consenti"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5607,7 +5649,8 @@
         "serie": "Ce royaume tissé",
         "tome": "Tome 3 (Série en cours)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Meurtre, Sang, Tentatives d'assassinat, Empoisonnement, Torture magique (évocations), Mutilation / Défiguration, Abus émotionnel et physique (allusions)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5649,7 +5692,8 @@
         "serie": "Roman indépendant",
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Meurtre, Mort, Sang, Blessures, Deuil familial, Enlèvement, Séquestration / Emprisonnement, Cauchemars"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5694,7 +5738,8 @@
         "serie": "Les Princes des péchés",
         "tome": "Tome 1 (Série en cours)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Sang, Blessures, Meurtre, Enlèvement, Automutilation (mineure, sang), Menace et tentative d'agression sexuelle, Deuil familial, Abandon, Chantage, Infertilité (évocations)"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5739,7 +5784,8 @@
         "serie": "Les Princes des péchés",
         "tome": "Tome 2 (Série en cours)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Sang / Gore, Automutilation (mineure, sang), Consommation et abus d'alcool, Deuil paternel, Manipulation de la mémoire / Perte d'autonomie"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5784,7 +5830,8 @@
         "serie": "Une lumière sans pitié",
         "tome": "Tome 1 (Série)",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Automutilation (magie de sang), Violence, Sang / Gore, Mort, Amputation, Maltraitance infantile (évocations), Traumatisme familial, Torture et imagerie religieuse (crucifixion), Body horror, Deuil"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5829,7 +5876,8 @@
         "serie": "Les Liens d'Erisocia",
         "tome": "Tome 1 (Série)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Misogynie, Sexisme, Harcèlement sexuel, Agression sexuelle, Violence physique, Stérilisation forcée (tentative), Violence graphique, Menace d'exécution publique, Torture politique, Mort, Deuil, Perte d'un enfant, Violence domestique, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5871,7 +5919,8 @@
         "serie": "Roman indépendant",
         "tome": "One-shot",
         "langue": "Français",
-        "publicCible": "Young Adult"
+        "publicCible": "Young Adult",
+        "avertissements": "Mort animale, Sang / Gore, Mort, Deuil parental (hors champ), Validisme intériorisé, Douleur chronique / Handicap, Enlèvement / Captivité, Violence, Contenu sexuel"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -5911,7 +5960,8 @@
         "serie": "Les Racines du Chaos",
         "tome": "Tome 0.5 (Préquel)",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Séquestration / Emprisonnement, Torture, Mort, Deuil parental, Violence, Sang / Gore, Guerre, Deuil"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,

@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "misAJourLe": "2026-12-18",
+  "misAJourLe": "2026-12-19",
   "taxonomie": {
     "genres": [
       "High Fantasy",
@@ -21842,13 +21842,13 @@
         "serie": "Underworld Gods",
         "tome": "Tome 2"
       },
+      "serie": "Underworld Gods",
+      "tome": 2,
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne",
-      "serie": "Underworld Gods",
-      "tome": 2
+      "motifReliure": "couronne"
     },
     {
       "id": "le-sceptre-de-smertya",
@@ -64545,11 +64545,6 @@
         "Fantômes & Esprits"
       ],
       "spicy": 2,
-      "serie": "The Grimm Brotherhood",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "The Grimm Brotherhood",
         "tome": "1",
@@ -64557,7 +64552,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Sang / Gore, Meurtre, Deuil, Traumatisme / Santé mentale, Langage vulgaire"
-      }
+      },
+      "serie": "The Grimm Brotherhood",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "the-grimm-brotherhood-tome-2-faucheurs-et-rendez-vous-manques",
@@ -64588,11 +64590,6 @@
         "Fantômes & Esprits"
       ],
       "spicy": 2,
-      "serie": "The Grimm Brotherhood",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "The Grimm Brotherhood",
         "tome": "2",
@@ -64600,7 +64597,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Sang / Gore, Meurtre, Deuil, Traumatisme / Santé mentale, Langage vulgaire"
-      }
+      },
+      "serie": "The Grimm Brotherhood",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "the-grimm-brotherhood-tome-3-monstres-et-rendez-vous-foireux",
@@ -64630,11 +64634,6 @@
         "Fantômes & Esprits"
       ],
       "spicy": 2,
-      "serie": "The Grimm Brotherhood",
-      "tome": 3,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "The Grimm Brotherhood",
         "tome": "3",
@@ -64642,7 +64641,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Sang / Gore, Meurtre, Deuil, Guerre, Langage vulgaire"
-      }
+      },
+      "serie": "The Grimm Brotherhood",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "soana",
@@ -64668,15 +64674,17 @@
         "Démons & Anges"
       ],
       "spicy": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Meurtre, Féminicide, Violence, Possession démoniaque"
-      }
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "striginae",
@@ -64701,16 +64709,18 @@
       "geographie": [],
       "creatures": [],
       "spicy": 1,
-      "univers": "Nethoria",
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "couronne",
       "infosComplementaires": {
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Esclavage / Trafic d'êtres humains, Violence, Meurtre, Manipulation politique"
-      }
+      },
+      "univers": "Nethoria",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
     },
     {
       "id": "la-harde-maudite",
@@ -64739,15 +64749,17 @@
         "Loups-garous"
       ],
       "spicy": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Meurtre, Violence"
-      }
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "solus-leo",
@@ -64773,16 +64785,18 @@
       "geographie": [],
       "creatures": [],
       "spicy": 1,
-      "univers": "Nethoria",
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "couronne",
       "infosComplementaires": {
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Deuil, Traumatisme, Violence, Trahison politique"
-      }
+      },
+      "univers": "Nethoria",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
     },
     {
       "id": "les-passages-interdits-tome-1-entre-ciel-et-mers",
@@ -64812,18 +64826,20 @@
         "Monstres"
       ],
       "spicy": 1,
-      "serie": "Les Passages interdits",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "astrolabe",
       "infosComplementaires": {
         "serie": "Les Passages interdits",
         "tome": "1",
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte"
-      }
+      },
+      "serie": "Les Passages interdits",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
     },
     {
       "id": "nos-ames-damnees",
@@ -64851,15 +64867,17 @@
         "Démons & Anges"
       ],
       "spicy": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "lanterne",
       "infosComplementaires": {
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Santé mentale / Dépression, Violence"
-      }
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
     },
     {
       "id": "sucre-et-sorcellerie",
@@ -64891,15 +64909,17 @@
         "Monstres"
       ],
       "spicy": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "grimoire",
       "infosComplementaires": {
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Malédiction mortelle, Pensées suicidaires / Souhait de mort"
-      }
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
     },
     {
       "id": "le-livre-des-terres-bannies-tome-1-malice",
@@ -64933,12 +64953,6 @@
         "Dragons"
       ],
       "spicy": 0,
-      "serie": "Le Livre des Terres Bannies",
-      "tome": 1,
-      "univers": "Les Terres Bannies",
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Le Livre des Terres Bannies",
         "tome": "1",
@@ -64946,7 +64960,15 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence graphique, Sang / Gore, Guerre, Meurtre, Deuil, Torture, Souffrance / Mort animale, Mentions d'agression sexuelle (hors champ)"
-      }
+      },
+      "serie": "Le Livre des Terres Bannies",
+      "tome": 1,
+      "univers": "Les Terres Bannies",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "le-livre-des-terres-bannies-tome-2-bravoure",
@@ -64980,12 +65002,6 @@
         "Dragons"
       ],
       "spicy": 0,
-      "serie": "Le Livre des Terres Bannies",
-      "tome": 2,
-      "univers": "Les Terres Bannies",
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Le Livre des Terres Bannies",
         "tome": "2",
@@ -64993,7 +65009,15 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence graphique, Sang / Gore, Guerre, Esclavage / Combats d'arène, Torture, Captivité, Deuil, Souffrance / Mort animale, Mentions d'agression sexuelle (hors champ)"
-      }
+      },
+      "serie": "Le Livre des Terres Bannies",
+      "tome": 2,
+      "univers": "Les Terres Bannies",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "le-livre-des-terres-bannies-tome-3-ruine",
@@ -65027,12 +65051,6 @@
         "Dragons"
       ],
       "spicy": 0,
-      "serie": "Le Livre des Terres Bannies",
-      "tome": 3,
-      "univers": "Les Terres Bannies",
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Le Livre des Terres Bannies",
         "tome": "3",
@@ -65040,7 +65058,15 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence graphique, Sang / Gore, Guerre, Torture, Esclavage, Deuil, Souffrance / Mort animale, Mentions d'agression sexuelle (hors champ)"
-      }
+      },
+      "serie": "Le Livre des Terres Bannies",
+      "tome": 3,
+      "univers": "Les Terres Bannies",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "le-livre-des-terres-bannies-tome-4-fureur",
@@ -65074,12 +65100,6 @@
         "Dragons"
       ],
       "spicy": 0,
-      "serie": "Le Livre des Terres Bannies",
-      "tome": 4,
-      "univers": "Les Terres Bannies",
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Le Livre des Terres Bannies",
         "tome": "4",
@@ -65087,7 +65107,15 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence graphique, Sang / Gore, Guerre, Captivité, Torture, Deuil, Souffrance / Mort animale, Mentions d'agression sexuelle (hors champ)"
-      }
+      },
+      "serie": "Le Livre des Terres Bannies",
+      "tome": 4,
+      "univers": "Les Terres Bannies",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "three-dark-crowns-tome-1-three-dark-crowns",
@@ -65114,11 +65142,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 0,
-      "serie": "Three Dark Crowns",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "couronne",
       "infosComplementaires": {
         "serie": "Three Dark Crowns",
         "tome": "1",
@@ -65126,7 +65149,14 @@
         "langue": "Français",
         "publicCible": "Young Adult",
         "avertissements": "Violence, Sang, Empoisonnement, Abus émotionnel et physique, Meurtre, Souffrance / Attaque animale, Deuil"
-      }
+      },
+      "serie": "Three Dark Crowns",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
     },
     {
       "id": "three-dark-crowns-tome-2-one-dark-throne",
@@ -65153,11 +65183,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 0,
-      "serie": "Three Dark Crowns",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "couronne",
       "infosComplementaires": {
         "serie": "Three Dark Crowns",
         "tome": "2",
@@ -65165,7 +65190,14 @@
         "langue": "Français",
         "publicCible": "Young Adult",
         "avertissements": "Violence, Sang / Gore, Empoisonnement, Meurtre, Trahison, Abus émotionnel, Deuil, Souffrance animale"
-      }
+      },
+      "serie": "Three Dark Crowns",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
     },
     {
       "id": "three-dark-crowns-tome-3-two-dark-reigns",
@@ -65193,11 +65225,6 @@
         "Fantômes & Esprits"
       ],
       "spicy": 0,
-      "serie": "Three Dark Crowns",
-      "tome": 3,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "couronne",
       "infosComplementaires": {
         "serie": "Three Dark Crowns",
         "tome": "3",
@@ -65205,7 +65232,14 @@
         "langue": "Français",
         "publicCible": "Young Adult",
         "avertissements": "Violence, Sang, Empoisonnement, Meurtre, Guerre / Rébellion, Santé mentale / Folie, Deuil"
-      }
+      },
+      "serie": "Three Dark Crowns",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
     },
     {
       "id": "three-dark-crowns-tome-4-five-dark-fates",
@@ -65233,11 +65267,6 @@
         "Fantômes & Esprits"
       ],
       "spicy": 0,
-      "serie": "Three Dark Crowns",
-      "tome": 4,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "couronne",
       "infosComplementaires": {
         "serie": "Three Dark Crowns",
         "tome": "4",
@@ -65245,7 +65274,14 @@
         "langue": "Français",
         "publicCible": "Young Adult",
         "avertissements": "Violence, Sang / Gore, Empoisonnement, Guerre, Meurtre, Deuil, Santé mentale / Folie"
-      }
+      },
+      "serie": "Three Dark Crowns",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
     },
     {
       "id": "la-confrerie-du-sang-tome-3-la-fureur-des-dieux",
@@ -65278,11 +65314,6 @@
         "Monstres"
       ],
       "spicy": 0,
-      "serie": "La Confrérie du sang",
-      "tome": 3,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "La Confrérie du sang",
         "tome": "3",
@@ -65290,7 +65321,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence graphique, Sang / Gore, Guerre, Horreur corporelle (body horror), Esclavage / Captivité, Enlèvement d'enfant, Deuil, Souffrance / Mort animale, Brèves mentions d'agression sexuelle"
-      }
+      },
+      "serie": "La Confrérie du sang",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "le-geomancien-tome-1-dans-l-ombre-de-la-reine-louve",
@@ -65318,11 +65356,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 0,
-      "serie": "Le Géomancien",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "astrolabe",
       "infosComplementaires": {
         "serie": "Le Géomancien",
         "tome": "1",
@@ -65330,7 +65363,14 @@
         "langue": "Français",
         "publicCible": "Young Adult",
         "avertissements": "Enlèvement, Catastrophes naturelles, Deuil, Oppression / Guerre"
-      }
+      },
+      "serie": "Le Géomancien",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
     },
     {
       "id": "le-geomancien-tome-2-le-blizzard-et-l-epervier",
@@ -65358,11 +65398,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 0,
-      "serie": "Le Géomancien",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "astrolabe",
       "infosComplementaires": {
         "serie": "Le Géomancien",
         "tome": "2",
@@ -65370,7 +65405,14 @@
         "langue": "Français",
         "publicCible": "Young Adult",
         "avertissements": "Catastrophes naturelles, Guerre, Danger / Survie"
-      }
+      },
+      "serie": "Le Géomancien",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
     },
     {
       "id": "le-geomancien-tome-3-le-bateau-des-errantes",
@@ -65398,11 +65440,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 0,
-      "serie": "Le Géomancien",
-      "tome": 3,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "astrolabe",
       "infosComplementaires": {
         "serie": "Le Géomancien",
         "tome": "3",
@@ -65410,7 +65447,14 @@
         "langue": "Français",
         "publicCible": "Young Adult",
         "avertissements": "Catastrophes naturelles, Guerre, Danger en mer"
-      }
+      },
+      "serie": "Le Géomancien",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
     },
     {
       "id": "nettle",
@@ -65440,16 +65484,18 @@
         "Faes & Fées"
       ],
       "spicy": 0,
-      "univers": "Faery Realms",
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "fleur",
       "infosComplementaires": {
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Young Adult",
         "avertissements": "Maladie grave d'un proche, Manipulation, Captivité"
-      }
+      },
+      "univers": "Faery Realms",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
     },
     {
       "id": "ilsette",
@@ -65478,16 +65524,18 @@
         "Faes & Fées"
       ],
       "spicy": 0,
-      "univers": "Faery Realms",
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "fleur",
       "infosComplementaires": {
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Young Adult",
         "avertissements": "Captivité, Deuil, Abus de pouvoir / Manipulation"
-      }
+      },
+      "univers": "Faery Realms",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "fleur"
     },
     {
       "id": "moorna-fille-de-sangs-meles",
@@ -65515,11 +65563,6 @@
         "Démons & Anges"
       ],
       "spicy": 2,
-      "serie": "Moorna",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "couronne",
       "infosComplementaires": {
         "serie": "Moorna",
         "tome": "1",
@@ -65527,7 +65570,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Rituels sanglants et sacrifices, Discrimination / Racisme, Travail du sexe, Abus émotionnel / Manipulation"
-      }
+      },
+      "serie": "Moorna",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
     },
     {
       "id": "le-cri-des-profondeurs-tome-2-la-melopee-des-abysses",
@@ -65558,11 +65608,6 @@
         "Dieux & Créatures mythiques"
       ],
       "spicy": 2,
-      "serie": "Le Cri des profondeurs",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "astrolabe",
       "infosComplementaires": {
         "serie": "Le Cri des profondeurs",
         "tome": "2",
@@ -65570,7 +65615,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence graphique / Gore, Sang, Rituels de sang et sacrifices, Horreur corporelle (body horror), Guerre, Meurtre, Traumatisme religieux, Scènes sexuelles explicites"
-      }
+      },
+      "serie": "Le Cri des profondeurs",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
     },
     {
       "id": "l-empire-du-loup-tome-1-l-eveil-de-l-esprit",
@@ -65602,11 +65654,6 @@
         "Fantômes & Esprits"
       ],
       "spicy": 2,
-      "serie": "L'Empire du loup",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "L'Empire du loup",
         "tome": "1",
@@ -65614,14 +65661,21 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence graphique, Torture, Meurtre, Viol / Violences sexuelles, Oppression, Scènes sexuelles explicites"
-      }
+      },
+      "serie": "L'Empire du loup",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "l-empire-du-loup-tome-2-la-toile-du-temps",
       "titre": "L'Empire du loup, tome 2 : La Toile du temps",
       "auteur": "Lisa Barthelet",
       "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9e/92/25/9e92254b-db16-e563-4cf6-8e3d84cbe0e3/cover.jpg/600x600bb.jpg",
-      "resume": "",
+      "resume": "Tapis dans l’ombre de la rébellion, l’heure est venue d’agir pour Kieran et les siens… et de forger des alliances capables de renverser le cours du destin.\n\nSur leur route, les rencontres les plus inattendues pourront bien s’avérer décisives, car l’affrontement avec Darshan approche, implacable. Prêt à tout pour capturer la future Reine des Élémentaires, il ne reculera devant rien, pas même le sacrifice de son propre peuple.\n\nAlors que chaque camp avance ses pions, le sort de toutes les espèces vacille. Et quand une révélation bouleversante frappe Kieran et Astéria, un Dieu longtemps resté silencieux choisit enfin de se manifester.\n\nSera-t-il celui qui les mènera à la victoire ou qui précipitera leur chute ?\n\nUne guerre se profile à l’horizon, dans les profondeurs du monde des morts, un Éternel s’éveille…",
       "editeur": "Elixyria",
       "dateAjout": "2026-12-19",
       "genrePrincipal": "Urban Fantasy",
@@ -65646,19 +65700,21 @@
         "Fantômes & Esprits"
       ],
       "spicy": 2,
-      "serie": "L'Empire du loup",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "L'Empire du loup",
-        "tome": "2",
+        "tome": "Tome 2",
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence graphique, Torture, Meurtre, Viol / Violences sexuelles, Scènes sexuelles explicites"
-      }
+      },
+      "serie": "L'Empire du loup",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "l-empire-du-loup-tome-3-la-voix-du-neant",
@@ -65689,11 +65745,6 @@
         "Fantômes & Esprits"
       ],
       "spicy": 2,
-      "serie": "L'Empire du loup",
-      "tome": 3,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "L'Empire du loup",
         "tome": "3",
@@ -65701,7 +65752,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence graphique, Enlèvement / Captivité, Torture, Meurtre, Viol / Violences sexuelles, Scènes sexuelles explicites"
-      }
+      },
+      "serie": "L'Empire du loup",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "les-soeurs-solstice-tome-3-le-printemps-de-la-perdition",
@@ -65731,11 +65789,6 @@
         "Fantômes & Esprits"
       ],
       "spicy": 2,
-      "serie": "Les Sœurs Solstice",
-      "tome": 3,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "grimoire",
       "infosComplementaires": {
         "serie": "Les Sœurs Solstice",
         "tome": "Tome 3",
@@ -65743,7 +65796,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence graphique, Meurtre, Empoisonnement, Guerre, Sacrifices rituels, Traumatisme / Santé mentale, Contenu sexuel explicite"
-      }
+      },
+      "serie": "Les Sœurs Solstice",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
     },
     {
       "id": "les-soeurs-solstice-tome-4-l-ete-du-sacrifice",
@@ -65772,11 +65832,6 @@
         "Dieux & Créatures mythiques"
       ],
       "spicy": 2,
-      "serie": "Les Sœurs Solstice",
-      "tome": 4,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "grimoire",
       "infosComplementaires": {
         "serie": "Les Sœurs Solstice",
         "tome": "Tome 4",
@@ -65784,7 +65839,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence graphique, Meurtre, Guerre, Sacrifices rituels, Abus, Traumatisme / Santé mentale, Contenu sexuel explicite"
-      }
+      },
+      "serie": "Les Sœurs Solstice",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
     },
     {
       "id": "raven-romero-tome-1-la-derniere-valkyrie",
@@ -65811,11 +65873,6 @@
         "Dieux & Créatures mythiques"
       ],
       "spicy": 1,
-      "serie": "Raven Romero",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Raven Romero",
         "tome": "1",
@@ -65823,7 +65880,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Addictions (alcool, drogue), Violence, Meurtre, Traumatisme, Contenu sexuel"
-      }
+      },
+      "serie": "Raven Romero",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "raven-romero-tome-2-la-lame-des-ames",
@@ -65851,11 +65915,6 @@
         "Dieux & Créatures mythiques"
       ],
       "spicy": 1,
-      "serie": "Raven Romero",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Raven Romero",
         "tome": "2",
@@ -65863,7 +65922,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Addictions / Trafic de drogue, Violence, Meurtre, Traumatisme"
-      }
+      },
+      "serie": "Raven Romero",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "raven-romero-tome-3-le-soulevement-des-valkyries",
@@ -65891,11 +65957,6 @@
         "Dieux & Créatures mythiques"
       ],
       "spicy": 1,
-      "serie": "Raven Romero",
-      "tome": 3,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Raven Romero",
         "tome": "3",
@@ -65903,14 +65964,21 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Enlèvement / Captivité, Guerre, Violence, Meurtre"
-      }
+      },
+      "serie": "Raven Romero",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "la-saison-des-enchantements",
       "titre": "La Saison des enchantements",
       "auteur": "Collectif (direction : Guimause Terrier)",
-      "couverture": "",
-      "resume": "",
+      "couverture": "https://cdn1.booknode.com/book_cover/5820/full/la-saison-des-enchantements-5819601.jpg",
+      "resume": "L’automne.\n\nLe crépuscule de l’année.\n\nUne mystérieuse traversée entre le jour de l’été et la nuit de l’hiver. La nature s’y transforme; assoupie, elle arbore sa chevelure flamboyante comme dernier coup d’éclat, nous rappelant le chemin vers nos foyers, là où l’invisible y devient alors visible pour qui lui ouvre sa porte. Les saveurs de tarte à la citrouille nourrissent nos souvenirs d’enfance les plus enfouis. Chaque tintement de cuillère à thé laisse dans son sillage une mélodie ensorcelante. Au coin du feu qui crépite dans nos cheminées, les ombres se dandinent et murmurent des secrets. Les vieux livres et grimoires se dépoussièrent et ouvrent leurs pages à notre imagination.\n\nEt à la vôtre.",
       "editeur": "Éditions du Chat Noir",
       "dateAjout": "2026-12-19",
       "genrePrincipal": "Cozy Fantasy",
@@ -65929,14 +65997,16 @@
         "Fantômes & Esprits"
       ],
       "spicy": 0,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "grimoire",
       "infosComplementaires": {
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte"
-      }
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
     },
     {
       "id": "le-chant-du-dragon-tome-1-la-symphonie-des-cendres",
@@ -65967,11 +66037,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 1,
-      "serie": "Le Chant du dragon",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "dragon",
       "infosComplementaires": {
         "serie": "Le Chant du dragon",
         "tome": "1",
@@ -65979,7 +66044,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Danger mortel, Complots politiques"
-      }
+      },
+      "serie": "Le Chant du dragon",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
     },
     {
       "id": "le-chant-du-dragon-tome-2-la-melodie-des-flammes",
@@ -66011,11 +66083,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 1,
-      "serie": "Le Chant du dragon",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "dragon",
       "infosComplementaires": {
         "serie": "Le Chant du dragon",
         "tome": "2",
@@ -66023,7 +66090,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Trahison, Danger mortel, Complots politiques"
-      }
+      },
+      "serie": "Le Chant du dragon",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
     },
     {
       "id": "le-chant-du-dragon-tome-3-l-harmonie-des-braises",
@@ -66054,11 +66128,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 1,
-      "serie": "Le Chant du dragon",
-      "tome": 3,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "dragon",
       "infosComplementaires": {
         "serie": "Le Chant du dragon",
         "tome": "3",
@@ -66066,7 +66135,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Guerre, Famine, Mariage forcé, Violence"
-      }
+      },
+      "serie": "Le Chant du dragon",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
     },
     {
       "id": "une-terre-de-glace-et-de-magie",
@@ -66098,12 +66174,6 @@
         "Faes & Fées"
       ],
       "spicy": 1,
-      "serie": "Une terre",
-      "tome": 1,
-      "univers": "Brumes",
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "couronne",
       "infosComplementaires": {
         "serie": "Une terre",
         "tome": "1",
@@ -66111,7 +66181,15 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Captivité, Violence, Tyrannie / Abus parental, Mariage forcé"
-      }
+      },
+      "serie": "Une terre",
+      "tome": 1,
+      "univers": "Brumes",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
     },
     {
       "id": "une-terre-d-ombres-et-de-revolte",
@@ -66141,12 +66219,6 @@
         "Faes & Fées"
       ],
       "spicy": 1,
-      "serie": "Une terre",
-      "tome": 2,
-      "univers": "Brumes",
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "couronne",
       "infosComplementaires": {
         "serie": "Une terre",
         "tome": "2",
@@ -66154,7 +66226,15 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Tyrannie, Trahison, Captivité, Guerre / Rébellion"
-      }
+      },
+      "serie": "Une terre",
+      "tome": 2,
+      "univers": "Brumes",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
     },
     {
       "id": "lorelei-clay-tome-1-disparition-et-necromancie",
@@ -66184,11 +66264,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 1,
-      "serie": "Lorelei Clay",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "serie": "Lorelei Clay",
         "tome": "1",
@@ -66196,7 +66271,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Disparition, Violence, Meurtre"
-      }
+      },
+      "serie": "Lorelei Clay",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "lorelei-clay-tome-2-nuit-et-necromancie",
@@ -66226,11 +66308,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 1,
-      "serie": "Lorelei Clay",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "serie": "Lorelei Clay",
         "tome": "2",
@@ -66238,7 +66315,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Danger surnaturel"
-      }
+      },
+      "serie": "Lorelei Clay",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "lorelei-clay-tome-3-necromancie-mortelle",
@@ -66268,11 +66352,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 1,
-      "serie": "Lorelei Clay",
-      "tome": 3,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "serie": "Lorelei Clay",
         "tome": "3",
@@ -66280,7 +66359,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Meurtre"
-      }
+      },
+      "serie": "Lorelei Clay",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "lorelei-clay-tome-4-faux-semblants-et-necromancie",
@@ -66310,11 +66396,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 1,
-      "serie": "Lorelei Clay",
-      "tome": 4,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "serie": "Lorelei Clay",
         "tome": "4",
@@ -66322,7 +66403,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Attaques surnaturelles"
-      }
+      },
+      "serie": "Lorelei Clay",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "lorelei-clay-tome-5-passe-et-necromancie",
@@ -66352,11 +66440,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 1,
-      "serie": "Lorelei Clay",
-      "tome": 5,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "serie": "Lorelei Clay",
         "tome": "5",
@@ -66364,7 +66447,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Traumatisme passé"
-      }
+      },
+      "serie": "Lorelei Clay",
+      "tome": 5,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "mythos-academy-tome-1-le-souffle-du-givre",
@@ -66393,11 +66483,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 0,
-      "serie": "Mythos Academy",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Mythos Academy",
         "tome": "1",
@@ -66405,7 +66490,14 @@
         "langue": "Français",
         "publicCible": "Young Adult",
         "avertissements": "Meurtre, Violence, Deuil, Harcèlement scolaire, Mention d'abus familial"
-      }
+      },
+      "serie": "Mythos Academy",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "mythos-academy-tome-2-le-baiser-du-givre",
@@ -66435,11 +66527,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 0,
-      "serie": "Mythos Academy",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Mythos Academy",
         "tome": "2",
@@ -66447,7 +66534,14 @@
         "langue": "Français",
         "publicCible": "Young Adult",
         "avertissements": "Violence, Tentative de meurtre, Deuil"
-      }
+      },
+      "serie": "Mythos Academy",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "mythos-academy-tome-3-la-noirceur-du-givre",
@@ -66476,11 +66570,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 0,
-      "serie": "Mythos Academy",
-      "tome": 3,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Mythos Academy",
         "tome": "3",
@@ -66488,7 +66577,14 @@
         "langue": "Français",
         "publicCible": "Young Adult",
         "avertissements": "Violence, Meurtre, Deuil"
-      }
+      },
+      "serie": "Mythos Academy",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "mythos-academy-tome-4-l-etreinte-du-givre",
@@ -66517,11 +66613,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 0,
-      "serie": "Mythos Academy",
-      "tome": 4,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Mythos Academy",
         "tome": "4",
@@ -66529,7 +66620,14 @@
         "langue": "Français",
         "publicCible": "Young Adult",
         "avertissements": "Violence, Trahison, Fausse accusation"
-      }
+      },
+      "serie": "Mythos Academy",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "mythos-academy-tome-5-le-givre-de-minuit",
@@ -66558,11 +66656,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 0,
-      "serie": "Mythos Academy",
-      "tome": 5,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Mythos Academy",
         "tome": "5",
@@ -66570,7 +66663,14 @@
         "langue": "Français",
         "publicCible": "Young Adult",
         "avertissements": "Empoisonnement, Violence, Danger mortel"
-      }
+      },
+      "serie": "Mythos Academy",
+      "tome": 5,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "mythos-academy-tome-6-la-fin-du-givre",
@@ -66599,11 +66699,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 0,
-      "serie": "Mythos Academy",
-      "tome": 6,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Mythos Academy",
         "tome": "6",
@@ -66611,7 +66706,14 @@
         "langue": "Français",
         "publicCible": "Young Adult",
         "avertissements": "Guerre, Violence, Meurtre, Deuil"
-      }
+      },
+      "serie": "Mythos Academy",
+      "tome": 6,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "chaomancie-tome-1-chaos-et-prejuges",
@@ -66637,11 +66739,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 1,
-      "serie": "Chaomancie",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "serie": "Chaomancie",
         "tome": "1",
@@ -66649,7 +66746,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Exil, Langage vulgaire"
-      }
+      },
+      "serie": "Chaomancie",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "chaomancie-tome-2-chaos-et-insurrection",
@@ -66675,11 +66779,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 1,
-      "serie": "Chaomancie",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "serie": "Chaomancie",
         "tome": "2",
@@ -66687,7 +66786,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Trahison, Chasse à l'homme, Langage vulgaire"
-      }
+      },
+      "serie": "Chaomancie",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "funeste-etincelle-tome-1-l-ordre-des-sicares",
@@ -66716,11 +66822,6 @@
         "Monstres"
       ],
       "spicy": 1,
-      "serie": "Funeste Étincelle",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Funeste Étincelle",
         "tome": "1",
@@ -66728,7 +66829,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Épreuves mortelles, Violence, Assassinat, Privation de liberté, Oppression"
-      }
+      },
+      "serie": "Funeste Étincelle",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "funeste-etincelle-tome-2-secrets-de-rois",
@@ -66757,11 +66865,6 @@
         "Monstres"
       ],
       "spicy": 1,
-      "serie": "Funeste Étincelle",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Funeste Étincelle",
         "tome": "2",
@@ -66769,7 +66872,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Meurtre, Trahison, Complots politiques"
-      }
+      },
+      "serie": "Funeste Étincelle",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "funeste-etincelle-tome-3-le-souffle-de-la-lame",
@@ -66797,11 +66907,6 @@
         "Monstres"
       ],
       "spicy": 1,
-      "serie": "Funeste Étincelle",
-      "tome": 3,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Funeste Étincelle",
         "tome": "3",
@@ -66809,7 +66914,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Guerre, Esclavage / Asservissement, Violence, Meurtre"
-      }
+      },
+      "serie": "Funeste Étincelle",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "gods-and-chaos-tome-1-survivre",
@@ -66840,11 +66952,6 @@
         "Monstres"
       ],
       "spicy": 1,
-      "serie": "Gods & Chaos",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Gods & Chaos",
         "tome": "1",
@@ -66852,7 +66959,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Enlèvement / Captivité, Violence, Meurtre"
-      }
+      },
+      "serie": "Gods & Chaos",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "gods-and-chaos-tome-2-perir",
@@ -66882,11 +66996,6 @@
         "Monstres"
       ],
       "spicy": 1,
-      "serie": "Gods & Chaos",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "Gods & Chaos",
         "tome": "2",
@@ -66894,7 +67003,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Meurtre, Guerre / Survie, Trahison"
-      }
+      },
+      "serie": "Gods & Chaos",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "alyse-winters-tome-1-accusation-funeste",
@@ -66922,11 +67038,6 @@
         "Monstres"
       ],
       "spicy": 1,
-      "serie": "Alyse Winters",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "serie": "Alyse Winters",
         "tome": "1",
@@ -66934,7 +67045,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Meurtre, Violence, Fausse accusation"
-      }
+      },
+      "serie": "Alyse Winters",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "alyse-winters-tome-2-jeux-mortels",
@@ -66961,11 +67079,6 @@
         "Monstres"
       ],
       "spicy": 1,
-      "serie": "Alyse Winters",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "serie": "Alyse Winters",
         "tome": "2",
@@ -66973,7 +67086,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Jeux mortels, Violence, Danger de mort"
-      }
+      },
+      "serie": "Alyse Winters",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "21-lames-tome-1-le-faucheur",
@@ -67000,11 +67120,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 0,
-      "serie": "21 Lames",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "21 Lames",
         "tome": "1",
@@ -67012,7 +67127,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Épreuves mortelles, Attaques démoniaques"
-      }
+      },
+      "serie": "21 Lames",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "21-lames-tome-2-le-fou",
@@ -67039,11 +67161,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 0,
-      "serie": "21 Lames",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "21 Lames",
         "tome": "2",
@@ -67051,7 +67168,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Guerre, Trahison, Vengeance"
-      }
+      },
+      "serie": "21 Lames",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "witches-of-thornspell-tome-1-eveil",
@@ -67077,11 +67201,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 1,
-      "serie": "Witches of Thornspell",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "grimoire",
       "infosComplementaires": {
         "serie": "Witches of Thornspell",
         "tome": "1",
@@ -67089,7 +67208,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Guerre de clans, Manipulation"
-      }
+      },
+      "serie": "Witches of Thornspell",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
     },
     {
       "id": "witches-of-thornspell-tome-2-sacrifice",
@@ -67115,11 +67241,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 1,
-      "serie": "Witches of Thornspell",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "grimoire",
       "infosComplementaires": {
         "serie": "Witches of Thornspell",
         "tome": "2",
@@ -67127,7 +67248,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Trahison, Violence, Anxiété / Manipulation"
-      }
+      },
+      "serie": "Witches of Thornspell",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
     },
     {
       "id": "les-mages-enqueteurs-tome-2-la-necromancienne",
@@ -67153,11 +67281,6 @@
         "Démons & Anges"
       ],
       "spicy": 1,
-      "serie": "Les Mages enquêteurs",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "serie": "Les Mages enquêteurs",
         "tome": "2",
@@ -67165,7 +67288,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Deuil, Violence, Nécromancie"
-      }
+      },
+      "serie": "Les Mages enquêteurs",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "les-mages-enqueteurs-tome-3-les-demons",
@@ -67191,11 +67321,6 @@
         "Démons & Anges"
       ],
       "spicy": 1,
-      "serie": "Les Mages enquêteurs",
-      "tome": 3,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "serie": "Les Mages enquêteurs",
         "tome": "3",
@@ -67203,7 +67328,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Meurtre, Deuil, Violence, Conflits"
-      }
+      },
+      "serie": "Les Mages enquêteurs",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "rory-costas-tome-4-collision-course",
@@ -67228,11 +67360,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 1,
-      "serie": "Rory Costas",
-      "tome": 4,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "serie": "Rory Costas",
         "tome": "4",
@@ -67240,7 +67367,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Danger mortel, Magie noire / Malédictions"
-      }
+      },
+      "serie": "Rory Costas",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "rory-costas-tome-5-blind-spot",
@@ -67265,11 +67399,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 1,
-      "serie": "Rory Costas",
-      "tome": 5,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "serie": "Rory Costas",
         "tome": "5",
@@ -67277,7 +67406,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Vengeance / Traque, Danger mortel"
-      }
+      },
+      "serie": "Rory Costas",
+      "tome": 5,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "rory-costas-tome-6-terminal-drift",
@@ -67302,11 +67438,6 @@
         "Sorcières & Mages"
       ],
       "spicy": 1,
-      "serie": "Rory Costas",
-      "tome": 6,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "cle",
       "infosComplementaires": {
         "serie": "Rory Costas",
         "tome": "6",
@@ -67314,7 +67445,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Quasi-noyade, Malédictions, Menaces familiales"
-      }
+      },
+      "serie": "Rory Costas",
+      "tome": 6,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
     },
     {
       "id": "l-empire-de-la-nuit-tome-1-le-retour-du-prince",
@@ -67344,11 +67482,6 @@
         "Démons & Anges"
       ],
       "spicy": 1,
-      "serie": "L'Empire de la nuit",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "L'Empire de la nuit",
         "tome": "1",
@@ -67356,7 +67489,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Asservissement / Captivité, Violence, Meurtre"
-      }
+      },
+      "serie": "L'Empire de la nuit",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "l-empire-de-la-nuit-tome-2-la-tour-rouge",
@@ -67385,11 +67525,6 @@
         "Démons & Anges"
       ],
       "spicy": 1,
-      "serie": "L'Empire de la nuit",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "L'Empire de la nuit",
         "tome": "2",
@@ -67397,7 +67532,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Attaques de monstres"
-      }
+      },
+      "serie": "L'Empire de la nuit",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "l-empire-de-la-nuit-tome-3-le-roi-de-verre",
@@ -67426,11 +67568,6 @@
         "Démons & Anges"
       ],
       "spicy": 1,
-      "serie": "L'Empire de la nuit",
-      "tome": 3,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "motifReliure": "epee",
       "infosComplementaires": {
         "serie": "L'Empire de la nuit",
         "tome": "3",
@@ -67438,7 +67575,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Captivité, Fanatisme / Menace de bûcher, Violence, Guerre"
-      }
+      },
+      "serie": "L'Empire de la nuit",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
     },
     {
       "id": "mira-tome-1-de-silence-et-d-encre",
@@ -67464,11 +67608,6 @@
         "Monstres"
       ],
       "spicy": 1,
-      "serie": "Mira",
-      "tome": 1,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "grimoire",
       "infosComplementaires": {
         "serie": "Mira",
         "tome": "1",
@@ -67476,7 +67615,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Survie dans la rue, Violence, Oppression / Censure"
-      }
+      },
+      "serie": "Mira",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
     },
     {
       "id": "mira-tome-2-de-silence-et-d-ombre",
@@ -67502,11 +67648,6 @@
         "Monstres"
       ],
       "spicy": 1,
-      "serie": "Mira",
-      "tome": 2,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": true,
-      "motifReliure": "grimoire",
       "infosComplementaires": {
         "serie": "Mira",
         "tome": "2",
@@ -67514,7 +67655,14 @@
         "langue": "Français",
         "publicCible": "Adulte",
         "avertissements": "Violence, Traque, Perte d'âme / Ombres"
-      }
+      },
+      "serie": "Mira",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
     }
   ]
 }

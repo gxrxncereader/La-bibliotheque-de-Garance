@@ -60014,7 +60014,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782266335744"
+        "isbn": "9782266335744",
+        "avertissements": "Guerre, Violence graphique, Sang / Gore, Torture (physique et psychologique), Captivité / Enfermement, Deuil / Culpabilité du survivant, Traumatisme, Crises de panique, Scènes sexuelles explicites"
       },
       "serie": "Assoiffés",
       "tome": 5,
@@ -60066,7 +60067,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782266331630"
+        "isbn": "9782266331630",
+        "avertissements": "Guerre, Violence graphique, Sang / Gore, Torture (physique et psychologique), Captivité / Enfermement, Deuil / Culpabilité du survivant, Traumatisme, Crises de panique, Scènes sexuelles explicites"
       },
       "serie": "Assoiffés",
       "tome": 6,
@@ -60117,7 +60119,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782266336185"
+        "isbn": "9782266336185",
+        "avertissements": "Captivité / Enfermement, Violence, Sang, Torture psychologique, Isolement, Traumatisme, Crises de panique, Détresse psychologique, Scènes sexuelles explicites"
       },
       "serie": "Assoiffés",
       "tome": 7,
@@ -60168,7 +60171,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782266344357"
+        "isbn": "9782266344357",
+        "avertissements": "Captivité / Enfermement, Violence, Sang, Torture psychologique, Isolement, Traumatisme, Crises de panique, Détresse psychologique, Scènes sexuelles explicites"
       },
       "serie": "Assoiffés",
       "tome": 8,
@@ -60219,7 +60223,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782266347358"
+        "isbn": "9782266347358",
+        "avertissements": "Guerre, Violence graphique, Sang / Gore, Mort, Deuil, Traumatisme, Enlèvement / Captivité, Torture, Crises de panique, Scènes sexuelles explicites"
       },
       "serie": "Assoiffés",
       "tome": 9,
@@ -60270,7 +60275,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782266351812"
+        "isbn": "9782266351812",
+        "avertissements": "Guerre, Violence graphique, Sang / Gore, Mort, Deuil, Traumatisme, Enlèvement / Captivité, Torture, Crises de panique, Scènes sexuelles explicites"
       },
       "serie": "Assoiffés",
       "tome": 10,
@@ -60313,7 +60319,8 @@
         "tome": "1",
         "anneeParution": "2026",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence physique, Langage vulgaire, Contenu à caractère sexuel"
       },
       "serie": "La Brigade du Surnaturel",
       "tome": 1,
@@ -60349,7 +60356,8 @@
       "infosComplementaires": {
         "anneeParution": "2026",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Combats d'enfants, Discrimination"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -60385,7 +60393,8 @@
       "infosComplementaires": {
         "anneeParution": "2026",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Scènes sexuelles explicites, Torture graphique, Blessures, Cadavres, Mises à mort"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -60426,7 +60435,8 @@
         "tome": "2",
         "anneeParution": "2026",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Blessures, Mort, Sang"
       },
       "serie": "L'Empreinte du démon",
       "tome": 2,
@@ -60467,7 +60477,8 @@
         "tome": "1",
         "anneeParution": "2026",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Torture, Maltraitance d'enfants, Scènes sexuelles explicites, Blessures graves, Enfermement"
       },
       "serie": "Les Cicatrices d'Altic",
       "tome": 1,
@@ -60511,7 +60522,8 @@
         "tome": "2",
         "anneeParution": "2026",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violence physique, Langage vulgaire, Contenu à caractère sexuel, Proxénétisme, Mentions de violences sexuelles sur enfants"
       },
       "serie": "La Brigade du Surnaturel",
       "tome": 2,
@@ -60550,7 +60562,8 @@
         "tome": "1",
         "anneeParution": "2026",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Meurtre, Immolation, Torture, Alcoolisme, Maltraitance, Maladie mentale, Enlèvement, Sang"
       },
       "serie": "Asters",
       "tome": 1,
@@ -60594,7 +60607,8 @@
         "tome": "2",
         "anneeParution": "2023",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violences physiques et psychologiques, Horreur graphique, Mort, Deuil, Mentions d'abus sexuels et de viol (dont sur mineurs), Prostitution, Relations familiales toxiques"
       },
       "serie": "Le Porteur de mort",
       "tome": 2,
@@ -60638,7 +60652,8 @@
         "tome": "3",
         "anneeParution": "2023",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violences physiques et psychologiques, Horreur graphique, Mort, Deuil, Mentions d'abus sexuels et de viol, Relations familiales toxiques, Alcool / Drogues"
       },
       "serie": "Le Porteur de mort",
       "tome": 3,
@@ -60682,7 +60697,8 @@
         "tome": "4",
         "anneeParution": "2023",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violences physiques et psychologiques, Horreur graphique, Mort, Deuil, Mentions d'abus sexuels et de viol (dont viol collectif), Non-assistance à personne en danger, Alcool / Drogues"
       },
       "serie": "Le Porteur de mort",
       "tome": 4,
@@ -60726,7 +60742,8 @@
         "tome": "5",
         "anneeParution": "2023",
         "langue": "Français",
-        "publicCible": "Adulte"
+        "publicCible": "Adulte",
+        "avertissements": "Violences physiques et psychologiques, Horreur graphique, Mort, Deuil, Mentions d'abus sexuels, Alcool / Drogues, Relations familiales toxiques"
       },
       "serie": "Le Porteur de mort",
       "tome": 5,
@@ -60768,7 +60785,8 @@
         "anneeParution": "2003",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782072472480"
+        "isbn": "9782072472480",
+        "avertissements": "Guerre, Violence, Sang, Assassinats, Exécutions, Torture, Mort / Deuil, Menaces de violence sexuelle / Coercition, Mariage forcé, Grossesse non désirée, Suicide rituel (seppuku)"
       },
       "serie": "Le Clan des Otori",
       "tome": 2,
@@ -60809,7 +60827,8 @@
         "anneeParution": "2004",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782072472503"
+        "isbn": "9782072472503",
+        "avertissements": "Guerre, Violence, Sang, Assassinats, Exécutions, Torture, Mort / Deuil, Menaces de violence sexuelle / Coercition, Suicide rituel (seppuku)"
       },
       "serie": "Le Clan des Otori",
       "tome": 3,
@@ -60850,7 +60869,8 @@
         "anneeParution": "2006",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782072472527"
+        "isbn": "9782072472527",
+        "avertissements": "Guerre, Violence graphique, Sang / Gore, Assassinats, Exécutions / Décapitation, Torture, Mort / Deuil, Mariage forcé, Menaces d'agression sexuelle / Coercition, Suicide, Avortement / Grossesse non désirée, Souffrance / Mort animale"
       },
       "serie": "Le Clan des Otori",
       "tome": 4,
@@ -60891,7 +60911,8 @@
         "anneeParution": "2008",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782072409707"
+        "isbn": "9782072409707",
+        "avertissements": "Guerre, Violence graphique, Sang / Gore, Assassinats, Exécutions, Torture, Mort / Deuil, Mariage forcé, Menaces d'agression sexuelle / Coercition, Suicide rituel (seppuku), Souffrance / Mort animale"
       },
       "serie": "Le Clan des Otori",
       "tome": 5,

@@ -66730,6 +66730,833 @@
         "publicCible": "Adulte",
         "avertissements": "Violence, Trahison, Chasse à l'homme, Langage vulgaire"
       }
+    },
+    {
+      "id": "funeste-etincelle-tome-1-l-ordre-des-sicares",
+      "titre": "Funeste Étincelle, tome 1 : L'Ordre des Sicares",
+      "auteur": "Marine Gautier",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f2/ab/1b/f2ab1b27-b9f1-5fba-8f7c-ac516c1bc735/cover.jpg/600x600bb.jpg",
+      "resume": "La guerre entre les Hommes et les Scintils, ces êtres détenteurs de magie, a fait rage à Miliaflores, et depuis la victoire des Hommes, naître avec le gène funeste est une malédiction.\nQuand une paire d’ailes métamorphes apparait dans le dos de Hiems, la jeune femme est dévastée : elle est une porteuse de magie. Elle va devoir affronter le Jugement du sang, une épreuve mortelle que les têtes couronnées font passer aux Scintils pour s’assurer de pouvoir les contrôler. Taux de mortalité ? Proche de cent pour cent. Si elle réussit, elle va pouvoir survivre, du moins pendant un temps, en intégrant une sororité d’assassines à la solde des souverains. Le prix à payer est lourd : sa vie contre sa liberté.\nLes Sicares appartiennent aux Cours royales, et sont obligées d'abandonner tout rêve de fonder une famille. Sans oublier qu’elles doivent obéir aux ordres sans discuter. L'avenir s'annonce difficile pour Hiems d'autant plus que le quartier général des Sicares se trouve à la Cour du roi Vican. Un roi dur, séduisant et sombre, qui semble suivre avec beaucoup trop d’intérêt son parcours. Que lui veut-il ? Parfois, il suffit d’une étincelle pour changer le destin.",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Métamorphes",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "serie": "Funeste Étincelle",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "Funeste Étincelle",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Épreuves mortelles, Violence, Assassinat, Privation de liberté, Oppression"
+      }
+    },
+    {
+      "id": "funeste-etincelle-tome-2-secrets-de-rois",
+      "titre": "Funeste Étincelle, tome 2 : Secrets de rois",
+      "auteur": "Marine Gautier",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cf/5b/4b/cf5b4b7a-4c33-c7c2-5b53-a1eabdc7ebd1/cover.jpg/600x600bb.jpg",
+      "resume": "Après l’arrestation des traîtres et la mort de deux des Sicares, rien n’est plus pareil à Miliaflores.\nLe sang a coulé, les esprits s’échauffent. Les Puristes gagnent en popularité, ce qui oblige le roi à renforcer la sécurité de ses assassines. Le danger est désormais partout et de nombreux mystères restent non élucidés.\n\nLe roi Vican est-il celui qu’il prétend être ? Et si sa cicatrice cachait un secret plus grand encore que tout ce que Diptera imagine ? Entre les élans du cœur et ceux de la raison, difficile de savoir en qui avoir confiance.\n\nUn changement de roi, le réveil d’une reine, des créatures toujours plus monstrueuses à combattre et des amours impossibles... Rien ne sera épargné aux Humains et aux Scintils. D’autant qu’une menace encore plus grande guette dans l’ombre.\n\nSur la trace de leurs origines, Diptera et ses amis vont devoir choisir un camp.\n\nMais qui croire dans un univers où chacun porte un masque ?",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forbidden Love",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Métamorphes",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "serie": "Funeste Étincelle",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "Funeste Étincelle",
+        "tome": "2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Meurtre, Trahison, Complots politiques"
+      }
+    },
+    {
+      "id": "funeste-etincelle-tome-3-le-souffle-de-la-lame",
+      "titre": "Funeste Étincelle, tome 3 : Le Souffle de la lame",
+      "auteur": "Marine Gautier",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/66/f0/c9/66f0c9c4-0df5-a9c2-243d-f82c982a3dbd/cover.jpg/600x600bb.jpg",
+      "resume": "Laissée pour morte sur l’île des Brumes, Arma n’a pas dit son dernier mot.\n\nDéterminée à sauver ses amis, elle est prête à tout, même à prendre la mer, affronter l’inconnu... ou pire, s’allier à son pire ennemi : Maxil, le chef des Puristes.\n\nÀ Miliaflores, les Évolutils étendent leur emprise, détruisent les villages et asservissent le peuple. Les survivants n’ont que deux choix : servir l’ennemi ou lui résister. Vivre enchaînés ou mourir libres. Maxil, lui, a choisi. Il appelle tous ceux qui le souhaitent à rejoindre ses rangs et intégrer son armée. Il compte bien libérer le continent et voler au secours de la cité royale de Filicaria. Il n’a qu’une idée en tête : écraser jusqu’à la dernière étincelle de magie.\n\nCependant, chaque bataille l’éloigne un peu plus de ses certitudes, et Arma, qu’il aurait dû haïr plus que tout, devient une menace autrement plus dangereuse : une alliée possible.\n\nQuand le monde vacille, il faut savoir remettre en question ses certitudes.",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Métamorphes",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "serie": "Funeste Étincelle",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "Funeste Étincelle",
+        "tome": "3",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Esclavage / Asservissement, Violence, Meurtre"
+      }
+    },
+    {
+      "id": "gods-and-chaos-tome-1-survivre",
+      "titre": "Gods & Chaos, tome 1 : Survivre",
+      "auteur": "Sarah Juna",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/78/bb/10/78bb10d8-e5c9-27e8-1f83-341a2225f0ea/cover.jpg/600x600bb.jpg",
+      "resume": "Le monde tel qu’on le connait n’existe plus. Les dieux ont pris le contrôle, ils sont partout et surveillent tout.\nErin est une humaine ordinaire, avec une vie pas franchement exaltante. Pas de famille, peu d’amis, elle travaille de nuit en tant que vigile dans une imprimerie. Ordinaire, vraiment ? C’est ce qu’elle s’efforce de faire croire à tout le monde... parce qu’en réalité, ses pouvoirs étranges et le monstre qui vit tapi en elle font d’elle une cible.\nCar dans ce monde où règnent les dieux, il ne peut y avoir de place pour un être comme elle. Elle le sait, si l’un d’entre eux la découvre, elle est morte.\nEt puis un soir, la vie d’Erin vire au cauchemar. Hermès, le dieu messager en personne, l’accoste en pleine rue. Il est en sang et il insiste pour lui donner un collier avec un pendentif étrange. Ses propos sont incohérents : avant de mourir, il affirme qu’elle seule pourra tous les sauver...\nErin n’a pas le temps de reprendre ses esprits, un autre dieu, Dareios, débarque et la kidnappe pour l’interroger sur la mort d’Hermès.\nLa réputation du petit-fils d’Héphaïstos, le forgeron des armes des dieux, n’est plus à faire. Froid, il n’hésite pas à tuer pour obtenir ce qu’il veut, et très vite, il se rend compte qu’Erin est bien plus que ce qu’elle parait...",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Dystopie",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Mythologie grecque"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "serie": "Gods & Chaos",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "Gods & Chaos",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Enlèvement / Captivité, Violence, Meurtre"
+      }
+    },
+    {
+      "id": "gods-and-chaos-tome-2-perir",
+      "titre": "Gods & Chaos, tome 2 : Périr",
+      "auteur": "Sarah Juna",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/85/b0/ff/85b0ff3d-fd95-dd36-7edf-b3574f4d8233/cover.jpg/600x600bb.jpg",
+      "resume": "Dareios est mort... Du moins, c’est ce que pense Erin, jusqu’à ce qu’il renaisse de ses cendres. Car c’est un phénix, une créature mythologique que l’on croyait disparue.\n\nErin n’a pas le temps de se réjouir : le Temple grec est en ébullition. Il faut nommer un successeur à Zeus. La place devrait revenir à Dareios, mais il doit la gagner lors d’un combat officiel, et les dieux ne sont pas d’accord... Selon eux, Dareios n’est plus digne de ce poste. C’est un phénix qui a désormais le pouvoir de tuer n’importe quelle divinité avec son feu ardent. Il est devenu un ennemi à abattre.\n\nComme si ça ne suffisait pas, Leo le traitre court toujours. Il n’a qu’un objectif : contrôler tous les Temples pour détenir le pouvoir absolu. Quitte à tuer tous les autres dieux au passage. Et les humains.\nIl ne peut y avoir qu’une issue : la vie ou la mort. Pour survivre, Erin et Daerios ont besoin d’un allié... Et si c’était le monstre qui se cache au fond de la jeune femme ?",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Dystopie",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Mythologie grecque"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "serie": "Gods & Chaos",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "Gods & Chaos",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Meurtre, Guerre / Survie, Trahison"
+      }
+    },
+    {
+      "id": "alyse-winters-tome-1-accusation-funeste",
+      "titre": "Alyse Winters, tome 1 : Accusation funeste",
+      "auteur": "Annabel Chase",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/72/01/65/72016562-0ff1-7be9-3b56-6e9efe6ada60/cover.jpg/600x600bb.jpg",
+      "resume": "La magie, ça craint.\n\nEn tant que Djinn et agent secret surnaturel, je parcours le monde et je m’éclate... jusqu'à ce que je passe de traqueuse à traquée. Mon agence me désavoue ! Moi, un de leur meilleur agent, c’est le comble ! Des meurtres surnaturels ont été commis, et c’est moi qu’on suspecte.\n\nOn m’assomme et à mon réveil, je me retrouve à Philadelphie, la seule ville que j’évite. La seule où mon passé menace de me rattraper. Mais ce n’est pas le pire... le pire, c’est que je n’ai plus aucun accès à ma magie !\n\nJe suis prête à tout pour retrouver mes pouvoirs. Si j’arrive à survivre sans pouvoirs magiques assez longtemps pour laver mon nom.",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "serie": "Alyse Winters",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "cle",
+      "infosComplementaires": {
+        "serie": "Alyse Winters",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Meurtre, Violence, Fausse accusation"
+      }
+    },
+    {
+      "id": "alyse-winters-tome-2-jeux-mortels",
+      "titre": "Alyse Winters, tome 2 : Jeux mortels",
+      "auteur": "Annabel Chase",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0e/fd/56/0efd56a7-63ef-01cb-cdc2-d471d8b36376/cover.jpg/600x600bb.jpg",
+      "resume": "Si tu perds, tu meurs.\n\nJ’enquête pour découvrir qui a muselé ma magie et pourquoi, ce qui devrait être facile pour un ancien agent secret surnaturel... Bon, pas si facile que ça. D’abord, je dois rester cachée. Ensuite, je tombe sur des informations troublantes sur des Ghuls au comportement étrange. J’ai du pain sur la planche.\n\nLa situation se complique encore lorsque mon acolyte mage est sélectionné pour participer aux Jeux de la Colonie. Ces jeux n’ont rien d’amusant, sa vie est en danger. Il est hors de question que je le laisse tomber. Résultat, moi aussi, je participe... au risque non seulement de griller ma couverture, mais surtout de mourir !\n\nEt si l’enjeu de tout ça était bien plus important que notre survie à tous les deux ?",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "serie": "Alyse Winters",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "cle",
+      "infosComplementaires": {
+        "serie": "Alyse Winters",
+        "tome": "2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Jeux mortels, Violence, Danger de mort"
+      }
+    },
+    {
+      "id": "21-lames-tome-1-le-faucheur",
+      "titre": "21 Lames, tome 1 : Le Faucheur",
+      "auteur": "Pierre Grimbert",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f3/ea/03/f3ea0339-454d-5cf6-f542-d3a29e83408c/cover.jpg/600x600bb.jpg",
+      "resume": "Dans la guerre contre les Arcanes, un seul élu tirera la bonne carte. Un seul pourra devenir la 21e Lame.\n\nGabrielle est une étudiante sans histoire. Discrète, un peu solitaire, elle n’aspire qu’à finir ses études. Mais un soir, alors qu’elle a accepté de retrouver des amis dans un bar, elle est attaquée par des démons. Des inconnus interviennent, et elle n’a pas d’autre choix que de les suivre.\n\nIls sont des Lames, les héritiers du Tarot, un ordre secret qui mène une guerre contre les Arcanes, des démons qui vivent tapis au cœur même de la ville. Pourquoi s’intéressent-ils à Gabrielle ? Qui sont-ils vraiment ?\n\nCe qui est sûr, c’est que Gabrielle n’est pas seule à vivre ce cauchemar et que les règles du jeu sont claires : un seul a une vraie chance de survie. Un seul pourra recevoir les pouvoirs pour lutter contre les Arcanes, ces créatures des ténèbres. La compétition est lancée, tous les coups sont permis et le temps joue contre eux. Ils doivent se préparer aux épreuves qui désigneront la 21e Lame.\n\nGabrielle est prête à tout, car elle le sait, si elle échoue, la partie sera terminée pour elle.\nEntre secrets, guerre de l’ombre, et rivalités amoureuses, reste à savoir qui tirera la bonne carte. Et qui restera sur le tapis.",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Tarot",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "serie": "21 Lames",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "21 Lames",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Épreuves mortelles, Attaques démoniaques"
+      }
+    },
+    {
+      "id": "21-lames-tome-2-le-fou",
+      "titre": "21 Lames, tome 2 : Le Fou",
+      "auteur": "Pierre Grimbert",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f0/99/5a/f0995a15-150c-8374-386d-c25a95550d4d/cover.jpg/600x600bb.jpg",
+      "resume": "Les Arcanes ont mis les Lames au pied du mur. L’heure de la vengeance a sonné.\n\nGabrielle ne peut plus reculer. Elle est la Lame du Faucheur, du moins, partiellement. En effet, elle n’a que la part destructrice et incontrôlable du Faucheur. Au combat, sa soif de vengeance et sa puissance sont inquiétantes, c’est une bombe à retardement. Le doute s’installe : comment est-ce que les Lames pourraient lui faire confiance, alors que ses pouvoirs la poussent à rejoindre le mauvais camp ?\n\nPuisque les ennuis ne viennent jamais seuls, un nouveau joueur s’immisce dans la partie. Matthew, le Fou dans ce jeu de Tarot, clame qu’il sait comment se venger des Arcanes et gagner la guerre. Il ne veut parler qu’à Gabrielle. Mais que lui veut-il, et pourquoi semble-t-il convaincu que leurs destins sont étroitement liés ?\n\nEt comment lui faire confiance, lui, la Lame aux deux visages ?\n\nEntre trahisons, doutes et alliances secrètes, les Lames parviendront-elles à s’unir pour gagner la bataille finale contre les Arcanes ?",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Tarot",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges",
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "serie": "21 Lames",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "21 Lames",
+        "tome": "2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre, Trahison, Vengeance"
+      }
+    },
+    {
+      "id": "witches-of-thornspell-tome-1-eveil",
+      "titre": "Witches of Thornspell, tome 1 : Éveil",
+      "auteur": "Chloé Dupont",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a9/f3/e9/a9f3e968-e50c-f610-3878-86dd733bbb61/cover.jpg/600x600bb.jpg",
+      "resume": "Deux hommes. Un choix impossible. Un destin de sorcière qu’elle ne peut plus fuir.\n\nAméthyste a toujours su qu’elle était différente. Des visions troublantes, une intuition surnaturelle... Elle a appris à les ignorer. Mais une nuit, des inconnus font irruption chez elle, et elle découvre une vérité qui va faire basculer son destin : c’est une sorcière.\n\nEt ce n’est pas tout : ses pouvoirs sont dévastateurs et une histoire sanglante oppose son coven (car, oui, elle fait partie d’un coven) à un groupe ennemi redoutable. Au cœur de cette guerre millénaire, deux hommes se dressent sur son chemin.\nL'un est ténébreux, loyal, prêt à tout pour la protéger... et réveille en elle un désir brûlant.\nL'autre est fascinant, interdit, membre du clan adverse... et capable de faire vaciller toutes ses certitudes.\n\nTiraillée entre devoir et passion, entre ombre et lumière, Améthyste va devoir choisir un camp. Comment résister à la tentation quand son cœur bat pour l’ennemi ? Et si la plus grande menace n’était pas la guerre qui fait rage, mais ses propres sentiments ?",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Enemies to Lovers"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "serie": "Witches of Thornspell",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "grimoire",
+      "infosComplementaires": {
+        "serie": "Witches of Thornspell",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Guerre de clans, Manipulation"
+      }
+    },
+    {
+      "id": "witches-of-thornspell-tome-2-sacrifice",
+      "titre": "Witches of Thornspell, tome 2 : Sacrifice",
+      "auteur": "Chloé Dupont",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/e9/cb/81e9cb49-e503-a624-c989-65486a693932/cover.jpg/600x600bb.jpg",
+      "resume": "Il l’a trahie. Elle pensait ne pas être capable de lui pardonner.\n\nDepuis la révélation fracassante de la double vie d’Aylan, Améthyste doute de tout. Ses pouvoirs lui échappent un peu plus chaque jour, et elle ne sait plus sur qui elle peut vraiment compter. Sans parler de tout ce qu’on lui dissimule.\n\nÀ ses côtés, Malon veille, inébranlable, prêt à l’aider à reprendre le contrôle. Mais sa présence rassurante ne suffit pas à calmer ses angoisses. Et pour cause, le chaos s’installe : les initiés frappent plus fort. Le coven est divisé. Qui croire à Thornspell ?\n\nPour survivre, Améthyste va devoir réapprendre à faire confiance, y compris à ceux qui l’ont blessée. Et puis, elle va devoir faire un choix...",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Second Chance"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "serie": "Witches of Thornspell",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "grimoire",
+      "infosComplementaires": {
+        "serie": "Witches of Thornspell",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Trahison, Violence, Anxiété / Manipulation"
+      }
+    },
+    {
+      "id": "les-mages-enqueteurs-tome-2-la-necromancienne",
+      "titre": "Les Mages enquêteurs, tome 2 : La Nécromancienne",
+      "auteur": "Eloane de Loar",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f3/a6/26/f3a626f0-7684-b0cb-892b-612f59eb18db/cover.jpg/600x600bb.jpg",
+      "resume": "Rien ne va plus pour Isaline. Non seulement elle a perdu son mentor censé lui apprendre comment devenir un mage enquêteur, mais en plus elle doit suivre les enseignements de Thomas, son acolyte aussi énigmatique que séduisant !\n\nEn plus, ils n’ont pas le temps de finir de s’entraîner, le devoir les appelle ! Isaline et Thomas doivent quitter l’Inde et débarquer en Angleterre. Et pas pour prendre des vacances bien méritées !\nCar une nécromancienne veut envahir le pays et prendre le contrôle de Londres et de tous ses habitants...\n\nNotre duo insolite va devoir enquêter et tout faire pour déjouer ses plans, à leurs risques et périls.",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "serie": "Les Mages enquêteurs",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "cle",
+      "infosComplementaires": {
+        "serie": "Les Mages enquêteurs",
+        "tome": "2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Deuil, Violence, Nécromancie"
+      }
+    },
+    {
+      "id": "les-mages-enqueteurs-tome-3-les-demons",
+      "titre": "Les Mages enquêteurs, tome 3 : Les Démons",
+      "auteur": "Eloane de Loar",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d8/8c/f6/d88cf644-531e-747b-d4a2-a65026e59e11/cover.jpg/600x600bb.jpg",
+      "resume": "Les Mages Enquêteurs courent à la catastrophe !\n\nIls se lancent dans une course contre la montre, et il ne leur reste plus beaucoup de temps pour sauver le monde. Alors qu’Isaline tente à tout prix de comprendre comment et pourquoi Soleil, le chat de son défunt mentor Alpaulfus, a obtenu la vie éternelle, Thomas doit absolument se rendre à San Francisco. La femme qui l’a élevé après le décès de ses parents vient d’être assassinée...\n\nPendant ce temps-là, les conflits explosent partout dans le monde.\n\nEt si tout était lié ? Et si c’était déjà trop tard ?",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "serie": "Les Mages enquêteurs",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "cle",
+      "infosComplementaires": {
+        "serie": "Les Mages enquêteurs",
+        "tome": "3",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Meurtre, Deuil, Violence, Conflits"
+      }
+    },
+    {
+      "id": "rory-costas-tome-4-collision-course",
+      "titre": "Rory Costas, tome 4 : Collision Course",
+      "auteur": "Jami Gray",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/78/13/5b/78135b5f-26ea-e13f-38c2-c7884a445fa6/cover.jpg/600x600bb.jpg",
+      "resume": "La Guilde propose à Rory Costas une livraison de dernière minute. Une mission facile, non ? Alors pourquoi refuser ?\nEntre gagner un peu d’argent et passer la soirée à s’ennuyer chez elle, Rory n’hésite pas une seconde. Si elle avait su... Rien ne se passe comme prévu et la malchance semble lui coller à la peau. Après une série d’accidents aussi dangereux qu’inexplicables, Rory se laisse entraîner dans une nouvelle enquête officieuse commanditée par un membre éminent des Arcanes. Un mage à qui on ne peut pas dire non. Et quand Zev s’en mêle, tout se complique encore plus ...\n\nEntre des problèmes d'argent, un cœur brisé, un trésor maudit et de sombres secrets, Rory se lance dans une course contre la montre qui pourrait bien la conduire droit à la catastrophe.\nArrivera-t-elle à éviter une collision potentiellement mortelle ?",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "serie": "Rory Costas",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "cle",
+      "infosComplementaires": {
+        "serie": "Rory Costas",
+        "tome": "4",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Danger mortel, Magie noire / Malédictions"
+      }
+    },
+    {
+      "id": "rory-costas-tome-5-blind-spot",
+      "titre": "Rory Costas, tome 5 : Blind Spot",
+      "auteur": "Jami Gray",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/8f/d1/b4/8fd1b40f-7f83-3ad5-36ce-c8c25c66dd06/cover.jpg/600x600bb.jpg",
+      "resume": "Un nouveau contrat, une relique magique, et une vendetta mortelle, la vie de Rory Costas part en vrille.\n\nDepuis que Rory Costas a accepté des contrats du Conseil, sa carrière a pris un sacré coup d’accélérateur. Mais le dernier en date risque bien de la faire dérailler... Il s’agit de traquer la Clé Hérétique, cet individu dont personne ne connait l’identité et qui a déjà failli tuer Rory. Mais le Conseil est déterminé à mettre le paquet pour la neutraliser.\n\nZev et Rory sont déjà sur les traces de l’Hérétique. Leur plan est simple : utiliser une relique magique pour appâter leur proie. Mais rien ne se passe comme prévu ! Rory se trouve devant un choix impossible... et mortel !",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "serie": "Rory Costas",
+      "tome": 5,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "cle",
+      "infosComplementaires": {
+        "serie": "Rory Costas",
+        "tome": "5",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Vengeance / Traque, Danger mortel"
+      }
+    },
+    {
+      "id": "rory-costas-tome-6-terminal-drift",
+      "titre": "Rory Costas, tome 6 : Terminal Drift",
+      "auteur": "Jami Gray",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/97/16/2197164b-e5ba-27fd-caf8-67a5073ccc97/cover.jpg/600x600bb.jpg",
+      "resume": "Des embrouilles familiales, une voiture de luxe et un voyage de dernière minute à Las Vegas propulsent Rory vers un carrefour décisif de sa vie.\n\nPendant des mois, Rory Costas a évité avec soin de s’écarter du droit chemin pour ne pas s’attirer les foudres du Conseil. Mais lorsqu’on lui propose une somme considérable pour livrer une voiture de luxe à un acheteur anonyme à Las Vegas, elle décide de faire un road trip imprévu. Bien entendu, le redoutable Zev est du voyage.\n\nCe qui devait être un road trip sans histoire prend des allures de course vers la mort. Rory échappe de peu à la noyade et Zev est victime d’un sortilège ! Mais que se passe-t-il ? Et puis, soudain, tout s’éclaire : Sabella les informe que quelqu’un s’en prend à la famille Giordano.\nRory et Zev parviendront-ils à découvrir ce qui se trame dans l’ombre ? Qui est derrière ces nouvelles manigances ? Est-ce que les projets d’avenir de Rory vont être réduits à néant ?",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "serie": "Rory Costas",
+      "tome": 6,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "cle",
+      "infosComplementaires": {
+        "serie": "Rory Costas",
+        "tome": "6",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Quasi-noyade, Malédictions, Menaces familiales"
+      }
+    },
+    {
+      "id": "l-empire-de-la-nuit-tome-1-le-retour-du-prince",
+      "titre": "L'Empire de la nuit, tome 1 : Le Retour du prince",
+      "auteur": "Annabel Chase",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/aa/67/c0/aa67c0a2-adeb-5754-9cb6-2c1d97543fb9/cover.jpg/600x600bb.jpg",
+      "resume": "New York est ma prison.\nAutrefois, j’étais Britt La sanglante, un assassin de renom. Une petite erreur de jugement m’a coûté ma liberté. Résultat, aujourd’hui, je suis asservie à la Maison August, la famille de vampires la plus puissante d’Amérique du Nord. Je travaille dans leur équipe de sécurité. Mon rôle : faire respecter la loi dictée par les vampires. C’était ça, ou être condamnée à mort. J’ai choisi de vivre. Si on peut appeler ça vivre...\nLorsque la reine me convoque et me propose une mission en échange de ma liberté, je saute sur l’occasion ! J’aurais dû me douter que cette mission n’était pas comme les autres...\nJe dois escorter son fils, Alaric, de la forteresse familiale en Floride jusqu’à New York. Un voyage périlleux, mais ça n’est pas le problème. Le problème, c’est que je connais le prince vampire. Très bien même. C’est mon ex. Et il m’a brisé le cœur.\nMais bon, pour être libre, je suis prête à tout, même à accepter le job. Tant pis pour mon ego...\nLes ténèbres et des monstres en tout genre se dressent entre nous et notre destination. Pas grave, je ne les crains pas. Mais on ne m’a pas tout dit, les enjeux dépassent le simple retour du prince prodigue.\nPas sûr qu’on survive à ce voyage... Et si je m’en sors, je ne pourrai pas en dire autant de mon cœur !",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Second Chance",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Vampires",
+        "Monstres",
+        "Sorcières & Mages",
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "serie": "L'Empire de la nuit",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "L'Empire de la nuit",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Asservissement / Captivité, Violence, Meurtre"
+      }
+    },
+    {
+      "id": "l-empire-de-la-nuit-tome-2-la-tour-rouge",
+      "titre": "L'Empire de la nuit, tome 2 : La Tour rouge",
+      "auteur": "Annabel Chase",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/24/38/24/243824d8-0b37-10e5-b389-dc5b601e95aa/cover.jpg/600x600bb.jpg",
+      "resume": "J’ai gagné ma liberté, et maintenant je peux aller où je veux.\n\nMon plan est simple : quitter New York et prendre un nouveau départ, là où personne ne saura que je suis Britt La sanglante. Là où l’on ne m’associera pas à une prophétie ridicule. Loin du danger. Ce qui veut aussi dire loin d’Alaric...\n\nMais le destin a d’autres plans pour moi !\n\nAu moment où je m’apprête à partir, la ville est attaquée par des monstres étranges, et je me retrouve du mauvais côté de la frontière. Je me retrouve à prendre les armes aux côtés des vampires, et donc, d’Alaric. Sa royale présence me rappelle cruellement ce que je vais perdre si je quitte New York...\n\nMon instinct me pousse à me battre pour survivre. Mais aussi pour protéger les habitants de New York. Et un certain vampire royal plus séduisant que jamais.",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Second Chance",
+        "Forced Proximity"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Vampires",
+        "Monstres",
+        "Sorcières & Mages",
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "serie": "L'Empire de la nuit",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "L'Empire de la nuit",
+        "tome": "2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Attaques de monstres"
+      }
+    },
+    {
+      "id": "l-empire-de-la-nuit-tome-3-le-roi-de-verre",
+      "titre": "L'Empire de la nuit, tome 3 : Le Roi de verre",
+      "auteur": "Annabel Chase",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f2/a0/81/f2a08174-5bda-9fac-5497-0d8444991bd5/cover.jpg/600x600bb.jpg",
+      "resume": "Je n’ai pas demandé à être l’objet d’une prophétie et je n’ai certainement pas demandé à être retenue captive par des fanatiques. Ils me voient peut-être comme la sauveuse de l’humanité, mais si ça implique que je doive brûler sur un bûcher, non merci !\n\nHeureusement, je ne suis pas seule face au danger. Cette fois, j’ai une alliée de taille : London Hayes, chevalier de Britannia City. Elle aussi fait partie de la prophétie, et nous sommes dans la même galère. Malheureusement, personne ne sait où nous sommes ni ce que ces sorciers fanatiques comptent faire de nous ! Alaric, le roi vampire, croit que je suis partie loin de New York parce que je le voulais... Il ignore que ce que je voulais, c’était rester. Pour lui.\n\nLivrées à nous-mêmes, London et moi luttons pour notre survie.\n\nPendant ce temps, des forces démoniaques sont à l’œuvre pour renverser le royaume des vampires. Alaric est en grand danger ! Je dois à tout prix m’évader !\nMais parviendrons-nous à échapper à nos ravisseurs à temps ?",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Second Chance",
+        "Forced Proximity"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Vampires",
+        "Monstres",
+        "Sorcières & Mages",
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "serie": "L'Empire de la nuit",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "L'Empire de la nuit",
+        "tome": "3",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Captivité, Fanatisme / Menace de bûcher, Violence, Guerre"
+      }
+    },
+    {
+      "id": "mira-tome-1-de-silence-et-d-encre",
+      "titre": "Mira, tome 1 : De silence et d'encre",
+      "auteur": "Mélody Gaillard",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5f/69/71/5f6971c5-60db-9461-4f2c-246a329f6734/cover.jpg/600x600bb.jpg",
+      "resume": "Mirabelle a appris très tôt à survivre. Muette, elle vit dans la rue et se fait discrète. Jusqu’au jour où un pendentif lui fait franchir une porte qui n’aurait jamais dû s’ouvrir.\n\nProjetée à SoHoS, une cité secrète régie par la magie des lettres, Mirabelle découvre un monde où les mots façonnent la réalité et sont source de pouvoir... L’écriture y est bannie, les livres sont mis sous clé. Comment elle, une simple humaine muette, pourrait-elle y avoir sa place ? Comment retirer ce pendentif qui semble incrusté sous sa peau et qui fait d’elle une cible ? Et que lui veut Aiden, ce Phonétik aussi sombre que séduisant ? Peut-elle lui faire confiance ?\n\nElle ne le sait pas encore, mais son destin pourrait sauver – ou condamner – des milliers d’âmes.\nConvoitée, surveillée, menacée, Mirabelle n’a qu’un objectif : rester libre.\n\nMais à SoHoS, chaque secret a un prix, et certaines vérités peuvent réduire au silence les plus courageux.",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "serie": "Mira",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "grimoire",
+      "infosComplementaires": {
+        "serie": "Mira",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Survie dans la rue, Violence, Oppression / Censure"
+      }
+    },
+    {
+      "id": "mira-tome-2-de-silence-et-d-ombre",
+      "titre": "Mira, tome 2 : De silence et d'ombre",
+      "auteur": "Mélody Gaillard",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/b6/b3/c2b6b311-4900-4312-d535-63233bc1e7ce/cover.jpg/600x600bb.jpg",
+      "resume": "Les ombres attendent.\nEt lorsqu’elles seront libérées...\nElles pourraient bien tout emporter.\n\nPour Mirabelle, trouver le livre d’Umbrae, cet artefact capable de contrôler les ombres, n’est pas une option, c’est une nécessité. Car privé de son ombre, Elliot risque de devenir un Wirmal, une créature sans âme.\n\nMirabelle est prête à tout pour le sauver. Même à condamner des milliers de vies.\n\nConvoitée plus que jamais, traquée pour le pendentif qu’elle porte autour de son cou, elle devra faire face à des vérités enfouies et à des choix impossibles... Car en sauvant Elliot, elle pourrait bien perdre Aiden...\n\nÀ SoHoS, le silence n’est pas une faiblesse.\nC’est une arme.",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "serie": "Mira",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "grimoire",
+      "infosComplementaires": {
+        "serie": "Mira",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Traque, Perte d'âme / Ombres"
+      }
     }
   ]
 }

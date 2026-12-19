@@ -62167,6 +62167,1239 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "grimoire"
+    },
+    {
+      "id": "les-chemins-de-ji-tome-1-la-branche-romine",
+      "titre": "Les Chemins de Ji, tome 1 : La Branche romine",
+      "auteur": "Pierre Grimbert",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/36/fc/13/36fc1374-bc78-794f-0423-50670faa8ab3/cover.jpg/600x600bb.jpg",
+      "resume": "Cent dix-huit ans avant ce jour, un homme étrange emmena une délégation de sages sur une petite île oubliée...\nMais deux siècles plus tôt, pareille expédition avait déjà eu lieu, provoquant son lot de drames, dont les effets se font encore sentir chez les lointains descendants de ces émissaires !\nAinsi, un érudit passionné de généalogie et de magie entraîne malgré eux quelques aventuriers dans une quête démarrant sur l’île Ji. Ensemble, ils vont chercher à en percer le secret et à comprendre pourquoi tous les héritiers de la dernière expédition semblent avoir été exterminés par les Züu. Et comme si cela ne suffisait pas, des créatures oubliées sortent d’un long sommeil, furieuses d’être à nouveau dérangées. Car personne ne peut emprunter impunément les chemins de Ji.",
+      "editeur": "Mnémos",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Les Chemins de Ji",
+        "tome": "Tome 1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "Les Chemins de Ji",
+      "tome": 1,
+      "univers": "Le Cycle de Ji",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "les-chemins-de-ji-tome-2-la-souche-perdue",
+      "titre": "Les Chemins de Ji, tome 2 : La Souche perdue",
+      "auteur": "Pierre Grimbert",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f3/3f/18/f33f18f0-03cc-776e-df65-4c43ac22cd84/cover.jpg/600x600bb.jpg",
+      "resume": "La traque continue.\nAlors que le monde connu est sous la menace de secrets anciens, deux factions se disputent le destin d’un enfant aux pouvoirs incommensurables.\n\nD’un côté, les sorciers du Wul Melinem, prêts à tout pour raviver la grandeur perdue de Romine. De l’autre, une poignée de fugitifs portés par l’espoir et la compassion. Rescapés d’un naufrage et piégés dans un univers inconnu, Liéronim, Bessanis et leurs compagnons cherchent désespérément un moyen de rentrer ou simplement de survivre.\n\nDerrière eux, le redoutable maître Nassius rassemble ses sbires, décidé à rouvrir les portes magiques menant à d’autres mondes... sans en mesurer les conséquences, ni les sacrifices nécessaires.\nEt si l’enfant au centre du conflit n’était pas un simple garçon, mais la clef d’un pouvoir aussi ancien que dangereux ?",
+      "editeur": "Mnémos",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Les Chemins de Ji",
+        "tome": "Tome 2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "Les Chemins de Ji",
+      "tome": 2,
+      "univers": "Le Cycle de Ji",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "les-chemins-de-ji-tome-3-les-racines-du-wul",
+      "titre": "Les Chemins de Ji, tome 3 : Les Racines du Wul",
+      "auteur": "Pierre Grimbert",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d5/74/f3/d574f367-b2a1-b9ac-1fda-558f9aad1158/cover.jpg/600x600bb.jpg",
+      "resume": "La traque continue.\n\nAlors que le monde connu est sous la menace de secrets anciens, deux factions se disputent le destin d’un enfant aux pouvoirs incommensurables. D’un côté, les sorciers du Wul Melinem, prêts à tout pour raviver la grandeur perdue de Romine. De l’autre, une poignée de fugitifs portés par l’espoir et la compassion.\n\nRescapés d’un naufrage et piégés dans un univers inconnu, Liéronim, Bessanis et leurs compagnons cherchent désespérément un moyen de rentrer ou simplement de survivre. Derrière eux, le redoutable maître Nassius rassemble ses sbires, décidé à rouvrir les portes magiques menant à d’autres mondes... sans en mesurer les conséquences, ni les sacrifices nécessaires.\nEt si l’enfant au centre du conflit n’était pas un simple garçon, mais la clef d’un pouvoir aussi ancien que dangereux ?",
+      "editeur": "Mnémos",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Les Chemins de Ji",
+        "tome": "Tome 3",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "serie": "Les Chemins de Ji",
+      "tome": 3,
+      "univers": "Le Cycle de Ji",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "astrolabe"
+    },
+    {
+      "id": "le-solstice-des-ombres-tome-1-soeurs-de-haine",
+      "titre": "Le Solstice des ombres, tome 1 : Sœurs de haine",
+      "auteur": "Benjamin Lupu",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7e/a3/2d/7ea32d66-b575-b794-5e8e-7c4534f8234f/cover.jpg/600x600bb.jpg",
+      "resume": "À la chute des Anciens rois, tyrans cruels à la puissance colossale, les vainqueurs qui les avaient défaits s’arrogèrent leurs terres et élevèrent un nouveau culte, celui du Lion Solaire, Asthor. Mais cette ère de félicité retrouvée ne pouvait être éternelle...\n\nDéchirés par un confllit religieux aussi meurtrier qu’impitoyable, les baronnies hyrdrianes sont sur le point de sombrer dans le chaos d’une guerre fratricide.Pris dans les intrigues d’une vengeance absolue et aveugle, Umbrod, jeune moine aux capacités magiques enfouies et mystérieuses, semble porter en lui la flamme ténue d’un espoir de paix.\n\nDans ce monde sur le point d’être englouti par la haine et la colère, parviendra-t-il à faire entendre sa voix ?",
+      "editeur": "Mnémos",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Le Solstice des ombres",
+        "tome": "Tome 1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Fanatisme religieux, Violence, Vengeance, Mort / Deuil"
+      },
+      "serie": "Le Solstice des ombres",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "le-solstice-des-ombres-tome-2-les-voix-de-canae",
+      "titre": "Le Solstice des ombres, tome 2 : Les Voix de Canaé",
+      "auteur": "Benjamin Lupu",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7b/dd/72/7bdd72c3-3c71-ed70-ff82-d9c1b0f2f62c/cover.jpg/600x600bb.jpg",
+      "resume": "« Le temple de mon esprit n’est plus que cendres. Je ne veux plus ni voir ni prier. »\n\nAprès l’attaque des enfants de Saar, le camp de la Veuve misère n’est plus qu’un champ de mort silencieux. Héskarias et sa troupe, accompagnés de la baronne d’Achantar – miraculeusement sauve – espèrent trouver refuge à Canaé.\nMais secrets, dissensions et intrigues empoisonnent la ville sainte alors qu’elle se prépare à un événement exceptionnel. Paltérion, dépositaire du feu d’Asthor, doit transmettre sa relique lors du solstice d’été. Cependant, les hérétiques et les ambitions politiques du dernier grand baron pourraient bien semer le chaos.\n\nDe nouveau entraîné dans les tourments de la guerre, le jeune moine Umbrod s’interroge sur la magie étrange qui l’habite. Fera-t-elle de lui un sauveur ou le fossoyeur de son temps ?",
+      "editeur": "Mnémos",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Medieval Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Le Solstice des ombres",
+        "tome": "Tome 2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Fanatisme religieux, Violence, Massacre, Mort / Deuil"
+      },
+      "serie": "Le Solstice des ombres",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "hors-caste",
+      "titre": "Hors Caste",
+      "auteur": "Marge Nantel",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/68/ca/3d/68ca3d84-3746-b232-3784-a4120677d90c/cover.jpg/600x600bb.jpg",
+      "resume": "À Hemurn, où la magie détermine le rang social, Suèhl est un paria. Dépourvu du Don, il a pourtant su tirer son épingle du jeu et rester en vie... jusqu’à maintenant.\n\nQuand il croise la route de Ténèbres, un étranger aussi puissant que mystérieux, Suèhl n’imagine pas qu’il vient de l’impliquer malgré lui dans les luttes de pouvoir de son Clan. Contraints de fuir, les deux hommes s’allient pour survivre.\n\nDes rivages de l’Océan qui Sommeille aux montagnes de Kenan, ils devront affronter des créatures féroces, leurs propres congénères... et les démons de leur passé. Car au milieu d’un conflit qui les dépasse, leur complicité naissante pourrait bien constituer un salut aussi fragile qu’inattendu.",
+      "editeur": "Mnémos",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Métamorphes",
+        "Monstres"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Purges / Brutalité, Oppression sociale, Traumatismes passés, Deuil, Contenu sexuel explicite"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "le-golem-de-pierre",
+      "titre": "Le Golem de pierre",
+      "auteur": "Claire Krust",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f5/1e/e0/f51ee08a-8766-9df7-b816-9ecab201dff6/cover.jpg/600x600bb.jpg",
+      "resume": "Yaée et Almay, jumeaux fille et garçon originaires d'un petit hameau reculé de la province de Lède, voient leur vie prendre une direction inattendue quand Yaée révèle le secret de son frère : il est capable d'entendre la voix des esprits andas.\n\nCelui-ci n'a alors pas d'autre choix que de partir en apprentissage auprès du dernier moine vivant dans le temple au milieu des collines de pierre. Yaée, de son côté, voit ses rêves de rejoindre la ville se briser, contrainte de rester auprès de leurs grands-parents qui les ont élevés.\n\nDes années plus tard, leur destin est à nouveau bouleversé le jour où une petite troupe débarque au hameau, avec à sa tête la sorcière Rohanamëm. Celle-ci, usant d'un sortilège censé avoir été banni il y a trois cents ans, fait se lever un golem de pierre au travers de l'âme de Yaée. Emprisonnée dans le géant, la jeune fille n'aura alors de cesse d'essayer de se libérer.\n\nSon frère, persuadé de la mort de sa sœur, se rend quant à lui dans les Hautes Terres, d'où est originaire la sorcière, bien décidé à éviter qu'une telle catastrophe ne se reproduise... et aussi pour se venger.",
+      "editeur": "Mnémos",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Adulte"
+      ],
+      "tropes": [],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "moedium",
+      "titre": "Mœdium",
+      "auteur": "Renée Zachariou",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6b/e8/6b/6be86b44-6de9-39c1-80d0-b6e8e61af435/cover.jpg/600x600bb.jpg",
+      "resume": "On dit que certains liens sont immuables, et que l’oubli a toujours un prix.\n\nData scientist rationnelle, allergique aux prophéties comme aux souvenirs trop lourds, Moira n’a jamais cru aux dons de voyance de sa mère. Alors, à sa mort, elle n’a plus qu’une obsession : sceller à jamais la porte de l’agence de médium qui l’a vue grandir.\nC’était sans compter sur un objet étrange abandonné là... À son contact, les sensations affluent : des fragments du passé reviennent, précis, troublants, incontrôlables. Hallucinations ? Malédiction ?\nLorsque surgit un duo énigmatique – un vieil homme au sourire démesuré, accompagné d’une adolescente à la pâleur spectrale –, les certitudes de Moira vacillent. Qui était réellement sa mère ?",
+      "editeur": "Mnémos",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "la-tapisserie-de-fionavar-tome-1-l-arbre-de-l-ete",
+      "titre": "La Tapisserie de Fionavar, tome 1 : L'Arbre de l'été",
+      "auteur": "Guy Gavriel Kay",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/02/47/5a/02475adc-f012-a848-d312-01b2c3b559da/cover.jpg/600x600bb.jpg",
+      "resume": "La Terre n’est qu’un écho d’un cri lointain, bien plus vif, puissant, étincelant : le monde de Fionavar.\n\nC’est la bouleversante découverte que vont faire cinq étudiants invoqués par le mage Loren Mantel dans le Grand Royaume du Brennin. Tous les indices de la fin d’un Âge sont là : la disparition de divinités, des armées qui s’amassent et, dans l’ombre, le retour d’un dieu déchu au-devant de la scène.",
+      "editeur": "L'Atalante",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques",
+        "Faes & Fées",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Tapisserie de Fionavar",
+        "tome": "Tome 1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Agression sexuelle / Viol, Violence graphique, Guerre, Torture, Sacrifice / Mort, Deuil, Traumatisme psychologique"
+      },
+      "serie": "La Tapisserie de Fionavar",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-tapisserie-de-fionavar-tome-2-le-feu-vagabond",
+      "titre": "La Tapisserie de Fionavar, tome 2 : Le Feu vagabond",
+      "auteur": "Guy Gavriel Kay",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/92/29/8e/92298ef2-1899-7235-6ced-8d75e476335d/cover.jpg/600x600bb.jpg",
+      "resume": "Après des millénaires enfermés dans une montagne, Rakoth Maugrim est finalement libre. Sa vengeance ? Un froid intense couvre peu à peu tout Fionavar. Personne n'y échappe. Ni les humains, ni les mages, ni les nains.\n\nLes cinq aventuriers, retournés sur Terre à la fin de L'Arbre de l'été, découvrent la malédiction du Dévastateur et vont devoir parcourir les mondes de la Tapisserie pour trouver les alliés dont ils ont impérativement besoin pour vaincre le dieu déchu.",
+      "editeur": "L'Atalante",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family"
+      ],
+      "ambiances": [
+        "Hivernale",
+        "Épique"
+      ],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques",
+        "Faes & Fées",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Tapisserie de Fionavar",
+        "tome": "Tome 2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Violence graphique, Famine / Froid mortel, Mort / Deuil, Traumatisme psychologique"
+      },
+      "serie": "La Tapisserie de Fionavar",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-tapisserie-de-fionavar-tome-3-la-voie-obscure",
+      "titre": "La Tapisserie de Fionavar, tome 3 : La Voie obscure",
+      "auteur": "Guy Gavriel Kay",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5b/12/88/5b12880d-49dd-266c-81ad-e90bcbb2cea7/cover.jpg/600x600bb.jpg",
+      "resume": "Alors que Rakoth Maugrim réunit ses armées pour une victoire qui semble inéluctable, alors que même la pluie qui tombe sur Fionavar est porteuse de peste, ceux qui se battent encore pour la Lumière vont devoir s'abaisser à son niveau, à leur plus grande honte.\nPour vaincre le Dévastateur, ils vont faire appel à un pouvoir obscur, oublié et méprisable...\n\nDans cette dernière ligne droite, tout doit être tenté pour empêcher l'apocalypse, quitte à se corrompre en chemin. Car si tombe Fionavar, monde au centre de la Tapisserie, c'est l'univers entier qui est compromis.",
+      "editeur": "L'Atalante",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
+      "creatures": [
+        "Sorcières & Mages",
+        "Dieux & Créatures mythiques",
+        "Faes & Fées",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "La Tapisserie de Fionavar",
+        "tome": "Tome 3",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Guerre, Violence graphique, Sang / Gore, Peste, Mort / Deuil, Sacrifice"
+      },
+      "serie": "La Tapisserie de Fionavar",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-cite-de-soie-et-d-acier",
+      "titre": "La Cité de soie et d'acier",
+      "auteur": "Linda Carey, Louise Carey et Mike Carey",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ff/0b/43/ff0b436a-87ee-32bb-ce43-a09f5d368a12/cover.jpg/600x600bb.jpg",
+      "resume": "« Mon seul désir est d’assurer notre sécurité. À toutes. Vivre libérées de la peur et de la misère. Est-ce trop demander ? »\nC’est alors que les djinns lui sourirent.\n« Il n’existe nulle sûreté. La liberté est à votre portée, si vous le décidez. Mais vous devez donner et prendre en retour. »\nIl était une fois...\n\nLorsque les trois-cent-soixante-cinq concubines d’un sultan assassiné se voient condamnées à l’exil, elles unissent leurs forces et visent bien plus que la simple survie.\nElles trouvent dans l’immensité du désert et aux marges de la société des alliés inattendus, fondent une communauté et soulèvent une armée en vue de reconquérir leur foyer.\nBessa. La Cité de soie et d’acier. La Cité des Femmes.",
+      "editeur": "L'Atalante",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Epic Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
+        "Moyen-Orient"
+      ],
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Extrémisme religieux, Exil, Violence, Guerre, Menaces de violence sexuelle, Esclavage / Concubinage"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "comme-l-exigeait-la-foret",
+      "titre": "Comme l'exigeait la forêt",
+      "auteur": "Premee Mohamed",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c6/9e/f9/c69ef999-d6af-d978-3b29-3316a9ff452b/cover.jpg/600x600bb.jpg",
+      "resume": "Ne pas couper de bois vivant.\nNe pas faire couler le sang d’un animal.\nAccepter un échange si nécessaire.\nNe jamais négocier. Ne jamais accepter de « cadeau ».\n\nDans les bois du Sud, il y a d’autres bois. Ceux de l’Ormévère, régis par des règles absolues, peuplés de créatures surnaturelles. Ils sont si dangereux que nul n’en est jamais revenu, à l’exception de Véris.\n\nAlors quand les jeunes héritiers du tyran y disparaissent, elle reçoit l’ordre d’accomplir une nouvelle fois l’impossible en les ramenant sains et saufs. Si elle échoue, le tyran la tuera et décimera son village. Si elle reste dans la forêt plus de vingt-quatre heures, elle et les enfants seront piégés à tout jamais.\n\nUn seul faux pas, un mot de trop lui coûteraient tout, et faire preuve d’héroïsme ne suffira pas.",
+      "editeur": "L'Atalante",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Réécriture de conte"
+      ],
+      "ambiances": [
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Monstres",
+        "Faes & Fées"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Enfants en danger, Tyrannie / Oppression, Traumatisme de guerre, Horreur corporelle, Horreur psychologique, Deuil, Violence"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "lanterne"
+    },
+    {
+      "id": "les-archives-des-collines-chantantes-tome-1-l-imperatrice-du-sel-et-de-la-fortune",
+      "titre": "Les Archives des Collines-Chantantes, tome 1 : L’Impératrice du sel et de la fortune",
+      "auteur": "Nghi Vo",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/68/b5/b5/68b5b547-7a17-bb64-7579-5c54ba71eb4a/cover.jpg/600x600bb.jpg",
+      "resume": "« Conserve cette colère. Les mères révoltées élèvent des filles assez féroces pour combattre des loups. »\n\nUn mariage politique force In-yo, jeune femme de sang royal, à s’exiler au Sud, dans l’empire Anh. Ses frères sont morts, ses armées et leurs mammouths de guerre reclus derrière leurs frontières. Seule et humiliée, elle doit choisir ses alliés avec circonspection.\nLapin, une jeune servante vendue au palais par ses parents, se prend d’amitié pour la nouvelle épouse de l’empereur.\n\nL’adelphe Chih interroge la domestique au crépuscule de sa vie sur les divers objets peuplant sa maison. Leurs origines forment une histoire apocryphe jusqu’alors ignorée.",
+      "editeur": "L'Atalante",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Adulte"
+      ],
+      "tropes": [
+        "Arranged Marriage"
+      ],
+      "ambiances": [],
+      "geographie": [
+        "Asie de l'Est",
+        "Asie du Sud-Est"
+      ],
+      "creatures": [
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Les Archives des Collines-Chantantes",
+        "tome": "Tome 1",
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Mort / Deuil, Exécutions, Meurtre, Exil, Misogynie, Mariage forcé, Abandon parental, Stérilisation forcée, Mention de suicide, Mort animale"
+      },
+      "serie": "Les Archives des Collines-Chantantes",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "les-archives-des-collines-chantantes-tome-2-quand-la-tigresse-descendit-de-la-montagne",
+      "titre": "Les Archives des Collines-Chantantes, tome 2 : Quand la tigresse descendit de la montagne",
+      "auteur": "Nghi Vo",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ac/55/9a/ac559a1e-81cc-142b-2415-5b218d672898/cover.jpg/600x600bb.jpg",
+      "resume": "Des tigresses métamorphes amatrices de poésie, des mammouths de guerre aussi impressionnants que placides, une jeune lettrée tiraillée entre son cœur et sa raison, fantômes, goules et esprits-renards à l’affût, aventures baroques et amours libres...\n\nDans cette aventure de l’adelphe Chih, Nghi Vo nous convie à un étonnant voyage, inspirée tant par les contes et la poésie de l’Asie du Sud-Est que par les combats sociaux qui l’animent. Aucun carcan ici, aucune frontière, seul importe le récit, porté par une plume légère et des images d’une originalité folle.",
+      "editeur": "L'Atalante",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity"
+      ],
+      "ambiances": [],
+      "geographie": [
+        "Asie de l'Est",
+        "Asie du Sud-Est"
+      ],
+      "creatures": [
+        "Métamorphes",
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "serie": "Les Archives des Collines-Chantantes",
+        "tome": "Tome 2",
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Cannibalisme, Mort animale, Manipulation, Fantômes / Cadavres"
+      },
+      "serie": "Les Archives des Collines-Chantantes",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "les-archives-des-collines-chantantes-tome-3-entre-les-meandres",
+      "titre": "Les Archives des Collines-Chantantes, tome 3 : Entre les méandres",
+      "auteur": "Nghi Vo",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/10/d4/ac/10d4ac9c-46c0-253c-c8d0-da2b3387795b/cover.jpg/600x600bb.jpg",
+      "resume": "« On n’écrit plus ainsi de nos jours. Pourquoi s’en donnerait-on la peine du reste, puisque les anciens ont parfaitement fait le travail à l’origine ? »\n\nComme nombre d’histoires, Entre les méandres commence dans une taverne. Une bagarre interrompt le repas et le thé de Chih. La rapidité, la grâce, le mouvement de la combattante, venue protéger la serveuse d’un rustre, pique la curiosité de Presque-Brillante.\n\nL’oiseau à la mémoire infaillible et le bec bien pendu en est certain : elle pratique le style du singe du Sud. Cette école d’arts martiaux ne comptait, il y a vingt ans, plus que dix-huit adeptes. Et la moitié était centenaire. Qui peut bien être cette jeune prodige ?\n\nIls proposent à cette femme et sa sœur de voyager quelques jours ensemble. Rejoints par un couple connaissant la région comme leur poche, la troupe se met en route vers Quais-de-Bétoine. Aux confins de l’Empire, les méandres du fleuve Huan grouillent de bandits et de légendes, dont chaque voyageur a une version. Parfait pour l’archiviste, qui n’en perdra pas une miette.",
+      "editeur": "L'Atalante",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family"
+      ],
+      "ambiances": [],
+      "geographie": [
+        "Asie de l'Est",
+        "Asie du Sud-Est"
+      ],
+      "creatures": [
+        "Monstres"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Les Archives des Collines-Chantantes",
+        "tome": "Tome 3",
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Pendaison, Enfants en danger"
+      },
+      "serie": "Les Archives des Collines-Chantantes",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "les-archives-des-collines-chantantes-tome-4-des-mammouths-a-la-porte",
+      "titre": "Les Archives des Collines-Chantantes, tome 4 : Des mammouths à la porte",
+      "auteur": "Nghi Vo",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/05/81/f2/0581f23f-cc5b-0aab-b431-ccb2541402f5/cover.jpg/600x600bb.jpg",
+      "resume": "« Parfois, le seul moyen de repousser les êtres qui hantent les ténèbres est de raconter des histoires. »\n\nAprès quatre ans sur les routes de l’empire Anh, Chih regagne l’abbaye des Collines-Chantantes, s’attendant à retrouver son paisible quotidien d’adelphe. Mais rien ne se passe comme imaginé.\n\nRu, dont Chih est proche depuis l’enfance, est le seul comité d’accueil au sein du monastère vidé par une expédition de dernière minute. L’adelphe qui fut leur guide, et autrefois le patriarche du clan Coh, vient de s’éteindre. Les neixin s’animent dans la volière, où la tension est palpable. Et deux colossaux mammouths de guerre menacent d’enfoncer les portes de la bâtisse si les adelphes n’accèdent pas à la requête de leurs cavalières.",
+      "editeur": "L'Atalante",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family"
+      ],
+      "ambiances": [],
+      "geographie": [
+        "Asie de l'Est",
+        "Asie du Sud-Est"
+      ],
+      "creatures": [
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Les Archives des Collines-Chantantes",
+        "tome": "Tome 4",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Deuil, Mort d'un mentor, Violence, Blessure animale, Conflits familiaux, Mégenrage, Crises d'angoisse"
+      },
+      "serie": "Les Archives des Collines-Chantantes",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "les-archives-des-collines-chantantes-tome-5-les-epouses-de-la-haute-colline",
+      "titre": "Les Archives des Collines-Chantantes, tome 5 : Les Épouses de la Haute-Colline",
+      "auteur": "Nghi Vo",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/23/c7/5c/23c75cea-ce84-7f94-d692-0796bbd184f3/cover.jpg/600x600bb.jpg",
+      "resume": "« Il se raconte beaucoup d’histoires sur de jeunes mariées appelées à interroger leur époux sur ceci ou cela, et qui libèrent ce faisant des années de malheur et de poison, fit remarquer Chih d’une voix pensive. Je n’encouragerais pas Pham Nhung à ouvrir pareille jarre sans raison valable.\n— S’il y a du malheur et du poison à craindre ici, adelphe, n’est-il pas préférable qu’elle apprenne avant qu’il ne soit trop tard ce qui se cache dans les vieilles remises ? »\n\nL’archiviste Chih accompagne la jeune Pham Nhung à la rencontre du seigneur Guo, son futur époux et maître du domaine de la Haute-Colline, Doi Cao. Or, à mesure qu’approche la nuit de noces, l’adelphe apprend à ses dépens que les monstres se dissimulent parfois en pleine lumière.\n\nUn conte gothique, sanglant et cruel, caché sous les faux-semblants les plus délicats.",
+      "editeur": "L'Atalante",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Arranged Marriage"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [
+        "Asie de l'Est",
+        "Asie du Sud-Est"
+      ],
+      "creatures": [
+        "Monstres",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0,
+      "infosComplementaires": {
+        "serie": "Les Archives des Collines-Chantantes",
+        "tome": "Tome 5",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Sang / Gore, Horreur corporelle, Meurtre, Captivité, Sédation forcée, Manipulation psychologique, Abus"
+      },
+      "serie": "Les Archives des Collines-Chantantes",
+      "tome": 5,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "grimoire"
+    },
+    {
+      "id": "the-scorpion-queen",
+      "titre": "The Scorpion Queen",
+      "auteur": "Mina Fears",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/07/44/c1/0744c191-c056-b495-3142-31e0acf8758a/9791042902605-001-x.jpeg/600x600bb.jpg",
+      "resume": "Aminata, dite Amie, a tout perdu : fille choyée d’une famille de riches marchands, ses noces ont été rompues et ses parents l’ont bannie, l’envoyant travailler comme suivante de la princesse Mariama.\nLes conditions sont dures à la cour de l’empereur Souleyman et les autres filles sont désagréables avec elle au début, mais Amie gagne leur confiance ainsi que celle de Mariama. La belle et douce princesse voudrait mettre fin aux terribles épreuves imposées par son père qui ont provoqué la mort d’une centaine de prétendants. Alors qu’Amie cherche un moyen de l’aider, elle découvre un sortilège qui pourrait changer son destin, mais à quel prix ?",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Réécriture de conte",
+        "Forced Proximity"
+      ],
+      "ambiances": [],
+      "geographie": [
+        "Afrique de l'Ouest"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Sorcières & Mages"
+      ],
+      "spicy": 1,
+      "infosComplementaires": {
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791042902605",
+        "avertissements": "Violence graphique, Exécutions publiques, Mort / Deuil, Oppression impériale"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "iceland",
+      "titre": "Iceland",
+      "auteur": "Virginie Decamps",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c6/10/89/c61089b7-822b-2718-18d6-6d00769aba22/9791042902940-001-x.jpeg/600x600bb.jpg",
+      "resume": "« On nous a donné six mois pour vous enseigner les rudiments militaires. Durant ces six mois, vous allez suer. Souffrir. Pleurer. »\n\nÀ la Bibliothèque des Sagas, aux confins de l’Iceland, Maja apprend comme tant d’autres à recopier les textes anciens. Prisonnière des rayonnages poussiéreux, la jeune fille rêve d’aventures et de voyages. Cependant, la guerre menée par des continentaux désespérés conduit à l’évacuation de la Bibliothèque. Seuls restent une poignée d’élèves, dont Maja, qui vont être entraînés au combat. Le redouté capitaine Reinar a six mois pour transformer d’inoffensifs scribes en soldats promis à une mort certaine. Entre Maja la rebelle et Reinar l’inflexible, c’est l’étincelle ! Mais la menace rôde, toujours plus grande…",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dystopie",
+        "Adulte"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forced Proximity",
+        "Grumpy / Sunshine"
+      ],
+      "ambiances": [
+        "Dark Academia"
+      ],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 1,
+      "infosComplementaires": {
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791042902940",
+        "avertissements": "Guerre, Violence, Entraînement militaire brutal"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "aicha",
+      "titre": "Aicha",
+      "auteur": "Soraya Bouazzaoui",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5c/cc/37/5ccc37f2-0fd7-b271-be34-080ae97ed627/9791042906245-001-x.jpeg/600x600bb.jpg",
+      "resume": "Au 16e siècle, le Maroc est sous domination portugaise, mais œuvre dans l’ombre pour recouvrer sa liberté…\n\nAïcha, la fille cadette d’un rebelle, est une combattante-née. Et avoir vu son peuple être tué, humilié, torturé par ses occupants a réveillé la rage qui couve en elle. Une rage qui brûle avec force et s’adresse à l’âme d’Aicha.\n\nSeul Rachid, amoureux secret de la jeune fille et chef de la rébellion, sait comment l’apaiser. Mais lorsque la lutte pour la liberté du Maroc atteint des sommets de violence, la créature qui sommeille en Aicha réclame d’être relâchée. Elle a soif d’entendre les cris de ceux qui ont provoqué sa douleur et ne pourra être ignorée.",
+      "editeur": "Hugo Stardust",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
+        "Afrique du Nord & Égypte"
+      ],
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791042906245",
+        "avertissements": "Accouchement traumatique / Mort en couches, Racisme / Islamophobie, Meurtre, Violence / Sang, Agression sexuelle implicite, Torture, Contenu sexuel explicite"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "court-of-gods-tome-1-ruins-of-love",
+      "titre": "Court of Gods, tome 1 : Ruins of Love",
+      "auteur": "Kristen Rivers",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/14/2e/07/142e071f-e7a8-d559-7dff-5acc7102b850/9782755681895-001-x.jpeg/600x600bb.jpg",
+      "resume": "Il est prêt à tout détruire, elle est là pour l'en empêcher.\n\nAprès un énième scandale, Shiva est convoqué devant le Conseil divin. Le verdict est sans appel : s'il veut éviter la damnation éternelle, il doit se faire suivre par un psychologue – deux options qui reviennent au même pour le dieu de la Destruction. Pleine de bonne volonté, Parvati se propose pour remplir ce rôle. La petite sœur du dieu Vishnou n’a beau être qu’une humaine, sa réputation parmi les divinités hindoues la précède : une empathie sans égale, une bienveillance hors du commun, une patience à toute épreuve…\n\nEt de la patience, elle en aura besoin car Shiva n’est pas là pour coopérer et il compte bien le lui faire comprendre. Plutôt souffrir pour l’éternité que de se soumettre aux bonnes mœurs de l’humanité. Toutefois, il découvre rapidement que Parvati s’avère bien plus intéressante qu’elle n’en a l’air et surtout… bien moins parfaite.\n\nRien ne se brise aussi fort qu'un cœur de glace...",
+      "editeur": "Hugo Romantasy",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [
+        "Asie du Sud"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Court of Gods",
+        "tome": "Tome 1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782755681895"
+      },
+      "serie": "Court of Gods",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "court-of-gods-tome-2-lovely-pride",
+      "titre": "Court of Gods, tome 2 : Lovely Pride",
+      "auteur": "Kristen Rivers",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/47/cd/f9/47cdf9d0-4544-43da-384d-620106299bbb/9782755681901-001-x.jpeg/600x600bb.jpg",
+      "resume": "Déesse de la beauté, Lakshmi use de ses charmes sur quiconque croise son chemin. Au millier d’humains désespérés qui lui adresse chaque jour ses prières, elle préfère largement se concentrer sur la convoitise des hommes.\n\nMais lorsque l’un d’eux la pousse dans ses retranchements lors d’une fête, Lakshmi ne se laisse pas faire. Malheureusement, le comité divin n’est pas du côté des femmes vaniteuses qui osent se mesurer aux hommes et qui négligent leurs responsabilités…\n\nDès le lendemain, elle est destituée, privée de ses pouvoirs et livrée à elle-même dans le Londres appauvri. Mais c’est compter sans Vishnou, son ami d’enfance, qui garde depuis toujours un œil sur elle. Il réussit à lui négocier trois mois, durant lesquels il espère lui redonner goût à son rôle de déesse.\n\nMais alors que les dieux l’ont abandonnée, Lakshmi se tourne vers les démons. Après tout, eux, ne se formalisent pas de son égoïsme…\n\nL’amour peut-il toujours renaître de ses cendres ?",
+      "editeur": "Hugo Romantasy",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Friends to Lovers",
+        "Forced Proximity",
+        "Second Chance"
+      ],
+      "ambiances": [],
+      "geographie": [
+        "Asie du Sud"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Démons & Anges"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Court of Gods",
+        "tome": "Tome 2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782755681901"
+      },
+      "serie": "Court of Gods",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "court-of-gods-tome-3-forbidden-desires",
+      "titre": "Court of Gods, tome 3 : Forbidden Desires",
+      "auteur": "Kristen Rivers",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/af/87/c5/af87c5f1-1d21-af13-51e4-20d8c4509209/9782755681918-001-x.jpeg/600x600bb.jpg",
+      "resume": "Un an avant de devenir officiellement Déesse de la connaissance, Sarasvati se rend compte que, si elle sait tout du monde, elle ignore tout des émotions humaines. Et pour cause : depuis sa naissance, son père adoptif la garde enfermée en Inde pour la protéger des dangers extérieurs.\n\nLors de son dix-neuvième anniversaire, il accepte pourtant de la laisser étudier dans une école privée située à Londres. Mais à une seule condition : que Brahma, le Dieu de la création, soit son tuteur et protecteur tout au long de cette aventure.\n\nBrahma. Le dernier célibataire de la Trimûrti, celui qui a tout inventé, tout vécu. Et qui malgré les interdits et les menaces de l’intransigeant comité divin, est déterminé à lui faire découvrir les petits plaisirs de la vie…\n\nAimer pourrait bien devenir la drogue la plus douce, mais aussi la plus mortelle…",
+      "editeur": "Hugo Romantasy",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Forced Proximity",
+        "Age Gap"
+      ],
+      "ambiances": [],
+      "geographie": [
+        "Asie du Sud"
+      ],
+      "creatures": [
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Court of Gods",
+        "tome": "Tome 3",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782755681918"
+      },
+      "serie": "Court of Gods",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "divine-darkness-tome-1-une-offrande-de-chair-et-de-sang",
+      "titre": "Divine Darkness, tome 1 : Une offrande de chair et de sang",
+      "auteur": "Anna Triss",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9b/a3/dc/9ba3dc52-f91d-98d7-c51f-26203e2235f5/9782755673456-001-x.jpeg/600x600bb.jpg",
+      "resume": "Une offrande de chair et de sang destinée au plus dangereux des dieux…\n\nDanaé est la fougueuse princesse rebelle du royaume souterrain réservé aux humains hérétiques, sous les florissantes contrées régies par les Faedras, de puissantes divinités aussi vénérées que redoutées.\n\nSun, dieu de la Lumière, décide de se marier. Contre toute attente, il choisit pour épouse Danaé. Or, son frère ennemi Night, dieu des Ténèbres, vient contrarier ce projet en séquestrant sa fiancée.\n\nNight pose à sa captive un ultimatum visant à déclencher une guerre contre Sun. Pour éviter la destruction de son peuple par le dieu, la jeune femme accepte de jouer le rôle de sa maîtresse en public et d’intégrer la cour impitoyable des elfes de nuit, vampyres et loups-garous qu’il dirige d’une poigne de fer. \n\nAu cœur du Royaume Obscur qui respire le mystère et le vice, auprès d’un Faedra cruel dont les ténèbres divines la fascinent à son insu, Danaé devra affûter son instinct de survie, son courage… ainsi que toutes les armes à sa portée.",
+      "editeur": "Hugo Romantasy",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Fake Dating",
+        "Morally Grey"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Vampires",
+        "Loups-garous",
+        "Faes & Fées"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Divine Darkness",
+        "tome": "Tome 1",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782755673456",
+        "avertissements": "Séquestration / Captivité, Violence, Rapports de force / Abus émotionnel, Guerre, Contenu sexuel explicite"
+      },
+      "serie": "Divine Darkness",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "divine-darkness-tome-2-les-ames-damnees-de-la-nuit",
+      "titre": "Divine Darkness, tome 2 : Les âmes damnées de la nuit",
+      "auteur": "Anna Triss",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/8b/d9/99/8bd999d5-af2c-6141-681f-3004d1f232b5/9782755673470-001-x.jpeg/600x600bb.jpg",
+      "resume": "Tapies dans l'ombre, les âmes damnées de la nuit se préparent à affronter leurs ennemis au grand jour...\n\nMalgré sa méfiance à l’encontre du dieu de la Nuit et des Ténèbres, Danaé a conclu un marché insolite avec lui. En effet, si elle parvient à se faire passer pour l’amante officielle de Night, Sun rompra le pacte ancestral et renoncera à son âme afin de récupérer sa fiancée humaine.\n\nLors de son séjour, elle découvre que les Obscuris ne sont pas aussi malveillants et sanguinaires que son peuple le croyait. Son attirance irrépressible pour Night n’arrange pas ses incertitudes. Le charismatique maître du Royaume Obscur souffle sans cesse le chaud et le froid, ce qui accentue la confusion de sa captive. Joue-t-il toujours un rôle de composition ou éprouve-t-il des sentiments inédits envers celle qu’il surnomme « saphoria » ?\n\nÀ mesure que les voiles des secrets se soulèvent autour d’elle, y compris sur sa propre nature, Danaé prend conscience que la vérité est plus complexe qu’au premier abord. De plus, le désir ténébreux qui brûle entre Night et elle pourrait autant ravager les Contrées Faedriques que la terrible guerre qui se profile au cœur de la nuit éternelle…",
+      "editeur": "Hugo Romantasy",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Fake Dating",
+        "Morally Grey"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Vampires",
+        "Loups-garous",
+        "Faes & Fées"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Divine Darkness",
+        "tome": "Tome 2",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782755673470",
+        "avertissements": "Captivité, Violence, Guerre, Rapports de force / Manipulation, Contenu sexuel explicite"
+      },
+      "serie": "Divine Darkness",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "divine-darkness-tome-3-les-cristaux-arcaniques",
+      "titre": "Divine Darkness, tome 3 : Les cristaux arcaniques",
+      "auteur": "Anna Triss",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c6/1d/52/c61d527b-6d05-ba46-a0f2-31dcae7cd9a3/9782755673494-001-x.jpeg/600x600bb.jpg",
+      "resume": "Entre les mains des dieux, les Cristaux Arcaniques scelleront le destin du monde...\n\nMeurtrie par la trahison de Night après le Grand Bal de la Nuit, Danaé se précipite au Royaume du Soleil et intègre de son plein gré le camp ennemi.\n\nRavi de la retrouver, Sun lui réserve un accueil des plus chaleureux. Or, le dieu du Jour ne caresse pas seulement le projet de l’épouser. Grâce à son pouvoir de voleuse de magie, Danaé est l’unique personne capable d’activer les Cristaux Arcaniques, dont il a besoin pour tuer son frère et asservir les autres royaumes.\n\nDe son côté, Night déplore la fuite de la femme qu’il aime. Déchiré entre son cœur et sa raison, il ignore comment reconquérir sa saphoria et remporter la guerre qui a éclaté sur les Contrées Faedriques. Les alliances qu’il s’efforce de tisser feront-elles le poids face à la puissance dévastatrice de Sun ?\n\nUne ultime certitude subsiste au milieu de ce chaos : comme l’a prédit l’Oracle, il ne peut rester qu’un Diessenciel.",
+      "editeur": "Hugo Romantasy",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Second Chance",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Vampires",
+        "Loups-garous",
+        "Faes & Fées"
+      ],
+      "spicy": 3,
+      "infosComplementaires": {
+        "serie": "Divine Darkness",
+        "tome": "Tome 3",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9782755673494",
+        "avertissements": "Guerre, Violence, Trahison, Manipulation, Contenu sexuel explicite"
+      },
+      "serie": "Divine Darkness",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "couronne"
+    },
+    {
+      "id": "la-loi-des-catacombes",
+      "titre": "La Loi des catacombes",
+      "auteur": "Marion Bertoli",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/08/2b/5b/082b5bd8-bc5a-44be-8385-1899bb68660a/9791042900854-001-x.jpeg/600x600bb.jpg",
+      "resume": "Pour Lucas, retrouver les imbéciles perdus dans les méandres silencieux des catacombes parisiennes est une activité régulière. Alors qu’il est chargé d’aller sauver Axel, égaré stupidement après une soirée clandestine dans le dédale, Lucas ne s’attend pas à autre chose qu’un petit boulot rapide.\nMais s’il est habitué à concocter des sorts de protection et des incantations magiques, frayer avec les fantômes et autres créatures qui peuplent les ombres d’une société qui n’a pas conscience de leur existence, affronter le destin est une tout autre paire de manches. Car Axel ne s’est pas simplement perdu. Il a été maudit par une force surnaturelle très puissante, tapie dans les sous-sols de la Ville Lumière.\nLiés l’un à l’autre, les deux jeunes hommes que tout oppose vont devoir apprendre à se supporter pour s’en sortir. Surtout que le destin n’est pas le seul à intervenir dans la vie de Lucas et qu’un ennemi qui le poursuit depuis toujours est bien déterminé à obtenir ce qu’il veut de lui.\n\n« Tout afflue à Paris ». Surtout les ennuis.",
+      "editeur": "Hugo Romantasy",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Grumpy / Sunshine",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791042900854"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "cle"
+    },
+    {
+      "id": "vallendor-tome-1-the-last-one",
+      "titre": "Vallendor, tome 1 : The Last One – Version française",
+      "auteur": "Rachel Howzell Hall",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/74/fb/60/74fb606a-7f00-16ff-adf9-313de8052935/9791042900076-001-x.jpeg/600x600bb.jpg",
+      "resume": "Kai se réveille seule au cœur d’une forêt qu’elle ne reconnaît pas, dans un royaume ravagé par la maladie et hanté de créatures venues d’ailleurs. Elle ne se souvient ni de son passé ni de la personne qu’elle était. Pourtant, une certitude s’impose à elle avec une force inexplicable : si elle n’atteint pas la Mer de Devour, ce monde sombrera définitivement…\n\nLorsqu’elle croise la route de Jadon, un forgeron aussi charmant qu’énigmatique, doté d’une force presque surnaturelle, elle accepte son aide. À ses côtés, et accompagnée de nouveaux alliés, Kai découvre un pays où la nature semble répondre à sa présence… et où certains la reconnaissent comme si elle n’était pas qu’une étrangère.\n\nPlus Kai approche de la vérité, plus les dangers se resserrent. Car à Vinevridth, les apparences sont trompeuses : les monstres ne sont pas toujours ceux que l’on croit, les dieux ne sont pas toujours bienveillants… et Kai elle-même pourrait être bien plus qu’une simple inconnue.",
+      "editeur": "Hugo Romantasy",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "serie": "Vallendor",
+        "tome": "Tome 1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791042900076",
+        "avertissements": "Violence, Mort, Maladie / Épidémie, Trahison, Contenu sexuel explicite"
+      },
+      "serie": "Vallendor",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "epee"
+    },
+    {
+      "id": "kushinada",
+      "titre": "Kushinada",
+      "auteur": "Luna Joice et Alexiane Thill",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/31/5a/0b/315a0b44-2f80-7c12-917c-276b855de41f/9791042904210-001-x.jpeg/600x600bb.jpg",
+      "resume": "L’amour leur permettra-t-il de survivre à ce combat millénaire ?\n\nDepuis des temps immémoriaux, on raconte que le dieu des tempêtes Susanoo et la princesse Kushinada ont vaincu le terrible dragon à huit têtes. Mais la vérité est tout autre : scellé dans les Enfers, le monstre attend son heure, tandis que ses serviteurs rôdent dans l’ombre.\n\nSaori Inada, descendante de ces héros légendaires, se doit de leur faire honneur et de se conformer aux attentes qui pèsent sur ses épaules. Quand la magie de ses ancêtres la choisit enfin, il est temps pour elle de faire face à son destin et de se lier à celui qui la protégera et l’aidera à affronter les démons qui menacent la population, son Kusanagi.\n\nLukas Taylor s’apprêtait à se lancer dans un tour du monde, lorsque son grand-père maternel décède brutalement. Obligé de se rendre au Japon pour les funérailles, il y découvre que les histoires de son enfance sont bien réelles et se retrouve forcé de combattre et d’endosser un rôle dont il n’a jamais voulu…",
+      "editeur": "Hugo Romantasy",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "Urban Fantasy",
+        "Low Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Forced Proximity"
+      ],
+      "ambiances": [],
+      "geographie": [
+        "Asie de l'Est"
+      ],
+      "creatures": [
+        "Dragons",
+        "Démons & Anges",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "isbn": "9791042904210"
+      },
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "selection": false,
+      "exemple": false,
+      "motifReliure": "dragon"
     }
   ]
 }

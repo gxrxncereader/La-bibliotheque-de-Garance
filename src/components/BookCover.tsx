@@ -196,6 +196,15 @@ function BindingEmblem({motif}: {motif: BindingMotif}) {
   }
 }
 
+export function resolveCoverSrc(url: string): string {
+  const trimmed = url.trim();
+  if (!trimmed) return '';
+  if (/^(https?:|data:|blob:|\/)/i.test(trimmed)) return trimmed;
+  const base = import.meta.env.BASE_URL || '/';
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  return `${normalizedBase}${trimmed.replace(/^\.\//, '')}`;
+}
+
 export function BookCover({
   livre,
   size = 'md',
@@ -217,7 +226,7 @@ export function BookCover({
   });
   const [imageError, setImageError] = useState(false);
 
-  const effectiveCoverUrl = explicitCover || autoCoverUrl || '';
+  const effectiveCoverUrl = resolveCoverSrc(explicitCover || autoCoverUrl || '');
 
   useEffect(() => {
     setImageError(false);

@@ -3917,7 +3917,8 @@
         "High Fantasy",
         "Medieval Fantasy",
         "Elfes",
-        "Magie"
+        "Magie",
+        "Young Adult"
       ],
       "tropes": [
         "Arranged Marriage",
@@ -3938,7 +3939,7 @@
         "Faes & Fées",
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Mariée aux Fae",
         "tome": "Tome 1",
@@ -4438,9 +4439,9 @@
       "tags": [
         "High Fantasy",
         "Romantasy",
-        "Adulte",
         "Contes",
-        "Magie"
+        "Magie",
+        "Young Adult"
       ],
       "tropes": [
         "Réécriture de conte",
@@ -4459,12 +4460,12 @@
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Wilderwood",
         "tome": "Tome 2 (Duologie terminée)",
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "avertissements": "Violence, Sang / Gore, Mutilation corporelle, Abus parental (émotionnel et physique), Négligence infantile, Abus et traumatisme religieux, Insectes géants, Contenu sexuel modéré"
       },
       "coupDeCoeur": false,
@@ -19628,7 +19629,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
-        "Adulte"
+        "Young Adult"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -19645,12 +19646,12 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Les Dominions",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "avertissements": "Violence, Sang / Gore, Mort, Enlèvement, Captivité, Pauvreté, Lutte des classes, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
@@ -19671,7 +19672,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
-        "Adulte"
+        "Young Adult"
       ],
       "tropes": [
         "Forced Proximity",
@@ -19685,12 +19686,12 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Les Dominions",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "avertissements": "Violence, Sang / Gore, Guerre, Mort, Maladie / Souffrance physique liée à la magie, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
@@ -19711,7 +19712,7 @@
       "tags": [
         "High Fantasy",
         "Epic Fantasy",
-        "Adulte"
+        "Young Adult"
       ],
       "tropes": [
         "Morally Grey",
@@ -19725,12 +19726,12 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Les Dominions",
         "tome": "Tome 3",
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "avertissements": "Violence, Sang / Gore, Guerre, Meurtre, Deuil, Maladie, Souffrance physique, Amnésie, Manipulation psychologique, Contenu sexuel explicite"
       },
       "coupDeCoeur": false,
@@ -19905,7 +19906,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Adulte"
+        "Young Adult"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -19920,10 +19921,10 @@
       "creatures": [
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "avertissements": ""
       },
       "coupDeCoeur": false,
@@ -19943,7 +19944,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Adulte"
+        "Young Adult"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -19960,12 +19961,12 @@
         "Sirènes & Tritons",
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Le Chant de la tempête",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "avertissements": ""
       },
       "coupDeCoeur": false,
@@ -19985,7 +19986,7 @@
       "genrePrincipal": "Romantasy",
       "tags": [
         "High Fantasy",
-        "Adulte"
+        "Young Adult"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -20001,12 +20002,12 @@
         "Sirènes & Tritons",
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Le Chant de la tempête",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "avertissements": ""
       },
       "coupDeCoeur": false,
@@ -20069,7 +20070,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
-        "Adulte"
+        "Young Adult"
       ],
       "tropes": [
         "Slow Burn",
@@ -20089,12 +20090,12 @@
         "Dragons",
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Le Royaume céleste",
         "tome": "Tome 1",
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "avertissements": "Violence, Combats, Sang / Gore, Tentative d'agression sexuelle (brève), Harcèlement sexuel, Harcèlement, Enlèvement, Emprisonnement, Torture (évocations), Incendie, Deuil parental, Séparation familiale, Manipulation mentale non consentie, Consommation d'alcool"
       },
       "coupDeCoeur": false,
@@ -20114,7 +20115,7 @@
       "genrePrincipal": "High Fantasy",
       "tags": [
         "Epic Fantasy",
-        "Adulte"
+        "Young Adult"
       ],
       "tropes": [
         "Forbidden Love",
@@ -20132,12 +20133,12 @@
         "Dragons",
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "serie": "Le Royaume céleste",
         "tome": "Tome 2",
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "avertissements": "Violence, Guerre, Sang, Blessures, Emprisonnement / Captivité, Deuil parental, Trahison, Consommation d'alcool"
       },
       "coupDeCoeur": false,
@@ -21837,13 +21838,17 @@
       "infosComplementaires": {
         "langue": "Français",
         "publicCible": "Adulte",
-        "avertissements": "Violence graphique, Meurtre, Deuil / Mort, Captivité, Consentement douteux, Dynamiques de pouvoir / BDSM léger, Exhibitionnisme, Manipulation émotionnelle, Contenu sexuel explicite"
+        "avertissements": "Violence graphique, Meurtre, Deuil / Mort, Captivité, Consentement douteux, Dynamiques de pouvoir / BDSM léger, Exhibitionnisme, Manipulation émotionnelle, Contenu sexuel explicite",
+        "serie": "Underworld Gods",
+        "tome": "Tome 2"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
       "selection": false,
       "exemple": false,
-      "motifReliure": "couronne"
+      "motifReliure": "couronne",
+      "serie": "Underworld Gods",
+      "tome": 2
     },
     {
       "id": "le-sceptre-de-smertya",
@@ -26024,7 +26029,7 @@
       "tags": [
         "High Fantasy",
         "Romantasy",
-        "Adulte"
+        "Young Adult"
       ],
       "tropes": [
         "Réécriture de conte",
@@ -26044,10 +26049,10 @@
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "serie": "Wilderwood",
         "tome": "Tome 1",
         "anneeParution": "2025",
@@ -26964,7 +26969,7 @@
         "High Fantasy",
         "Romantasy",
         "Dystopie",
-        "Adulte"
+        "Young Adult"
       ],
       "tropes": [
         "Enemies to Lovers",
@@ -26980,10 +26985,10 @@
         "Dragons",
         "Monstres"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "serie": "Dragon Cursed",
         "tome": "Tome 1",
         "anneeParution": "2026",
@@ -61193,53 +61198,6 @@
       "motifReliure": "grimoire"
     },
     {
-      "id": "l-academie-du-sang-aile-tome-3-the-wings-that-bind",
-      "titre": "L'Académie du sang ailé, tome 3 : The Wings that Bind",
-      "auteur": "Briar Boleyn",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/8c/85/42/8c8542e0-57ce-e7ba-8019-89658218e4db/9780369775788.jpg/600x600bb.jpg",
-      "resume": "",
-      "editeur": "De Saxus",
-      "dateAjout": "2026-12-19",
-      "genrePrincipal": "Romantasy",
-      "tags": [
-        "High Fantasy",
-        "Dark Fantasy",
-        "Adulte"
-      ],
-      "tropes": [
-        "Enemies to Lovers",
-        "Forced Proximity",
-        "Morally Grey",
-        "Slow Burn"
-      ],
-      "ambiances": [
-        "Dark Academia"
-      ],
-      "geographie": [],
-      "creatures": [
-        "Vampires",
-        "Dragons",
-        "Faes & Fées"
-      ],
-      "spicy": 2,
-      "infosComplementaires": {
-        "serie": "L'Académie du sang ailé",
-        "tome": "Tome 3",
-        "anneeParution": "2027",
-        "langue": "Français",
-        "publicCible": "Adulte",
-        "isbn": "9782387420152",
-        "avertissements": "Violence graphique, Sang / Gore, Torture, Abus physique et émotionnel, Trahison, Captivité, Deuil, Contenu sexuel explicite"
-      },
-      "serie": "L'Académie du sang ailé",
-      "tome": 3,
-      "coupDeCoeur": false,
-      "fantasyFrancophone": false,
-      "selection": false,
-      "exemple": false,
-      "motifReliure": "dragon"
-    },
-    {
       "id": "les-etoiles-et-les-ombres-tome-3-un-royaume-de-poison-et-de-serments",
       "titre": "L'Étoile et l'Ombre, tome 3 : Un royaume de poison et de serments",
       "auteur": "Holly Renee",
@@ -62172,7 +62130,7 @@
       "id": "les-chemins-de-ji-tome-1-la-branche-romine",
       "titre": "Les Chemins de Ji, tome 1 : La Branche romine",
       "auteur": "Pierre Grimbert",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/36/fc/13/36fc1374-bc78-794f-0423-50670faa8ab3/cover.jpg/600x600bb.jpg",
+      "couverture": "./covers/mnemos/les-chemins-de-ji-tome-1-la-branche-romine.jpg",
       "resume": "Cent dix-huit ans avant ce jour, un homme étrange emmena une délégation de sages sur une petite île oubliée...\nMais deux siècles plus tôt, pareille expédition avait déjà eu lieu, provoquant son lot de drames, dont les effets se font encore sentir chez les lointains descendants de ces émissaires !\nAinsi, un érudit passionné de généalogie et de magie entraîne malgré eux quelques aventuriers dans une quête démarrant sur l’île Ji. Ensemble, ils vont chercher à en percer le secret et à comprendre pourquoi tous les héritiers de la dernière expédition semblent avoir été exterminés par les Züu. Et comme si cela ne suffisait pas, des créatures oubliées sortent d’un long sommeil, furieuses d’être à nouveau dérangées. Car personne ne peut emprunter impunément les chemins de Ji.",
       "editeur": "Mnémos",
       "dateAjout": "2026-12-19",
@@ -62213,7 +62171,7 @@
       "id": "les-chemins-de-ji-tome-2-la-souche-perdue",
       "titre": "Les Chemins de Ji, tome 2 : La Souche perdue",
       "auteur": "Pierre Grimbert",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f3/3f/18/f33f18f0-03cc-776e-df65-4c43ac22cd84/cover.jpg/600x600bb.jpg",
+      "couverture": "./covers/mnemos/les-chemins-de-ji-tome-2-la-souche-perdue.jpg",
       "resume": "La traque continue.\nAlors que le monde connu est sous la menace de secrets anciens, deux factions se disputent le destin d’un enfant aux pouvoirs incommensurables.\n\nD’un côté, les sorciers du Wul Melinem, prêts à tout pour raviver la grandeur perdue de Romine. De l’autre, une poignée de fugitifs portés par l’espoir et la compassion. Rescapés d’un naufrage et piégés dans un univers inconnu, Liéronim, Bessanis et leurs compagnons cherchent désespérément un moyen de rentrer ou simplement de survivre.\n\nDerrière eux, le redoutable maître Nassius rassemble ses sbires, décidé à rouvrir les portes magiques menant à d’autres mondes... sans en mesurer les conséquences, ni les sacrifices nécessaires.\nEt si l’enfant au centre du conflit n’était pas un simple garçon, mais la clef d’un pouvoir aussi ancien que dangereux ?",
       "editeur": "Mnémos",
       "dateAjout": "2026-12-19",
@@ -62254,7 +62212,7 @@
       "id": "les-chemins-de-ji-tome-3-les-racines-du-wul",
       "titre": "Les Chemins de Ji, tome 3 : Les Racines du Wul",
       "auteur": "Pierre Grimbert",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d5/74/f3/d574f367-b2a1-b9ac-1fda-558f9aad1158/cover.jpg/600x600bb.jpg",
+      "couverture": "./covers/mnemos/les-chemins-de-ji-tome-3-les-racines-du-wul.jpg",
       "resume": "La traque continue.\n\nAlors que le monde connu est sous la menace de secrets anciens, deux factions se disputent le destin d’un enfant aux pouvoirs incommensurables. D’un côté, les sorciers du Wul Melinem, prêts à tout pour raviver la grandeur perdue de Romine. De l’autre, une poignée de fugitifs portés par l’espoir et la compassion.\n\nRescapés d’un naufrage et piégés dans un univers inconnu, Liéronim, Bessanis et leurs compagnons cherchent désespérément un moyen de rentrer ou simplement de survivre. Derrière eux, le redoutable maître Nassius rassemble ses sbires, décidé à rouvrir les portes magiques menant à d’autres mondes... sans en mesurer les conséquences, ni les sacrifices nécessaires.\nEt si l’enfant au centre du conflit n’était pas un simple garçon, mais la clef d’un pouvoir aussi ancien que dangereux ?",
       "editeur": "Mnémos",
       "dateAjout": "2026-12-19",
@@ -62295,7 +62253,7 @@
       "id": "le-solstice-des-ombres-tome-1-soeurs-de-haine",
       "titre": "Le Solstice des ombres, tome 1 : Sœurs de haine",
       "auteur": "Benjamin Lupu",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7e/a3/2d/7ea32d66-b575-b794-5e8e-7c4534f8234f/cover.jpg/600x600bb.jpg",
+      "couverture": "./covers/mnemos/le-solstice-des-ombres-tome-1-soeurs-de-haine.jpg",
       "resume": "À la chute des Anciens rois, tyrans cruels à la puissance colossale, les vainqueurs qui les avaient défaits s’arrogèrent leurs terres et élevèrent un nouveau culte, celui du Lion Solaire, Asthor. Mais cette ère de félicité retrouvée ne pouvait être éternelle...\n\nDéchirés par un confllit religieux aussi meurtrier qu’impitoyable, les baronnies hyrdrianes sont sur le point de sombrer dans le chaos d’une guerre fratricide.Pris dans les intrigues d’une vengeance absolue et aveugle, Umbrod, jeune moine aux capacités magiques enfouies et mystérieuses, semble porter en lui la flamme ténue d’un espoir de paix.\n\nDans ce monde sur le point d’être englouti par la haine et la colère, parviendra-t-il à faire entendre sa voix ?",
       "editeur": "Mnémos",
       "dateAjout": "2026-12-19",
@@ -62336,7 +62294,7 @@
       "id": "le-solstice-des-ombres-tome-2-les-voix-de-canae",
       "titre": "Le Solstice des ombres, tome 2 : Les Voix de Canaé",
       "auteur": "Benjamin Lupu",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/7b/dd/72/7bdd72c3-3c71-ed70-ff82-d9c1b0f2f62c/cover.jpg/600x600bb.jpg",
+      "couverture": "./covers/mnemos/le-solstice-des-ombres-tome-2-les-voix-de-canae.jpg",
       "resume": "« Le temple de mon esprit n’est plus que cendres. Je ne veux plus ni voir ni prier. »\n\nAprès l’attaque des enfants de Saar, le camp de la Veuve misère n’est plus qu’un champ de mort silencieux. Héskarias et sa troupe, accompagnés de la baronne d’Achantar – miraculeusement sauve – espèrent trouver refuge à Canaé.\nMais secrets, dissensions et intrigues empoisonnent la ville sainte alors qu’elle se prépare à un événement exceptionnel. Paltérion, dépositaire du feu d’Asthor, doit transmettre sa relique lors du solstice d’été. Cependant, les hérétiques et les ambitions politiques du dernier grand baron pourraient bien semer le chaos.\n\nDe nouveau entraîné dans les tourments de la guerre, le jeune moine Umbrod s’interroge sur la magie étrange qui l’habite. Fera-t-elle de lui un sauveur ou le fossoyeur de son temps ?",
       "editeur": "Mnémos",
       "dateAjout": "2026-12-19",
@@ -62377,7 +62335,7 @@
       "id": "hors-caste",
       "titre": "Hors Caste",
       "auteur": "Marge Nantel",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/68/ca/3d/68ca3d84-3746-b232-3784-a4120677d90c/cover.jpg/600x600bb.jpg",
+      "couverture": "./covers/mnemos/hors-caste.jpg",
       "resume": "À Hemurn, où la magie détermine le rang social, Suèhl est un paria. Dépourvu du Don, il a pourtant su tirer son épingle du jeu et rester en vie... jusqu’à maintenant.\n\nQuand il croise la route de Ténèbres, un étranger aussi puissant que mystérieux, Suèhl n’imagine pas qu’il vient de l’impliquer malgré lui dans les luttes de pouvoir de son Clan. Contraints de fuir, les deux hommes s’allient pour survivre.\n\nDes rivages de l’Océan qui Sommeille aux montagnes de Kenan, ils devront affronter des créatures féroces, leurs propres congénères... et les démons de leur passé. Car au milieu d’un conflit qui les dépasse, leur complicité naissante pourrait bien constituer un salut aussi fragile qu’inattendu.",
       "editeur": "Mnémos",
       "dateAjout": "2026-12-19",
@@ -62413,7 +62371,7 @@
       "id": "le-golem-de-pierre",
       "titre": "Le Golem de pierre",
       "auteur": "Claire Krust",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f5/1e/e0/f51ee08a-8766-9df7-b816-9ecab201dff6/cover.jpg/600x600bb.jpg",
+      "couverture": "./covers/mnemos/le-golem-de-pierre.jpg",
       "resume": "Yaée et Almay, jumeaux fille et garçon originaires d'un petit hameau reculé de la province de Lède, voient leur vie prendre une direction inattendue quand Yaée révèle le secret de son frère : il est capable d'entendre la voix des esprits andas.\n\nCelui-ci n'a alors pas d'autre choix que de partir en apprentissage auprès du dernier moine vivant dans le temple au milieu des collines de pierre. Yaée, de son côté, voit ses rêves de rejoindre la ville se briser, contrainte de rester auprès de leurs grands-parents qui les ont élevés.\n\nDes années plus tard, leur destin est à nouveau bouleversé le jour où une petite troupe débarque au hameau, avec à sa tête la sorcière Rohanamëm. Celle-ci, usant d'un sortilège censé avoir été banni il y a trois cents ans, fait se lever un golem de pierre au travers de l'âme de Yaée. Emprisonnée dans le géant, la jeune fille n'aura alors de cesse d'essayer de se libérer.\n\nSon frère, persuadé de la mort de sa sœur, se rend quant à lui dans les Hautes Terres, d'où est originaire la sorcière, bien décidé à éviter qu'une telle catastrophe ne se reproduise... et aussi pour se venger.",
       "editeur": "Mnémos",
       "dateAjout": "2026-12-19",
@@ -62445,7 +62403,7 @@
       "id": "moedium",
       "titre": "Mœdium",
       "auteur": "Renée Zachariou",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6b/e8/6b/6be86b44-6de9-39c1-80d0-b6e8e61af435/cover.jpg/600x600bb.jpg",
+      "couverture": "./covers/mnemos/moedium.jpg",
       "resume": "On dit que certains liens sont immuables, et que l’oubli a toujours un prix.\n\nData scientist rationnelle, allergique aux prophéties comme aux souvenirs trop lourds, Moira n’a jamais cru aux dons de voyance de sa mère. Alors, à sa mort, elle n’a plus qu’une obsession : sceller à jamais la porte de l’agence de médium qui l’a vue grandir.\nC’était sans compter sur un objet étrange abandonné là... À son contact, les sensations affluent : des fragments du passé reviennent, précis, troublants, incontrôlables. Hallucinations ? Malédiction ?\nLorsque surgit un duo énigmatique – un vieil homme au sourire démesuré, accompagné d’une adolescente à la pâleur spectrale –, les certitudes de Moira vacillent. Qui était réellement sa mère ?",
       "editeur": "Mnémos",
       "dateAjout": "2026-12-19",
@@ -62902,7 +62860,7 @@
       "genrePrincipal": "Dark Fantasy",
       "tags": [
         "High Fantasy",
-        "Adulte"
+        "Young Adult"
       ],
       "tropes": [
         "Réécriture de conte",
@@ -62916,11 +62874,11 @@
         "Dieux & Créatures mythiques",
         "Sorcières & Mages"
       ],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "anneeParution": "2025",
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "isbn": "9791042902605",
         "avertissements": "Violence graphique, Exécutions publiques, Mort / Deuil, Oppression impériale"
       },
@@ -62942,7 +62900,7 @@
       "tags": [
         "High Fantasy",
         "Dystopie",
-        "Adulte"
+        "Young Adult"
       ],
       "tropes": [
         "Slow Burn",
@@ -62954,11 +62912,11 @@
       ],
       "geographie": [],
       "creatures": [],
-      "spicy": 1,
+      "spicy": 0,
       "infosComplementaires": {
         "anneeParution": "2025",
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "isbn": "9791042902940",
         "avertissements": "Guerre, Violence, Entraînement militaire brutal"
       },
@@ -62980,7 +62938,7 @@
       "tags": [
         "Low Fantasy",
         "Dark Fantasy",
-        "Adulte"
+        "Young Adult"
       ],
       "tropes": [
         "Forbidden Love"
@@ -62995,11 +62953,11 @@
         "Démons & Anges",
         "Dieux & Créatures mythiques"
       ],
-      "spicy": 2,
+      "spicy": 0,
       "infosComplementaires": {
         "anneeParution": "2026",
         "langue": "Français",
-        "publicCible": "Adulte",
+        "publicCible": "Young Adult",
         "isbn": "9791042906245",
         "avertissements": "Accouchement traumatique / Mort en couches, Racisme / Islamophobie, Meurtre, Violence / Sang, Agression sexuelle implicite, Torture, Contenu sexuel explicite"
       },
@@ -64489,7 +64447,7 @@
       "id": "la-derniere-transhumance-tome-1-vitaux",
       "titre": "La Dernière Transhumance, tome 1 : Vitaux",
       "auteur": "Stéphane Arnier",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/54/58/76/5458768a-408e-f717-b3b1-615c6c9635f7/cover.jpg/600x600bb.jpg",
+      "couverture": "./covers/mnemos/la-derniere-transhumance-tome-1-vitaux.jpg",
       "resume": "Dans les terres du Nord, au rythme des clochettes et des chants traditionnels, la doyenne Kaisu s’apprête à mener sa dernière transhumance à la tête de sa famille et de son troupeau de rennes.\n\nMais l’arrivée d’un homme en fuite réveille l’écho d’un vieux conflit : entre raids ennemis, coutumes qui s’effritent et bouleversements mystérieux de la nature, Kaisu doit guider les siens sur des sentes migratoires semées d’épreuves. Le plus grand des dangers vient-il de ces prospecteurs étrangers à l’avidité sans fond ? Ou bien des vitaux, ces organismes invisibles dont l’équilibre vacille ?",
       "editeur": "Mnémos",
       "dateAjout": "2026-12-19",
@@ -64526,7 +64484,7 @@
       "id": "la-derniere-transhumance-tome-2-voraces",
       "titre": "La Dernière Transhumance, tome 2 : Voraces",
       "auteur": "Stéphane Arnier",
-      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/09/91/15/0991158b-6189-7fb0-d124-d691b5262f1e/cover.jpg/600x600bb.jpg",
+      "couverture": "./covers/mnemos/la-derniere-transhumance-tome-2-voraces.jpg",
       "resume": "L’été arrive dans le nord et Kaisu, la doyenne de la siita du sorbier, a enfin retrouvé sa fille Norda. Mais à quel prix ?\n\nDans la baie de Vilpa, son petit-fils Aslak est désormais contraint de servir Måns, le Jarl des envahisseurs vårks ; plus loin dans les terres, la terrible Vigdis mène ses guerriers pour traquer les Inars et leurs troupeaux ; et à Ravilla, le chasseur Onnari se débat avec la faim insidieuse qui s’est emparée de lui.\n\nTandis que les vitaux voraces décuplent les appétits vårks, Kaisu se retrouve à la tête d’une harde extraordinaire par sa taille et sa nature : où se rendent ces étranges vitaux migrateurs ? Afin de résoudre ce mystère, la famille s’engage dans un voyage où les distances ne suivent plus les mêmes logiques. Des fjords de Vuodna aux exploitations agricoles de Manno, le même dilemme revient : fuir sans fin ou engager une résistance futile ?\n\nPour avoir le choix, encore faudra-t-il trouver le chemin du retour avant l’automne, le rut des rennes et les premières aurores de feu...",
       "editeur": "Mnémos",
       "dateAjout": "2026-12-19",

@@ -1,6 +1,7 @@
 import React, {useMemo, useState} from 'react';
 import {ArrowRight, BookMarked, BookOpen, Feather, Instagram, Search, Sparkles} from 'lucide-react';
 import {BookCard} from '../components/BookCard';
+import {resolveCoverSrc} from '../components/BookCover';
 import {WaxSealHeartIcon} from '../components/WaxSealBadge';
 import {
   CrownFolioDivider,
@@ -750,7 +751,7 @@ export function HomePage() {
                           <div className="relative h-full w-full overflow-hidden rounded-[3px] bg-[#09101D]">
                             {livre.couverture ? (
                               <img
-                                src={livre.couverture}
+                                src={resolveCoverSrc(livre.couverture)}
                                 alt={`Couverture de ${livre.titre}`}
                                 loading="lazy"
                                 referrerPolicy="no-referrer"

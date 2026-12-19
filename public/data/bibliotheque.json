@@ -64557,6 +64557,1193 @@
       "selection": false,
       "exemple": false,
       "motifReliure": "lanterne"
+    },
+    {
+      "id": "the-grimm-brotherhood-tome-1-loups-garous-et-rendez-vous-risques",
+      "titre": "The Grimm Brotherhood, tome 1 : Loups-garous et rendez-vous risqués",
+      "auteur": "Kel Carpenter",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/6e/f9/bd/6ef9bd54-57ed-48c0-c149-746a01825807/cover.jpg/600x600bb.jpg",
+      "resume": "Je suis morte pour des cupcakes. Je sais, c’est nul.\n\nPire encore, j’ai bien réussi à revenir d’entre les morts, mais pas à trouver mes fameux cupcakes !\n\nCe que j'ai trouvé, en revanche, c'est un faucheur d’un mètre quatre-vingt-dix avec des yeux bleus à se damner. Son rôle ? Me servir de guide dans le monde surnaturel. Qui, en fin de compte, n'était pas tout à fait comme dans les contes de fées...\n\nLa magie existe bien, mais les monstres aussi. Et apparemment, j'en suis un.\n\nAh, et j’ai oublié de vous préciser qu’il y a quatre ans, j'ai quitté ma ville natale en jurant de ne jamais revenir. Sauf que maintenant, mon frère est mort, et je veux des réponses. Je dois découvrir qui l'a tué tout en surveillant mes arrières, car si je ne fais pas attention, je risque d'être la prochaine sur la liste, et cette fois, je n’aurai pas droit à une seconde chance. Heureusement pour moi, M. Faucheur Célibataire et Sexy comme un dieu est déterminé à m'aider à rester en vie.\n\nJ’ai de la chance, finalement. Beaucoup. Enfin, certains jours.",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Humoristique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Monstres",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 2,
+      "serie": "The Grimm Brotherhood",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "The Grimm Brotherhood",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Deuil, Traumatisme / Santé mentale, Langage vulgaire"
+      }
+    },
+    {
+      "id": "the-grimm-brotherhood-tome-2-faucheurs-et-rendez-vous-manques",
+      "titre": "The Grimm Brotherhood, tome 2 : Faucheurs et rendez-vous manqués",
+      "auteur": "Kel Carpenter",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/49/93/6b/49936b18-ebcd-5b6d-b4da-b85ce768fec0/cover.jpg/600x600bb.jpg",
+      "resume": "J’ai trouvé l’assassin de mon frère, mais ce salaud m’a tuée, moi aussi. Il ne se doute pas que je suis de retour. Encore une fois.\n\nMaintenant, il va payer.\n\nAvant de pouvoir le détruire, je dois résoudre le petit problème de mon invincibilité. C’est la deuxième fois que j’échappe à la mort ! Quelque chose ne tourne pas rond.\nGraves pense que je ne suis pas une faucheuse, et les fantômes ont l’air d’être d’accord avec lui. Ils disent que je suis différente. Que je suis plus que ça.\n\nTout ce que je sais, c’est que les choses deviennent vraiment bizarres à Farrow’s Square et que mourir est un travail qui donne faim.\n\nOù sont donc les cupcakes Hostess ? J’en mangerais bien tout un carton !",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Slow Burn",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Humoristique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Monstres",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 2,
+      "serie": "The Grimm Brotherhood",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "The Grimm Brotherhood",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Deuil, Traumatisme / Santé mentale, Langage vulgaire"
+      }
+    },
+    {
+      "id": "the-grimm-brotherhood-tome-3-monstres-et-rendez-vous-foireux",
+      "titre": "The Grimm Brotherhood, tome 3 : Monstres et rendez-vous foireux",
+      "auteur": "Kel Carpenter",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0a/89/8e/0a898e03-1c3a-a8af-2a6b-ea7285f91bfc/cover.jpg/600x600bb.jpg",
+      "resume": "Juste au moment où je pensais que les choses commençaient enfin à se calmer, je me retrouve nez à nez avec ma jumelle perdue de vue depuis longtemps.\n\nIl s’avère qu’être la fille de la Mort, ça ne se résume pas à botter des fesses et faire régner la terreur. Il y a des détails à prendre en compte, comme respecter les règles... et accepter ses responsabilités. Ah oui, et n’oublions pas le monstre qui m’a tuée dans toutes mes vies antérieures. Et puis, il y a aussi ce tout petit problème : les tensions entre les membres du conseil sont mortelles, sans mauvais jeu de mots.\n\nL’ambiance toxique qui y règne affecte les gens, ce n’est qu’une question de temps avant que quelqu’un pète les plombs. Bon, je dois « juste » découvrir ce que veut ma jumelle, apprendre à maîtriser mes super pouvoirs de mort, tuer un monstre et empêcher une guerre.",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Humoristique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Monstres",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 2,
+      "serie": "The Grimm Brotherhood",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "The Grimm Brotherhood",
+        "tome": "3",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Sang / Gore, Meurtre, Deuil, Guerre, Langage vulgaire"
+      }
+    },
+    {
+      "id": "soana",
+      "titre": "Soana",
+      "auteur": "Azilis Helori",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/16/9f/ca/169fca69-4743-ca62-426a-73735a70f6a7/cover.jpg/600x600bb.jpg",
+      "resume": "Depuis que la « Grande Révélation » a eu lieu, les humains connaissent l’existence des anges et des démons, et le monde essaie tant bien que mal de composer avec cette nouvelle réalité. Soana travaille pour l’Ordre Surnaturel. Son rôle ? Aider à rendre la justice. Pas facile, mais elle aime ça.\n\nJusqu’au jour où on l’appelle sur une abominable scène de crime... Un sentiment de déjà-vu s’installe en elle : le modus operandi de l’assassin ressemble à celui du « Bourreau des cœurs », un démon hybride qui a commis des féminicides par le passé en prenant possession d’un humain. Seulement voilà, ce démon est censé être mort !\n\nAlors que son enquête semble dans une impasse, un informateur lui souffle un nom : Darion. Cet ancien archange spécialiste (malgré lui) de ce type de démons vit désormais en ermite, et il ne veut plus rien avoir à faire avec l’Ordre. Mais ce n’est pas tout, Darion est loin d’être un inconnu pour elle, et malgré son fichu caractère, le séduisant archange ne la laisse pas indifférente.\n\nDe rebondissements en révélations fracassantes, Soana va-t-elle réussir à éradiquer le démon ? Les pistes la mèneront-elles jusqu’à lui ou à une mort certaine ? Ange ou démon ? Victimes et bourreaux ? Qui y laissera son cœur ?",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Slow Burn",
+        "Forced Proximity"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "cle",
+      "infosComplementaires": {
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Meurtre, Féminicide, Violence, Possession démoniaque"
+      }
+    },
+    {
+      "id": "striginae",
+      "titre": "Striginae",
+      "auteur": "Anthéa Viki",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/18/35/1c/18351c9c-659c-2a05-f4c2-60fec629a962/cover.jpg/600x600bb.jpg",
+      "resume": "Aucun de nous n'est irremplaçable.\nAucun de nous n'est unique.\nEt aucun de nous ne doit briller.\n\nEnfant, Nox l’orpheline a été choisie pour intégrer les Striginae, une caste d’espions. Des années plus tard, l’un des jumeaux de l’Empereur de la Nuit, le souverain du Nexus Impérial, l’achète lors d’une vente aux enchères. Pourquoi elle, en apparence si banale ? Justement parce qu’elle est aussi discrète et redoutable qu’une ombre. Il n’y a pas meilleur que Nox pour se fondre dans la masse et collecter des informations en toute discrétion.\nEn effet, à l’heure où les tensions ne font que s’accroître entre le Nexus Impérial et le Royaume de Lux, ses compétences pourraient être déterminantes. Et ce n’est pas Draven, le capitaine de l’armée, qui dira le contraire, même s’il déteste les Striginae. Entre Draven et Nox, c’est la haine au premier regard. Aucun des deux ne fait confiance à l’autre.\n\nLes évènements vont pourtant les forcer à collaborer : Nox découvre qu’un complot couve à la cour et vise l’un des fils de l’Empereur. Qui en est à l’origine ?\nCoup d’état ou complot plus profond destiné à rompre le fragile équilibre entre les deux royaumes ?\nNox et Draven vont devoir mettre de côté leur haine afin d’éviter une guerre qui pourrait être fatale à ceux qu’ils aiment.",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 1,
+      "univers": "Nethoria",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "couronne",
+      "infosComplementaires": {
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Esclavage / Trafic d'êtres humains, Violence, Meurtre, Manipulation politique"
+      }
+    },
+    {
+      "id": "la-harde-maudite",
+      "titre": "La Harde maudite",
+      "auteur": "S. L. Pennyworth",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/30/8f/d4/308fd4e1-47b0-63f4-56e6-2f2261deec08/cover.jpg/600x600bb.jpg",
+      "resume": "Eliot McDougall, meneur de la harde de métamorphes d’Inverness, a un problème de taille : une créature inconnue commet des meurtres sur son territoire, et sème la panique dans la région.\n\nPour ne rien arranger, il y a de moins en moins de naissances dans sa harde, et c’est un énorme problème.\nLe conseil lui impose donc un mariage de convenance.\n\nPas le moment idéal pour rencontrer de nouvelles métamorphes, mais Eliot n’a pas le choix, il doit s’incliner face à la décision du conseil et accueillir Clara MacKays, sa future épouse, comme il se doit.\n\nClara a la langue bien pendue et son autodérision n’a d’égal que sa maladresse. Pas le type d’épouse qu’il voyait à ses côtés, mais...\n\nCe qu’il ignore, c’est que le clan MacKays est sous le coup d’une malédiction, qui pourrait bien bouleverser tout ce pour quoi il s’est battu, et que Clara n’est peut-être pas ce qu’elle prétend.\n\nQui est-elle vraiment ? Aurait-elle un lien avec la vague de meurtres qui terrorise la région ?",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Arranged Marriage",
+        "Forced Proximity"
+      ],
+      "ambiances": [],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
+      "creatures": [
+        "Métamorphes",
+        "Loups-garous"
+      ],
+      "spicy": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "cle",
+      "infosComplementaires": {
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Meurtre, Violence"
+      }
+    },
+    {
+      "id": "solus-leo",
+      "titre": "Solus Leo",
+      "auteur": "Anthéa Viki",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9c/c0/d5/9cc0d50c-2787-cd61-53a0-4ccf5a78bdfa/cover.jpg/600x600bb.jpg",
+      "resume": "Être invulnérable ne protège ni du chagrin... ni du désir.\n\nDéchue de son trône et contrainte à un mariage politique qu’elle n’a pas choisi, Léonella cache ses blessures derrière l’ironie et les rires. Son seul héritage royal, c’est ce don qui fait d’elle un être exceptionnel : rien ne peut la blesser. Aucune lame ne peut l’atteindre. Elle est invulnérable. Mais dans son monde, est-ce un don ou une malédiction ? La réponse se trouve peut-être dans cet opéra mythique, le Solus Leo, que tout le monde cherche en vain.\n\nClive, lui, vit de la mort. Assassin précis, sans attaches ni états d’âme, il accepte une nouvelle mission : éliminer la reine déchue. Il ne croit pas aux légendes... jusqu’à l’instant où son poignard, qui aurait dû la tuer, n’atteint pas sa cible.\n\nPlutôt que de fuir, Léonella lui propose un marché : s’il l’aide à retrouver le Solus Leo, elle lui laisse le pouvoir. qu’il renferme.\n\nSur les routes d’un royaume rongé par les complots, ils avancent entre méfiance et fascination, attirés l’un par l’autre autant qu’ils se redoutent. Car entre eux se joue bien plus qu’une quête : une lutte entre amour et destruction, vérité et damnation.",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Arranged Marriage",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [],
+      "spicy": 1,
+      "univers": "Nethoria",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "couronne",
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Deuil, Traumatisme, Violence, Trahison politique"
+      }
+    },
+    {
+      "id": "les-passages-interdits-tome-1-entre-ciel-et-mers",
+      "titre": "Les Passages interdits, tome 1 : Entre ciel et mers",
+      "auteur": "Azélie Jaillet",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/62/14/5e/62145ef2-8723-c383-2539-0b1b315e8217/cover.jpg/600x600bb.jpg",
+      "resume": "Autrefois, l’Épée des Océans aurait anéanti des royaumes entiers. Redoutant qu’un tel pouvoir ne replonge l’univers dans le chaos, on la brisa et ses fragments furent dispersés aux confins des galaxies.\n\nCassandra, orpheline élevée au temple de Neptune, a voué son existence aux dieux étoiles, même si son cœur aspire secrètement à la liberté. Jusqu’au jour où son meilleur ami disparaît sans laisser de trace. Pour le retrouver, elle n’a qu’un choix : renier tout ce qu’elle connaît. Abandonner le temple. S’enfuir. Embarquer clandestinement sur un navire pirate.\n\nÀ bord de L’Étoile des Océans, elle croise la route de Théo, un capitaine aussi talentueux qu’insupportable, contraint par son roi de se lancer dans une mission insensée : reconstituer la mythique Épée des Océans.\nEntre routes interdites et tempêtes furieuses, temples sacrés et palais gangrenés par la corruption, Cassandra et Théo devront affronter mages noirs, morts-vivants et intrigues royales... tout en fuyant les secrets de leurs propres lignées.\n\nEntre ciel et océans, foi et piraterie, devoir et liberté, l’attirance qui les unit pourrait bien devenir leur salut – ou leur perte.",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Maritime",
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "serie": "Les Passages interdits",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "astrolabe",
+      "infosComplementaires": {
+        "serie": "Les Passages interdits",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte"
+      }
+    },
+    {
+      "id": "nos-ames-damnees",
+      "titre": "Nos âmes damnées",
+      "auteur": "Sophie Cordenos",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4f/0b/4e/4f0b4e3b-68ea-f03f-1f66-879dca5945ec/cover.jpg/600x600bb.jpg",
+      "resume": "Béthanie, jeune infirmière en psychiatrie, partage sa vie entre son travail, éprouvant, sa mère, dépressive, et le bénévolat qu’elle fait dans la paroisse du petit village breton où elle vit. La boxe et les films d’horreur qu’elle affectionne sont un exutoire à contrôler la colère qui flotte en elle.\n\nLorsqu’elle rencontre le Père Zagan, le nouveau prêtre de la paroisse, elle reconnait le mystérieux visiteur nocturne qu’elle a retrouvé dans la chambre d’un patient quelques jours auparavant. Que faisait-il là ? Pourquoi est-elle irrésistiblement attirée par cet homme au regard sombre, où plane une ombre de danger, et aux allures ensorcelantes ?\n\nEt surtout, quelle est cette violence qui bouillonne au fond d’elle ?\nQue lui arrive-t-il, bon sang ?\n\nLorsqu’elle commet une grave erreur, passé et présent se percutent. Béthanie va devoir naviguer entre des secrets qui risquent de tout changer, sa méfiance pour Zagan mêlée à ce qu’il lui fait ressentir, et les dangers qui l’entourent.\n\nS’engage alors une quête de vérité où sa véritable identité et les pouvoirs qu’elle dissimule sont la clé pour protéger ceux qu’elle aime.",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Dark Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forbidden Love",
+        "Small Town",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Démons & Anges"
+      ],
+      "spicy": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "lanterne",
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Santé mentale / Dépression, Violence"
+      }
+    },
+    {
+      "id": "sucre-et-sorcellerie",
+      "titre": "Sucre et sorcellerie",
+      "auteur": "Shanen Ricci",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/85/9d/6a/859d6a6e-c90c-02b5-750e-df8e94689e11/cover.jpg/600x600bb.jpg",
+      "resume": "Bienvenue chez Lempicka, une confiseuse magique qui tient la pâtisserie la plus explosive du royaume.\n\nSes éclairs ressemblent à des tempêtes, sa boutique ressemble à un champ de bataille, et son grimoire refuse obstinément de s’ouvrir. Elle a beau être censée savoir comment utiliser le sucre magique que renferment les pommes d’or, celui qui aide les sorciers à régénérer leurs pouvoir et leur évite de mourir, elle n’y arrive pas ! Devenir une pâtissière magique n’est pas aussi simple qu’elle le pensait.\n\nLa situation empire quand la terrifiante Sorcière des Vœux débarque pour lui lancer une malédiction. Son cœur se cristallise, morceau par morceau. Et à moins de trouver une solution avant la prochaine récolte d’hiver, il s’arrêtera définitivement de battre. Elle se changera alors en Maudite, une créaature dangereuse et sans âmes.\n\nSon seul espoir est Arawn, un sorcier maudit, cynique et mystérieux, qui se transforme parfois en monstre. Lui seul est assez puissant pour affronter la Sorcière des Vœux, car c’est elle qui l’a créé. Il accepte de l’aider... à une condition : qu’elle confectionne une confiserie capable de mettre fin à son existence.\n\nEntre un agneau bougon, un feu follet trop bavard et quelques petits esprits au grand cœur (quand ils ne sont pas trop farceurs), Lempicka va découvrir que son véritable don n’est peut-être pas de cuisiner des gâteaux parfaits... mais d’apaiser les blessures que personne ne voit.\n\nEt parfois, la recette du bonheur tient dans un ingrédient que l’on ne cuisine jamais assez : le courage d’aimer.",
+      "editeur": "Alter Real",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Cozy Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Grumpy / Sunshine",
+        "Found Family",
+        "Slow Burn"
+      ],
+      "ambiances": [
+        "Cozy",
+        "Féerique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits",
+        "Monstres"
+      ],
+      "spicy": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "grimoire",
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Malédiction mortelle, Pensées suicidaires / Souhait de mort"
+      }
+    },
+    {
+      "id": "le-livre-des-terres-bannies-tome-1-malice",
+      "titre": "Le Livre des Terres Bannies, tome 1 : Malice",
+      "auteur": "John Gwynne",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/8f/a2/cd/8fa2cd97-9ec6-0bc8-8687-8e817f84755c/cover.jpg/600x600bb.jpg",
+      "resume": "Il y a bien longtemps que les humains sont arrivés sur les Terres Bannies, qu’ils ont disputées victorieusement aux clans de géants qui les peuplaient.\nDes terres que l’affrontement entre les dieux antagonistes Asroth et Elyon a bien failli détruire. Aussi, quand cette guerre larvée menace d’éclater à nouveau, bien des destins vont se trouver bouleversés.\n\nÀ commencer par celui du jeune Corban, qui aspire à manier l’épée et la lance pour protéger son royaume et va devoir mettre son courage à l’épreuve bien plus vite que prévu.\nMais la prophétie indique que l’obscurité et la lumière exigeront deux champions, le Soleil Noir et l’Étoile Vive.\nIl serait sage de rechercher les deux, car si le Soleil Noir prend l’ascendant, les espoirs et les rêves de l’humanité tomberont en poussière. Sauf que personne ne sait qui ils sont, à commencer par eux-mêmes.\n\n Alors que les géants s’agitent de nouveau et que le chaos semble sur le point de s’abattre sur les Terres Bannies, le Haut Roi Aquilus tente de former une alliance avec les autres souverains pour sauver le monde des humains.  Mais tous ses alliés n’ont pas la même vision de l’avenir...",
+      "editeur": "Leha",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Medieval Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques",
+        "Monstres",
+        "Dragons"
+      ],
+      "spicy": 0,
+      "serie": "Le Livre des Terres Bannies",
+      "tome": 1,
+      "univers": "Les Terres Bannies",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "Le Livre des Terres Bannies",
+        "tome": "1",
+        "anneeParution": "2022",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Guerre, Meurtre, Deuil, Torture, Souffrance / Mort animale, Mentions d'agression sexuelle (hors champ)"
+      }
+    },
+    {
+      "id": "le-livre-des-terres-bannies-tome-2-bravoure",
+      "titre": "Le Livre des Terres Bannies, tome 2 : Bravoure",
+      "auteur": "John Gwynne",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/60/9f/09/609f0977-b834-4005-dca8-30d78ac0319c/cover.jpg/600x600bb.jpg",
+      "resume": "Après la chute de Dun Carreg, Corban, sa mère Gwenith, leurs amis et la princesse Edana sont en fuite. Les fuyards se rendent vers l’est, mais il n’y a plus de refuge alors que les troupes de la reine Rhin sont partout...\n\nNathair, champion du dieu Elyon dans la conflagration à venir, toujours accompagné de Veradis, son guerrier fidèle, se mêle à la guerre de conquête que mène Rhin. Mais ses idéaux le conduiront sur un chemin douloureux...\n\nMaquin cherche à venger le jeune Kastell, qu’il était censé protéger, mais sa quête l’amènera à croiser la route des terribles Vin Thaluns, corsaires esclavagistes et adeptes des combats d’arène. Sa soif de justice suffira-t-elle à le garder en vie ?\n\n Alors que la Guerre des Dieux devient une réalité, tous devront combattre, il faudra juste choisir son camp...",
+      "editeur": "Leha",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Medieval Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques",
+        "Monstres",
+        "Dragons"
+      ],
+      "spicy": 0,
+      "serie": "Le Livre des Terres Bannies",
+      "tome": 2,
+      "univers": "Les Terres Bannies",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "Le Livre des Terres Bannies",
+        "tome": "2",
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Guerre, Esclavage / Combats d'arène, Torture, Captivité, Deuil, Souffrance / Mort animale, Mentions d'agression sexuelle (hors champ)"
+      }
+    },
+    {
+      "id": "le-livre-des-terres-bannies-tome-3-ruine",
+      "titre": "Le Livre des Terres Bannies, tome 3 : Ruine",
+      "auteur": "John Gwynne",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ac/fc/01/acfc01e9-02fa-ffb4-d2de-12e4ba48b37f/cover.jpg/600x600bb.jpg",
+      "resume": "Alors que les Terres Bannies ont sombré dans le chaos, la Guerre des Dieux a commencé.\n\nPar sa ruse, la reine Rhin a conquis les royaumes de l’Ouest et Nathair a réussi à s’emparer du Chaudron, le plus puissant des artefacts connus sous le nom des Sept Trésors. Il est soutenu par le fourbe Calidus à la tête d’une armée de démons de l’Autremonde, les Kadoshims, dont le but est d’instaurer le règne du dieu Asroth dans le monde de la chair.\n\nMais ailleurs, la résistance s’organise autour de la reine Edana, réfugiée dans les marécages d’Ardan après un dangereux voyage. Poursuivi par Lykos et ses corsaires Vin Thaluns, Maquin va également assister à la naissance d’une rébellion sur les terres même de Nathair. Corban, marqué par la perte de ceux qui lui sont le plus cher, cherche encore à admettre qu’il est l’Étoile Vive, le champion d’Elyon dans la guerre en cours. Avec sa compagnie disparate, il part vers Drassil, la forteresse de légende censée recéler la lance de Skald, un autre des Sept Trésors. Et selon la prophétie, c’est là que le Soleil Noir affrontera l’Étoile Vive en une bataille décisive.\n\n Mais pourront-ils échapper aux forces nettement supérieures qui menacent de les submerger ?",
+      "editeur": "Leha",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Medieval Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques",
+        "Monstres",
+        "Dragons"
+      ],
+      "spicy": 0,
+      "serie": "Le Livre des Terres Bannies",
+      "tome": 3,
+      "univers": "Les Terres Bannies",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "Le Livre des Terres Bannies",
+        "tome": "3",
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Guerre, Torture, Esclavage, Deuil, Souffrance / Mort animale, Mentions d'agression sexuelle (hors champ)"
+      }
+    },
+    {
+      "id": "le-livre-des-terres-bannies-tome-4-fureur",
+      "titre": "Le Livre des Terres Bannies, tome 4 : Fureur",
+      "auteur": "John Gwynne",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/eb/5c/c5/eb5cc542-a903-26c5-dbb5-a23ab5e5270b/cover.jpg/600x600bb.jpg",
+      "resume": "La guerre a embrasé l’ensemble des Terres Bannies !\n\nLe roi Nathair s’est emparé de la forteresse de Drassil. Calidus est en possession de trois des sept Trésors et met tout en œuvre pour récupérer ceux qui lui manquent avec l’aide de ses alliés Rhin et Lykos.\nLorsque les sept Trésors seront siens, il pourra ouvrir un passage vers l’Autremonde. Alors, Asroth et ses hordes démoniaques pourront s’incarner et se répandre sur les Terres Bannies.\n\nCapturé par les géants, son armée dispersée, Corban va devoir trouver de nouveaux alliés pour reprendre le combat et espérer l’emporter. Pourra-t-il profiter des dissensions entre les géants pour les fédérer sous sa bannière ?\n\nIl n’a d’autre choix que d’y parvenir s’il veut pouvoir contrer la menace que Nathair et Calidus représentent. Ses choix détermineront le destin des Terres Bannies.",
+      "editeur": "Leha",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Medieval Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
+      "creatures": [
+        "Démons & Anges",
+        "Dieux & Créatures mythiques",
+        "Monstres",
+        "Dragons"
+      ],
+      "spicy": 0,
+      "serie": "Le Livre des Terres Bannies",
+      "tome": 4,
+      "univers": "Les Terres Bannies",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "Le Livre des Terres Bannies",
+        "tome": "4",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Guerre, Captivité, Torture, Deuil, Souffrance / Mort animale, Mentions d'agression sexuelle (hors champ)"
+      }
+    },
+    {
+      "id": "three-dark-crowns-tome-1-three-dark-crowns",
+      "titre": "Three Dark Crowns, tome 1 : Three Dark Crowns",
+      "auteur": "Kendare Blake",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b7/a7/c6/b7a7c608-c993-0a58-cd2b-04bdf54b075e/cover.jpg/600x600bb.jpg",
+      "resume": "À chaque génération, sur l’île de Fennbirn, des triplées voient le jour : trois reines, toutes héritières légitimes de la couronne et chacune détentrice d’une magie convoitée.\n\nMirabella est une puissante élémentaire, qui a le don d’allumer des flammes affamées ou de déclencher des tempêtes vicieuses. Katharine est une empoisonneuse, capable d’ingérer les poisons les plus mortels sans en subir les effets. Arsinoé, une naturaliste, a la capacité, dit-on, de couvrir les arbres de fruits et de contrôler les animaux les plus féroces.\n\nMais pour obtenir le trône, la naissance ne suffit pas : le pouvoir se gagne au prix du sang. La nuit où les trois soeurs atteignent leurs seize ans, les hostilités sont lancées. Elles ont un an pour s’entretuer.\n\n De cet affrontement à mort, une seule sortira vivante et emportera la couronne !",
+      "editeur": "Leha",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "serie": "Three Dark Crowns",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "couronne",
+      "infosComplementaires": {
+        "serie": "Three Dark Crowns",
+        "tome": "1",
+        "anneeParution": "2021",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Sang, Empoisonnement, Abus émotionnel et physique, Meurtre, Souffrance / Attaque animale, Deuil"
+      }
+    },
+    {
+      "id": "three-dark-crowns-tome-2-one-dark-throne",
+      "titre": "Three Dark Crowns, tome 2 : One Dark Throne",
+      "auteur": "Kendare Blake",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9b/e0/d6/9be0d60f-8501-047c-f9bb-816ad070a435/cover.jpg/600x600bb.jpg",
+      "resume": "L’affrontement pour la couronne a débuté et les événements inoubliables de la Révélation ont laissé leur marque dans l’esprit des trois sœurs.\n\nKatharine, autrefois cette faible et frêle reine, est devenue étonnamment forte. Arsinoé a découvert un secret lié à son don qui pourrait la conduire à son salut ou à sa perte. Enfin, la puissante Mirabella, pensant qu’Arsinoé l’a trahie, est fin prête à en découdre.\n\nEn pleine année de l’Ascension, les triplées vont devoir faire face à des attaques qui les pousseront à remettre leurs destins et leur progression vers le trône en question.\n\n Leurs amis tout comme leurs ennemis leur forcent la main, les menant à une issue bouleversante qui changera à jamais tous les protagonistes impliqués.",
+      "editeur": "Leha",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "serie": "Three Dark Crowns",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "couronne",
+      "infosComplementaires": {
+        "serie": "Three Dark Crowns",
+        "tome": "2",
+        "anneeParution": "2022",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Sang / Gore, Empoisonnement, Meurtre, Trahison, Abus émotionnel, Deuil, Souffrance animale"
+      }
+    },
+    {
+      "id": "three-dark-crowns-tome-3-two-dark-reigns",
+      "titre": "Three Dark Crowns, tome 3 : Two Dark Reigns",
+      "auteur": "Kendare Blake",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f1/5a/cf/f15acf96-2e2b-b30d-c407-34faaa890c8d/cover.jpg/600x600bb.jpg",
+      "resume": "Et même si Arsinoé, Mirabella et Katharine ont chacune leurs comptes à régler, une autre reine sème le trouble sur l’île de Fennbirn.\n\nLa reine Katharine a attendu toute sa vie de porter la couronne. Mais maintenant qu’elle est au pouvoir, les murmures dissidents se font plus forts de jour en jour.\nIl y a également l’épineuse question de ses sœurs : sont-elles réellement mortes ou attendent-elles dans l’ombre pour usurper le trône ?\n\nMirabella et Arsinoé sont en vie, cachées sur le continent, mais elles doivent faire face à leur propre cauchemar : la visite répétée d’un spectre qu’elles pensent être la légendaire reine bleue. Son doigt putride pointant vers la mer est on ne peut plus clair : retournez sur Fennbirn.\n\nJules se cache, elle aussi. Ses seules confidentes, une guerrière nommée Émilia et son amie oracle Mathilde, la poussent à accepter un rôle qu’elle ne peut s’imaginer remplir : la reine maudite par la légion qui conduira une armée rebelle aux portes de la capitale.\n\nVoilà une rébellion dans laquelle cette mystérieuse reine bleue pourrait bien jouer un rôle plus important que quiconque aurait pu l’imaginer...",
+      "editeur": "Leha",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0,
+      "serie": "Three Dark Crowns",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "couronne",
+      "infosComplementaires": {
+        "serie": "Three Dark Crowns",
+        "tome": "3",
+        "anneeParution": "2022",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Sang, Empoisonnement, Meurtre, Guerre / Rébellion, Santé mentale / Folie, Deuil"
+      }
+    },
+    {
+      "id": "three-dark-crowns-tome-4-five-dark-fates",
+      "titre": "Three Dark Crowns, tome 4 : Five Dark Fates",
+      "auteur": "Kendare Blake",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/94/4c/75/944c7502-a2f1-985c-7fda-fe123bd826f7/cover.jpg/600x600bb.jpg",
+      "resume": "Après la sinistre confrontation avec la reine Katharine, la rébellion est en lambeaux.\nLa malédiction de la légion de Jules a été libérée et c’est à Arsinoé de trouver un remède au mal qui ronge le royaume, la responsabilité d’arrêter le brouillard ravageur reposant lourdement sur ses seules épaules en l’absence de sa sœur Mirabella.\n\nMalgré la révolte qui gronde, le règne de Katharine résiste, pour l’heure. Lorsque Mirabella se présente à elle, apparemment sous la bannière d’une trêve, la jeune reine commence à aspirer à la complicité que ses deux sœurs partagent. Pourtant, alors que les deux femmes se jaugent, les reines mortes sifflent la prudence : il ne faut pas faire confiance à Mirabella.\n\nDans cette conclusion de la série Three Dark Crowns, les trois sœurs vont devoir se battre pour forger le devenir du royaume alors que les secrets de Fennbirn se dévoilent.\n\n Les allégeances vont changer. Les liens seront mis à l’épreuve. Mais le destin de l’île est entre les mains de ses reines. Il en a toujours été ainsi.",
+      "editeur": "Leha",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Dark Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Morally Grey",
+        "Forbidden Love"
+      ],
+      "ambiances": [
+        "Gothique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 0,
+      "serie": "Three Dark Crowns",
+      "tome": 4,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "couronne",
+      "infosComplementaires": {
+        "serie": "Three Dark Crowns",
+        "tome": "4",
+        "anneeParution": "2023",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "avertissements": "Violence, Sang / Gore, Empoisonnement, Guerre, Meurtre, Deuil, Santé mentale / Folie"
+      }
+    },
+    {
+      "id": "la-confrerie-du-sang-tome-3-la-fureur-des-dieux",
+      "titre": "La Confrérie du sang, tome 3 : La Fureur des dieux",
+      "auteur": "John Gwynne",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1e/3d/11/1e3d1138-51ca-44cd-9c27-f28489226c9f/cover.jpg/600x600bb.jpg",
+      "resume": "Débarrassé de ses chaînes, l’ancien esclave Varg est devenu un membre à part entière de la Confrérie du Sang.\n\nAlors qu’il brûle toujours du désir de venger l’assassinat de sa sœur, lui et ses frères d’armes se préparent à affronter le plus dangereux des ennemis : une déesse-dragonne démente et assoiffée de vengeance...\n\nDevenue jarl de Snakavik, Elvar doit lutter pour consolider son pouvoir et faire face à des menaces aussi bien extérieures qu’intérieures. Alors qu’elle s’efforce d’asseoir son autorité en prévision du conflit majeur à venir, elle se trouve confrontée à une tâche qui paraît insurmontable : dompter la férocité d’un dieu-loup. Tandis que Biórr et la compagnie mercenaire assoiffée de sang d’Ilska continuent leur voyage vers le nord, Guðvarr poursuit sa propre voie, espérant gagner les faveurs de Lik-Rifa, et surtout rester en vie !\n\nTous les chemins semblent mener à Snakavik pour la bataille finale qui changera à jamais le destin de Vígríd : un affrontement titanesque qui ébranlera les fondations du monde et témoignera de la véritable fureur des dieux.",
+      "editeur": "Leha",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Medieval Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Mythologie nordique",
+        "Épique",
+        "Hivernale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Dragons",
+        "Dieux & Créatures mythiques",
+        "Monstres"
+      ],
+      "spicy": 0,
+      "serie": "La Confrérie du sang",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "La Confrérie du sang",
+        "tome": "3",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Sang / Gore, Guerre, Horreur corporelle (body horror), Esclavage / Captivité, Enlèvement d'enfant, Deuil, Souffrance / Mort animale, Brèves mentions d'agression sexuelle"
+      }
+    },
+    {
+      "id": "le-geomancien-tome-1-dans-l-ombre-de-la-reine-louve",
+      "titre": "Le Géomancien, tome 1 : Dans l'ombre de la reine louve",
+      "auteur": "Kiran Millwood Hargrave",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ef/f4/41/eff44187-c13a-b690-709d-05385bad370c/9782221276235.jpg/600x600bb.jpg",
+      "resume": "DANS UN CHÂTEAU, UNE REINE LOUVE AIGUISE SA LANCE. DANS LES MONTAGNES, UNE FILLE D'UN AUTRE TEMPS S'ÉVEILLE. LA TERRE ENTAME SA MUSIQUE : NOTRE HISTOIRE COMMENCE...\n\nLe jour où sa sœur disparaît, à la suite d'un mystérieux tremblement de terre, Yseult se promet de la retrouver. Quitte à passer un dangereux marché avec la terrible reine louve...\nAccompagnée de son épervier des mers, Yseult se lance dans la quête d'une magie bien plus puissante qu'elle n'aurait pu l'imaginer.",
+      "editeur": "Robert Laffont (Collection R Jeunesse)",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Botanique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "serie": "Le Géomancien",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "astrolabe",
+      "infosComplementaires": {
+        "serie": "Le Géomancien",
+        "tome": "1",
+        "anneeParution": "2024",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "avertissements": "Enlèvement, Catastrophes naturelles, Deuil, Oppression / Guerre"
+      }
+    },
+    {
+      "id": "le-geomancien-tome-2-le-blizzard-et-l-epervier",
+      "titre": "Le Géomancien, tome 2 : Le Blizzard et l'Épervier",
+      "auteur": "Kiran Millwood Hargrave",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/ed/27/83ed2797-88aa-a944-c1b4-48b51b87625f/9782221282038.jpg/600x600bb.jpg",
+      "resume": "Là-haut, dans sa cage de montagne,\nattend la fille née en des temps immémoriaux.\nRegardez, ils arrivent – voyez-vous ? Ils sont presque LÀ.\n\nYseult court après le temps. Depuis qu'elle s'est alliée à Eira, la fille de la reine louve, et à l'imprévisible Sami, les éléments de la terre et des mers semblent plus déchaînés que jamais.\nAccompagnée de son fidèle épervier, elle arpente les montagnes rocheuses, affrontant le plus terrible des blizzards, à la recherche de l'Anachorète. Cette dernière, insaisissable, détiendrait des secrets fondamentaux pour l'avenir du monde...",
+      "editeur": "Robert Laffont (Collection R Jeunesse)",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Hivernale"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "serie": "Le Géomancien",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "astrolabe",
+      "infosComplementaires": {
+        "serie": "Le Géomancien",
+        "tome": "2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "avertissements": "Catastrophes naturelles, Guerre, Danger / Survie"
+      }
+    },
+    {
+      "id": "le-geomancien-tome-3-le-bateau-des-errantes",
+      "titre": "Le Géomancien, tome 3 : Le Bateau des errantes",
+      "auteur": "Kiran Millwood Hargrave",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/95/36/d8/9536d83b-8e4a-b5b5-55b8-30aa707ff536/9782221287903.jpg/600x600bb.jpg",
+      "resume": "Voici donc venir les crues, les séismes, les incendies. Ces avertissements seront les derniers. C'est ainsi que se crée le neuf : en détruisant l'ancien.\n\nYseult a réveillé la magie qui sommeille au cœur de la terre. Avec Eira, la princesse rebelle, elles s'apprêtent à vivre un voyage tumultueux sur la mer, affrontant pirates et flots déchainés. Mais peu importe le danger, car c'est l'avenir du monde qui est en jeu...",
+      "editeur": "Robert Laffont (Collection R Jeunesse)",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Epic Fantasy",
+      "tags": [
+        "High Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique",
+        "Maritime"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sorcières & Mages"
+      ],
+      "spicy": 0,
+      "serie": "Le Géomancien",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "astrolabe",
+      "infosComplementaires": {
+        "serie": "Le Géomancien",
+        "tome": "3",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "avertissements": "Catastrophes naturelles, Guerre, Danger en mer"
+      }
+    },
+    {
+      "id": "nettle",
+      "titre": "Nettle",
+      "auteur": "Bex Hogan",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/81/f3/11/81f311f4-f0a1-2397-4f07-9f286f38ef73/dj.syqhdtjb.jpg/600x600bb.jpg",
+      "resume": "Nettle ne craint pas les piqûres d'ortie. Elle vit avec sa grand-mère, gravement malade, en plein cœur de la forêt. Un soir, alors qu'elle implore le ciel d'épagner sa mamie, Nettle se retrouve projetée au royaume des fées, ou leur roi magnétique lui propose un étonnant marché. Il guérira sa grand-mère si Nettle accomplit trois tâches pour lui. Elle accepte, avant de comprendre que c'est la tromperie qui règne dans ce lieu maléfique et qu'elle a été dupée. Avec l'aide du charmant Conor rencontré en chemin, Nettle va devoir déjouer les pièges de ce dangereux royaume...",
+      "editeur": "Robert Laffont (Collection R)",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Low Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Réécriture de conte"
+      ],
+      "ambiances": [
+        "Féerique",
+        "Botanique"
+      ],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 0,
+      "univers": "Faery Realms",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "fleur",
+      "infosComplementaires": {
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "avertissements": "Maladie grave d'un proche, Manipulation, Captivité"
+      }
+    },
+    {
+      "id": "ilsette",
+      "titre": "Ilsette",
+      "auteur": "Bex Hogan",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9f/d9/73/9fd9736c-1cb3-0ebc-b9a3-adb700d7c730/9782221282786.jpg/600x600bb.jpg",
+      "resume": "Il était une fois une fée prénommée Ilsette. Elle était timide, mais audacieuse. Son chant était le plus mélodieux de tous les royaumes.\nIl était une fois une fée prénommée Ilsette. Elle était prisonnière, et le chagrin avait déchiré ses ailes.\nIl était une fois une fée prénommée Ilsette. Cette fée, c'était moi.\n\nDepuis que sa bienaimée Merle bleu l'a quitté, le roi Hibou est inconsolable. Les ténèbres ont envahi son cœur, si bien qu'il n'a pas hésité à trahir le pacte qui maintenait la paix des royaumes. Depuis, il se nourrit sans vergogne de la magie des autres.\nEt le voilà à la recherche d'une nouvelle épouse. Il jette son dévolu sur la belle Lyla, qu'il fait venir auprès de lui, dans son château.\nMais sa sœur Ilsette est prête à tout pour sauver Lyla. Elle se lance alors dans une quête pour retrouver la précieuse plume enchantée qui permettra de rétablir l'équilibre parmi les peuples...",
+      "editeur": "Robert Laffont (Collection R)",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "High Fantasy",
+      "tags": [
+        "Dark Fantasy",
+        "Young Adult"
+      ],
+      "tropes": [
+        "Found Family",
+        "Réécriture de conte"
+      ],
+      "ambiances": [
+        "Féerique"
+      ],
+      "geographie": [
+        "Celte & Arthurienne"
+      ],
+      "creatures": [
+        "Faes & Fées"
+      ],
+      "spicy": 0,
+      "univers": "Faery Realms",
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "fleur",
+      "infosComplementaires": {
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Young Adult",
+        "avertissements": "Captivité, Deuil, Abus de pouvoir / Manipulation"
+      }
+    },
+    {
+      "id": "moorna-fille-de-sangs-meles",
+      "titre": "Moorna : Fille de sangs mêlés",
+      "auteur": "S. K. Rostedt",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0a/e9/af/0ae9af91-070e-c40f-f9d5-e531f25e60e8/9782221281604.jpg/600x600bb.jpg",
+      "resume": "Moorna, mi-elfe mi-humaine, mène la vie monotone d'une courtisane de la Cité Royale de Remena. Lors des interminables fêtes du palais, les regards curieux lui rappellent sans cesse sa différence. Jusqu'au jour où gronde une menace : les démons, bannis des siècles auparavant, seraient de retour.\n\nAprès une nuit de faste et de sang, marquée par un sacrifice ordonné par le roi, Moorna rencontre Caïdas, un elfe aussi arrogant qu'intrigant. Réunis par les manigances de la cour, ils vont défier le destin. Peut-être l'unique opportunité pour Moorna de retrouver sa liberté...\nUne étincelle suffit à tout embraser.",
+      "editeur": "Robert Laffont (Collection R)",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Slow Burn"
+      ],
+      "ambiances": [],
+      "geographie": [],
+      "creatures": [
+        "Faes & Fées",
+        "Démons & Anges"
+      ],
+      "spicy": 2,
+      "serie": "Moorna",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "couronne",
+      "infosComplementaires": {
+        "serie": "Moorna",
+        "tome": "1",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence, Rituels sanglants et sacrifices, Discrimination / Racisme, Travail du sexe, Abus émotionnel / Manipulation"
+      }
+    },
+    {
+      "id": "le-cri-des-profondeurs-tome-2-la-melopee-des-abysses",
+      "titre": "Le Cri des profondeurs, tome 2 : La Mélopée des abysses",
+      "auteur": "Kalie Cassidy",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/52/4b/08/524b0873-5f76-8e0b-b594-b1c9efeff4a7/9782221281888.jpg/600x600bb.jpg",
+      "resume": "Imogène ne peut plus se cacher. Elle a revendiqué sa couronne, la voilà unie à Eusia, divinité aquatique.\nDe son côté, Théodore doit assumer les engagements qu'il a pris dans le passé, avant sa rencontre avec Imogène qui a volé son coeur...\nMais lorsque la sirène débarque sur son navire, toutes ses résolutions s'effondrent. Ensemble, pour vaincre la malédiction, ils vont également devoir combattre le dangereux désir qui les lie l'un à l'autre.",
+      "editeur": "Robert Laffont (Collection R)",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Romantasy",
+      "tags": [
+        "High Fantasy",
+        "Dark Fantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Forbidden Love",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Maritime"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Sirènes & Tritons",
+        "Dieux & Créatures mythiques"
+      ],
+      "spicy": 2,
+      "serie": "Le Cri des profondeurs",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": false,
+      "motifReliure": "astrolabe",
+      "infosComplementaires": {
+        "serie": "Le Cri des profondeurs",
+        "tome": "2",
+        "anneeParution": "2026",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique / Gore, Sang, Rituels de sang et sacrifices, Horreur corporelle (body horror), Guerre, Meurtre, Traumatisme religieux, Scènes sexuelles explicites"
+      }
+    },
+    {
+      "id": "l-empire-du-loup-tome-1-l-eveil-de-l-esprit",
+      "titre": "L'Empire du loup, tome 1 : L'Éveil de l'esprit",
+      "auteur": "Lisa Barthelet",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a2/d0/71/a2d0710e-e766-3474-7d1a-2656c12dc704/cover.jpg/600x600bb.jpg",
+      "resume": "Kieran Vega est un loup sanguinaire sans limites. Élevé par l’Alpha des anciens États-Unis, il n’obéit qu’à lui. Mais quand Kieran se retrouve plongé au cœur des plus vieilles légendes que le monde ait portées, il n’imagine pas être tombé sur une arme capable de renverser le cours des événements.\n\nAstéria, Élémentaire de l’Esprit, est une malédiction pour son peuple. Liée à une créature d’ombre et de souffrance, elle évolue entre la vie et la mort, un secret aussi puissant que dangereux.\n\nLorsque le loup rencontre l’Élémentaire, les fondations d’une société d’oppression se voient ébranlées.\n\nEt si une seule femme pouvait incarner la liberté ? Et si un seul homme pouvait être la clé de la paix et du renouveau ?",
+      "editeur": "Elixyria",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Enemies to Lovers",
+        "Forced Proximity",
+        "Soulmates",
+        "Morally Grey"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Dieux & Créatures mythiques",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 2,
+      "serie": "L'Empire du loup",
+      "tome": 1,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "L'Empire du loup",
+        "tome": "1",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Torture, Meurtre, Viol / Violences sexuelles, Oppression, Scènes sexuelles explicites"
+      }
+    },
+    {
+      "id": "l-empire-du-loup-tome-2-la-toile-du-temps",
+      "titre": "L'Empire du loup, tome 2 : La Toile du temps",
+      "auteur": "Lisa Barthelet",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9e/92/25/9e92254b-db16-e563-4cf6-8e3d84cbe0e3/cover.jpg/600x600bb.jpg",
+      "resume": "",
+      "editeur": "Elixyria",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Forced Proximity",
+        "Soulmates",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Dieux & Créatures mythiques",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 2,
+      "serie": "L'Empire du loup",
+      "tome": 2,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "L'Empire du loup",
+        "tome": "2",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Torture, Meurtre, Viol / Violences sexuelles, Scènes sexuelles explicites"
+      }
+    },
+    {
+      "id": "l-empire-du-loup-tome-3-la-voix-du-neant",
+      "titre": "L'Empire du loup, tome 3 : La Voix du néant",
+      "auteur": "Lisa Barthelet",
+      "couverture": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/01/2c/c4/012cc4f5-99cb-d128-9ddf-522c947ec7e6/cover.jpg/600x600bb.jpg",
+      "resume": "Astéria enlevée par l’obscurité, Kieran, Thiago et les autres choisissent de quitter la rébellion pour suivre leur propre chemin. Sans aucune piste pour secourir sa compagne, l’Alpha sombre. Mais c’est sans compter sur une lueur d’espoir en la personne d’un Ancien, Océan, qui va s’avérer d’une aide précieuse pour les mener à Astéria, les plongeant dans un espace-temps où il ne fait pas bon d’être vivant...\n\nDans les entrailles du monde des âmes, Astéria est bien décidée à retrouver ses loups et à sauver sa sœur, quitte à se dresser face à celui qui la retient. Mais cet Éternel, à peine réveillé, a bien des vérités à lui apprendre, un cycle de réincarnations à lui chuchoter... la future Reine des Élémentaires sera-t-elle prête à tout entendre ?\n\n Projetés au cœur de l’histoire de leur univers, Astéria et les siens devront payer le prix de leur liberté : celui du sang.",
+      "editeur": "Elixyria",
+      "dateAjout": "2026-12-19",
+      "genrePrincipal": "Urban Fantasy",
+      "tags": [
+        "Low Fantasy",
+        "Romantasy",
+        "Adulte"
+      ],
+      "tropes": [
+        "Soulmates",
+        "Morally Grey",
+        "Found Family"
+      ],
+      "ambiances": [
+        "Épique"
+      ],
+      "geographie": [],
+      "creatures": [
+        "Loups-garous",
+        "Dieux & Créatures mythiques",
+        "Fantômes & Esprits"
+      ],
+      "spicy": 2,
+      "serie": "L'Empire du loup",
+      "tome": 3,
+      "coupDeCoeur": false,
+      "fantasyFrancophone": true,
+      "motifReliure": "epee",
+      "infosComplementaires": {
+        "serie": "L'Empire du loup",
+        "tome": "3",
+        "anneeParution": "2025",
+        "langue": "Français",
+        "publicCible": "Adulte",
+        "avertissements": "Violence graphique, Enlèvement / Captivité, Torture, Meurtre, Viol / Violences sexuelles, Scènes sexuelles explicites"
+      }
     }
   ]
 }

@@ -51050,7 +51050,8 @@
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782387033208"
+        "isbn": "9782387033208",
+        "avertissements": "Violence graphique, Sang / Gore, Meurtre (dont meurtre d'enfants), Tentative d'enlèvement d'enfant, Suicide, Torture (marquage au fer rouge), Possession, Consommation d'alcool et de tabac, Langage vulgaire"
       },
       "serie": "Nightweaver",
       "tome": 1,
@@ -51098,7 +51099,7 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
-        "avertissements": "Réservé à un public averti.",
+        "avertissements": "Enlèvement / Séquestration, Violence, Meurtre, Coercition / Dynamiques de pouvoir, Syndrome de Stockholm",
         "isbn": "9782385661090"
       },
       "serie": "La Guérisseuse de royaumes",
@@ -51372,7 +51373,8 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9791038143128"
+        "isbn": "9791038143128",
+        "avertissements": "Meurtre / Tueur en série, Violence, Horreur corporelle, Addiction (thématique), Viol (mentionné dans le passé d'un personnage), Abus psychologique"
       },
       "serie": "Bureau des enquêtes surnaturelles",
       "tome": 1,
@@ -51507,7 +51509,8 @@
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782378768751"
+        "isbn": "9782378768751",
+        "avertissements": "Violence graphique, Sang / Gore, Amputation, Meurtre, Guerre, Horreur corporelle, Abus émotionnel / familial, Maltraitance infantile (mentionnée), Menace de torture, Emprisonnement, Deuil (dont perte d'un parent), Stress post-traumatique (TSPT), Pensées suicidaires, Hallucinations, Colonialisme / Classisme, Chantage, Famine, Vomissements, Consommation d'alcool"
       },
       "serie": "Les Invocateurs",
       "tome": 1,
@@ -51554,7 +51557,8 @@
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782487635173"
+        "isbn": "9782487635173",
+        "avertissements": "Violence graphique, Sang / Gore, Décapitation / Amputation, Meurtre rituel, Sacrifice humain, Torture / Cruauté, Violence sexuelle / Viol (mentionné hors champ), Mort et blessures animales, Langage vulgaire"
       },
       "serie": "De sang et d'os",
       "tome": 1,
@@ -51601,7 +51605,8 @@
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782487635289"
+        "isbn": "9782487635289",
+        "avertissements": "Violence graphique, Sang / Gore, Guerre, Décapitation / Amputation, Horreur corporelle, Torture, Mort, Deuil, Traumatisme de guerre, Mort et blessures animales"
       },
       "serie": "De sang et d'os",
       "tome": 2,
@@ -51652,7 +51657,8 @@
         "anneeParution": "2022",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782266316125"
+        "isbn": "9782266316125",
+        "avertissements": "Violence graphique, Sang, Meurtre / Mort (dont décès de parents), Poignardement, Étranglement, Enterrement vivant, Brûlures, Possession, Abus parental (physique et émotionnel)"
       },
       "serie": "Assoiffés",
       "tome": 2,
@@ -51703,7 +51709,8 @@
         "anneeParution": "2022",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782266316132"
+        "isbn": "9782266316132",
+        "avertissements": "Violence graphique, Sang / Gore, Démembrement / Amputation, Mort (dont proche et parents), Abandon parental, Scènes à caractère sexuel, Consommation d'alcool"
       },
       "serie": "Assoiffés",
       "tome": 3,
@@ -51754,7 +51761,8 @@
         "anneeParution": "2022",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782266328586"
+        "isbn": "9782266328586",
+        "avertissements": "Guerre, Violence graphique, Sang / Gore, Torture (physique et émotionnelle), Manipulation / Coercition, Mort, Deuil, Abandon parental, Anxiété / Crises de panique, Traumatisme"
       },
       "serie": "Assoiffés",
       "tome": 4,
@@ -51799,7 +51807,7 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
-        "avertissements": "Réservé à un public averti.",
+        "avertissements": "Non-respect du consentement / Consentement douteux, Enlèvement / Séquestration, Mariage forcé / Contrainte, Guerre, Violence, Sang, Contenu sexuellement explicite",
         "isbn": "9782385661991"
       },
       "serie": "L'Ère de la nuit",
@@ -51847,7 +51855,7 @@
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte",
-        "avertissements": "Réservé à un public averti.",
+        "avertissements": "Abus parental / Exploitation, Violence, Enlèvement (dont femmes et enfants), Captivité, Contenu sexuellement explicite",
         "isbn": "9782385662912"
       },
       "serie": "L'Ère de la nuit",
@@ -51891,7 +51899,8 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782362316692"
+        "isbn": "9782362316692",
+        "avertissements": "Violence, Guerre / Massacres, Torture, Sang, Brûlures / Coercition, Harcèlement, Coups / Agressions physiques, Traumatisme, Mort, Consommation d'alcool"
       },
       "serie": "Le Cycle Aurélien",
       "tome": 1,
@@ -51934,7 +51943,8 @@
         "anneeParution": "2018",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782265117112"
+        "isbn": "9782265117112",
+        "avertissements": "Guerre, Violence graphique, Sang, Meurtre / Exécution, Génocide, Torture, Empoisonnement, Suicide, Esclavage, Oppression systémique, Misogynie / Sexisme, Mort / Cruauté animale"
       },
       "serie": "La Dynastie Dent-de-Lion",
       "tome": 1,
@@ -51974,7 +51984,8 @@
         "anneeParution": "2012",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782820502216"
+        "isbn": "9782820502216",
+        "avertissements": "Guerre, Violence politique, Mort d'un proche (père et frère), Deuil, Assassinats / Meurtre, Empoisonnement, Exécutions, Esclavage, Mariage forcé / arrangé, Suicide rituel"
       },
       "serie": "La Trilogie de l'Empire",
       "tome": 1,
@@ -52016,7 +52027,8 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782743668389"
+        "isbn": "9782743668389",
+        "avertissements": "Violence graphique, Sang / Gore, Guerre / Massacres, Meurtre, Mort d'un parent, Deuil, Suicide / Pensées suicidaires, Violences sexuelles / Viol (mentionné), Classisme / Oppression systémique"
       },
       "serie": "Le Brasier",
       "tome": 1,
@@ -52061,7 +52073,8 @@
         "anneeParution": "2022",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782226444608"
+        "isbn": "9782226444608",
+        "avertissements": "Violence graphique extrême, Sang / Gore, Mutilation / Démembrement, Torture (physique et psychologique), Viol / Agression sexuelle, Maltraitance infantile / Violence envers des enfants, Violences familiales, Suicide / Automutilation, Horreur corporelle, Langage vulgaire"
       },
       "serie": "La Trilogie de l'Étoile sombre",
       "tome": 1,
@@ -52103,7 +52116,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782755663594"
+        "isbn": "9782755663594",
+        "avertissements": "Mort d'un parent, Deuil, Maladie grave, Empoisonnement, Violence / Tentatives d'assassinat, Châtiments corporels, Guerre et famine (évoquées), Torture (évoquée), Cruauté animale (mentionnée)"
       },
       "serie": "Le Livre du thé",
       "tome": 1,
@@ -52146,7 +52160,8 @@
         "anneeParution": "2024",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782755670752"
+        "isbn": "9782755670752",
+        "avertissements": "Violence, Guerre, Sang, Empoisonnement (de masse / forcé), Horreur corporelle, Possession, Incendie criminel, Détresse psychologique, Mort, Deuil"
       },
       "serie": "Le Livre du thé",
       "tome": 2,
@@ -52192,7 +52207,8 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782095046958"
+        "isbn": "9782095046958",
+        "avertissements": "Violence, Sang, Mort / Meurtre (tournoi mortel), Attaques de démons / monstres, Maladie grave d'un parent, Deuil, Traumatisme familial, Guerre"
       },
       "serie": "Le Scorpion et la Fleur dans la nuit",
       "tome": 1,
@@ -52237,7 +52253,8 @@
         "anneeParution": "2015",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782013974011"
+        "isbn": "9782013974011",
+        "avertissements": "Meurtre, Violence, Sang, Tentative d'empoisonnement, Pendaison, Prise d'otage, Automutilation, Suicide, Guerre, Mort de proches, Deuil, Scènes à caractère sexuel, Consommation d'alcool"
       },
       "serie": "Captive",
       "tome": 1,
@@ -52278,7 +52295,8 @@
         "anneeParution": "2002",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782070538034"
+        "isbn": "9782070538034",
+        "avertissements": "Violence graphique, Massacre / Meurtre de masse (village et famille), Assassinat, Exécution, Deuil, Traumatisme, Références sexuelles"
       },
       "serie": "Le Clan des Otori",
       "tome": 1,
@@ -52318,7 +52336,8 @@
         "anneeParution": "2022",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9791036000997"
+        "isbn": "9791036000997",
+        "avertissements": "Violence, Sang, Meurtre / Tentative de meurtre, Mort, Amputation, Violence par arme à feu, Violences policières, Guerre, Sectes / Occultisme, Maltraitance animale, Incendie, Hallucinations, Racisme, Misogynie / Sexisme, Consommation d'alcool et de drogue, Langage vulgaire"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -52358,7 +52377,8 @@
         "anneeParution": "2020",
         "langue": "Français",
         "publicCible": "Young Adult",
-        "isbn": "9782211304344"
+        "isbn": "9782211304344",
+        "avertissements": "Harcèlement (physique et verbal), Validisme / Insultes (albinisme), Tueur en série / Meurtre, Enlèvement d'enfants, Mutilation d'enfants, Horreur corporelle, Châtiments corporels, Esclavage (mentionné)"
       },
       "serie": "Akata Witch",
       "tome": 1,
@@ -52404,7 +52424,8 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9791033921608"
+        "isbn": "9791033921608",
+        "avertissements": "Incendie / Feu, Blessures légères / Soins médicaux, Mort d'un parent et d'un membre de la fratrie (évoquée)"
       },
       "serie": "The Baby Dragon",
       "tome": 1,
@@ -52448,7 +52469,8 @@
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9791033927860"
+        "isbn": "9791033927860",
+        "avertissements": "Brûlures, Incendie / Feu, Blessures physiques, Soins médicaux, Évanouissement, Mort d'un parent et d'un membre de la fratrie, Deuil, Classisme"
       },
       "serie": "The Baby Dragon",
       "tome": 2,
@@ -52522,7 +52544,8 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9791025761922"
+        "isbn": "9791025761922",
+        "avertissements": "Violence physique et psychologique, Torture (physique et morale), Viol / Violences sexuelles, Esclavage sexuel, Emprise / Relation toxique, Humiliation, Détresse psychologique / Traumatisme, Alcoolisme et toxicomanie"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": true,
@@ -52691,7 +52714,8 @@
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782378769994"
+        "isbn": "9782378769994",
+        "avertissements": "Violence graphique, Sang / Gore, Pensées suicidaires, Maltraitance infantile et mort d'enfant (mentionnées), Abus physique et émotionnel, Mariage forcé / Coercition sexuelle, Captivité / Emprisonnement, Droguage forcé / Contention, Famine, Perte de mémoire / Amnésie, Deuil, Mort animale"
       },
       "serie": "Le Royaume d'Eauroche",
       "tome": 2,
@@ -52735,7 +52759,8 @@
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782378769819"
+        "isbn": "9782378769819",
+        "avertissements": "Guerre, Violence graphique, Sang / Gore, Meurtre, Abus émotionnel / Relations toxiques, Mariage forcé / arrangé, Deuil, Classisme, Sexisme, Contenu sexuellement explicite"
       },
       "serie": "Chroniques d'Alaha",
       "tome": 2,
@@ -52780,7 +52805,8 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782385661687"
+        "isbn": "9782385661687",
+        "avertissements": "Violence / Combats, Sang / Gore, Mort (humaine et animale), Blessures, Démembrement, Maladie / Hospitalisation, Incendie criminel, Empoisonnement, Traite d'êtres humains, Menace et mention de viol, Consommation d'alcool, Langage vulgaire, Contenu sexuellement explicite"
       },
       "serie": "Le Bouclier des Oiselles",
       "tome": 1,
@@ -52823,7 +52849,8 @@
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782385663605"
+        "isbn": "9782385663605",
+        "avertissements": "Violence graphique, Sang / Gore, Guerre, Attaques de monstres, Agression sexuelle, Tentative d'agression sexuelle, Viol (mentionné), Mort, Mort et violence envers les animaux, Enlèvement / Captivité, Maladie, Drogue / Addiction, Consommation d'alcool, Langage vulgaire, Contenu sexuellement explicite"
       },
       "serie": "Le Bouclier des Oiselles",
       "tome": 2,
@@ -52868,7 +52895,8 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782385601232"
+        "isbn": "9782385601232",
+        "avertissements": "Deuil, Mort d'un parent, Mort d'enfant / Mortinaissance (mentionnées), Violence, Enlèvement d'enfants, Agression physique, Sang / Entailles rituelles, Scènes à caractère sexuel"
       },
       "serie": "Les Ballades de Cadence",
       "tome": 1,
@@ -52913,7 +52941,8 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782385601676"
+        "isbn": "9782385601676",
+        "avertissements": "Violence, Sang, Mort, Grossesse, Scènes à caractère sexuel"
       },
       "serie": "Les Ballades de Cadence",
       "tome": 2,
@@ -52961,7 +52990,8 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782385601317"
+        "isbn": "9782385601317",
+        "avertissements": "Violence, Sang / Gore, Horreur corporelle (cannibalisme / organes), Meurtre / Tueur en série, Mort, Tentative d'agression physique / sexuelle, Scènes à caractère sexuel, Langage vulgaire"
       },
       "serie": "Le Fil du destin",
       "tome": 1,
@@ -53010,7 +53040,8 @@
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782385601829"
+        "isbn": "9782385601829",
+        "avertissements": "Violence, Sang / Gore (éviscération), Meurtre, Mort, Deuil, Traumatisme émotionnel / Détresse psychologique, Abus familial"
       },
       "serie": "Le Fil du destin",
       "tome": 2,
@@ -53049,7 +53080,8 @@
         "anneeParution": "2026",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782378769703"
+        "isbn": "9782378769703",
+        "avertissements": "Violence graphique, Sang / Gore, Guerre / Massacres, Mort, Mort d'enfant, Viol (mentionné / hors champ), Horreur corporelle / Perte d'autonomie corporelle"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -53092,7 +53124,8 @@
         "anneeParution": "2025",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782378767136"
+        "isbn": "9782378767136",
+        "avertissements": "Cruauté et mise à mort d'animaux (explicite), Abus parental (physique, psychologique et émotionnel), Négligence parentale, Violence graphique, Sang, Deuil, Traumatisme"
       },
       "serie": "Le Tombeau de nos proies",
       "tome": 1,
@@ -53167,7 +53200,8 @@
         "anneeParution": "2023",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782378763596"
+        "isbn": "9782378763596",
+        "avertissements": "Violence, Sang, Meurtre, Torture, Violence par arme à feu, Agression, Maltraitance infantile, Mort d'un parent, Esclavage, Racisme / Colonialisme, Misogynie / Sexisme, Harcèlement sexuel, Incendie, Aiguilles, Vomissements, Consommation d'alcool et de drogue"
       },
       "coupDeCoeur": false,
       "fantasyFrancophone": false,
@@ -53210,7 +53244,8 @@
         "anneeParution": "2022",
         "langue": "Français",
         "publicCible": "Adulte",
-        "isbn": "9782378762292"
+        "isbn": "9782378762292",
+        "avertissements": "Violence graphique, Sang / Gore, Horreur corporelle, Torture, Mort (dont proches et enfants), Deuil, Contenu sexuellement explicite, Agression sexuelle, Maltraitance infantile / Pédophilie (mentionnée), Addiction (drogue et alcool), Pensées suicidaires / Automutilation, Mort et cruauté animale, Fanatisme religieux, Homophobie, Langage vulgaire"
       },
       "serie": "L'Empire du Vampire",
       "tome": 1,
